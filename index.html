@@ -988,6 +988,7 @@ function build() {
   const { xL, xR } = bounds();
   const posById = new Map();
   const laneYZ = {};
+  labelEnd = 0;
 
   halos = [];
   let laneIdx = 0;
@@ -1004,7 +1005,7 @@ function build() {
       if (li === 0) {
         const gl = textSprite(grp.name, { size: 30, color: '#8a9ab8', mono: true });
         gl.position.set(xR + 24 + gl.scale.x / 2, y + 26, z);
-        world.add(gl);
+        world.add(gl); labelEnd = Math.max(labelEnd, xR + 24 + gl.scale.x);
       }
       // faint lane strand
       // drawn in short pieces: one 50,000-unit segment can fail to render when you're far along it
@@ -1014,7 +1015,7 @@ function build() {
       // lane label
       const ll = textSprite(d.label, { size: 24, color: d.color });
       ll.position.set(xR + 14 + ll.scale.x / 2, y + 5, z);
-      world.add(ll);
+      world.add(ll); labelEnd = Math.max(labelEnd, xR + 14 + ll.scale.x);
       // events, scattered slightly off the strand like stars around a filament
       events.filter(e => e.domain === key).forEach(ev => {
         const x = dateX(ev.year, ev.month, ev.day);
@@ -1100,7 +1101,9 @@ function build() {
 // Past the lane names lies a fenced-off stretch of loom for what is scheduled, projected, promised or due
 // to be remembered. It mirrors the past's scale, starts after a gap so it can't be mistaken for the record,
 // and everything in it is faint, dashed and labelled. Its threads run back into the past, dotted.
-const FUT_X0 = 230, FUT_END = 2101;
+// FUT_X0 is set in buildFuture to clear the lane names, so the two never overlap
+let FUT_X0 = 230, labelEnd = 0;
+const FUT_END = 2101;
 const xFut = t => FUT_X0 + W0 * K * Math.log(1 + Math.max(0, t - TNOW) / K);
 const tOfXFut = x => TNOW + K * (Math.exp(Math.max(0, x - FUT_X0) / (W0 * K)) - 1);
 let futurePos = new Map();
@@ -1108,14 +1111,13 @@ function buildFuture(posById, laneYZ) {
   futurePos = new Map();
   const fut = WeftWho.futureEvents();
   if (!fut.length) return;
+  FUT_X0 = Math.max(230, labelEnd + 140);
   const xE = xFut(FUT_END);
-  // the fence: a dashed gold gate and its name
-  { const g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(FUT_X0 - 30, -STAGGER - 20, 40), new THREE.Vector3(FUT_X0 - 30, STAGGER + 60, -DEPTH - 20)]);
-    const ln = new THREE.Line(g, new THREE.LineDashedMaterial({ color: GOLD, dashSize: 6, gapSize: 6, transparent: true, opacity: 0.5 })); ln.computeLineDistances(); world.add(ln); }
-  const head = textSprite('LOOKING AHEAD \u2192', { size: 34, color: '#e8c878', mono: true });
-  head.position.set(FUT_X0 + head.scale.x / 2, STAGGER + 70, 10); world.add(head);
-  const sub = textSprite('scheduled \u00b7 projected \u00b7 promised \u00b7 remembered \u2014 not history', { size: 20, color: '#8a9ab8' });
-  sub.position.set(FUT_X0 + sub.scale.x / 2, STAGGER + 52, 10); world.add(sub);
+  // the fence: a dashed twin of the TODAY line on the floor, with a quiet name beside it like TODAY's
+  { const g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(FUT_X0 - 40, -STAGGER - 20, 40), new THREE.Vector3(FUT_X0 - 40, -STAGGER - 20, -DEPTH - 20)]);
+    const ln = new THREE.Line(g, new THREE.LineDashedMaterial({ color: GOLD, dashSize: 8, gapSize: 8, transparent: true, opacity: 0.35 })); ln.computeLineDistances(); world.add(ln); }
+  const head = textSprite('AHEAD \u2192', { size: 34, color: '#b89c5a', mono: true });
+  head.position.set(FUT_X0 - 30 + head.scale.x / 2, -STAGGER - 34, 40); world.add(head);
   // the lanes carry on, dashed and faint
   Object.entries(laneYZ).forEach(([key, { y, z }]) => {
     const g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(FUT_X0, y, z), new THREE.Vector3(xE, y, z)]);
