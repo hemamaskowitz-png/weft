@@ -1,0 +1,5696 @@
+{
+"about": "Why each thread exists. Keyed by the two event ids, lower first. \"from\" is the earlier event. Types: L led to, M made possible, A answered (a work made in response), E echoed (a parallel or rhyme, not a cause).",
+"types": {
+"L": "Led to",
+"M": "Made possible",
+"A": "Answered by",
+"E": "Echoed by"
+},
+"threads": {
+"4-105": {
+"from": 105,
+"type": "L",
+"why": "The strike lasted a year."
+},
+"4-3026": {
+"from": 4,
+"type": "A",
+"why": "Billy Bragg's song about the strike."
+},
+"6-2200": {
+"from": 6,
+"type": "L",
+"why": "Windows 95 built on ten years of Windows."
+},
+"7-1103": {
+"from": 7,
+"type": "L",
+"why": "The ozone hole led to the Montreal Protocol."
+},
+"8-1330": {
+"from": 8,
+"type": "L",
+"why": "The public rejected New Coke and the old recipe came back."
+},
+"15-6075": {
+"from": 6075,
+"type": "L",
+"why": "The Rainbow Warrior was due to protest French tests at Moruroa."
+},
+"16-116": {
+"from": 116,
+"type": "L",
+"why": "The record led to the concert."
+},
+"16-2157": {
+"from": 16,
+"type": "E",
+"why": "Queen's set at Live Aid; Mercury died six years later."
+},
+"16-20067": {
+"from": 16,
+"type": "L",
+"why": "Live 8 marked twenty years since Live Aid."
+},
+"18-2231": {
+"from": 18,
+"type": "L",
+"why": "Cameron's film used footage from dives to the wreck."
+},
+"19-3122": {
+"from": 19,
+"type": "A",
+"why": "Poniatowska's chronicle of the earthquake."
+},
+"21-106": {
+"from": 106,
+"type": "L",
+"why": "Hudson's death put the disease in the public eye."
+},
+"21-1092": {
+"from": 21,
+"type": "L",
+"why": "Diana's handshake challenged fears about AIDS."
+},
+"21-3030": {
+"from": 21,
+"type": "A",
+"why": "Activists answered the silence about AIDS."
+},
+"21-3034": {
+"from": 21,
+"type": "A",
+"why": "The quilt remembered those who died of AIDS."
+},
+"21-3121": {
+"from": 21,
+"type": "A",
+"why": "Shilts's book on the early years of the epidemic."
+},
+"25-215": {
+"from": 25,
+"type": "L",
+"why": "Geneva led to Reykjavik."
+},
+"26-220": {
+"from": 26,
+"type": "L",
+"why": "The emergency was extended to the whole country."
+},
+"26-1085": {
+"from": 1085,
+"type": "L",
+"why": "Resistance to the new constitution led to the state of emergency."
+},
+"26-3027": {
+"from": 26,
+"type": "A",
+"why": "Artists against apartheid refused to play Sun City."
+},
+"26-3028": {
+"from": 26,
+"type": "A",
+"why": "Protest against apartheid abroad."
+},
+"26-3029": {
+"from": 26,
+"type": "A",
+"why": "Jane Alexander's figures were made in the years of the emergency."
+},
+"102-2238": {
+"from": 102,
+"type": "L",
+"why": "The iMac followed the Macintosh line."
+},
+"106-1073": {
+"from": 1073,
+"type": "L",
+"why": "The virus identified in 1983 was shown to cause AIDS."
+},
+"106-20008": {
+"from": 106,
+"type": "L",
+"why": "The Durban conference confronted the epidemic in Africa."
+},
+"111-1015": {
+"from": 1015,
+"type": "L",
+"why": "The Soviet bloc boycotted Los Angeles in return."
+},
+"114-1082": {
+"from": 1082,
+"type": "E",
+"why": "Popiełuszko was a priest who supported Solidarity."
+},
+"114-1142": {
+"from": 114,
+"type": "E",
+"why": "The murder of a Solidarity priest, five years before Solidarity won."
+},
+"116-3021": {
+"from": 3021,
+"type": "L",
+"why": "Buerk's report moved Bob Geldof to record the song."
+},
+"117-3023": {
+"from": 117,
+"type": "A",
+"why": "Raghu Rai's photograph of a child's burial."
+},
+"118-2223": {
+"from": 118,
+"type": "L",
+"why": "The handover was set by the 1984 declaration."
+},
+"201-1122": {
+"from": 201,
+"type": "L",
+"why": "After Challenger, the shuttle did not fly for over two and a half years."
+},
+"202-6036": {
+"from": 202,
+"type": "L",
+"why": "After Duvalier fled, Haiti held its first free election."
+},
+"203-2242": {
+"from": 203,
+"type": "L",
+"why": "The US and Russia worked on Mir before building the ISS."
+},
+"207-208": {
+"from": 207,
+"type": "L",
+"why": "The US blamed Libya for the bombing and struck back."
+},
+"208-1129": {
+"from": 208,
+"type": "L",
+"why": "Libya was held responsible for Lockerbie; many see it as revenge for the 1986 raid."
+},
+"209-3130": {
+"from": 209,
+"type": "A",
+"why": "Alexievich's oral history of Chernobyl."
+},
+"209-20131": {
+"from": 209,
+"type": "E",
+"why": "The two worst nuclear disasters."
+},
+"210-211": {
+"from": 210,
+"type": "L",
+"why": "Maradona's two goals beat England on the way to the cup."
+},
+"214-2128": {
+"from": 2128,
+"type": "L",
+"why": "Money from secret arms sales to Iran funded the Contras fighting the Sandinistas."
+},
+"215-1108": {
+"from": 215,
+"type": "L",
+"why": "Reykjavik led to the INF Treaty."
+},
+"216-1323": {
+"from": 1323,
+"type": "E",
+"why": "Two of Andrew Lloyd Webber's longest-running musicals."
+},
+"220-1114": {
+"from": 220,
+"type": "E",
+"why": "The concert came during the emergency."
+},
+"220-3029": {
+"from": 3029,
+"type": "E",
+"why": "Made in the years of the emergency."
+},
+"301-305": {
+"from": 301,
+"type": "L",
+"why": "Paine's pamphlet persuaded many Americans to back full independence."
+},
+"302-12140": {
+"from": 12140,
+"type": "A",
+"why": "Smith described a world being changed by factories and the division of labour."
+},
+"302-12165": {
+"from": 302,
+"type": "A",
+"why": "Malthus answered Smith's hopes of growing wealth with a warning about population."
+},
+"303-12052": {
+"from": 12052,
+"type": "L",
+"why": "The war that began at Lexington led to the siege that drove the British from Boston."
+},
+"305-2089": {
+"from": 305,
+"type": "L",
+"why": "The Declaration's 200th anniversary."
+},
+"305-11504": {
+"from": 305,
+"type": "L",
+"why": "Independence Day became one of the first federal holidays."
+},
+"305-12052": {
+"from": 12052,
+"type": "L",
+"why": "The fighting that began at Lexington led the colonies to declare independence."
+},
+"305-12055": {
+"from": 305,
+"type": "L",
+"why": "The independence declared in 1776 was recognised by Britain in 1783."
+},
+"305-12156": {
+"from": 305,
+"type": "M",
+"why": "France's Rights of Man drew on the American Declaration."
+},
+"306-10006": {
+"from": 306,
+"type": "M",
+"why": "Watt's improved steam engine made the railway locomotive possible."
+},
+"306-12113": {
+"from": 12113,
+"type": "L",
+"why": "Watt's engine was an improvement on Newcomen's, using far less coal."
+},
+"306-12140": {
+"from": 12140,
+"type": "L",
+"why": "Mills like Arkwright's became the market for Watt's engines."
+},
+"1001-1016": {
+"from": 1001,
+"type": "L",
+"why": "AC/DC recorded Back in Black as a tribute to Bon Scott."
+},
+"1004-1034": {
+"from": 1004,
+"type": "L",
+"why": "Fox's run ended when his cancer spread; he died the next year."
+},
+"1005-2133": {
+"from": 2133,
+"type": "L",
+"why": "The Lancaster House agreement led to elections and independence."
+},
+"1005-3008": {
+"from": 3008,
+"type": "L",
+"why": "Marley sang Zimbabwe at the independence celebrations."
+},
+"1005-5276": {
+"from": 5276,
+"type": "L",
+"why": "Rhodesia's UDI led to the war that ended with Zimbabwe's independence."
+},
+"1005-10197": {
+"from": 10197,
+"type": "L",
+"why": "Rhodes's colony became Rhodesia; it ended with Zimbabwe's independence."
+},
+"1005-10216": {
+"from": 10216,
+"type": "L",
+"why": "The first war against settler rule; Zimbabwe's liberation war was called the Second Chimurenga."
+},
+"1008-2106": {
+"from": 2106,
+"type": "L",
+"why": "The last natural case led to the declaration of eradication."
+},
+"1010-2100": {
+"from": 2100,
+"type": "L",
+"why": "The first sequel."
+},
+"1013-1072": {
+"from": 1013,
+"type": "E",
+"why": "Two of MK's best-known attacks."
+},
+"1015-2134": {
+"from": 2134,
+"type": "L",
+"why": "The US led a boycott of the Moscow Games over Afghanistan."
+},
+"1018-1042": {
+"from": 1018,
+"type": "L",
+"why": "The government declared martial law to crush Solidarity."
+},
+"1019-2124": {
+"from": 2124,
+"type": "L",
+"why": "Thatcher's famous refusal to change course."
+},
+"1021-2104": {
+"from": 2104,
+"type": "L",
+"why": "Voyager reached Saturn three years after launch."
+},
+"1024-2131": {
+"from": 2131,
+"type": "L",
+"why": "The hostages were freed minutes after Reagan took office."
+},
+"1030-2120": {
+"from": 2120,
+"type": "L",
+"why": "The Polish pope was shot in St Peter's Square."
+},
+"1031-1073": {
+"from": 1031,
+"type": "L",
+"why": "After the first cases, scientists searched for the cause."
+},
+"1037-2227": {
+"from": 1037,
+"type": "L",
+"why": "Diana died a year after her divorce from Charles."
+},
+"1041-2119": {
+"from": 2119,
+"type": "L",
+"why": "Islamist officers killed Sadat partly for making peace with Israel."
+},
+"1042-1082": {
+"from": 1042,
+"type": "L",
+"why": "Wałęsa won the Nobel while Solidarity was banned."
+},
+"1044-1047": {
+"from": 1044,
+"type": "L",
+"why": "The Belgrano was sunk in the war that followed the invasion."
+},
+"1044-2085": {
+"from": 2085,
+"type": "L",
+"why": "The failing junta invaded the Falklands."
+},
+"1044-3014": {
+"from": 1044,
+"type": "A",
+"why": "Elvis Costello's song about the war."
+},
+"1044-3116": {
+"from": 1044,
+"type": "A",
+"why": "Raymond Briggs's satire on the war."
+},
+"1047-1048": {
+"from": 1047,
+"type": "E",
+"why": "Two sinkings days apart, one on each side."
+},
+"1048-1052": {
+"from": 1048,
+"type": "L",
+"why": "The war ended with the surrender at Stanley."
+},
+"1050-1059": {
+"from": 1050,
+"type": "L",
+"why": "The massacre took place in camps under Israeli army control."
+},
+"1050-3037": {
+"from": 1050,
+"type": "A",
+"why": "Mona Hatoum's video, made in the shadow of the war in Lebanon."
+},
+"1052-1075": {
+"from": 1052,
+"type": "L",
+"why": "Victory in the Falklands helped Thatcher win a landslide."
+},
+"1059-1083": {
+"from": 1059,
+"type": "L",
+"why": "The peacekeepers who returned after the massacre were bombed."
+},
+"1059-20108": {
+"from": 1059,
+"type": "A",
+"why": "Ari Folman's film about his memories of the massacre."
+},
+"1063-1071": {
+"from": 1063,
+"type": "L",
+"why": "Jackson's moonwalk came the year after Thriller."
+},
+"1065-5301": {
+"from": 5301,
+"type": "L",
+"why": "The ARPANET switched to TCP/IP in 1983, now called the internet's birthday."
+},
+"1067-2041": {
+"from": 2041,
+"type": "L",
+"why": "The series ran for eleven years."
+},
+"1072-1085": {
+"from": 1072,
+"type": "E",
+"why": "The bombing came months before the referendum."
+},
+"1079-2050": {
+"from": 2050,
+"type": "L",
+"why": "Ten years from the first call to the first phone on sale."
+},
+"1092-2227": {
+"from": 1092,
+"type": "E",
+"why": "Diana's work on AIDS; she died ten years later."
+},
+"1093-1152": {
+"from": 1093,
+"type": "L",
+"why": "The shorts led to the series."
+},
+"1094-1116": {
+"from": 1094,
+"type": "E",
+"why": "Two attacks on ships in the Gulf during the war."
+},
+"1094-1200": {
+"from": 1200,
+"type": "L",
+"why": "The tanker war in the Gulf led to the attack on the Stark."
+},
+"1095-2145": {
+"from": 1095,
+"type": "L",
+"why": "Thatcher's third term ended with her resignation."
+},
+"1096-1150": {
+"from": 1096,
+"type": "L",
+"why": "Reagan's call came true two years later."
+},
+"1097-2197": {
+"from": 1097,
+"type": "E",
+"why": "The All Blacks won the first World Cup; South Africa, the third."
+},
+"1098-2254": {
+"from": 1098,
+"type": "L",
+"why": "Twelve years from five to six billion."
+},
+"1101-2209": {
+"from": 1101,
+"type": "E",
+"why": "Two massacres that led to tighter gun laws in Britain."
+},
+"1108-1127": {
+"from": 1108,
+"type": "L",
+"why": "Gorbachev announced cuts to the Soviet army at the UN."
+},
+"1109-3032": {
+"from": 3032,
+"type": "E",
+"why": "Midnight Oil's song for Aboriginal land rights; the bicentenary was protested as Invasion Day."
+},
+"1111-2081": {
+"from": 2081,
+"type": "L",
+"why": "Civil war after independence drew in South Africa and Cuba."
+},
+"1113-1133": {
+"from": 1113,
+"type": "L",
+"why": "The withdrawal ended in 1989."
+},
+"1113-2134": {
+"from": 2134,
+"type": "L",
+"why": "After nine years, the Soviets began to pull out."
+},
+"1114-1147": {
+"from": 1114,
+"type": "E",
+"why": "The campaign against apartheid grew."
+},
+"1114-3020": {
+"from": 3020,
+"type": "L",
+"why": "The song became part of the campaign that led to the concert."
+},
+"1114-3033": {
+"from": 3033,
+"type": "E",
+"why": "Masekela's song for Mandela's freedom."
+},
+"1116-1119": {
+"from": 1116,
+"type": "L",
+"why": "The war ended weeks after the shooting."
+},
+"1119-1200": {
+"from": 1200,
+"type": "L",
+"why": "Eight years of war ended with a ceasefire."
+},
+"1120-1121": {
+"from": 1120,
+"type": "L",
+"why": "Johnson tested positive at the Seoul Games."
+},
+"1127-1144": {
+"from": 1127,
+"type": "L",
+"why": "Gorbachev's promise not to interfere let Hungary open the border."
+},
+"1132-1336": {
+"from": 1336,
+"type": "L",
+"why": "Khomeini issued the fatwa over the novel."
+},
+"1132-2122": {
+"from": 2122,
+"type": "L",
+"why": "Khomeini issued the fatwa against Rushdie."
+},
+"1133-20021": {
+"from": 1133,
+"type": "L",
+"why": "Civil war after the Soviets left brought the Taliban to power."
+},
+"1134-2146": {
+"from": 1134,
+"type": "L",
+"why": "Berners-Lee's proposal led to the first website."
+},
+"1134-5301": {
+"from": 5301,
+"type": "M",
+"why": "The web was built on the internet."
+},
+"1136-20122": {
+"from": 1136,
+"type": "E",
+"why": "Two of the worst oil spills in US waters."
+},
+"1141-3039": {
+"from": 3039,
+"type": "L",
+"why": "The statue stood in the square until the army crushed the protest."
+},
+"1141-3040": {
+"from": 1141,
+"type": "A",
+"why": "The photograph of the man in front of the tanks."
+},
+"1141-20125": {
+"from": 1141,
+"type": "L",
+"why": "Liu Xiaobo, who was in the square in 1989, won the Nobel Peace Prize in prison."
+},
+"1144-1150": {
+"from": 1144,
+"type": "L",
+"why": "Opening the Hungarian border led East Germans out and the Wall to fall."
+},
+"1144-5229": {
+"from": 5229,
+"type": "E",
+"why": "Hungary, crushed in 1956, opened the Iron Curtain in 1989."
+},
+"1147-1148": {
+"from": 1147,
+"type": "L",
+"why": "The protest that began in purple dye led to the peace march."
+},
+"1148-1149": {
+"from": 1148,
+"type": "E",
+"why": "De Klerk let the march go ahead days before he became president."
+},
+"1149-2136": {
+"from": 1149,
+"type": "L",
+"why": "De Klerk unbanned the ANC months after becoming president."
+},
+"1150-1151": {
+"from": 1150,
+"type": "L",
+"why": "The Wall's fall spread revolution to Czechoslovakia."
+},
+"1150-2144": {
+"from": 1150,
+"type": "L",
+"why": "The Wall's fall led to reunification."
+},
+"1150-2158": {
+"from": 1150,
+"type": "L",
+"why": "The collapse of Eastern Europe's communist regimes was followed by the Soviet Union's."
+},
+"1150-3042": {
+"from": 1150,
+"type": "A",
+"why": "Artists painted the longest surviving stretch of the Wall."
+},
+"1150-3043": {
+"from": 1150,
+"type": "A",
+"why": "The Scorpions' song about the change."
+},
+"1150-3123": {
+"from": 3123,
+"type": "E",
+"why": "Fukuyama's essay appeared as communism collapsed."
+},
+"1150-5173": {
+"from": 5173,
+"type": "L",
+"why": "The Iron Curtain fell with the Berlin Wall."
+},
+"1150-5254": {
+"from": 5254,
+"type": "L",
+"why": "The Wall stood for 28 years."
+},
+"1150-20055": {
+"from": 1150,
+"type": "L",
+"why": "Countries freed in 1989 joined the EU in 2004."
+},
+"1150-20074": {
+"from": 1150,
+"type": "L",
+"why": "Merkel, who grew up in East Germany, entered politics after the Wall fell."
+},
+"1151-1154": {
+"from": 1151,
+"type": "E",
+"why": "Two of the revolutions of 1989."
+},
+"1151-2172": {
+"from": 1151,
+"type": "L",
+"why": "Czechoslovakia split peacefully into two countries."
+},
+"1151-3108": {
+"from": 3108,
+"type": "L",
+"why": "Havel's essay inspired the dissidents who led the Velvet Revolution."
+},
+"1151-5292": {
+"from": 5292,
+"type": "L",
+"why": "Czechoslovakia, crushed in 1968, freed itself in 1989."
+},
+"1301-2109": {
+"from": 1301,
+"type": "L",
+"why": "Chaplin's Tramp made him one of the most famous people in the world."
+},
+"1304-1307": {
+"from": 1304,
+"type": "L",
+"why": "Austria-Hungary declared war on Serbia a month after the assassination."
+},
+"1305-5138": {
+"from": 1305,
+"type": "L",
+"why": "The centenary fired the Afrikaner nationalism the National Party drew on."
+},
+"1305-5190": {
+"from": 1305,
+"type": "L",
+"why": "The National Party, in its reunited form, won the 1948 election on apartheid."
+},
+"1306-5015": {
+"from": 5015,
+"type": "L",
+"why": "After eight years of satyagraha Gandhi took his methods home to India."
+},
+"1306-5031": {
+"from": 5031,
+"type": "L",
+"why": "After the march won the Indian Relief Act, Gandhi left for India."
+},
+"1307-1308": {
+"from": 1307,
+"type": "L",
+"why": "Panic as war began closed the London Stock Exchange."
+},
+"1307-1309": {
+"from": 1307,
+"type": "L",
+"why": "Russia backed Serbia, so Germany declared war on Russia."
+},
+"1309-1310": {
+"from": 1309,
+"type": "L",
+"why": "Germany's invasion of Belgium brought Britain into the war."
+},
+"1310-1314": {
+"from": 1310,
+"type": "L",
+"why": "Britain's army met the Germans at Mons within weeks."
+},
+"1310-1320": {
+"from": 1310,
+"type": "L",
+"why": "Boer rebels rose against South Africa joining Britain's war."
+},
+"1310-5033": {
+"from": 1310,
+"type": "L",
+"why": "Britain's war led to the attack on the Ottoman Empire at Gallipoli."
+},
+"1310-5038": {
+"from": 1310,
+"type": "A",
+"why": "Dada was a revolt against the war and the society that made it."
+},
+"1310-5050": {
+"from": 1310,
+"type": "L",
+"why": "The war Britain joined in 1914 ended with the Armistice."
+},
+"1313-2256": {
+"from": 1313,
+"type": "L",
+"why": "The canal the US opened in 1914 passed to Panama in 1999."
+},
+"1313-6027": {
+"from": 6027,
+"type": "L",
+"why": "Panama's separation, backed by the US, let the US build the canal."
+},
+"1313-11035": {
+"from": 11035,
+"type": "L",
+"why": "After the French attempt failed, the US built the canal."
+},
+"1314-1318": {
+"from": 1314,
+"type": "L",
+"why": "The retreat from Mons ended at the Marne."
+},
+"1315-3048": {
+"from": 1315,
+"type": "E",
+"why": "Two great libraries deliberately burnt in war, 78 years apart."
+},
+"1318-1321": {
+"from": 1318,
+"type": "L",
+"why": "After the Marne, both sides raced north to Flanders."
+},
+"1319-5039": {
+"from": 1319,
+"type": "L",
+"why": "Home Rule's delay helped convince radicals to rise in arms."
+},
+"1321-1322": {
+"from": 1321,
+"type": "L",
+"why": "The truce came along the lines dug after First Ypres."
+},
+"1324-1332": {
+"from": 1324,
+"type": "E",
+"why": "High-speed trains in France helped make the case for a rail tunnel to Britain."
+},
+"1332-2187": {
+"from": 1332,
+"type": "L",
+"why": "The treaty led to the tunnel."
+},
+"1333-2210": {
+"from": 1333,
+"type": "L",
+"why": "Tutu chaired the Truth and Reconciliation Commission."
+},
+"2000-3100": {
+"from": 2000,
+"type": "A",
+"why": "Soyinka wrote of his imprisonment during the war."
+},
+"2000-3114": {
+"from": 2000,
+"type": "A",
+"why": "Buchi Emecheta's novel is set during the war."
+},
+"2000-5284": {
+"from": 5284,
+"type": "L",
+"why": "The war ended with Biafra's surrender."
+},
+"2000-20086": {
+"from": 2000,
+"type": "A",
+"why": "Adichie's novel is set during the war."
+},
+"2008-3000": {
+"from": 2008,
+"type": "A",
+"why": "John Filo's photograph of the shootings."
+},
+"2008-3001": {
+"from": 2008,
+"type": "A",
+"why": "Neil Young wrote Ohio after the shootings."
+},
+"2020-2029": {
+"from": 2020,
+"type": "L",
+"why": "Bangladesh won its independence nine months after declaring it."
+},
+"2023-3105": {
+"from": 2023,
+"type": "A",
+"why": "Heaney's North responds to the violence in Northern Ireland."
+},
+"2031-3016": {
+"from": 2031,
+"type": "A",
+"why": "U2's song is about Bloody Sunday."
+},
+"2036-2163": {
+"from": 2036,
+"type": "L",
+"why": "The Rio Earth Summit followed Stockholm twenty years later."
+},
+"2036-3101": {
+"from": 3101,
+"type": "E",
+"why": "Both raised the alarm about growth and the environment in the same year."
+},
+"2038-2065": {
+"from": 2038,
+"type": "L",
+"why": "Watergate led to Nixon's resignation."
+},
+"2038-3104": {
+"from": 2038,
+"type": "A",
+"why": "Woodward and Bernstein's book on how they uncovered Watergate."
+},
+"2045-5233": {
+"from": 5233,
+"type": "L",
+"why": "Britain joined the community created by the Treaty of Rome."
+},
+"2045-20202": {
+"from": 2045,
+"type": "L",
+"why": "Britain joined in 1973 and voted to leave in 2016."
+},
+"2046-3038": {
+"from": 2046,
+"type": "A",
+"why": "Kruger's poster was made for a march defending abortion rights."
+},
+"2047-2074": {
+"from": 2047,
+"type": "L",
+"why": "After the accords, the US left and Saigon fell."
+},
+"2052-2127": {
+"from": 2052,
+"type": "L",
+"why": "Skylab fell to Earth six years later."
+},
+"2055-3004": {
+"from": 2055,
+"type": "A",
+"why": "Women made arpilleras to tell of the disappeared."
+},
+"2055-3011": {
+"from": 2055,
+"type": "A",
+"why": "Chilean exiles' music told of the dictatorship."
+},
+"2055-3035": {
+"from": 2055,
+"type": "A",
+"why": "Sting's song is about the women of the disappeared."
+},
+"2055-3113": {
+"from": 2055,
+"type": "A",
+"why": "Isabel Allende's novel ends with the coup."
+},
+"2055-20076": {
+"from": 2055,
+"type": "L",
+"why": "Bachelet, detained and tortured under the dictatorship, became president."
+},
+"2056-2057": {
+"from": 2056,
+"type": "L",
+"why": "Arab states cut oil in response to the war."
+},
+"2057-3102": {
+"from": 3102,
+"type": "E",
+"why": "Schumacher's book on limits came out the year the oil crisis began."
+},
+"2060-3103": {
+"from": 3103,
+"type": "L",
+"why": "Publishing the book got Solzhenitsyn expelled."
+},
+"2062-2076": {
+"from": 2062,
+"type": "L",
+"why": "Portugal's revolution ended its African wars."
+},
+"2062-2081": {
+"from": 2062,
+"type": "L",
+"why": "Portugal's revolution ended its African wars."
+},
+"2065-3104": {
+"from": 3104,
+"type": "E",
+"why": "The book came out two months before Nixon resigned."
+},
+"2066-3109": {
+"from": 2066,
+"type": "A",
+"why": "Kapuściński's book on the last days of Haile Selassie's court."
+},
+"2067-6016": {
+"from": 6016,
+"type": "L",
+"why": "Mobutu paid for the fight in Kinshasa."
+},
+"2073-3022": {
+"from": 2073,
+"type": "A",
+"why": "The film tells of the Khmer Rouge years."
+},
+"2074-3002": {
+"from": 3002,
+"type": "E",
+"why": "Burden had himself shot in an art piece while the Vietnam war's violence filled television screens."
+},
+"2074-3003": {
+"from": 3003,
+"type": "L",
+"why": "The photograph turned opinion against a war that ended with Saigon's fall."
+},
+"2074-3005": {
+"from": 3005,
+"type": "E",
+"why": "Beuys's piece was made in protest during the Vietnam war."
+},
+"2074-3009": {
+"from": 2074,
+"type": "A",
+"why": "Coppola's film of the Vietnam war."
+},
+"2074-3015": {
+"from": 2074,
+"type": "A",
+"why": "The memorial lists the American dead."
+},
+"2074-3106": {
+"from": 2074,
+"type": "A",
+"why": "Michael Herr's book on the Vietnam war."
+},
+"2074-3124": {
+"from": 2074,
+"type": "A",
+"why": "O'Brien's stories of the war."
+},
+"2074-5168": {
+"from": 5168,
+"type": "L",
+"why": "The independence declared in 1945 came to the whole country after thirty years of war."
+},
+"2074-5216": {
+"from": 5216,
+"type": "L",
+"why": "After France's defeat, Vietnam's war went on for twenty more years."
+},
+"2074-5275": {
+"from": 5275,
+"type": "L",
+"why": "The US left, and Saigon fell two years later."
+},
+"2079-3108": {
+"from": 2079,
+"type": "L",
+"why": "The Helsinki human rights promises gave dissidents like Havel something to hold their government to."
+},
+"2081-6015": {
+"from": 6015,
+"type": "L",
+"why": "Thirteen years of war ended with independence."
+},
+"2083-3012": {
+"from": 2083,
+"type": "L",
+"why": "Picasso wanted Guernica to go to Spain only once it was a democracy."
+},
+"2085-3019": {
+"from": 2085,
+"type": "A",
+"why": "The silhouettes stood for the disappeared."
+},
+"2085-3112": {
+"from": 2085,
+"type": "A",
+"why": "Timerman's memoir of his imprisonment by the junta."
+},
+"2085-3117": {
+"from": 2085,
+"type": "A",
+"why": "The commission's report recorded the disappeared."
+},
+"2085-6040": {
+"from": 6040,
+"type": "L",
+"why": "Perón's widow Isabel, president after his death, was overthrown in the coup."
+},
+"2086-2238": {
+"from": 2086,
+"type": "L",
+"why": "Apple's comeback began with the iMac."
+},
+"2088-2105": {
+"from": 2088,
+"type": "L",
+"why": "After Soweto, the state cracked down on Black Consciousness; Biko died in custody."
+},
+"2088-3006": {
+"from": 2088,
+"type": "A",
+"why": "Sam Nzima's photograph of Hector Pieterson."
+},
+"2088-3031": {
+"from": 2088,
+"type": "A",
+"why": "The musical is set during the Soweto uprising."
+},
+"2088-3110": {
+"from": 2088,
+"type": "A",
+"why": "Gordimer's novel is set around the uprising."
+},
+"2088-5246": {
+"from": 5246,
+"type": "E",
+"why": "Two massacres that shocked the world, sixteen years apart."
+},
+"2088-20194": {
+"from": 2088,
+"type": "E",
+"why": "Students rose again, over fees, in 2015."
+},
+"2092-2225": {
+"from": 2092,
+"type": "E",
+"why": "The first US landers on Mars, twenty years apart."
+},
+"2094-3126": {
+"from": 2094,
+"type": "A",
+"why": "Jung Chang's family history ends after Mao."
+},
+"2094-5201": {
+"from": 5201,
+"type": "L",
+"why": "Mao founded the People's Republic and ruled it until his death."
+},
+"2094-5280": {
+"from": 5280,
+"type": "L",
+"why": "The Cultural Revolution ended with Mao's death."
+},
+"2094-20152": {
+"from": 2094,
+"type": "E",
+"why": "Xi became China's most powerful leader since Mao."
+},
+"2105-3010": {
+"from": 2105,
+"type": "A",
+"why": "Peter Gabriel's song about Biko."
+},
+"2105-3036": {
+"from": 2105,
+"type": "A",
+"why": "Attenborough's film about Biko and Donald Woods."
+},
+"2105-3107": {
+"from": 2105,
+"type": "A",
+"why": "Biko's writings were published after his death."
+},
+"2105-3111": {
+"from": 2105,
+"type": "A",
+"why": "Coetzee's novel of torture and empire."
+},
+"2107-2119": {
+"from": 2107,
+"type": "L",
+"why": "Sadat's visit led to the accords."
+},
+"2112-2134": {
+"from": 2112,
+"type": "L",
+"why": "The communist coup led to the Soviet invasion."
+},
+"2117-2122": {
+"from": 2117,
+"type": "L",
+"why": "The massacre turned Iranians against the Shah, who fled months later."
+},
+"2120-3049": {
+"from": 2120,
+"type": "A",
+"why": "Sinéad O'Connor tore up a photograph of John Paul II on television."
+},
+"2122-2131": {
+"from": 2122,
+"type": "L",
+"why": "Students who backed Khomeini seized the US embassy."
+},
+"2122-3053": {
+"from": 2122,
+"type": "A",
+"why": "Shirin Neshat's photographs of women after the revolution."
+},
+"2122-3115": {
+"from": 2122,
+"type": "A",
+"why": "Kapuściński's book on the fall of the Shah."
+},
+"2122-3118": {
+"from": 2122,
+"type": "A",
+"why": "Atwood has said Iran's revolution was among the things that shaped her novel."
+},
+"2122-5215": {
+"from": 5215,
+"type": "L",
+"why": "Resentment of the Shah, restored in 1953, fed the revolution of 1979."
+},
+"2122-20015": {
+"from": 2122,
+"type": "A",
+"why": "Satrapi's memoir of growing up after the revolution."
+},
+"2122-20094": {
+"from": 2122,
+"type": "A",
+"why": "The film of Satrapi's memoir."
+},
+"2122-20114": {
+"from": 2122,
+"type": "L",
+"why": "The Islamic Republic faced its biggest protests after the 2009 election."
+},
+"2133-3008": {
+"from": 3008,
+"type": "E",
+"why": "Marley's song for Zimbabwe's freedom came out in the year of the Lancaster House talks."
+},
+"2134-3024": {
+"from": 2134,
+"type": "A",
+"why": "McCurry photographed the girl in a refugee camp in Pakistan during the war."
+},
+"2134-11080": {
+"from": 11080,
+"type": "E",
+"why": "Two great powers whose armies came to grief in Afghanistan."
+},
+"2134-20050": {
+"from": 2134,
+"type": "A",
+"why": "Hosseini's novel follows Afghanistan from the Soviet invasion onwards."
+},
+"2136-2137": {
+"from": 2136,
+"type": "L",
+"why": "Mandela was freed days after the ANC was unbanned."
+},
+"2137-2149": {
+"from": 2137,
+"type": "L",
+"why": "Apartheid's laws were repealed the year after Mandela's release."
+},
+"2137-3020": {
+"from": 3020,
+"type": "L",
+"why": "The campaign the song joined ended with Mandela's release."
+},
+"2137-5269": {
+"from": 5269,
+"type": "L",
+"why": "Mandela served 27 years before walking free."
+},
+"2141-20272": {
+"from": 2141,
+"type": "L",
+"why": "Webb is Hubble's successor."
+},
+"2142-2166": {
+"from": 2142,
+"type": "E",
+"why": "Gascoigne's tears at Italia 90 helped revive English football before the Premier League."
+},
+"2143-2147": {
+"from": 2143,
+"type": "L",
+"why": "The invasion of Kuwait led to Desert Storm."
+},
+"2144-3057": {
+"from": 2144,
+"type": "A",
+"why": "The Christos wrapped the Reichstag before it became the seat of united Germany's parliament."
+},
+"2146-2152": {
+"from": 2146,
+"type": "L",
+"why": "The web went public a year after the first site."
+},
+"2147-3125": {
+"from": 2147,
+"type": "A",
+"why": "Baudrillard's essays on the war as seen on television."
+},
+"2149-2160": {
+"from": 2149,
+"type": "L",
+"why": "White voters backed the end of apartheid."
+},
+"2149-5190": {
+"from": 5190,
+"type": "L",
+"why": "The laws passed from 1948 were repealed in 1991."
+},
+"2150-2161": {
+"from": 2150,
+"type": "L",
+"why": "Bosnia's independence led to the siege."
+},
+"2150-3052": {
+"from": 2150,
+"type": "A",
+"why": "The old bridge at Mostar was destroyed in the war."
+},
+"2152-2239": {
+"from": 2152,
+"type": "L",
+"why": "Google was built to search the web."
+},
+"2153-2158": {
+"from": 2153,
+"type": "L",
+"why": "The failed coup hastened the Soviet Union's end."
+},
+"2153-3046": {
+"from": 2153,
+"type": "A",
+"why": "Crowds pulled down the statue of the secret police's founder."
+},
+"2156-2183": {
+"from": 2156,
+"type": "L",
+"why": "Cobain died three years after Nevermind made him famous."
+},
+"2157-3044": {
+"from": 3044,
+"type": "E",
+"why": "Mercury died of AIDS in the year the ribbon appeared."
+},
+"2158-5071": {
+"from": 5071,
+"type": "L",
+"why": "The beginning and end of the Soviet Union."
+},
+"2158-20061": {
+"from": 2158,
+"type": "E",
+"why": "Ukraine, independent since 1991, rose in the Orange Revolution."
+},
+"2159-2244": {
+"from": 2159,
+"type": "L",
+"why": "Maastricht set up the euro."
+},
+"2159-5233": {
+"from": 5233,
+"type": "L",
+"why": "The European community became the European Union."
+},
+"2159-20055": {
+"from": 2159,
+"type": "L",
+"why": "The EU created at Maastricht took in ten countries in 2004."
+},
+"2159-20202": {
+"from": 2159,
+"type": "L",
+"why": "Britain voted to leave the EU created at Maastricht."
+},
+"2160-2175": {
+"from": 2160,
+"type": "E",
+"why": "Hani was killed during the negotiations."
+},
+"2161-2198": {
+"from": 2161,
+"type": "L",
+"why": "The Bosnian war ended after Srebrenica."
+},
+"2161-3047": {
+"from": 2161,
+"type": "A",
+"why": "Vedran Smailović played in the ruins."
+},
+"2161-3048": {
+"from": 2161,
+"type": "A",
+"why": "The library was shelled during the siege."
+},
+"2161-3127": {
+"from": 2161,
+"type": "A",
+"why": "Zlata Filipović's diary of the siege."
+},
+"2163-2230": {
+"from": 2163,
+"type": "L",
+"why": "The climate convention agreed at Rio led to Kyoto."
+},
+"2163-20033": {
+"from": 2163,
+"type": "L",
+"why": "Johannesburg followed Rio ten years later."
+},
+"2175-2185": {
+"from": 2175,
+"type": "L",
+"why": "Hani's murder pushed the negotiators to set the election date."
+},
+"2179-2203": {
+"from": 2179,
+"type": "L",
+"why": "Rabin was killed by an Israeli opposed to the Oslo peace."
+},
+"2179-20012": {
+"from": 2179,
+"type": "L",
+"why": "The peace process collapsed into the Second Intifada."
+},
+"2179-20060": {
+"from": 2179,
+"type": "L",
+"why": "Arafat led the Palestinians from Oslo until his death."
+},
+"2181-2185": {
+"from": 2181,
+"type": "E",
+"why": "The two men shared the prize months before the election."
+},
+"2184-3056": {
+"from": 2184,
+"type": "A",
+"why": "Alfredo Jaar's work about the genocide."
+},
+"2184-3131": {
+"from": 2184,
+"type": "A",
+"why": "Gourevitch's account of the genocide."
+},
+"2184-20031": {
+"from": 2184,
+"type": "L",
+"why": "The Rwanda tribunal was a step towards a permanent court."
+},
+"2184-20063": {
+"from": 2184,
+"type": "A",
+"why": "The film about Paul Rusesabagina's hotel."
+},
+"2185-2188": {
+"from": 2185,
+"type": "L",
+"why": "The election made Mandela president."
+},
+"2185-6504": {
+"from": 2185,
+"type": "L",
+"why": "Democratic South Africa set new public holidays."
+},
+"2185-10219": {
+"from": 10219,
+"type": "L",
+"why": "The hymn became part of the national anthem of democratic South Africa."
+},
+"2185-20303": {
+"from": 2185,
+"type": "L",
+"why": "The ANC held a majority for thirty years."
+},
+"2188-2197": {
+"from": 2188,
+"type": "L",
+"why": "Mandela wore the Springbok jersey at the final."
+},
+"2188-2210": {
+"from": 2188,
+"type": "L",
+"why": "Mandela's government set up the TRC."
+},
+"2188-2251": {
+"from": 2188,
+"type": "L",
+"why": "Mandela served one term."
+},
+"2188-3128": {
+"from": 2188,
+"type": "A",
+"why": "Mandela's autobiography."
+},
+"2188-20123": {
+"from": 2188,
+"type": "L",
+"why": "Mandela helped win the bid for the World Cup."
+},
+"2188-20164": {
+"from": 2188,
+"type": "L",
+"why": "Mandela died in 2013."
+},
+"2190-2206": {
+"from": 2190,
+"type": "L",
+"why": "The IRA ended its ceasefire with the Docklands bomb."
+},
+"2190-3055": {
+"from": 3055,
+"type": "E",
+"why": "The Cranberries' song was written after the Warrington bombing."
+},
+"2195-3129": {
+"from": 2195,
+"type": "A",
+"why": "Murakami interviewed survivors of the attack."
+},
+"2198-2204": {
+"from": 2198,
+"type": "L",
+"why": "After Srebrenica, NATO bombing and talks led to Dayton."
+},
+"2198-20031": {
+"from": 2198,
+"type": "L",
+"why": "The Yugoslav tribunal, which judged Srebrenica a genocide, was a step towards the ICC."
+},
+"2199-20001": {
+"from": 2199,
+"type": "E",
+"why": "Amazon was one of the companies that survived the bubble."
+},
+"2206-2233": {
+"from": 2206,
+"type": "L",
+"why": "After the bomb, talks resumed and led to the agreement."
+},
+"2210-2240": {
+"from": 2210,
+"type": "L",
+"why": "The TRC reported in 1998."
+},
+"2210-3058": {
+"from": 2210,
+"type": "A",
+"why": "The play drew on testimony to the TRC."
+},
+"2210-3132": {
+"from": 2210,
+"type": "A",
+"why": "Antjie Krog's book on reporting the TRC hearings."
+},
+"2210-20273": {
+"from": 2210,
+"type": "E",
+"why": "Tutu, who chaired the TRC, died in 2021."
+},
+"2211-2217": {
+"from": 2211,
+"type": "L",
+"why": "Dolly was announced seven months after her birth."
+},
+"2211-20006": {
+"from": 2211,
+"type": "E",
+"why": "Two milestones in genetics."
+},
+"2211-20231": {
+"from": 2211,
+"type": "E",
+"why": "From cloning to editing the genes of human embryos."
+},
+"2214-2218": {
+"from": 2214,
+"type": "E",
+"why": "Two rappers killed in the East–West feud, months apart."
+},
+"2216-5222": {
+"from": 5222,
+"type": "L",
+"why": "Much of the Charter's vision is in the 1996 Constitution."
+},
+"2216-5246": {
+"from": 5246,
+"type": "L",
+"why": "Mandela signed the Constitution at Sharpeville to honour the dead."
+},
+"2220-10232": {
+"from": 10232,
+"type": "E",
+"why": "Champions of chess, human and then machine."
+},
+"2223-10074": {
+"from": 10074,
+"type": "L",
+"why": "Hong Kong, taken in the Opium War, went back to China in 1997."
+},
+"2223-11112": {
+"from": 11112,
+"type": "L",
+"why": "Ceded in 1842, Hong Kong was handed back in 1997."
+},
+"2223-20177": {
+"from": 2223,
+"type": "L",
+"why": "Promises made at the handover were at the heart of the protests."
+},
+"2230-5336": {
+"from": 5336,
+"type": "L",
+"why": "The rising carbon dioxide Keeling measured led to the first climate treaty."
+},
+"2230-20064": {
+"from": 2230,
+"type": "L",
+"why": "The protocol came into force eight years after it was agreed."
+},
+"2233-2237": {
+"from": 2233,
+"type": "E",
+"why": "Omagh was bombed by a group opposed to the agreement."
+},
+"2233-5300": {
+"from": 5300,
+"type": "L",
+"why": "The Troubles that began in 1969 ended with the agreement."
+},
+"2239-20001": {
+"from": 2239,
+"type": "E",
+"why": "Google was founded during the boom and survived the bust."
+},
+"2240-3059": {
+"from": 3059,
+"type": "E",
+"why": "Williamson's work was made as the TRC came to a close."
+},
+"2242-20013": {
+"from": 2242,
+"type": "L",
+"why": "The station's first crew arrived two years after construction began."
+},
+"2244-20026": {
+"from": 2244,
+"type": "L",
+"why": "Notes and coins followed three years after the euro began."
+},
+"2250-20022": {
+"from": 2250,
+"type": "E",
+"why": "Napster and the iPod both changed how people got music."
+},
+"2251-20164": {
+"from": 2251,
+"type": "L",
+"why": "Mandela lived fourteen years after leaving office."
+},
+"2256-6027": {
+"from": 6027,
+"type": "L",
+"why": "The canal zone Panama granted in 1903 came back to it in 1999."
+},
+"2257-20003": {
+"from": 2257,
+"type": "L",
+"why": "Yeltsin named Putin his successor."
+},
+"3000-3001": {
+"from": 3000,
+"type": "E",
+"why": "A photograph and a song about the same day."
+},
+"3009-3106": {
+"from": 3106,
+"type": "L",
+"why": "Herr wrote the narration for Apocalypse Now."
+},
+"3010-3036": {
+"from": 3010,
+"type": "E",
+"why": "Two tributes to Biko, a song and a film."
+},
+"3011-3035": {
+"from": 3011,
+"type": "E",
+"why": "Both mourn the disappeared of South America's dictatorships."
+},
+"3018-3059": {
+"from": 3018,
+"type": "E",
+"why": "Two works by Sue Williamson on the struggle against apartheid."
+},
+"3019-3117": {
+"from": 3019,
+"type": "E",
+"why": "Both remembered the disappeared of Argentina."
+},
+"3030-3034": {
+"from": 3030,
+"type": "E",
+"why": "Two AIDS responses from 1987."
+},
+"3034-3044": {
+"from": 3034,
+"type": "E",
+"why": "Two symbols of AIDS remembrance."
+},
+"3039-3040": {
+"from": 3039,
+"type": "E",
+"why": "Two images of the protest."
+},
+"3044-3045": {
+"from": 3044,
+"type": "E",
+"why": "Félix González-Torres's work about the death of his partner from AIDS."
+},
+"3044-3054": {
+"from": 3044,
+"type": "A",
+"why": "Springsteen's song for the film Philadelphia, about AIDS."
+},
+"3056-3131": {
+"from": 3056,
+"type": "E",
+"why": "Two responses to the genocide."
+},
+"3058-3132": {
+"from": 3058,
+"type": "E",
+"why": "Two works about the TRC."
+},
+"3130-20193": {
+"from": 3130,
+"type": "L",
+"why": "Alexievich's oral histories won her the Nobel Prize."
+},
+"5000-5023": {
+"from": 5000,
+"type": "L",
+"why": "Defeat and foreign occupation after the Boxer rising weakened the Qing, who fell in 1911."
+},
+"5000-10205": {
+"from": 10205,
+"type": "L",
+"why": "China's defeat deepened the crisis that fed the Boxer Rebellion."
+},
+"5000-11061": {
+"from": 11061,
+"type": "L",
+"why": "With reform crushed, the court backed the anti-foreign Boxers instead."
+},
+"5001-5007": {
+"from": 5001,
+"type": "L",
+"why": "Taking Pretoria did not end the war; two years of guerrilla fighting followed."
+},
+"5001-10227": {
+"from": 10227,
+"type": "L",
+"why": "The British captured the Transvaal's capital in the war's first year."
+},
+"5002-5092": {
+"from": 5002,
+"type": "L",
+"why": "Quantum theory, begun by Planck, led to Heisenberg's uncertainty principle."
+},
+"5002-5314": {
+"from": 5002,
+"type": "E",
+"why": "Rutherford's nucleus and Planck's quantum were joined by Bohr in 1913 to explain the atom."
+},
+"5003-5342": {
+"from": 5003,
+"type": "L",
+"why": "The 1901 constitution left Aboriginal people out of the census; the 1967 referendum changed that."
+},
+"5004-10071": {
+"from": 10071,
+"type": "L",
+"why": "The beginning and end of Victoria's 63-year reign."
+},
+"5005-10129": {
+"from": 10129,
+"type": "E",
+"why": "Dunant, founder of the Red Cross, shared the first Nobel Peace Prize."
+},
+"5005-10140": {
+"from": 10140,
+"type": "L",
+"why": "Nobel's dynamite fortune paid for the prizes."
+},
+"5005-10223": {
+"from": 10223,
+"type": "L",
+"why": "The Curies' work on radioactivity won the Nobel Prize for Physics in 1903, two years after the first prizes."
+},
+"5006-10135": {
+"from": 10135,
+"type": "M",
+"why": "Maxwell predicted radio waves; Marconi used them."
+},
+"5007-5020": {
+"from": 5007,
+"type": "L",
+"why": "The peace treaty led to the union of the four colonies eight years later."
+},
+"5007-10227": {
+"from": 10227,
+"type": "L",
+"why": "The war ended with the Treaty of Vereeniging."
+},
+"5008-5090": {
+"from": 5008,
+"type": "L",
+"why": "From the first powered flight to crossing the Atlantic alone in 24 years."
+},
+"5008-12148": {
+"from": 12148,
+"type": "E",
+"why": "The first people to fly, in a balloon, and the first powered aeroplane flight 120 years later."
+},
+"5009-5028": {
+"from": 5009,
+"type": "L",
+"why": "Emily Davison was a member of the WSPU."
+},
+"5009-10039": {
+"from": 10039,
+"type": "M",
+"why": "Peterloo became a rallying cry for the vote, which the suffragettes later demanded for women."
+},
+"5009-10202": {
+"from": 10202,
+"type": "L",
+"why": "New Zealand's success inspired British suffragists."
+},
+"5010-6008": {
+"from": 5010,
+"type": "E",
+"why": "Two colonial risings, in German South West and East Africa, put down with mass killing and famine."
+},
+"5010-10180": {
+"from": 10180,
+"type": "L",
+"why": "Germany's colony in South West Africa came from the scramble."
+},
+"5011-5041": {
+"from": 5011,
+"type": "L",
+"why": "Bloody Sunday broke faith in the tsar, which ended with his fall in 1917."
+},
+"5011-5084": {
+"from": 5011,
+"type": "A",
+"why": "Eisenstein's film is set in the 1905 revolution that Bloody Sunday began."
+},
+"5011-10052": {
+"from": 10052,
+"type": "E",
+"why": "Two risings in St Petersburg against the tsar's absolute power, both crushed by gunfire."
+},
+"5012-10141": {
+"from": 10141,
+"type": "L",
+"why": "Japan's modernisation made it the first Asian power to defeat a European one."
+},
+"5013-5035": {
+"from": 5013,
+"type": "L",
+"why": "Einstein extended his special relativity of 1905 to gravity in 1915."
+},
+"5015-5031": {
+"from": 5015,
+"type": "L",
+"why": "The Great March was the climax of the satyagraha begun in 1906."
+},
+"5015-10120": {
+"from": 10120,
+"type": "L",
+"why": "Gandhi's campaign defended the rights of Natal's Indians."
+},
+"5015-10200": {
+"from": 10200,
+"type": "L",
+"why": "Gandhi's humiliation on the train set him on the road to satyagraha."
+},
+"5018-5318": {
+"from": 5018,
+"type": "L",
+"why": "To build more Model Ts faster, Ford brought in the moving assembly line."
+},
+"5018-10184": {
+"from": 10184,
+"type": "L",
+"why": "Benz's motor car led to the mass-produced Model T."
+},
+"5020-5025": {
+"from": 5020,
+"type": "L",
+"why": "The ANC was founded in answer to a Union that shut black South Africans out."
+},
+"5020-5253": {
+"from": 5020,
+"type": "L",
+"why": "The Union became a republic and left the Commonwealth in 1961."
+},
+"5020-10012": {
+"from": 10012,
+"type": "L",
+"why": "The British Cape Colony became part of the Union of South Africa."
+},
+"5020-10100": {
+"from": 10100,
+"type": "L",
+"why": "The Cape's non-racial vote was weakened when the colonies united."
+},
+"5021-5110": {
+"from": 5021,
+"type": "A",
+"why": "Rivera's murals told the story of the revolution."
+},
+"5021-5137": {
+"from": 5021,
+"type": "L",
+"why": "The revolution's constitution of 1917 claimed the land's oil for the nation."
+},
+"5021-11034": {
+"from": 11034,
+"type": "L",
+"why": "The Mexican Revolution overthrew Díaz."
+},
+"5023-5058": {
+"from": 5023,
+"type": "L",
+"why": "The young republic's weakness drove students to protest in 1919."
+},
+"5024-10040": {
+"from": 10040,
+"type": "L",
+"why": "The first sighting of Antarctica opened the race to the South Pole."
+},
+"5025-5029": {
+"from": 5025,
+"type": "L",
+"why": "The ANC sent a delegation to London against the Natives Land Act."
+},
+"5025-10219": {
+"from": 10219,
+"type": "L",
+"why": "The ANC adopted the hymn as its anthem."
+},
+"5028-5052": {
+"from": 5028,
+"type": "L",
+"why": "The suffragette campaign Davison died for led to the vote for women over 30."
+},
+"5029-5123": {
+"from": 5029,
+"type": "E",
+"why": "Two laws that took away black South Africans' land and then their vote."
+},
+"5029-10204": {
+"from": 10204,
+"type": "L",
+"why": "The Glen Grey Act was a model for the Natives Land Act."
+},
+"5030-5054": {
+"from": 5030,
+"type": "L",
+"why": "Tagore gave back his British knighthood in protest at the massacre."
+},
+"5032-11094": {
+"from": 11094,
+"type": "L",
+"why": "The massacres of the 1890s foreshadowed the genocide of 1915."
+},
+"5033-5074": {
+"from": 5033,
+"type": "L",
+"why": "Mustafa Kemal made his name defending Gallipoli and founded the Turkish Republic."
+},
+"5034-5042": {
+"from": 5034,
+"type": "L",
+"why": "The sinking turned American opinion against Germany, two years before the US joined the war."
+},
+"5035-5055": {
+"from": 5035,
+"type": "L",
+"why": "The eclipse of 1919 tested Einstein's prediction that gravity bends light."
+},
+"5037-5040": {
+"from": 5037,
+"type": "L",
+"why": "The Somme was brought forward partly to relieve the French at Verdun."
+},
+"5039-5322": {
+"from": 5039,
+"type": "L",
+"why": "The rising's aftermath led to the War of Independence and the treaty."
+},
+"5039-10002": {
+"from": 10002,
+"type": "L",
+"why": "The Easter Rising was a revolt against the union with Britain."
+},
+"5039-10084": {
+"from": 10084,
+"type": "L",
+"why": "The famine fed lasting Irish anger at British rule."
+},
+"5040-5050": {
+"from": 5040,
+"type": "L",
+"why": "The Somme was one of the battles of attrition that ground on until the Armistice."
+},
+"5040-5051": {
+"from": 5040,
+"type": "A",
+"why": "Owen's poems came out of the trenches of the Western Front."
+},
+"5040-5096": {
+"from": 5040,
+"type": "A",
+"why": "Remarque's novel tells of the Western Front from the German side."
+},
+"5041-5046": {
+"from": 5041,
+"type": "L",
+"why": "The government that replaced the tsar was overthrown by the Bolsheviks eight months later."
+},
+"5045-5124": {
+"from": 5045,
+"type": "L",
+"why": "Jewish immigration under the British mandate, promised in the Balfour Declaration, fed the Arab revolt."
+},
+"5045-5189": {
+"from": 5045,
+"type": "L",
+"why": "The national home promised in 1917 became the state of Israel; for Palestinians it was the Nakba."
+},
+"5045-5320": {
+"from": 5320,
+"type": "E",
+"why": "Two wartime British promises over the same lands."
+},
+"5045-11095": {
+"from": 11095,
+"type": "L",
+"why": "The Zionist movement Herzl organised won Britain's backing in the Balfour Declaration."
+},
+"5046-5049": {
+"from": 5046,
+"type": "L",
+"why": "The Bolsheviks shot the tsar and his family."
+},
+"5046-5071": {
+"from": 5046,
+"type": "L",
+"why": "The Bolsheviks founded the Soviet Union after winning the civil war."
+},
+"5046-5078": {
+"from": 5046,
+"type": "L",
+"why": "Lenin led the revolution and died seven years later."
+},
+"5046-5172": {
+"from": 5046,
+"type": "A",
+"why": "Orwell's fable retells the Russian Revolution and its betrayal."
+},
+"5046-10091": {
+"from": 10091,
+"type": "M",
+"why": "The Bolsheviks took their ideas from Marx."
+},
+"5046-10139": {
+"from": 10139,
+"type": "M",
+"why": "The Bolsheviks built their programme on Marx's Capital."
+},
+"5046-12137": {
+"from": 12137,
+"type": "L",
+"why": "The tsars' palace was stormed by the Bolsheviks in 1917."
+},
+"5048-6072": {
+"from": 5048,
+"type": "L",
+"why": "The pandemic reached Samoa on a ship from New Zealand."
+},
+"5050-5056": {
+"from": 5050,
+"type": "L",
+"why": "The Armistice led to the peace conference and the treaty."
+},
+"5050-5070": {
+"from": 5050,
+"type": "A",
+"why": "Eliot's poem is often read as a picture of the ruin after the war."
+},
+"5050-6077": {
+"from": 6077,
+"type": "L",
+"why": "In East Africa, German forces surrendered only after news of the Armistice reached them."
+},
+"5052-5061": {
+"from": 5052,
+"type": "E",
+"why": "Women won the vote in Britain and the United States two years apart."
+},
+"5054-5062": {
+"from": 5054,
+"type": "L",
+"why": "The massacre turned Gandhi against British rule and led to non-cooperation."
+},
+"5056-5058": {
+"from": 5058,
+"type": "E",
+"why": "Students protested the peace terms that gave Germany's rights in Shandong to Japan."
+},
+"5056-5059": {
+"from": 5056,
+"type": "L",
+"why": "The treaty created the League of Nations."
+},
+"5056-5075": {
+"from": 5056,
+"type": "L",
+"why": "Reparations under the treaty fed the crisis behind hyperinflation."
+},
+"5056-5141": {
+"from": 5056,
+"type": "L",
+"why": "Hitler set out to overturn the treaty; the war began over Poland."
+},
+"5056-6053": {
+"from": 6053,
+"type": "E",
+"why": "Ho Chi Minh's petition for Vietnamese rights was ignored at the peace conference."
+},
+"5056-10149": {
+"from": 10149,
+"type": "L",
+"why": "The German Empire was proclaimed at Versailles; Germany signed its defeat there in 1919."
+},
+"5057-5203": {
+"from": 5057,
+"type": "L",
+"why": "Japanese rule, resisted in 1919, ended in 1945 with Korea divided, the division that led to war."
+},
+"5057-6049": {
+"from": 6049,
+"type": "A",
+"why": "The March First Movement rose against Japanese rule."
+},
+"5058-5065": {
+"from": 5058,
+"type": "L",
+"why": "Many founders of the Communist Party came out of the May Fourth Movement."
+},
+"5059-5109": {
+"from": 5059,
+"type": "L",
+"why": "Japan left the League when it condemned the invasion."
+},
+"5059-5119": {
+"from": 5059,
+"type": "L",
+"why": "The League failed to stop Italy, which showed how weak it was."
+},
+"5059-5164": {
+"from": 5059,
+"type": "L",
+"why": "The United Nations replaced the failed League."
+},
+"5061-10093": {
+"from": 10093,
+"type": "L",
+"why": "The demand for the vote made at Seneca Falls was won 72 years later."
+},
+"5062-5100": {
+"from": 5062,
+"type": "L",
+"why": "Non-cooperation was the first mass campaign; full independence became the goal in 1929."
+},
+"5065-5089": {
+"from": 5065,
+"type": "L",
+"why": "The Nationalists turned on their communist allies in Shanghai."
+},
+"5067-10187": {
+"from": 10187,
+"type": "L",
+"why": "The mines built on the Rand's gold were the scene of the 1922 revolt."
+},
+"5068-5119": {
+"from": 5068,
+"type": "L",
+"why": "Mussolini, who took power in 1922, invaded Ethiopia in 1935."
+},
+"5075-5113": {
+"from": 5075,
+"type": "L",
+"why": "Hyperinflation wiped out savings and faith in the Weimar Republic."
+},
+"5076-5113": {
+"from": 5076,
+"type": "L",
+"why": "After the failed putsch, Hitler chose to take power through elections."
+},
+"5078-5210": {
+"from": 5078,
+"type": "L",
+"why": "Stalin took power after Lenin's death and kept it until his own."
+},
+"5080-5120": {
+"from": 5080,
+"type": "M",
+"why": "Writers of the Harlem Renaissance inspired the founders of Négritude."
+},
+"5080-5132": {
+"from": 5080,
+"type": "L",
+"why": "Hurston was one of the Harlem Renaissance's writers."
+},
+"5089-5116": {
+"from": 5089,
+"type": "L",
+"why": "Driven out by the Nationalists, the communists set off on the Long March."
+},
+"5090-5130": {
+"from": 5090,
+"type": "E",
+"why": "Two famous transatlantic fliers; Earhart was the first woman to fly the Atlantic solo."
+},
+"5096-5115": {
+"from": 5096,
+"type": "L",
+"why": "Remarque's novel was among the books the Nazis burned."
+},
+"5098-5113": {
+"from": 5098,
+"type": "L",
+"why": "The Depression brought mass unemployment in Germany and votes for the Nazis."
+},
+"5098-5114": {
+"from": 5098,
+"type": "L",
+"why": "Roosevelt's New Deal answered the Depression."
+},
+"5098-5126": {
+"from": 5098,
+"type": "A",
+"why": "Lange's photograph showed the Depression's poor."
+},
+"5098-5158": {
+"from": 5098,
+"type": "L",
+"why": "Bretton Woods was designed to prevent another collapse like the 1930s."
+},
+"5098-5323": {
+"from": 5098,
+"type": "E",
+"why": "The building went up in just over a year during the Depression."
+},
+"5098-5324": {
+"from": 5098,
+"type": "E",
+"why": "A game about money and property sold in its millions during the Depression."
+},
+"5098-12116": {
+"from": 12116,
+"type": "E",
+"why": "Two great speculative crashes, two centuries apart, each followed a rush of easy credit."
+},
+"5100-5106": {
+"from": 5100,
+"type": "L",
+"why": "After declaring for full independence, Congress launched the Salt March."
+},
+"5100-5183": {
+"from": 5100,
+"type": "L",
+"why": "The goal declared in 1929 was achieved in 1947."
+},
+"5102-5103": {
+"from": 5102,
+"type": "E",
+"why": "The blues and Armstrong's jazz grew from the same roots."
+},
+"5102-10226": {
+"from": 10226,
+"type": "E",
+"why": "Ragtime and the blues were both roots of jazz."
+},
+"5106-5183": {
+"from": 5106,
+"type": "L",
+"why": "The Salt March was a turning point on the way to independence."
+},
+"5108-20081": {
+"from": 5108,
+"type": "L",
+"why": "Pluto was the ninth planet for 76 years."
+},
+"5109-5131": {
+"from": 5109,
+"type": "L",
+"why": "The war Japan began in Manchuria spread to the rest of China."
+},
+"5109-5148": {
+"from": 5109,
+"type": "L",
+"why": "Japan's expansion in China led to the US oil embargo and then to Pearl Harbor."
+},
+"5111-6045": {
+"from": 6045,
+"type": "E",
+"why": "Two famines caused by Stalin's collectivisation, killing millions."
+},
+"5112-11089": {
+"from": 11089,
+"type": "L",
+"why": "The Saudi dynasty returned to found the kingdom of Saudi Arabia."
+},
+"5113-5115": {
+"from": 5113,
+"type": "L",
+"why": "The Nazis burned books months after taking power."
+},
+"5113-5118": {
+"from": 5113,
+"type": "L",
+"why": "The Nazis turned their antisemitism into law."
+},
+"5113-5121": {
+"from": 5113,
+"type": "A",
+"why": "Owens's four gold medals undercut the Nazis' showcase Games."
+},
+"5116-5201": {
+"from": 5116,
+"type": "L",
+"why": "The Long March made Mao the communists' leader; he proclaimed the People's Republic."
+},
+"5117-5126": {
+"from": 5117,
+"type": "A",
+"why": "Lange photographed farm workers driven west, many by the Dust Bowl."
+},
+"5117-5140": {
+"from": 5117,
+"type": "A",
+"why": "Steinbeck's novel follows a family driven off their land."
+},
+"5118-5135": {
+"from": 5118,
+"type": "L",
+"why": "Persecution by law turned to open violence."
+},
+"5122-5127": {
+"from": 5122,
+"type": "L",
+"why": "Guernica was bombed for Franco by German and Italian planes."
+},
+"5124-5189": {
+"from": 5124,
+"type": "L",
+"why": "Britain's crushing of the revolt weakened Palestinian Arabs before 1948."
+},
+"5125-5159": {
+"from": 5125,
+"type": "E",
+"why": "Turing worked at Bletchley Park, where Colossus was built for codebreaking, though it was designed by Tommy Flowers."
+},
+"5127-5128": {
+"from": 5127,
+"type": "A",
+"why": "Picasso painted Guernica in answer to the bombing."
+},
+"5127-6000": {
+"from": 6000,
+"type": "E",
+"why": "From the first bombs dropped from a plane to the bombing of a whole town."
+},
+"5133-5141": {
+"from": 5133,
+"type": "L",
+"why": "Appeasement at Munich failed; a year later Germany invaded Poland."
+},
+"5134-5328": {
+"from": 5134,
+"type": "L",
+"why": "The broadcast made Welles famous and won him the Hollywood deal that made Citizen Kane."
+},
+"5135-5149": {
+"from": 5135,
+"type": "L",
+"why": "From the November pogrom to planning the murder of all of Europe's Jews."
+},
+"5135-5160": {
+"from": 5135,
+"type": "L",
+"why": "Persecution that turned violent in 1938 ended in the death camps."
+},
+"5136-5165": {
+"from": 5136,
+"type": "L",
+"why": "Fission made the atomic bomb possible."
+},
+"5141-5143": {
+"from": 5141,
+"type": "L",
+"why": "The war that began over Poland reached France; the British army escaped at Dunkirk."
+},
+"5141-5146": {
+"from": 5141,
+"type": "L",
+"why": "Germany turned on its ally of 1939."
+},
+"5143-5144": {
+"from": 5143,
+"type": "L",
+"why": "As France fell, de Gaulle called on the French to fight on."
+},
+"5143-5145": {
+"from": 5143,
+"type": "L",
+"why": "With France fallen, Britain stood alone and Germany bombed its cities."
+},
+"5143-5156": {
+"from": 5143,
+"type": "E",
+"why": "The Allies returned to France four years after leaving it at Dunkirk."
+},
+"5145-5327": {
+"from": 5327,
+"type": "E",
+"why": "Both shaped life at home in wartime Britain."
+},
+"5146-5147": {
+"from": 5146,
+"type": "L",
+"why": "The invasion reached Leningrad within weeks."
+},
+"5146-5153": {
+"from": 5146,
+"type": "L",
+"why": "The invasion reached Stalingrad, where it was turned back."
+},
+"5148-5150": {
+"from": 5148,
+"type": "L",
+"why": "Midway avenged Pearl Harbor and sank four of the carriers that attacked it."
+},
+"5148-5166": {
+"from": 5148,
+"type": "L",
+"why": "The war that began at Pearl Harbor ended after the atomic bombs."
+},
+"5148-5329": {
+"from": 5148,
+"type": "L",
+"why": "Japan invaded the Philippines hours after Pearl Harbor; independence followed the war."
+},
+"5148-6066": {
+"from": 5148,
+"type": "L",
+"why": "After Pearl Harbor, the US war in the Pacific began on Guadalcanal."
+},
+"5148-6067": {
+"from": 5148,
+"type": "L",
+"why": "The Pacific war that began at Pearl Harbor reached Saipan."
+},
+"5148-6078": {
+"from": 5148,
+"type": "L",
+"why": "Japan bombed Darwin weeks after Pearl Harbor."
+},
+"5149-5154": {
+"from": 5149,
+"type": "L",
+"why": "Deportations from Warsaw to the death camps led to the uprising."
+},
+"5149-5157": {
+"from": 5149,
+"type": "L",
+"why": "The deportations planned at Wannsee reached the Frank family in Amsterdam."
+},
+"5149-5160": {
+"from": 5149,
+"type": "L",
+"why": "Auschwitz became the largest of the death camps."
+},
+"5153-5162": {
+"from": 5153,
+"type": "L",
+"why": "Stalingrad turned the war in the east."
+},
+"5155-5343": {
+"from": 5155,
+"type": "L",
+"why": "The famine haunted India, which made feeding itself a national goal."
+},
+"5155-12031": {
+"from": 12031,
+"type": "E",
+"why": "Two Bengal famines, both made worse by the actions of those ruling it."
+},
+"5156-5162": {
+"from": 5156,
+"type": "L",
+"why": "D-Day opened the western front that ended the war in Europe."
+},
+"5157-5182": {
+"from": 5157,
+"type": "A",
+"why": "Anne Frank's diary, kept in hiding, was published after her death."
+},
+"5159-5174": {
+"from": 5159,
+"type": "E",
+"why": "Colossus in Britain and ENIAC in the US were among the first electronic computers."
+},
+"5160-5171": {
+"from": 5160,
+"type": "L",
+"why": "The Nazi leaders were tried for the crimes the camps revealed."
+},
+"5160-5184": {
+"from": 5160,
+"type": "A",
+"why": "Primo Levi wrote of surviving Auschwitz."
+},
+"5160-5194": {
+"from": 5160,
+"type": "L",
+"why": "The horror of the camps drove the Universal Declaration."
+},
+"5161-5173": {
+"from": 5161,
+"type": "L",
+"why": "The division of Europe agreed at Yalta became the Iron Curtain."
+},
+"5162-5163": {
+"from": 5162,
+"type": "E",
+"why": "On the day Europe celebrated victory, French forces began massacring Algerians in Sétif."
+},
+"5163-5180": {
+"from": 5163,
+"type": "E",
+"why": "France met calls for independence with mass killing in Algeria and then Madagascar."
+},
+"5163-5218": {
+"from": 5163,
+"type": "L",
+"why": "Sétif convinced many Algerians that only armed struggle would end French rule."
+},
+"5164-5194": {
+"from": 5164,
+"type": "L",
+"why": "The UN, set up by the Charter, adopted the Universal Declaration."
+},
+"5165-5166": {
+"from": 5165,
+"type": "L",
+"why": "Three weeks after the first test, a bomb was dropped on Hiroshima."
+},
+"5165-5200": {
+"from": 5165,
+"type": "L",
+"why": "The Soviet Union built its bomb four years later, helped by spies in the US project."
+},
+"5166-5167": {
+"from": 5166,
+"type": "L",
+"why": "Japan surrendered after Hiroshima, Nagasaki and the Soviet declaration of war."
+},
+"5166-5175": {
+"from": 5166,
+"type": "L",
+"why": "The US tested more atomic bombs at Bikini a year after Hiroshima."
+},
+"5166-6064": {
+"from": 5166,
+"type": "E",
+"why": "Britain tested its atomic bombs on Aboriginal land in South Australia."
+},
+"5166-6067": {
+"from": 6067,
+"type": "M",
+"why": "Taking the Mariana Islands gave the US bases for bombing Japan; the Hiroshima flight left from Tinian, next to Saipan."
+},
+"5168-5216": {
+"from": 5168,
+"type": "L",
+"why": "France fought to take Vietnam back and lost at Điện Biên Phủ."
+},
+"5168-6053": {
+"from": 6053,
+"type": "L",
+"why": "Ignored at Versailles, Ho Chi Minh declared Vietnam independent in 1945."
+},
+"5168-11070": {
+"from": 11070,
+"type": "L",
+"why": "French rule that began in Cochinchina ended with Vietnam's declaration of independence."
+},
+"5169-6054": {
+"from": 6054,
+"type": "L",
+"why": "The Youth Pledge's vision of one Indonesia was declared independent in 1945."
+},
+"5170-5232": {
+"from": 5170,
+"type": "L",
+"why": "Nkrumah helped organise the congress and led Ghana to independence twelve years later."
+},
+"5171-20031": {
+"from": 5171,
+"type": "L",
+"why": "Nuremberg was the model for a permanent international criminal court."
+},
+"5172-5198": {
+"from": 5172,
+"type": "L",
+"why": "Orwell's last two books, both warnings about totalitarian rule."
+},
+"5173-5192": {
+"from": 5173,
+"type": "L",
+"why": "The first crisis of the Cold War split Berlin."
+},
+"5173-5229": {
+"from": 5173,
+"type": "L",
+"why": "Hungary tried to break through the Iron Curtain and was crushed."
+},
+"5174-5341": {
+"from": 5174,
+"type": "M",
+"why": "Electronic computers made video games possible."
+},
+"5174-10078": {
+"from": 10078,
+"type": "M",
+"why": "Lovelace's ideas on programming a machine came true in the first computers."
+},
+"5175-5177": {
+"from": 5175,
+"type": "L",
+"why": "The swimsuit was named after the atoll where the bombs were tested."
+},
+"5183-5186": {
+"from": 5183,
+"type": "L",
+"why": "Gandhi was killed by a Hindu nationalist who blamed him for partition."
+},
+"5183-5187": {
+"from": 5183,
+"type": "L",
+"why": "Britain's withdrawal from India was followed by Burma's independence months later."
+},
+"5183-5307": {
+"from": 5183,
+"type": "L",
+"why": "Nehru's daughter became independent India's third prime minister."
+},
+"5183-5334": {
+"from": 5183,
+"type": "E",
+"why": "Mother India was made in the first decade of independent India."
+},
+"5183-6056": {
+"from": 6056,
+"type": "E",
+"why": "Bengal was split by Britain in 1905 and again at partition in 1947."
+},
+"5183-10109": {
+"from": 10109,
+"type": "L",
+"why": "India's first great rising against British rule, ninety years before independence."
+},
+"5183-10183": {
+"from": 10183,
+"type": "L",
+"why": "The Congress led India to independence."
+},
+"5185-5338": {
+"from": 5185,
+"type": "L",
+"why": "The integrated circuit put many transistors on one chip."
+},
+"5187-11072": {
+"from": 11072,
+"type": "L",
+"why": "Britain's rule over Burma, completed in 1885, ended in 1948."
+},
+"5188-20207": {
+"from": 5188,
+"type": "L",
+"why": "The riots began La Violencia, from which the FARC grew; the 2016 peace ended that war."
+},
+"5189-5283": {
+"from": 5189,
+"type": "L",
+"why": "The conflict born in 1948 led to the Six-Day War."
+},
+"5190-5196": {
+"from": 5190,
+"type": "E",
+"why": "Paton's novel about South Africa came out in the year apartheid won power."
+},
+"5190-5199": {
+"from": 5190,
+"type": "L",
+"why": "The new government began passing apartheid laws."
+},
+"5192-5197": {
+"from": 5192,
+"type": "L",
+"why": "The Berlin blockade spurred the Western allies to form NATO."
+},
+"5192-5254": {
+"from": 5192,
+"type": "L",
+"why": "Berlin stayed divided, and East Germany sealed it with the Wall."
+},
+"5199-5204": {
+"from": 5199,
+"type": "L",
+"why": "Apartheid laws followed one after another."
+},
+"5201-5237": {
+"from": 5201,
+"type": "L",
+"why": "Mao's new state launched the Great Leap Forward."
+},
+"5201-5241": {
+"from": 5201,
+"type": "L",
+"why": "China took Tibet; the Dalai Lama fled after a failed rising."
+},
+"5202-5268": {
+"from": 5202,
+"type": "M",
+"why": "Beauvoir's book inspired the second wave of feminism Friedan helped start."
+},
+"5203-5213": {
+"from": 5203,
+"type": "L",
+"why": "Three years of war ended in an armistice, not a peace treaty."
+},
+"5204-5207": {
+"from": 5204,
+"type": "L",
+"why": "The Defiance Campaign was against unjust laws such as this one."
+},
+"5204-5225": {
+"from": 5204,
+"type": "L",
+"why": "Racial classification made forced removals like Sophiatown's possible."
+},
+"5204-5295": {
+"from": 5204,
+"type": "L",
+"why": "Classified Coloured, D'Oliveira could not play for South Africa and left for England."
+},
+"5206-20280": {
+"from": 5206,
+"type": "L",
+"why": "The beginning and end of a reign of seventy years."
+},
+"5207-5222": {
+"from": 5207,
+"type": "L",
+"why": "The Defiance Campaign grew into the Congress of the People."
+},
+"5208-5306": {
+"from": 5208,
+"type": "A",
+"why": "Ngũgĩ's novel is set during the Emergency."
+},
+"5208-5309": {
+"from": 5208,
+"type": "L",
+"why": "The revolt helped convince Britain to leave Kenya."
+},
+"5208-6009": {
+"from": 6009,
+"type": "L",
+"why": "Kenyan resistance to colonial rule began with Thuku and grew into Mau Mau."
+},
+"5210-5325": {
+"from": 5325,
+"type": "L",
+"why": "The terror machine eased only after Stalin died."
+},
+"5211-20006": {
+"from": 5211,
+"type": "M",
+"why": "The structure of DNA made it possible to read the human genome."
+},
+"5215-5332": {
+"from": 5215,
+"type": "E",
+"why": "Two CIA-backed coups against elected leaders a year apart."
+},
+"5215-6058": {
+"from": 6058,
+"type": "L",
+"why": "Mossadegh nationalised the Anglo-Iranian Oil Company; Britain and the US overthrew him."
+},
+"5216-5275": {
+"from": 5216,
+"type": "L",
+"why": "After France left, the US was drawn into Vietnam."
+},
+"5217-5224": {
+"from": 5217,
+"type": "L",
+"why": "Brown gave new heart to the civil rights movement."
+},
+"5217-5234": {
+"from": 5217,
+"type": "L",
+"why": "The Little Rock Nine tested Brown's ruling."
+},
+"5217-10133": {
+"from": 10133,
+"type": "L",
+"why": "Brown v. Board overturned the segregation that followed slavery."
+},
+"5217-10217": {
+"from": 10217,
+"type": "L",
+"why": "Brown v. Board overturned Plessy's \"separate but equal\"."
+},
+"5218-5260": {
+"from": 5218,
+"type": "L",
+"why": "Eight years of war ended in independence."
+},
+"5218-6076": {
+"from": 5218,
+"type": "E",
+"why": "Algeria suffered a second, civil war in the 1990s."
+},
+"5218-11002": {
+"from": 11002,
+"type": "L",
+"why": "132 years of French rule in Algeria ended in the war of independence."
+},
+"5221-5227": {
+"from": 5221,
+"type": "E",
+"why": "Nasser was one of Bandung's leaders; months later he defied Britain and France over the canal."
+},
+"5222-5228": {
+"from": 5222,
+"type": "L",
+"why": "The women's march was organised by groups in the Congress Alliance."
+},
+"5222-5230": {
+"from": 5222,
+"type": "L",
+"why": "The Charter was used as evidence in the Treason Trial."
+},
+"5222-5243": {
+"from": 5222,
+"type": "L",
+"why": "Africanists rejected the Charter's non-racialism and formed the PAC."
+},
+"5223-5224": {
+"from": 5223,
+"type": "L",
+"why": "Rosa Parks said she thought of Emmett Till when she refused to move."
+},
+"5224-5266": {
+"from": 5224,
+"type": "L",
+"why": "The bus boycott launched King to national leadership."
+},
+"5225-5279": {
+"from": 5225,
+"type": "E",
+"why": "Sophiatown and District Six, both destroyed under the Group Areas laws."
+},
+"5227-6004": {
+"from": 6004,
+"type": "L",
+"why": "Nasser, a leader of the revolution, nationalised the canal."
+},
+"5227-10147": {
+"from": 10147,
+"type": "L",
+"why": "Control of the canal led to the Suez Crisis."
+},
+"5227-11004": {
+"from": 11004,
+"type": "L",
+"why": "British control of Egypt ended in the Suez Crisis."
+},
+"5229-5292": {
+"from": 5229,
+"type": "E",
+"why": "Soviet tanks crushed Hungary in 1956 and Czechoslovakia in 1968."
+},
+"5229-11099": {
+"from": 11099,
+"type": "E",
+"why": "Hungary rose for freedom in 1848 and again in 1956; both were crushed by Russian armies."
+},
+"5230-5256": {
+"from": 5230,
+"type": "E",
+"why": "Luthuli, one of the accused, won the Nobel Peace Prize."
+},
+"5232-5245": {
+"from": 5232,
+"type": "L",
+"why": "Macmillan's speech followed Ghana's lead and the wave of independence."
+},
+"5232-5249": {
+"from": 5232,
+"type": "L",
+"why": "Ghana's independence was followed by seventeen African countries in 1960."
+},
+"5232-6021": {
+"from": 6021,
+"type": "L",
+"why": "The riots in Accra speeded the end of British rule in the Gold Coast."
+},
+"5235-5236": {
+"from": 5235,
+"type": "L",
+"why": "Laika followed Sputnik a month later."
+},
+"5235-5251": {
+"from": 5235,
+"type": "L",
+"why": "Sputnik began the space race; Gagarin won its first great prize."
+},
+"5237-5280": {
+"from": 5237,
+"type": "L",
+"why": "The famine's failure weakened Mao, who launched the Cultural Revolution to regain power."
+},
+"5240-5252": {
+"from": 5240,
+"type": "L",
+"why": "The US tried to overthrow Castro's revolution."
+},
+"5240-5285": {
+"from": 5240,
+"type": "L",
+"why": "Che, a leader of the revolution, was killed trying to start another in Bolivia."
+},
+"5240-20096": {
+"from": 5240,
+"type": "L",
+"why": "Castro, who took power in 1959, stepped down after 49 years."
+},
+"5243-5246": {
+"from": 5243,
+"type": "L",
+"why": "The PAC organised the protest at Sharpeville."
+},
+"5246-5255": {
+"from": 5246,
+"type": "L",
+"why": "After Sharpeville and the banning of the ANC, Mandela turned to armed struggle."
+},
+"5249-5250": {
+"from": 5249,
+"type": "L",
+"why": "Congo's independence led to crisis and Lumumba's murder."
+},
+"5249-6011": {
+"from": 6011,
+"type": "L",
+"why": "The Belgian Congo became independent in 1960."
+},
+"5249-6014": {
+"from": 6014,
+"type": "L",
+"why": "The riots forced Belgium to promise independence."
+},
+"5249-6022": {
+"from": 6022,
+"type": "L",
+"why": "Guinea's choice of independence in 1958 helped speed the rest of French Africa's in 1960."
+},
+"5250-6016": {
+"from": 5250,
+"type": "L",
+"why": "Mobutu took power in the turmoil after Lumumba's death."
+},
+"5251-5265": {
+"from": 5251,
+"type": "L",
+"why": "Tereshkova followed Gagarin."
+},
+"5251-5298": {
+"from": 5251,
+"type": "L",
+"why": "Gagarin's flight spurred the US to aim for the Moon."
+},
+"5252-5259": {
+"from": 5252,
+"type": "L",
+"why": "After the Bay of Pigs, Castro accepted Soviet missiles."
+},
+"5255-5261": {
+"from": 5255,
+"type": "L",
+"why": "Mandela was arrested after travelling abroad for MK."
+},
+"5258-5296": {
+"from": 5258,
+"type": "E",
+"why": "Two of the sparks of the environmental movement."
+},
+"5261-5269": {
+"from": 5261,
+"type": "L",
+"why": "Mandela was tried again at Rivonia while already in prison."
+},
+"5264-20032": {
+"from": 5264,
+"type": "L",
+"why": "The African Union replaced the OAU."
+},
+"5266-5270": {
+"from": 5266,
+"type": "L",
+"why": "The march helped push through the Civil Rights Act."
+},
+"5266-5290": {
+"from": 5266,
+"type": "L",
+"why": "King was killed five years after his speech."
+},
+"5266-5305": {
+"from": 5266,
+"type": "A",
+"why": "Nina Simone wrote her song that year in anger at killings in Mississippi and Alabama."
+},
+"5266-6503": {
+"from": 5266,
+"type": "L",
+"why": "King's birthday became a national holiday."
+},
+"5270-5274": {
+"from": 5270,
+"type": "L",
+"why": "The Civil Rights Act did not protect voting; Selma did."
+},
+"5274-5290": {
+"from": 5274,
+"type": "E",
+"why": "From Selma to King's death three years later."
+},
+"5275-5288": {
+"from": 5275,
+"type": "L",
+"why": "The war escalated to the Tet Offensive."
+},
+"5275-5299": {
+"from": 5275,
+"type": "E",
+"why": "Woodstock was part of the counterculture opposed to the war."
+},
+"5284-6018": {
+"from": 6018,
+"type": "L",
+"why": "Joining north and south into one colony laid the ground for the civil war."
+},
+"5285-5332": {
+"from": 5332,
+"type": "L",
+"why": "Che Guevara saw the coup in Guatemala and turned to revolution."
+},
+"5288-5289": {
+"from": 5288,
+"type": "E",
+"why": "The massacre happened weeks after Tet."
+},
+"5290-5294": {
+"from": 5290,
+"type": "L",
+"why": "The salute came months after King's murder."
+},
+"5290-6503": {
+"from": 5290,
+"type": "L",
+"why": "After King's murder, a campaign began for a holiday in his name."
+},
+"5296-5298": {
+"from": 5296,
+"type": "L",
+"why": "Apollo 8 took the photo the year before the landing."
+},
+"5297-20019": {
+"from": 5297,
+"type": "L",
+"why": "The gay rights movement born at Stonewall later won same-sex marriage."
+},
+"5312-10224": {
+"from": 10224,
+"type": "L",
+"why": "The Moscow Art Theatre that revived The Seagull premiered Chekhov's last play."
+},
+"5314-10017": {
+"from": 10017,
+"type": "M",
+"why": "Rutherford discovered the inside of Dalton's atom."
+},
+"5316-11048": {
+"from": 11048,
+"type": "E",
+"why": "Natural fertilisers like guano were replaced by fertiliser made from the air."
+},
+"5320-6060": {
+"from": 5320,
+"type": "E",
+"why": "Britain promised the Arabs independence while secretly agreeing with France to divide their lands."
+},
+"5329-11074": {
+"from": 11074,
+"type": "L",
+"why": "The US took the Philippines from Spain and crushed the republic; independence came in 1946."
+},
+"5336-10218": {
+"from": 10218,
+"type": "E",
+"why": "Arrhenius calculated that more carbon dioxide would warm the Earth; Keeling's record showed it rising."
+},
+"5336-20197": {
+"from": 5336,
+"type": "L",
+"why": "The Keeling Curve is the evidence behind the Paris Agreement."
+},
+"6000-6003": {
+"from": 6000,
+"type": "L",
+"why": "The air raid was part of Italy's invasion of Libya; Omar Mukhtar led resistance for twenty years."
+},
+"6001-6004": {
+"from": 6001,
+"type": "L",
+"why": "The nationalism of 1919 led, through partial independence, to the revolution of 1952."
+},
+"6005-20134": {
+"from": 6005,
+"type": "L",
+"why": "Sudan's wars between north and south ended with South Sudan's independence."
+},
+"6006-11002": {
+"from": 11002,
+"type": "L",
+"why": "French rule spread from Algeria to Tunisia and Morocco, which won independence in 1956."
+},
+"6007-20139": {
+"from": 6007,
+"type": "L",
+"why": "Gaddafi ruled for 42 years until he was killed in the 2011 uprising."
+},
+"6008-6077": {
+"from": 6008,
+"type": "E",
+"why": "German East Africa, devastated in 1905, became a battlefield again in the First World War."
+},
+"6010-6011": {
+"from": 6010,
+"type": "L",
+"why": "The outcry over Casement's report forced Belgium to take the Congo from Leopold."
+},
+"6010-6038": {
+"from": 6010,
+"type": "L",
+"why": "Casement went on to investigate abuses in the rubber trade on the Putumayo."
+},
+"6010-11016": {
+"from": 11016,
+"type": "L",
+"why": "Casement's report exposed the Free State's abuses."
+},
+"6017-11024": {
+"from": 11024,
+"type": "L",
+"why": "The Asante, defeated in 1874, rose again in 1900."
+},
+"6017-12006": {
+"from": 12006,
+"type": "L",
+"why": "The Golden Stool, said to have come down at the Asante nation's founding, is the sacred throne the British governor demanded to sit on in 1900."
+},
+"6019-6020": {
+"from": 6019,
+"type": "A",
+"why": "Ousmane Sembène's novel tells the story of the railway strike."
+},
+"6024-6025": {
+"from": 6024,
+"type": "L",
+"why": "Charles Taylor's fighters backed the rebels in Sierra Leone."
+},
+"6024-20045": {
+"from": 6024,
+"type": "L",
+"why": "The wars ended with Taylor's exile."
+},
+"6032-10005": {
+"from": 10005,
+"type": "L",
+"why": "Haiti's century of isolation and debt ended in US occupation."
+},
+"6034-6035": {
+"from": 6034,
+"type": "L",
+"why": "The labour rebellion gave birth to the parties that led Jamaica to independence."
+},
+"6037-11052": {
+"from": 11052,
+"type": "A",
+"why": "Euclides da Cunha reported on the war at Canudos and then wrote his book about it."
+},
+"6049-11060": {
+"from": 11060,
+"type": "L",
+"why": "Japan's grip on Korea tightened until it annexed the country."
+},
+"6052-6054": {
+"from": 6052,
+"type": "L",
+"why": "The nationalism begun by Budi Utomo grew into the Youth Pledge of one nation, one language."
+},
+"6057-11084": {
+"from": 11084,
+"type": "L",
+"why": "The tobacco protest showed the power of popular protest, leading to the constitutional revolution."
+},
+"6059-11093": {
+"from": 11093,
+"type": "L",
+"why": "The Young Turks forced the sultan to restore the constitution of 1876."
+},
+"6062-11103": {
+"from": 11103,
+"type": "E",
+"why": "Massacres of Aboriginal people ninety years apart; at Coniston no one was punished."
+},
+"6065-11103": {
+"from": 11103,
+"type": "E",
+"why": "From frontier massacres to the High Court's recognition of Aboriginal land rights."
+},
+"6065-12101": {
+"from": 12101,
+"type": "L",
+"why": "Mabo overturned the claim, made since 1788, that the land had belonged to no one."
+},
+"6065-21006": {
+"from": 6065,
+"type": "E",
+"why": "Steps in Australia's reckoning with its treatment of Aboriginal people."
+},
+"6068-6071": {
+"from": 6068,
+"type": "L",
+"why": "Disputes over Bougainville's copper mine grew into a war."
+},
+"6070-11108": {
+"from": 11108,
+"type": "L",
+"why": "The descendants of Indian labourers led the government the 1987 coup overthrew."
+},
+"6072-6073": {
+"from": 6072,
+"type": "L",
+"why": "Anger at New Zealand's handling of the epidemic fed the Mau movement."
+},
+"6073-6074": {
+"from": 6073,
+"type": "L",
+"why": "The Mau movement's long struggle ended in independence."
+},
+"6500-11503": {
+"from": 11503,
+"type": "L",
+"why": "The Monday Holiday Act moved Memorial Day, which began as Decoration Day."
+},
+"6501-11500": {
+"from": 11500,
+"type": "A",
+"why": "Native Americans answered the Thanksgiving story with a day of mourning."
+},
+"6502-10196": {
+"from": 10196,
+"type": "L",
+"why": "Britain's early May bank holiday is linked to May Day."
+},
+"6502-11505": {
+"from": 11505,
+"type": "L",
+"why": "May Day was added to the bank holidays first made in 1871."
+},
+"6503-21500": {
+"from": 6503,
+"type": "E",
+"why": "The last two US federal holidays added, both tied to Black American history."
+},
+"6504-6505": {
+"from": 6504,
+"type": "L",
+"why": "Heritage Day was one of the new holidays."
+},
+"6505-10055": {
+"from": 10055,
+"type": "L",
+"why": "The day of Shaka's death, kept as Shaka Day, became Heritage Day."
+},
+"10000-10065": {
+"from": 10000,
+"type": "M",
+"why": "The battery gave scientists a steady current to experiment with, leading to Faraday's discovery."
+},
+"10000-12045": {
+"from": 12045,
+"type": "M",
+"why": "Franklin showed lightning was electricity; Volta later made a steady current."
+},
+"10002-12109": {
+"from": 12109,
+"type": "L",
+"why": "The 1707 union made Great Britain; the 1801 union added Ireland to make the United Kingdom."
+},
+"10002-12164": {
+"from": 12164,
+"type": "L",
+"why": "After the rebellion, Britain abolished Ireland's parliament and united the two kingdoms."
+},
+"10004-12044": {
+"from": 12044,
+"type": "E",
+"why": "Two great waves of American revival, the Great Awakening and the Second Great Awakening."
+},
+"10005-10009": {
+"from": 10009,
+"type": "L",
+"why": "Losing Saint-Domingue convinced Napoleon to sell Louisiana."
+},
+"10005-10014": {
+"from": 10005,
+"type": "M",
+"why": "Haiti's revolution showed slavery could be overthrown, adding urgency to abolition."
+},
+"10005-11036": {
+"from": 10005,
+"type": "M",
+"why": "Haiti's example inspired enslaved people across the Caribbean."
+},
+"10005-11038": {
+"from": 10005,
+"type": "L",
+"why": "The Dominican Republic broke away from Haitian rule."
+},
+"10005-12066": {
+"from": 12066,
+"type": "L",
+"why": "The revolution that began in 1791 ended with Haiti's independence."
+},
+"10006-10050": {
+"from": 10006,
+"type": "L",
+"why": "Trevithick's locomotive led to Stephenson's working railway."
+},
+"10008-10009": {
+"from": 10009,
+"type": "L",
+"why": "Lewis and Clark set out to explore the land the US had just bought."
+},
+"10010-11096": {
+"from": 10010,
+"type": "L",
+"why": "Napoleon's first great victory as emperor."
+},
+"10010-12018": {
+"from": 12018,
+"type": "L",
+"why": "The Egypt campaign made Napoleon a hero at home, on his way to the crown."
+},
+"10010-12168": {
+"from": 12168,
+"type": "L",
+"why": "First Consul in 1799, Napoleon made himself emperor five years later."
+},
+"10012-12004": {
+"from": 12004,
+"type": "E",
+"why": "Britain took the Cape twice: in 1795, and again in 1806 after giving it back."
+},
+"10013-11096": {
+"from": 11096,
+"type": "L",
+"why": "Defeat at Austerlitz led the emperor Francis to dissolve the Holy Roman Empire."
+},
+"10014-10054": {
+"from": 10014,
+"type": "E",
+"why": "After the trade was banned, the Cape eased the laws that bound Khoikhoi workers."
+},
+"10014-10067": {
+"from": 10014,
+"type": "L",
+"why": "Banning the trade was the first step; slavery itself was abolished in 1833."
+},
+"10014-11014": {
+"from": 10014,
+"type": "E",
+"why": "Portugal followed Britain in banning the trade, at least on paper."
+},
+"10014-11019": {
+"from": 10014,
+"type": "L",
+"why": "Freetown became the base where the navy landed Africans freed from slave ships."
+},
+"10014-12009": {
+"from": 12009,
+"type": "L",
+"why": "Decades of campaigning against the trade's horrors led Britain to ban it."
+},
+"10014-12014": {
+"from": 12014,
+"type": "L",
+"why": "Equiano's narrative helped win support for banning the trade."
+},
+"10014-12141": {
+"from": 12141,
+"type": "L",
+"why": "The Somerset judgment gave the campaign against slavery new force."
+},
+"10014-12153": {
+"from": 12153,
+"type": "L",
+"why": "The committee's twenty-year campaign won the ban on the slave trade."
+},
+"10015-10016": {
+"from": 10015,
+"type": "A",
+"why": "Goya painted the executions that followed the rising."
+},
+"10015-10022": {
+"from": 10015,
+"type": "E",
+"why": "Two campaigns that broke Napoleon's armies: the Spanish rising and the march on Moscow."
+},
+"10017-10143": {
+"from": 10017,
+"type": "M",
+"why": "Atomic weights were the basis of Mendeleev's table."
+},
+"10017-12154": {
+"from": 12154,
+"type": "M",
+"why": "Lavoisier's elements were what Dalton explained as atoms."
+},
+"10018-10048": {
+"from": 10018,
+"type": "E",
+"why": "Beethoven's two most famous symphonies."
+},
+"10018-12166": {
+"from": 12166,
+"type": "E",
+"why": "Two masterpieces from Vienna a decade apart: Haydn the teacher, Beethoven the pupil."
+},
+"10021-11027": {
+"from": 10021,
+"type": "L",
+"why": "The war Hidalgo started ended in independence eleven years later."
+},
+"10022-10030": {
+"from": 10022,
+"type": "L",
+"why": "After the Russian disaster, Napoleon's enemies united and finally defeated him."
+},
+"10022-10146": {
+"from": 10022,
+"type": "A",
+"why": "Tolstoy's novel is set during Napoleon's invasion."
+},
+"10024-10037": {
+"from": 10024,
+"type": "L",
+"why": "The Xhosa tried to win back their land, attacking Grahamstown."
+},
+"10024-10041": {
+"from": 10024,
+"type": "L",
+"why": "Britain settled 4,000 newcomers on the land taken from the Xhosa."
+},
+"10024-10069": {
+"from": 10024,
+"type": "L",
+"why": "The frontier wars continued, fought over the same land."
+},
+"10024-12002": {
+"from": 12002,
+"type": "L",
+"why": "The first of the frontier wars over land between the colony and the Xhosa."
+},
+"10028-10032": {
+"from": 10028,
+"type": "L",
+"why": "Tambora's ash cooled the planet, causing the Year Without a Summer."
+},
+"10028-10179": {
+"from": 10028,
+"type": "E",
+"why": "Two of the largest eruptions ever recorded, both in Indonesia; Krakatoa's was the first the world heard of within hours, by telegraph."
+},
+"10029-10092": {
+"from": 10029,
+"type": "L",
+"why": "The Vienna settlement held down nationalist and liberal hopes until 1848."
+},
+"10030-10043": {
+"from": 10030,
+"type": "L",
+"why": "After Waterloo, Napoleon was exiled to St Helena, where he died."
+},
+"10031-12152": {
+"from": 12152,
+"type": "M",
+"why": "Hutton's deep time made sense of the rock layers that Smith mapped."
+},
+"10032-10036": {
+"from": 10032,
+"type": "A",
+"why": "Mary Shelley began Frankenstein during the cold, wet summer of 1816."
+},
+"10034-10055": {
+"from": 10034,
+"type": "L",
+"why": "Shaka's rule ended in his murder by his half-brothers."
+},
+"10034-11006": {
+"from": 10034,
+"type": "L",
+"why": "Wars that followed Shaka's rise drove the Ngoni north."
+},
+"10038-10049": {
+"from": 10038,
+"type": "E",
+"why": "Two victories that ended Spanish rule in South America."
+},
+"10042-11097": {
+"from": 10042,
+"type": "L",
+"why": "The war won Greece its independence."
+},
+"10044-11021": {
+"from": 10044,
+"type": "L",
+"why": "The settlement became an independent country."
+},
+"10045-10047": {
+"from": 10045,
+"type": "L",
+"why": "The Monroe Doctrine warned Europe off the newly independent Americas."
+},
+"10045-12073": {
+"from": 12073,
+"type": "E",
+"why": "Tiradentes died for a free Brazil, which came thirty years later."
+},
+"10046-12019": {
+"from": 12019,
+"type": "L",
+"why": "The stone's three scripts let Champollion read hieroglyphs."
+},
+"10049-11046": {
+"from": 11046,
+"type": "E",
+"why": "Two victories that ended Spanish rule in South America, from the south and the north."
+},
+"10050-10062": {
+"from": 10050,
+"type": "L",
+"why": "The success of the first public railway led to the first line between two cities."
+},
+"10051-12133": {
+"from": 12133,
+"type": "E",
+"why": "Both canals cut the cost of moving goods and set off canal-building booms."
+},
+"10052-10121": {
+"from": 10052,
+"type": "E",
+"why": "The Decembrists wanted to end serfdom; it took Russia another 36 years."
+},
+"10053-10073": {
+"from": 10053,
+"type": "L",
+"why": "Daguerre had worked with Niépce; his process grew from Niépce's."
+},
+"10059-10161": {
+"from": 10059,
+"type": "L",
+"why": "Pushed west by removal and settlement, the Plains nations fought back at the Little Bighorn."
+},
+"10060-10061": {
+"from": 10060,
+"type": "A",
+"why": "Delacroix painted the July Revolution's barricades."
+},
+"10060-10092": {
+"from": 10060,
+"type": "E",
+"why": "Paris rose against its king in 1830 and again in 1848."
+},
+"10065-10082": {
+"from": 10065,
+"type": "M",
+"why": "Faraday's discoveries in electromagnetism made the electric telegraph possible."
+},
+"10065-10135": {
+"from": 10065,
+"type": "M",
+"why": "Maxwell turned Faraday's experiments into mathematics."
+},
+"10066-10116": {
+"from": 10066,
+"type": "L",
+"why": "What Darwin saw on the voyage led to his theory."
+},
+"10066-11047": {
+"from": 10066,
+"type": "L",
+"why": "The Beagle's voyage took Darwin to the Galápagos."
+},
+"10067-10068": {
+"from": 10067,
+"type": "L",
+"why": "At the Cape, slaves freed by the 1833 Act served four years' apprenticeship first."
+},
+"10067-10070": {
+"from": 10067,
+"type": "L",
+"why": "Many trekkers gave the end of slavery, and of their control over servants, as a reason to leave."
+},
+"10067-11037": {
+"from": 11037,
+"type": "L",
+"why": "The Baptist War convinced Britain that slavery could not last."
+},
+"10068-12001": {
+"from": 12001,
+"type": "L",
+"why": "The Cape's century of slavery, chosen in 1717, ended with emancipation in 1838."
+},
+"10069-10106": {
+"from": 10069,
+"type": "L",
+"why": "Decades of war and land loss left the Xhosa desperate, which helps explain the cattle-killing."
+},
+"10070-10072": {
+"from": 10070,
+"type": "L",
+"why": "Trekkers moving into Zulu land clashed with Dingane's army."
+},
+"10070-10080": {
+"from": 10070,
+"type": "L",
+"why": "Britain annexed the trekkers' republic in Natal."
+},
+"10070-10097": {
+"from": 10070,
+"type": "L",
+"why": "Trekkers who moved inland founded the Transvaal and Orange Free State."
+},
+"10072-10170": {
+"from": 10072,
+"type": "E",
+"why": "Two of the great battles of Zulu history, against trekkers and against the British."
+},
+"10073-10193": {
+"from": 10073,
+"type": "L",
+"why": "Kodak made the photography Daguerre began available to everyone."
+},
+"10073-10210": {
+"from": 10073,
+"type": "M",
+"why": "Film grew from photography: the Lumières' family business made photographic plates."
+},
+"10074-10094": {
+"from": 10074,
+"type": "L",
+"why": "China's defeat weakened the Qing and helped bring on the Taiping Rebellion."
+},
+"10074-11057": {
+"from": 10074,
+"type": "L",
+"why": "The second Opium War, which ended with the Summer Palace in flames, continued the first."
+},
+"10074-11112": {
+"from": 10074,
+"type": "L",
+"why": "The war ended with China ceding Hong Kong."
+},
+"10074-12083": {
+"from": 12083,
+"type": "L",
+"why": "Britain's frustration with Canton's limits, and the opium trade through it, led to war."
+},
+"10074-12085": {
+"from": 12085,
+"type": "L",
+"why": "Britain's failure to open China by diplomacy ended in war."
+},
+"10075-11105": {
+"from": 10075,
+"type": "L",
+"why": "Disputes over land and sovereignty under the treaty led to the wars of the 1860s."
+},
+"10075-12098": {
+"from": 12098,
+"type": "L",
+"why": "Cook's voyage put New Zealand on Britain's map, leading towards colonisation."
+},
+"10077-10119": {
+"from": 10077,
+"type": "A",
+"why": "Nabucco's chorus became an anthem of Italian unification."
+},
+"10082-10115": {
+"from": 10082,
+"type": "L",
+"why": "The Carrington storm made telegraph lines spark and fail."
+},
+"10082-10160": {
+"from": 10082,
+"type": "L",
+"why": "The telephone grew out of attempts to send several telegraph messages over one wire."
+},
+"10083-10165": {
+"from": 10083,
+"type": "L",
+"why": "International cricket matches led to Test cricket."
+},
+"10084-12130": {
+"from": 12130,
+"type": "L",
+"why": "The potato fed Europe's poor so well that when blight struck it in Ireland, famine followed."
+},
+"10085-12146": {
+"from": 12146,
+"type": "L",
+"why": "Wobbles in the orbit of Uranus led astronomers to predict, then find, Neptune."
+},
+"10087-10136": {
+"from": 10087,
+"type": "E",
+"why": "Semmelweis's handwashing and Lister's antiseptics both fought infection, before germs were understood."
+},
+"10089-10090": {
+"from": 10089,
+"type": "L",
+"why": "Gold was found in California days before Mexico gave it up to the US."
+},
+"10089-10156": {
+"from": 10089,
+"type": "L",
+"why": "Levi Strauss went to California to sell goods to miners; jeans followed."
+},
+"10091-10092": {
+"from": 10091,
+"type": "E",
+"why": "The Manifesto appeared days before revolution swept Europe."
+},
+"10091-10139": {
+"from": 10091,
+"type": "L",
+"why": "Marx developed the Manifesto's ideas in Capital."
+},
+"10091-10150": {
+"from": 10091,
+"type": "M",
+"why": "Marx praised the Paris Commune as a workers' government."
+},
+"10091-10196": {
+"from": 10091,
+"type": "M",
+"why": "Socialist parties inspired by Marx called for May Day."
+},
+"10092-10118": {
+"from": 10092,
+"type": "L",
+"why": "1848's failed hopes for Italian unity were realised under Garibaldi."
+},
+"10092-10123": {
+"from": 10092,
+"type": "E",
+"why": "Les Misérables is set during an earlier Paris rising, but shaped by 1848 and its aftermath."
+},
+"10092-11099": {
+"from": 10092,
+"type": "L",
+"why": "Hungary's rising was part of the 1848 revolutions."
+},
+"10093-10202": {
+"from": 10093,
+"type": "L",
+"why": "The struggle for women's votes started at Seneca Falls succeeded first in New Zealand."
+},
+"10093-12159": {
+"from": 12159,
+"type": "M",
+"why": "Wollstonecraft's ideas fed the women's movement that met at Seneca Falls."
+},
+"10097-10113": {
+"from": 10097,
+"type": "L",
+"why": "The Orange Free State fought the Basotho over land."
+},
+"10097-10166": {
+"from": 10097,
+"type": "L",
+"why": "Britain took over the Transvaal it had recognised in 1852."
+},
+"10098-10122": {
+"from": 10098,
+"type": "L",
+"why": "The novel hardened Northern opinion against slavery before the war."
+},
+"10099-10141": {
+"from": 10099,
+"type": "L",
+"why": "Perry's arrival discredited the shogunate and led to its fall."
+},
+"10099-11058": {
+"from": 10099,
+"type": "E",
+"why": "Japan forced Korea open the way the US had forced Japan open."
+},
+"10099-12081": {
+"from": 12081,
+"type": "E",
+"why": "Japan's contact with the West grew slowly through Dutch books before Perry forced the country open."
+},
+"10101-10112": {
+"from": 10101,
+"type": "L",
+"why": "Snow's proof that cholera spread through water helped win London its sewers."
+},
+"10102-10103": {
+"from": 10102,
+"type": "A",
+"why": "Tennyson wrote his poem weeks after the charge."
+},
+"10102-10104": {
+"from": 10102,
+"type": "L",
+"why": "Reports of the war's suffering sent Nightingale to Scutari."
+},
+"10105-10152": {
+"from": 10105,
+"type": "E",
+"why": "Livingstone's later wanderings ended with Stanley finding him at Ujiji."
+},
+"10107-10108": {
+"from": 10107,
+"type": "M",
+"why": "Cheap steel made the light hoops of the cage crinoline."
+},
+"10109-10183": {
+"from": 10109,
+"type": "L",
+"why": "After 1857, Indians turned to organised politics, founding the Congress."
+},
+"10109-12028": {
+"from": 12028,
+"type": "L",
+"why": "Plassey began a century of Company rule in India that ended with the 1857 rebellion."
+},
+"10113-10142": {
+"from": 10113,
+"type": "L",
+"why": "Losing land to the Free State, Moshoeshoe turned to Britain for protection."
+},
+"10116-10131": {
+"from": 10116,
+"type": "M",
+"why": "Mendel's heredity explained what Darwin's theory needed: how traits are passed on."
+},
+"10116-11047": {
+"from": 11047,
+"type": "L",
+"why": "The finches, tortoises and mockingbirds of the Galápagos helped shape Darwin's theory."
+},
+"10116-12074": {
+"from": 12074,
+"type": "M",
+"why": "Humboldt's travels inspired the young Darwin to become a naturalist explorer."
+},
+"10116-12121": {
+"from": 12121,
+"type": "M",
+"why": "Linnaeus's ordering of species gave Darwin a framework to explain how they came about."
+},
+"10116-12165": {
+"from": 12165,
+"type": "M",
+"why": "Malthus's struggle for survival gave Darwin the key to natural selection."
+},
+"10118-10119": {
+"from": 10118,
+"type": "L",
+"why": "Garibaldi's conquests made Italian unity possible."
+},
+"10119-10148": {
+"from": 10119,
+"type": "L",
+"why": "As Italy took the Papal States, the Church declared the Pope infallible."
+},
+"10120-10200": {
+"from": 10120,
+"type": "L",
+"why": "Gandhi came to South Africa to work for Indian merchants."
+},
+"10120-11039": {
+"from": 11039,
+"type": "E",
+"why": "Indian indentured labourers were sent to Trinidad, Natal and beyond."
+},
+"10120-11108": {
+"from": 10120,
+"type": "E",
+"why": "Indian indentured labourers were sent to Natal and Fiji."
+},
+"10121-10174": {
+"from": 10121,
+"type": "L",
+"why": "Alexander II's reforms did not satisfy revolutionaries, who killed him."
+},
+"10121-12144": {
+"from": 12144,
+"type": "E",
+"why": "Two great moments of Russia's serfdom: a peasant revolt, and a century later their freedom."
+},
+"10122-10124": {
+"from": 10122,
+"type": "L",
+"why": "The war made emancipation possible as a war measure."
+},
+"10122-10128": {
+"from": 10122,
+"type": "L",
+"why": "Lincoln spoke at a cemetery for the war's dead."
+},
+"10122-11500": {
+"from": 10122,
+"type": "L",
+"why": "Lincoln made Thanksgiving national in the middle of the war."
+},
+"10122-11501": {
+"from": 10122,
+"type": "L",
+"why": "The war's dead were honoured on the first Memorial Day."
+},
+"10122-12058": {
+"from": 12058,
+"type": "L",
+"why": "The cotton gin made slavery in the South more profitable, deepening the divide that led to war."
+},
+"10124-10132": {
+"from": 10124,
+"type": "E",
+"why": "Lincoln was killed months after his emancipation policy became law."
+},
+"10124-10133": {
+"from": 10124,
+"type": "L",
+"why": "The Thirteenth Amendment made the proclamation's promise law everywhere."
+},
+"10124-10231": {
+"from": 10231,
+"type": "E",
+"why": "From one woman's escape to the proclamation that declared the enslaved free."
+},
+"10124-11502": {
+"from": 10124,
+"type": "L",
+"why": "News of the proclamation reached Texas only in 1865, on Juneteenth."
+},
+"10126-10157": {
+"from": 10126,
+"type": "L",
+"why": "The artists rejected by the Salon went on to hold their own exhibition."
+},
+"10127-10155": {
+"from": 10127,
+"type": "L",
+"why": "The FA's rules made international matches possible."
+},
+"10133-10191": {
+"from": 10133,
+"type": "E",
+"why": "The end of slavery in the US and, last in the Americas, in Brazil."
+},
+"10133-10217": {
+"from": 10133,
+"type": "L",
+"why": "After slavery ended, the Supreme Court allowed segregation."
+},
+"10133-11502": {
+"from": 11502,
+"type": "L",
+"why": "Freedom announced on Juneteenth was confirmed by the Thirteenth Amendment."
+},
+"10136-10176": {
+"from": 10136,
+"type": "M",
+"why": "Germ theory, which Lister acted on, was confirmed by Koch."
+},
+"10136-10182": {
+"from": 10136,
+"type": "M",
+"why": "Pasteur's germ theory underlay both."
+},
+"10137-10151": {
+"from": 10137,
+"type": "L",
+"why": "The first diamond led to the rush at Kimberley."
+},
+"10138-12046": {
+"from": 12046,
+"type": "L",
+"why": "Britain's conquest of New France made Canada British, leading to Confederation a century later."
+},
+"10141-10194": {
+"from": 10141,
+"type": "L",
+"why": "The Meiji government gave Japan a constitution."
+},
+"10141-10205": {
+"from": 10141,
+"type": "L",
+"why": "A modernised Japan went to war with China."
+},
+"10141-11059": {
+"from": 10141,
+"type": "L",
+"why": "Samurai who lost their status under the Meiji reforms rebelled."
+},
+"10144-10177": {
+"from": 10144,
+"type": "L",
+"why": "Chinese workers built the railroad, then were shut out by law."
+},
+"10147-11003": {
+"from": 10147,
+"type": "L",
+"why": "Britain bought into the Suez Canal to protect its route to India."
+},
+"10147-11035": {
+"from": 10147,
+"type": "L",
+"why": "De Lesseps, who built Suez, tried to build a canal at Panama."
+},
+"10149-10150": {
+"from": 10149,
+"type": "L",
+"why": "Defeat by Prussia led to the Paris Commune."
+},
+"10151-10187": {
+"from": 10151,
+"type": "L",
+"why": "Diamond fortunes from Kimberley financed the gold mines."
+},
+"10152-11015": {
+"from": 10152,
+"type": "L",
+"why": "Stanley's fame from finding Livingstone led to his crossing of Africa."
+},
+"10157-10192": {
+"from": 10157,
+"type": "L",
+"why": "Van Gogh developed his style after seeing the Impressionists in Paris."
+},
+"10161-10198": {
+"from": 10161,
+"type": "L",
+"why": "After the Little Bighorn, the army crushed the Plains nations; Wounded Knee was the last massacre."
+},
+"10163-11083": {
+"from": 10163,
+"type": "E",
+"why": "Victoria was proclaimed Empress of India while the famine was killing millions."
+},
+"10163-11086": {
+"from": 10163,
+"type": "E",
+"why": "Two catastrophic famines in British India, twenty years apart."
+},
+"10166-10173": {
+"from": 10166,
+"type": "L",
+"why": "The Transvaal fought to undo the annexation, winning at Majuba."
+},
+"10169-10171": {
+"from": 10169,
+"type": "E",
+"why": "Edison's two great inventions of the late 1870s."
+},
+"10171-10178": {
+"from": 10171,
+"type": "L",
+"why": "Electric light needed a power supply; Edison built the first station."
+},
+"10180-10212": {
+"from": 10180,
+"type": "L",
+"why": "Italy's attempt to take Ethiopia was part of the scramble for Africa set off at Berlin."
+},
+"10180-10222": {
+"from": 10180,
+"type": "L",
+"why": "Omdurman was part of the scramble for Africa."
+},
+"10180-11016": {
+"from": 10180,
+"type": "L",
+"why": "The Berlin Conference recognised Leopold's Congo."
+},
+"10185-10196": {
+"from": 10185,
+"type": "L",
+"why": "May Day remembers the Haymarket affair."
+},
+"10185-11506": {
+"from": 10185,
+"type": "L",
+"why": "The US chose a September Labor Day partly to avoid May Day's link with Haymarket."
+},
+"10187-10211": {
+"from": 10187,
+"type": "L",
+"why": "The gold fields brought the outsiders whose grievances the Jameson Raid tried to exploit."
+},
+"10188-10195": {
+"from": 10188,
+"type": "E",
+"why": "Gustave Eiffel engineered both: the statue's iron frame and his tower."
+},
+"10191-11042": {
+"from": 11042,
+"type": "E",
+"why": "Cuba and then Brazil were the last in the Americas to end slavery."
+},
+"10191-11051": {
+"from": 10191,
+"type": "L",
+"why": "Planters angry at abolition withdrew their support for the emperor."
+},
+"10196-11506": {
+"from": 10196,
+"type": "E",
+"why": "Two labour days: May Day worldwide, Labor Day in the US."
+},
+"10197-10216": {
+"from": 10197,
+"type": "L",
+"why": "The settlers of the Pioneer Column took land and cattle; the Ndebele and Shona rose against them."
+},
+"10200-11087": {
+"from": 10200,
+"type": "L",
+"why": "Gandhi organised the ambulance corps as a leader of Natal's Indians."
+},
+"10205-11061": {
+"from": 10205,
+"type": "L",
+"why": "China's defeat by Japan led to the push for reform."
+},
+"10206-10207": {
+"from": 10206,
+"type": "A",
+"why": "Zola's open letter defended Dreyfus."
+},
+"10206-11095": {
+"from": 10206,
+"type": "L",
+"why": "The Dreyfus Affair convinced Herzl that Jews needed a state of their own."
+},
+"10209-10213": {
+"from": 10209,
+"type": "L",
+"why": "Becquerel was looking for rays like Röntgen's X-rays when he found radioactivity."
+},
+"10211-10227": {
+"from": 10211,
+"type": "L",
+"why": "The failed raid destroyed trust between Britain and the Transvaal and helped bring on war."
+},
+"10213-10223": {
+"from": 10213,
+"type": "L",
+"why": "Marie and Pierre Curie followed Becquerel's rays to radium."
+},
+"10214-20056": {
+"from": 10214,
+"type": "L",
+"why": "The modern Games began in Athens and returned there in 2004."
+},
+"10215-10216": {
+"from": 10216,
+"type": "E",
+"why": "The rinderpest that killed most of the cattle in 1896 added to the grievances behind the rising."
+},
+"10221-11043": {
+"from": 11043,
+"type": "L",
+"why": "The war Martí started became the Spanish–American War."
+},
+"10221-11074": {
+"from": 10221,
+"type": "L",
+"why": "The Philippine revolutionaries declared independence during the war between Spain and the US."
+},
+"10221-11111": {
+"from": 11111,
+"type": "E",
+"why": "Hawaii was annexed during the Spanish–American War."
+},
+"10222-11005": {
+"from": 11005,
+"type": "L",
+"why": "Britain avenged Khartoum at Omdurman."
+},
+"10227-11087": {
+"from": 10227,
+"type": "L",
+"why": "Gandhi raised the ambulance corps to serve in the war."
+},
+"11000-11001": {
+"from": 11000,
+"type": "L",
+"why": "Muhammad Ali removed his last rivals for power in Egypt."
+},
+"11000-11089": {
+"from": 11000,
+"type": "L",
+"why": "Muhammad Ali's army destroyed the first Saudi state."
+},
+"11000-12018": {
+"from": 12018,
+"type": "L",
+"why": "The French invasion broke the Mamluks and left a vacuum that Muhammad Ali filled."
+},
+"11000-12171": {
+"from": 12171,
+"type": "E",
+"why": "Two strongmen of Egypt who tried to rule apart from the Ottomans; Muhammad Ali succeeded."
+},
+"11002-11092": {
+"from": 11002,
+"type": "L",
+"why": "Abdelkader, who led resistance to France in Algeria, sheltered Christians in Damascus during his exile."
+},
+"11003-11004": {
+"from": 11003,
+"type": "L",
+"why": "Britain's stake in the canal led to its occupation of Egypt."
+},
+"11007-11012": {
+"from": 11007,
+"type": "L",
+"why": "Zanzibar's slave market, which grew under Sultan Said, closed in 1873."
+},
+"11007-12172": {
+"from": 12172,
+"type": "L",
+"why": "With Portugal gone from the Swahili coast, Oman took control and later moved its capital to Zanzibar."
+},
+"11009-11011": {
+"from": 11009,
+"type": "L",
+"why": "Tewodros held British hostages, which brought the expedition that ended his reign."
+},
+"11009-12010": {
+"from": 12010,
+"type": "L",
+"why": "Tewodros ended the Era of the Princes and reunited Ethiopia."
+},
+"11010-12011": {
+"from": 12011,
+"type": "E",
+"why": "The search for the Nile's sources: the Blue Nile in 1770, the White Nile in 1862."
+},
+"11015-11016": {
+"from": 11015,
+"type": "L",
+"why": "Stanley's mapping of the Congo let Leopold claim it."
+},
+"11016-11017": {
+"from": 11016,
+"type": "A",
+"why": "Conrad's novella drew on his journey to the Congo."
+},
+"11018-12008": {
+"from": 12008,
+"type": "E",
+"why": "Both were Fulani-led holy wars that founded Islamic states in West Africa; the first inspired the second."
+},
+"11019-12015": {
+"from": 12015,
+"type": "L",
+"why": "The settlement at Freetown became the British colony of Sierra Leone."
+},
+"11020-11024": {
+"from": 11020,
+"type": "L",
+"why": "British defeat in 1824 began fifty years of wars with the Asante."
+},
+"11027-11028": {
+"from": 11027,
+"type": "L",
+"why": "Central America left the new Mexican empire to form its own federation."
+},
+"11031-11032": {
+"from": 11031,
+"type": "L",
+"why": "France's invasion led to Maximilian's empire and his execution."
+},
+"11032-11033": {
+"from": 11032,
+"type": "A",
+"why": "Manet painted Maximilian's execution."
+},
+"11037-11040": {
+"from": 11037,
+"type": "E",
+"why": "Two Baptist deacons led two Jamaican risings against injustice, 34 years apart."
+},
+"11039-11108": {
+"from": 11039,
+"type": "E",
+"why": "Indian indentured labourers were sent to Trinidad, Natal and Fiji."
+},
+"11041-11042": {
+"from": 11041,
+"type": "L",
+"why": "The Ten Years' War began with Céspedes freeing his slaves; Cuba abolished slavery in 1886."
+},
+"11044-11045": {
+"from": 11044,
+"type": "L",
+"why": "Driving out the British without Spain's help gave Buenos Aires the confidence to rule itself."
+},
+"11045-11046": {
+"from": 11045,
+"type": "L",
+"why": "The government formed in Buenos Aires sent San Martín's army to free Chile."
+},
+"11045-12071": {
+"from": 12071,
+"type": "L",
+"why": "The new viceroyalty's capital, Buenos Aires, led the break from Spain."
+},
+"11048-11049": {
+"from": 11048,
+"type": "L",
+"why": "Guano money paid compensation to slave owners when Peru abolished slavery."
+},
+"11048-11050": {
+"from": 11048,
+"type": "L",
+"why": "The war of the Pacific was fought over nitrate fields that followed the guano boom."
+},
+"11051-11052": {
+"from": 11051,
+"type": "L",
+"why": "The new republic crushed Canudos, which it saw as a threat."
+},
+"11053-11054": {
+"from": 11053,
+"type": "L",
+"why": "The rivalry over Central Asia ended with Russia conquering the khanates."
+},
+"11054-11055": {
+"from": 11054,
+"type": "L",
+"why": "Russia's conquest of Central Asia continued south into Turkmen land."
+},
+"11054-12037": {
+"from": 12037,
+"type": "L",
+"why": "Kokand ruled Tashkent until Russia took it, its first big step into Central Asia."
+},
+"11054-12039": {
+"from": 12039,
+"type": "L",
+"why": "Russian protection over the Kazakhs became conquest, carrying Russia south into the khanates."
+},
+"11056-12086": {
+"from": 12086,
+"type": "E",
+"why": "Two religious rebellions against a weakening Qing dynasty."
+},
+"11058-11060": {
+"from": 11058,
+"type": "L",
+"why": "Japanese power in Korea, begun in 1876, led to the queen's murder."
+},
+"11062-11070": {
+"from": 11062,
+"type": "L",
+"why": "France conquered parts of the Nguyễn empire that Gia Long had founded."
+},
+"11062-12092": {
+"from": 12092,
+"type": "L",
+"why": "The Tây Sơn toppled Vietnam's ruling houses; Nguyễn Ánh defeated them to unite the country."
+},
+"11064-11072": {
+"from": 11064,
+"type": "L",
+"why": "The first war began Britain's conquest of Burma; the third finished it."
+},
+"11065-11066": {
+"from": 11065,
+"type": "L",
+"why": "After crushing the Java War, the Dutch imposed forced cultivation to recover their costs."
+},
+"11066-11067": {
+"from": 11066,
+"type": "A",
+"why": "Multatuli's novel exposed the abuses of the Cultivation System."
+},
+"11066-12094": {
+"from": 12094,
+"type": "L",
+"why": "After the Company folded, the Dutch state ran Java directly, and squeezed it harder."
+},
+"11073-11074": {
+"from": 11073,
+"type": "L",
+"why": "Rizal's execution fed the revolution that declared the republic."
+},
+"11075-12036": {
+"from": 12036,
+"type": "L",
+"why": "Taking Lahore was the start of Ranjit Singh's Sikh empire."
+},
+"11077-11078": {
+"from": 11077,
+"type": "L",
+"why": "The Brahmo Samaj's founder Ram Mohan Roy campaigned against sati."
+},
+"11079-11082": {
+"from": 11079,
+"type": "E",
+"why": "Both drafted under Macaulay to remake India along English lines."
+},
+"11088-11089": {
+"from": 11088,
+"type": "L",
+"why": "The Ottomans sent Egypt's army to crush the Saudi state after it took Mecca."
+},
+"11088-12022": {
+"from": 12022,
+"type": "L",
+"why": "The alliance of Diriyah built the first Saudi state, which took Mecca in 1803."
+},
+"11090-11091": {
+"from": 11090,
+"type": "L",
+"why": "With the Janissaries gone, the sultans could begin the Tanzimat reforms."
+},
+"11091-11093": {
+"from": 11091,
+"type": "L",
+"why": "The Tanzimat reforms led to the first constitution."
+},
+"11098-12143": {
+"from": 12143,
+"type": "L",
+"why": "Poles rose to win back the country the partitions had erased."
+},
+"11100-12101": {
+"from": 12101,
+"type": "L",
+"why": "Convicts transported to the new colony rose at Castle Hill."
+},
+"11107-11108": {
+"from": 11107,
+"type": "L",
+"why": "British Fiji brought indentured labourers from India."
+},
+"11109-11111": {
+"from": 11109,
+"type": "L",
+"why": "The kingdom Kamehameha founded was overthrown by American businessmen."
+},
+"11109-12100": {
+"from": 12100,
+"type": "E",
+"why": "Cook arrived in Hawaii during the wars that ended with Kamehameha uniting the islands."
+},
+"11109-12105": {
+"from": 12105,
+"type": "L",
+"why": "Taking Oʻahu at Nuʻuanu was a key step to uniting the islands."
+},
+"11500-11504": {
+"from": 11500,
+"type": "L",
+"why": "Thanksgiving became one of the first federal holidays."
+},
+"11500-13000": {
+"from": 13000,
+"type": "E",
+"why": "Lincoln revived Washington's national day of thanks, this time to be kept every year."
+},
+"11501-11503": {
+"from": 11501,
+"type": "L",
+"why": "Local remembrance days grew into Decoration Day."
+},
+"11502-21500": {
+"from": 11502,
+"type": "L",
+"why": "The day celebrated since 1865 became a federal holiday in 2021."
+},
+"12002-12003": {
+"from": 12002,
+"type": "L",
+"why": "Frontier farmers' anger over the frontier wars fed the Graaff-Reinet revolt."
+},
+"12009-12014": {
+"from": 12009,
+"type": "A",
+"why": "Equiano's book told the trade's story from the inside, and fuelled the abolition campaign."
+},
+"12009-12051": {
+"from": 12009,
+"type": "A",
+"why": "Wheatley was taken from West Africa as a child on a slave ship."
+},
+"12009-12114": {
+"from": 12114,
+"type": "L",
+"why": "Utrecht gave Britain the asiento, the right to ship enslaved Africans to Spain's colonies."
+},
+"12018-12019": {
+"from": 12018,
+"type": "L",
+"why": "The French found the Rosetta Stone during the Egypt campaign."
+},
+"12018-12168": {
+"from": 12018,
+"type": "L",
+"why": "Napoleon left his army in Egypt to return to France and seize power."
+},
+"12020-12021": {
+"from": 12020,
+"type": "M",
+"why": "The Tulip Period's openness to Europe made room for the first Ottoman printing press."
+},
+"12023-12024": {
+"from": 12023,
+"type": "L",
+"why": "The treaty freed Crimea from the Ottomans, so Russia could annex it nine years later."
+},
+"12024-20167": {
+"from": 12024,
+"type": "E",
+"why": "Russia annexed Crimea in 1783 and again, from Ukraine, in 2014."
+},
+"12025-12026": {
+"from": 12025,
+"type": "L",
+"why": "After Aurangzeb, the Mughal empire weakened fast; Nader Shah found Delhi too divided to defend."
+},
+"12026-12027": {
+"from": 12026,
+"type": "L",
+"why": "After Nader Shah was murdered, his Afghan commander Ahmad Shah founded his own empire."
+},
+"12026-12040": {
+"from": 12026,
+"type": "L",
+"why": "Rich with Delhi's treasure, Nader Shah turned north and forced the khanates to submit."
+},
+"12027-12029": {
+"from": 12027,
+"type": "L",
+"why": "Ahmad Shah Durrani's empire crushed the Marathas at Panipat."
+},
+"12028-12030": {
+"from": 12028,
+"type": "L",
+"why": "Victory at Plassey gave the Company power in Bengal, then the right to tax it."
+},
+"12028-12131": {
+"from": 12131,
+"type": "L",
+"why": "Plassey was part of the Seven Years' War, fought between Britain and France in India."
+},
+"12030-12031": {
+"from": 12030,
+"type": "L",
+"why": "The Company's harsh tax collection made the 1770 famine worse."
+},
+"12030-12034": {
+"from": 12030,
+"type": "L",
+"why": "The Permanent Settlement fixed the Bengal tax that the Company had won in 1765."
+},
+"12038-12039": {
+"from": 12038,
+"type": "L",
+"why": "Fleeing Dzungar invasions, the Kazakhs sought Russian protection."
+},
+"12038-12041": {
+"from": 12038,
+"type": "L",
+"why": "The Dzungars who drove the Kazakhs from their land were destroyed by the Qing thirty years later."
+},
+"12041-12080": {
+"from": 12080,
+"type": "L",
+"why": "Qing armies first fought the Dzungars over Tibet; the struggle ended with the Dzungars destroyed."
+},
+"12042-12163": {
+"from": 12042,
+"type": "L",
+"why": "Inoculation, learned from Africa and Asia, showed immunity could be given; Jenner found a safer way."
+},
+"12046-12047": {
+"from": 12046,
+"type": "L",
+"why": "With France defeated, Britain took over its forts, and the Native nations rose against the new rulers."
+},
+"12046-12131": {
+"from": 12131,
+"type": "L",
+"why": "The Plains of Abraham was the war's decisive battle in North America."
+},
+"12047-12048": {
+"from": 12047,
+"type": "L",
+"why": "To pay for defending the frontier after Pontiac's War, Britain taxed the colonists."
+},
+"12048-12049": {
+"from": 12048,
+"type": "L",
+"why": "Anger over British taxes led to clashes between colonists and soldiers in Boston."
+},
+"12049-12050": {
+"from": 12049,
+"type": "L",
+"why": "After the massacre, resistance to British taxes grew more organised."
+},
+"12050-12052": {
+"from": 12050,
+"type": "L",
+"why": "Britain punished Boston for the Tea Party, and war broke out sixteen months later."
+},
+"12052-12053": {
+"from": 12052,
+"type": "L",
+"why": "The war that began at Lexington turned at Saratoga."
+},
+"12053-12054": {
+"from": 12053,
+"type": "L",
+"why": "Saratoga brought France into the war; French troops and ships made Yorktown possible."
+},
+"12054-12055": {
+"from": 12054,
+"type": "L",
+"why": "After Yorktown, Britain negotiated peace."
+},
+"12055-12056": {
+"from": 12055,
+"type": "L",
+"why": "Independent, the states needed a stronger government; the Constitution followed."
+},
+"12055-12155": {
+"from": 12055,
+"type": "L",
+"why": "France's costly support for the American war helped bankrupt the crown and spread ideas of liberty."
+},
+"12056-12057": {
+"from": 12056,
+"type": "L",
+"why": "The Bill of Rights amended the new Constitution."
+},
+"12056-13000": {
+"from": 12056,
+"type": "L",
+"why": "Washington proclaimed a day of thanks partly for the new Constitution."
+},
+"12060-12061": {
+"from": 12060,
+"type": "E",
+"why": "Both were struggles against slavery in Jamaica, one won by treaty, the other crushed."
+},
+"12062-12131": {
+"from": 12131,
+"type": "L",
+"why": "Britain took Havana during the Seven Years' War."
+},
+"12063-12069": {
+"from": 12069,
+"type": "L",
+"why": "Jesuits were blamed for supporting the Guaraní who resisted, one reason for their expulsion."
+},
+"12066-12067": {
+"from": 12066,
+"type": "L",
+"why": "The uprising in Saint-Domingue pushed France to abolish slavery."
+},
+"12068-12070": {
+"from": 12068,
+"type": "L",
+"why": "Rio grew rich as the port for the gold of Minas Gerais, so the capital moved there."
+},
+"12075-12076": {
+"from": 12075,
+"type": "A",
+"why": "The play retells the rōnin's revenge, renamed and moved to an earlier era to get past the shogun's censors."
+},
+"12083-12085": {
+"from": 12083,
+"type": "L",
+"why": "Macartney came to China to try to open trade beyond the Canton system."
+},
+"12089-12090": {
+"from": 12089,
+"type": "L",
+"why": "The new Konbaung dynasty's armies took and burned Ayutthaya."
+},
+"12090-12091": {
+"from": 12090,
+"type": "L",
+"why": "After Ayutthaya fell, Siam's capital moved, finally to Bangkok."
+},
+"12093-12131": {
+"from": 12131,
+"type": "L",
+"why": "Britain took Manila during the Seven Years' War."
+},
+"12096-12097": {
+"from": 12096,
+"type": "L",
+"why": "Wallis's report on Tahiti made it the place to observe the Transit of Venus."
+},
+"12096-12106": {
+"from": 12096,
+"type": "L",
+"why": "European contact with Tahiti brought missionaries thirty years later."
+},
+"12099-12101": {
+"from": 12099,
+"type": "L",
+"why": "Cook's report on Botany Bay led Britain to choose it for a penal colony."
+},
+"12101-12102": {
+"from": 12101,
+"type": "L",
+"why": "Smallpox broke out among Aboriginal people a year after the fleet arrived."
+},
+"12101-12103": {
+"from": 12101,
+"type": "L",
+"why": "Pemulwuy resisted the colony founded by the First Fleet."
+},
+"12107-12110": {
+"from": 12107,
+"type": "L",
+"why": "Peter built his new capital during the war with Sweden; victory at Poltava secured the Baltic coast it stood on."
+},
+"12108-12132": {
+"from": 12108,
+"type": "M",
+"why": "Newton's physics, which Halley used to predict the comet's return, was proved right when it came back on time."
+},
+"12111-12113": {
+"from": 12111,
+"type": "M",
+"why": "Cheap coke-smelted iron helped make engine parts like Newcomen's cylinders affordable."
+},
+"12113-12140": {
+"from": 12113,
+"type": "M",
+"why": "Steam power, first used to pump mines, was the forerunner of the engines that later drove factories."
+},
+"12114-12116": {
+"from": 12114,
+"type": "L",
+"why": "The South Sea Company's main asset was the slave-trading contract Britain won at Utrecht."
+},
+"12114-12169": {
+"from": 12114,
+"type": "L",
+"why": "The peace of Utrecht left Catalonia without allies; Barcelona fell to the Bourbon king a year later."
+},
+"12128-12129": {
+"from": 12128,
+"type": "A",
+"why": "Voltaire's Candide mocks the idea that all is for the best, using the Lisbon earthquake."
+},
+"12135-12155": {
+"from": 12135,
+"type": "M",
+"why": "Rousseau's idea that power comes from the people inspired the French revolutionaries."
+},
+"12142-12143": {
+"from": 12142,
+"type": "L",
+"why": "The first partition began the carving up that ended with Poland gone."
+},
+"12150-12151": {
+"from": 12150,
+"type": "A",
+"why": "Mozart's opera sets Beaumarchais's play to music."
+},
+"12155-12156": {
+"from": 12155,
+"type": "L",
+"why": "Weeks after the Bastille fell, the Assembly declared the Rights of Man."
+},
+"12155-12157": {
+"from": 12155,
+"type": "L",
+"why": "The revolution brought ordinary people, including women, into politics."
+},
+"12155-12160": {
+"from": 12155,
+"type": "L",
+"why": "The revolution that began with the Bastille ended the monarchy and the king's life."
+},
+"12155-12162": {
+"from": 12155,
+"type": "L",
+"why": "The revolution made the royal art collection the property of the nation."
+},
+"12156-12158": {
+"from": 12156,
+"type": "A",
+"why": "De Gouges answered the Rights of Man with the rights of women."
+},
+"12158-12159": {
+"from": 12158,
+"type": "E",
+"why": "Two calls for women's rights in two years, in France and in Britain."
+},
+"12160-12161": {
+"from": 12160,
+"type": "L",
+"why": "After the king's death, the revolution turned on its suspected enemies."
+},
+"12161-12168": {
+"from": 12161,
+"type": "L",
+"why": "The chaos after the Terror let Napoleon seize power."
+},
+"20006-20043": {
+"from": 20006,
+"type": "L",
+"why": "The draft was completed in 2003."
+},
+"20009-20047": {
+"from": 20009,
+"type": "L",
+"why": "The crash led to Concorde's retirement."
+},
+"20012-20029": {
+"from": 20012,
+"type": "L",
+"why": "Israel began the barrier during the Second Intifada."
+},
+"20012-20299": {
+"from": 20012,
+"type": "E",
+"why": "Both part of the Israeli–Palestinian conflict."
+},
+"20013-20251": {
+"from": 20013,
+"type": "L",
+"why": "Commercial crews began flying to the ISS."
+},
+"20015-20094": {
+"from": 20015,
+"type": "L",
+"why": "Satrapi made her memoir into a film."
+},
+"20018-20144": {
+"from": 20018,
+"type": "E",
+"why": "Two attacks on world heritage by armed Islamist groups."
+},
+"20019-20185": {
+"from": 20019,
+"type": "L",
+"why": "The Netherlands was the first country to allow same-sex marriage."
+},
+"20020-20021": {
+"from": 20020,
+"type": "L",
+"why": "The US invaded Afghanistan after the attacks."
+},
+"20020-20133": {
+"from": 20020,
+"type": "L",
+"why": "Bin Laden was killed ten years after the attacks."
+},
+"20021-20050": {
+"from": 20021,
+"type": "E",
+"why": "The Kite Runner was published during the war."
+},
+"20021-20265": {
+"from": 20021,
+"type": "L",
+"why": "The Taliban returned as US forces withdrew."
+},
+"20022-20087": {
+"from": 20022,
+"type": "L",
+"why": "The iPhone followed the iPod."
+},
+"20029-20069": {
+"from": 20029,
+"type": "A",
+"why": "Banksy painted on the barrier."
+},
+"20031-20315": {
+"from": 20031,
+"type": "L",
+"why": "The ICC issued the warrants."
+},
+"20035-20057": {
+"from": 20035,
+"type": "E",
+"why": "Two hostage sieges by Chechen militants."
+},
+"20037-20244": {
+"from": 20037,
+"type": "E",
+"why": "Two coronaviruses first found in China."
+},
+"20039-20041": {
+"from": 20039,
+"type": "E",
+"why": "The protests came weeks before the invasion."
+},
+"20040-20134": {
+"from": 20040,
+"type": "E",
+"why": "Sudan's wars in the west and the south."
+},
+"20040-20288": {
+"from": 20040,
+"type": "L",
+"why": "The RSF grew out of the Janjaweed militias of Darfur."
+},
+"20041-20042": {
+"from": 20041,
+"type": "L",
+"why": "Baghdad fell three weeks into the invasion."
+},
+"20041-20053": {
+"from": 20041,
+"type": "L",
+"why": "The bombers cited Spain's part in the Iraq war."
+},
+"20041-20054": {
+"from": 20041,
+"type": "L",
+"why": "The photographs came from a US prison in Iraq."
+},
+"20041-20068": {
+"from": 20041,
+"type": "L",
+"why": "The bombers cited the Iraq war."
+},
+"20041-20171": {
+"from": 20041,
+"type": "L",
+"why": "ISIS grew from al-Qaeda in Iraq, born after the invasion."
+},
+"20042-20049": {
+"from": 20042,
+"type": "L",
+"why": "Saddam was captured months after Baghdad fell."
+},
+"20045-20073": {
+"from": 20045,
+"type": "L",
+"why": "Ellen Johnson Sirleaf was elected two years after the war ended."
+},
+"20046-20165": {
+"from": 20046,
+"type": "L",
+"why": "China's space programme went on to the Moon."
+},
+"20048-20101": {
+"from": 20048,
+"type": "E",
+"why": "Georgia's turn to the West ended in war with Russia."
+},
+"20049-20084": {
+"from": 20049,
+"type": "L",
+"why": "Saddam was tried and executed."
+},
+"20051-20147": {
+"from": 20051,
+"type": "L",
+"why": "Curiosity followed the earlier rovers."
+},
+"20052-20223": {
+"from": 20052,
+"type": "L",
+"why": "Cambridge Analytica harvested data from Facebook users."
+},
+"20054-20072": {
+"from": 20054,
+"type": "A",
+"why": "Botero painted the abuses at Abu Ghraib."
+},
+"20061-20163": {
+"from": 20061,
+"type": "E",
+"why": "Ukraine's second mass protest movement."
+},
+"20064-20085": {
+"from": 20064,
+"type": "E",
+"why": "The film came out a year after Kyoto came into force."
+},
+"20064-20118": {
+"from": 20064,
+"type": "L",
+"why": "Copenhagen tried to agree what would follow Kyoto."
+},
+"20064-20197": {
+"from": 20064,
+"type": "L",
+"why": "Paris replaced Kyoto."
+},
+"20066-20153": {
+"from": 20066,
+"type": "L",
+"why": "YouTube made a billion views possible."
+},
+"20081-20187": {
+"from": 20081,
+"type": "E",
+"why": "Pluto was reached nine years after its demotion."
+},
+"20083-20309": {
+"from": 20083,
+"type": "L",
+"why": "Yunus became head of the interim government after the revolution."
+},
+"20085-20091": {
+"from": 20085,
+"type": "L",
+"why": "Gore shared the Nobel Peace Prize with the IPCC."
+},
+"20087-20124": {
+"from": 20087,
+"type": "L",
+"why": "Instagram was built for the iPhone."
+},
+"20087-20138": {
+"from": 20087,
+"type": "L",
+"why": "Jobs died four years after launching the iPhone."
+},
+"20088-20344": {
+"from": 20088,
+"type": "L",
+"why": "The play continues the story."
+},
+"20089-20103": {
+"from": 20089,
+"type": "E",
+"why": "Two bank failures in the financial crisis."
+},
+"20090-20097": {
+"from": 20090,
+"type": "E",
+"why": "The junta that crushed the monks was slow to let in aid after the cyclone."
+},
+"20090-20195": {
+"from": 20090,
+"type": "L",
+"why": "The pressure on the junta helped lead to elections."
+},
+"20096-20208": {
+"from": 20096,
+"type": "L",
+"why": "Castro died eight years after stepping down."
+},
+"20099-20117": {
+"from": 20099,
+"type": "A",
+"why": "Ai Weiwei's work about the schoolchildren killed in the earthquake."
+},
+"20102-20145": {
+"from": 20102,
+"type": "L",
+"why": "The Higgs boson was found at the Large Hadron Collider."
+},
+"20103-20104": {
+"from": 20103,
+"type": "L",
+"why": "The bitcoin paper came out weeks after Lehman fell."
+},
+"20103-20137": {
+"from": 20103,
+"type": "L",
+"why": "Occupy protested the bank bailouts after the crisis."
+},
+"20103-20186": {
+"from": 20103,
+"type": "L",
+"why": "The financial crisis led to the eurozone debt crisis."
+},
+"20103-20337": {
+"from": 20337,
+"type": "E",
+"why": "Two crises of 2008, food and finance."
+},
+"20104-20266": {
+"from": 20104,
+"type": "L",
+"why": "El Salvador made bitcoin legal tender."
+},
+"20105-20107": {
+"from": 20107,
+"type": "L",
+"why": "Fairey's poster became the image of Obama's campaign."
+},
+"20105-20110": {
+"from": 20105,
+"type": "L",
+"why": "Obama was sworn in in January 2009."
+},
+"20109-20218": {
+"from": 20109,
+"type": "E",
+"why": "Zimbabwe's economic collapse under Mugabe."
+},
+"20113-20246": {
+"from": 20113,
+"type": "E",
+"why": "Two pandemics a decade apart."
+},
+"20114-20281": {
+"from": 20114,
+"type": "E",
+"why": "Two great waves of protest in Iran."
+},
+"20118-20197": {
+"from": 20118,
+"type": "L",
+"why": "After Copenhagen's failure, Paris succeeded."
+},
+"20127-20158": {
+"from": 20127,
+"type": "E",
+"why": "Two great leaks of secret US documents."
+},
+"20128-20129": {
+"from": 20128,
+"type": "L",
+"why": "Bouazizi's self-immolation set off the revolution."
+},
+"20129-20130": {
+"from": 20129,
+"type": "L",
+"why": "Tunisia's revolution spread to Egypt."
+},
+"20129-20139": {
+"from": 20129,
+"type": "L",
+"why": "The Arab Spring spread to Libya."
+},
+"20130-20132": {
+"from": 20130,
+"type": "L",
+"why": "The Arab Spring spread to Syria."
+},
+"20130-20142": {
+"from": 20130,
+"type": "A",
+"why": "Artists painted the revolution on the walls of Cairo."
+},
+"20132-20171": {
+"from": 20132,
+"type": "L",
+"why": "ISIS grew in the chaos of Syria's war."
+},
+"20132-20189": {
+"from": 20132,
+"type": "L",
+"why": "Alan Kurdi's family fled the war."
+},
+"20132-20209": {
+"from": 20132,
+"type": "L",
+"why": "Aleppo fell to the government in 2016."
+},
+"20132-20287": {
+"from": 20132,
+"type": "E",
+"why": "The earthquake hit a part of Syria already devastated by war."
+},
+"20132-20317": {
+"from": 20132,
+"type": "L",
+"why": "The war ended with Assad's fall."
+},
+"20140-20283": {
+"from": 20140,
+"type": "L",
+"why": "Eleven years from seven to eight billion."
+},
+"20141-20143": {
+"from": 20141,
+"type": "A",
+"why": "Pussy Riot's prayer against Putin."
+},
+"20147-20261": {
+"from": 20147,
+"type": "L",
+"why": "Perseverance followed Curiosity."
+},
+"20148-20180": {
+"from": 20148,
+"type": "A",
+"why": "Rehad Desai's film on the massacre."
+},
+"20149-20161": {
+"from": 20149,
+"type": "A",
+"why": "Malala's memoir."
+},
+"20149-20178": {
+"from": 20149,
+"type": "L",
+"why": "Malala won the Nobel two years after she was shot."
+},
+"20153-20267": {
+"from": 20153,
+"type": "E",
+"why": "Korean pop culture's worldwide hits."
+},
+"20154-20322": {
+"from": 20154,
+"type": "L",
+"why": "Francis was pope for twelve years."
+},
+"20156-20169": {
+"from": 20156,
+"type": "L",
+"why": "Fashion Revolution Day marks the anniversary of the collapse."
+},
+"20159-20175": {
+"from": 20159,
+"type": "L",
+"why": "Ferguson made Black Lives Matter a national movement."
+},
+"20159-20250": {
+"from": 20159,
+"type": "L",
+"why": "Floyd's murder brought the movement to its biggest protests."
+},
+"20163-20167": {
+"from": 20163,
+"type": "L",
+"why": "Russia annexed Crimea after Euromaidan toppled Ukraine's president."
+},
+"20165-20296": {
+"from": 20165,
+"type": "E",
+"why": "Two landings in the new race to the Moon."
+},
+"20167-20173": {
+"from": 20167,
+"type": "L",
+"why": "MH17 was shot down over eastern Ukraine during the war that followed."
+},
+"20167-20275": {
+"from": 20167,
+"type": "L",
+"why": "The conflict that began in 2014 became a full invasion."
+},
+"20170-20305": {
+"from": 20170,
+"type": "E",
+"why": "Modi won a third term."
+},
+"20171-20196": {
+"from": 20171,
+"type": "L",
+"why": "ISIS claimed the Paris attacks."
+},
+"20175-20182": {
+"from": 20175,
+"type": "A",
+"why": "Kendrick Lamar's album in the years of the protests."
+},
+"20175-20250": {
+"from": 20175,
+"type": "L",
+"why": "Ferguson's protests foreshadowed those after Floyd's murder."
+},
+"20177-20238": {
+"from": 20177,
+"type": "L",
+"why": "The protests of 2019 followed the Umbrella Movement."
+},
+"20181-20196": {
+"from": 20181,
+"type": "E",
+"why": "Paris was attacked twice in one year."
+},
+"20183-20194": {
+"from": 20183,
+"type": "L",
+"why": "Rhodes Must Fall led into Fees Must Fall."
+},
+"20183-20252": {
+"from": 20183,
+"type": "E",
+"why": "Two movements against statues of colonial and slave-trading figures."
+},
+"20189-20199": {
+"from": 20189,
+"type": "A",
+"why": "Ai Weiwei wrapped a Berlin concert hall in refugees' life jackets."
+},
+"20189-20204": {
+"from": 20189,
+"type": "E",
+"why": "The refugee crisis led to the first team of refugee athletes."
+},
+"20190-20213": {
+"from": 20190,
+"type": "L",
+"why": "The detectors that first heard black holes heard neutron stars collide."
+},
+"20190-20234": {
+"from": 20190,
+"type": "E",
+"why": "Two ways of seeing black holes, by sound and by sight."
+},
+"20195-20214": {
+"from": 20195,
+"type": "L",
+"why": "The army drove out the Rohingya under the government elected in 2015."
+},
+"20195-20260": {
+"from": 20195,
+"type": "L",
+"why": "The army seized power after the next election."
+},
+"20197-20227": {
+"from": 20197,
+"type": "L",
+"why": "Greta protested that Sweden was not meeting the Paris goals."
+},
+"20197-20269": {
+"from": 20197,
+"type": "L",
+"why": "Glasgow reviewed progress on Paris."
+},
+"20197-20330": {
+"from": 20197,
+"type": "L",
+"why": "COP30 marked ten years since Paris."
+},
+"20200-20285": {
+"from": 20200,
+"type": "E",
+"why": "Two leaps in artificial intelligence."
+},
+"20200-20310": {
+"from": 20200,
+"type": "L",
+"why": "DeepMind, which built AlphaGo, built AlphaFold."
+},
+"20202-20223": {
+"from": 20202,
+"type": "E",
+"why": "Questions about data use in the referendum grew with the scandal."
+},
+"20202-20245": {
+"from": 20202,
+"type": "L",
+"why": "Britain left the EU in 2020."
+},
+"20206-20210": {
+"from": 20206,
+"type": "L",
+"why": "The Women's March was held the day after Trump's inauguration."
+},
+"20206-20223": {
+"from": 20206,
+"type": "E",
+"why": "Cambridge Analytica worked for the Trump campaign."
+},
+"20206-20314": {
+"from": 20206,
+"type": "L",
+"why": "Trump won a second, non-consecutive term."
+},
+"20209-20317": {
+"from": 20209,
+"type": "L",
+"why": "Aleppo fell to the rebels again on the way to Damascus."
+},
+"20224-20241": {
+"from": 20224,
+"type": "L",
+"why": "Abiy won the Nobel for making peace with Eritrea."
+},
+"20227-20240": {
+"from": 20227,
+"type": "L",
+"why": "Greta's strike grew into a worldwide movement."
+},
+"20232-20235": {
+"from": 20232,
+"type": "L",
+"why": "The protests produced the image of the woman in white."
+},
+"20232-20236": {
+"from": 20232,
+"type": "L",
+"why": "The protests brought down Bashir."
+},
+"20235-20236": {
+"from": 20235,
+"type": "E",
+"why": "The image became the face of the protests that toppled Bashir."
+},
+"20236-20288": {
+"from": 20236,
+"type": "L",
+"why": "After Bashir fell, the army and the RSF turned on each other."
+},
+"20239-20330": {
+"from": 20239,
+"type": "E",
+"why": "COP30 was held in the Amazon."
+},
+"20241-20256": {
+"from": 20241,
+"type": "E",
+"why": "A year after his Nobel, Abiy went to war in Tigray."
+},
+"20244-20246": {
+"from": 20244,
+"type": "L",
+"why": "The virus spread worldwide."
+},
+"20246-20247": {
+"from": 20246,
+"type": "L",
+"why": "The pandemic postponed the Olympics."
+},
+"20246-20248": {
+"from": 20246,
+"type": "L",
+"why": "South Africa locked down."
+},
+"20246-20249": {
+"from": 20246,
+"type": "A",
+"why": "Arundhati Roy's essay on the pandemic."
+},
+"20246-20258": {
+"from": 20246,
+"type": "L",
+"why": "The first vaccines arrived months later."
+},
+"20246-20270": {
+"from": 20246,
+"type": "L",
+"why": "South African scientists identified the Omicron variant."
+},
+"20246-20365": {
+"from": 20246,
+"type": "L",
+"why": "Jerusalema became a lockdown dance worldwide."
+},
+"20247-20264": {
+"from": 20247,
+"type": "L",
+"why": "The Tokyo Games were held a year late."
+},
+"20250-20252": {
+"from": 20250,
+"type": "L",
+"why": "Protesters pulled down Colston's statue in Bristol."
+},
+"20250-20253": {
+"from": 20250,
+"type": "A",
+"why": "Artists in Syria painted a mural of Floyd."
+},
+"20251-20312": {
+"from": 20251,
+"type": "L",
+"why": "SpaceX's rockets developed further."
+},
+"20251-20333": {
+"from": 20251,
+"type": "E",
+"why": "Human spaceflight returned to the Moon's neighbourhood."
+},
+"20257-20259": {
+"from": 20257,
+"type": "L",
+"why": "The riot tried to stop the certification of Biden's win."
+},
+"20259-20314": {
+"from": 20259,
+"type": "E",
+"why": "Trump returned to office four years after the riot."
+},
+"20260-20321": {
+"from": 20260,
+"type": "E",
+"why": "The earthquake struck a country at war since the coup."
+},
+"20272-20278": {
+"from": 20272,
+"type": "L",
+"why": "Webb sent its first pictures six months after launch."
+},
+"20275-20276": {
+"from": 20275,
+"type": "E",
+"why": "Ukraine won Eurovision weeks after the invasion."
+},
+"20275-20284": {
+"from": 20275,
+"type": "A",
+"why": "Banksy painted in the ruins of Borodianka."
+},
+"20275-20292": {
+"from": 20275,
+"type": "E",
+"why": "Wagner's mercenaries fought in Ukraine before turning on Moscow."
+},
+"20275-20341": {
+"from": 20275,
+"type": "L",
+"why": "The war blocked grain exports until the deal."
+},
+"20280-20290": {
+"from": 20280,
+"type": "L",
+"why": "Charles was crowned months after his mother's death."
+},
+"20281-20282": {
+"from": 20281,
+"type": "A",
+"why": "Shervin Hajipour's song became the anthem of the protests."
+},
+"20285-20293": {
+"from": 20285,
+"type": "E",
+"why": "The use of AI was one of the issues in the strike."
+},
+"20285-20320": {
+"from": 20285,
+"type": "E",
+"why": "DeepSeek showed AI could be built more cheaply."
+},
+"20286-20335": {
+"from": 20286,
+"type": "E",
+"why": "World Cup winners in 2022 and 2026."
+},
+"20299-20300": {
+"from": 20299,
+"type": "L",
+"why": "Israel went to war in Gaza after the attack."
+},
+"20299-20327": {
+"from": 20299,
+"type": "L",
+"why": "The ceasefire included the release of hostages taken on 7 October."
+},
+"20300-20301": {
+"from": 20300,
+"type": "L",
+"why": "South Africa accused Israel of genocide at the ICJ."
+},
+"20300-20315": {
+"from": 20300,
+"type": "L",
+"why": "The ICC issued warrants over the conduct of the war."
+},
+"20300-20327": {
+"from": 20300,
+"type": "L",
+"why": "The war paused with the ceasefire."
+},
+"20314-20319": {
+"from": 20314,
+"type": "L",
+"why": "Trump took office in January 2025."
+},
+"20316-20325": {
+"from": 20316,
+"type": "L",
+"why": "Yoon's martial law led to his impeachment and an early election."
+},
+"20322-20324": {
+"from": 20322,
+"type": "L",
+"why": "The conclave elected Leo XIV."
+},
+"20334-20335": {
+"from": 20334,
+"type": "L",
+"why": "The tournament ended with Spain's win."
+},
+"6900-10179": {
+"from": 10179,
+"type": "L",
+"why": "The new volcano grew in the drowned crater Krakatoa's explosion left."
+},
+"6900-21900": {
+"from": 6900,
+"type": "L",
+"why": "The volcano born in 1927 collapsed into the sea in 2018."
+},
+"10179-21900": {
+"from": 10179,
+"type": "E",
+"why": "Both killed with tsunamis in the Sunda Strait, 135 years apart."
+},
+"20062-21900": {
+"from": 20062,
+"type": "E",
+"why": "Two Indonesian tsunamis; the second came from a volcano, not an earthquake, and no warning system was watching for it."
+},
+"21900-21901": {
+"from": 21900,
+"type": "L",
+"why": "After its collapse the volcano rebuilt itself and erupted again."
+},
+"20121-21901": {
+"from": 20121,
+"type": "E",
+"why": "Volcanic ash grounded flights over Europe in 2010 and over Java and Sumatra in 2026."
+},
+"10082-10179": {
+"from": 10082,
+"type": "M",
+"why": "The telegraph made Krakatoa the first disaster the world heard about within hours."
+},
+"10179-10203": {
+"from": 10179,
+"type": "E",
+"why": "Possibly. One theory says Munch's blood-red sky remembers Krakatoa's red sunsets of 1883–84; others point to rare mother-of-pearl clouds over Norway. It is unresolved."
+},
+"2148-10179": {
+"from": 10179,
+"type": "E",
+"why": "Two eruptions that cooled the whole planet; Pinatubo's was tracked by satellites as it spread."
+},
+"10179-20274": {
+"from": 10179,
+"type": "E",
+"why": "Hunga Tonga's air-pressure wave circled the globe several times, as Krakatoa's had."
+}
+}
+}

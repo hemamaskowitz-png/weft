@@ -796,5 +796,7 @@
    "western-asia"
   ]
  },
- "holidays": "data/holidays.json"
+ "holidays": "data/holidays.json",
+ "threads": "data/threads.json",
+ "future": "data/future.json"
 }

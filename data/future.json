@@ -1,0 +1,511 @@
+{
+ "about": "Looking ahead: scheduled events, sourced projections with their ranges, stated goals and anniversaries. Nothing here is Weft's own prediction, and there are no political forecasts. Each entry names its source.",
+ "kinds": {
+  "scheduled": "Scheduled",
+  "projection": "Projection",
+  "goal": "Stated goal",
+  "anniversary": "Anniversary"
+ },
+ "places": {
+  "luxor": {
+   "name": "Luxor",
+   "country": "Egypt",
+   "lat": 25.69,
+   "lon": 32.64
+  },
+  "la": {
+   "name": "Los Angeles",
+   "country": "United States",
+   "lat": 34.05,
+   "lon": -118.24
+  },
+  "brisbane": {
+   "name": "Brisbane",
+   "country": "Australia",
+   "lat": -27.47,
+   "lon": 153.03
+  },
+  "montevideo": {
+   "name": "Montevideo",
+   "country": "Uruguay",
+   "lat": -34.9,
+   "lon": -56.16
+  },
+  "krakatoa": {
+   "name": "Krakatoa",
+   "country": "Indonesia",
+   "lat": -6.1,
+   "lon": 105.42
+  },
+  "addisababa": {
+   "name": "Addis Ababa",
+   "country": "Ethiopia",
+   "lat": 9.03,
+   "lon": 38.74
+  },
+  "nyc": {
+   "name": "New York",
+   "country": "United States",
+   "lat": 40.71,
+   "lon": -74.01
+  },
+  "pretoria": {
+   "name": "Pretoria",
+   "country": "South Africa",
+   "lat": -25.75,
+   "lon": 28.19
+  }
+ },
+ "events": [
+  {
+   "id": 90001,
+   "kind": "scheduled",
+   "year": 2027,
+   "month": 8,
+   "day": 2,
+   "precision": "day",
+   "domain": "space",
+   "title": "The Eclipse of the Century",
+   "body": "A total solar eclipse crosses Spain, North Africa and Arabia. Near Luxor, day turns to night for about six minutes and 23 seconds, the longest total eclipse over easily reached land this century.",
+   "when": "2 August 2027",
+   "range": null,
+   "place": "luxor",
+   "source": {
+    "title": "Solar eclipse of August 2, 2027",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_2,_2027"
+   },
+   "threads": [
+    {
+     "id": 20302,
+     "why": "The next great eclipse after North America's in 2024."
+    },
+    {
+     "id": 5055,
+     "why": "An eclipse once proved Einstein right; this one will mostly be watched for wonder."
+    }
+   ]
+  },
+  {
+   "id": 90002,
+   "kind": "scheduled",
+   "year": 2028,
+   "month": 7,
+   "day": 14,
+   "precision": "day",
+   "domain": "sport",
+   "title": "The Los Angeles Olympics",
+   "body": "Los Angeles hosts the Olympic Games for a third time, from 14 to 30 July, and the Paralympics for the first time.",
+   "when": "14–30 July 2028",
+   "range": null,
+   "place": "la",
+   "source": {
+    "title": "LA28 countdown begins as Olympic Games dates confirmed",
+    "publisher": "International Olympic Committee",
+    "url": "https://olympics.com/ioc/news/la28-countdown-begins-as-olympic-games-dates-confirmed-for-14-to-30-july"
+   },
+   "threads": [
+    {
+     "id": 111,
+     "why": "Los Angeles last hosted in 1984."
+    }
+   ]
+  },
+  {
+   "id": 90003,
+   "kind": "scheduled",
+   "year": 2029,
+   "month": 4,
+   "day": 13,
+   "precision": "day",
+   "domain": "space",
+   "title": "Apophis Passes Close",
+   "body": "An asteroid about 375 metres across passes within about 32,000 km of Earth, closer than some satellites. Much of Europe, Africa and Asia should see it with the naked eye. Later observations ruled out any impact for at least a century.",
+   "when": "13 April 2029",
+   "range": null,
+   "place": null,
+   "source": {
+    "title": "Asteroid Apophis",
+    "publisher": "European Space Agency",
+    "url": "https://www.esa.int/ESA_Multimedia/Images/2024/04/Asteroid_Apophis"
+   },
+   "threads": [
+    {
+     "id": 5017,
+     "why": "Tunguska showed what a space rock can do when it does hit."
+    },
+    {
+     "id": 2189,
+     "why": "A comet hitting Jupiter in 1994 made the risk of impacts real to the public."
+    }
+   ]
+  },
+  {
+   "id": 90004,
+   "kind": "scheduled",
+   "year": 2030,
+   "month": 6,
+   "day": 8,
+   "precision": "day",
+   "domain": "sport",
+   "title": "The Centenary World Cup",
+   "body": "A hundred years after the first World Cup, the opening matches are played in Uruguay, Argentina and Paraguay before the tournament moves to Spain, Portugal and Morocco: six countries on three continents. FIFA had not confirmed the full schedule at the time of writing.",
+   "when": "June–July 2030",
+   "range": null,
+   "place": "montevideo",
+   "source": {
+    "title": "When is the next FIFA World Cup? 2030 hosts, dates and format",
+    "publisher": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/19/when-is-the-next-fifa-world-cup-2030-hosts-dates-and-format"
+   },
+   "threads": [
+    {
+     "id": 5107,
+     "why": "Uruguay hosted and won the first World Cup in 1930; Argentina were the runners-up."
+    },
+    {
+     "id": 20335,
+     "why": "Spain, one of the 2030 hosts, won in 2026."
+    }
+   ]
+  },
+  {
+   "id": 90005,
+   "kind": "goal",
+   "year": 2030,
+   "month": 12,
+   "day": 31,
+   "precision": "year",
+   "domain": "society",
+   "title": "The Global Goals Fall Due",
+   "body": "The deadline the UN set in 2015 for its 17 Sustainable Development Goals, including ending extreme poverty and hunger.",
+   "when": "By 2030",
+   "range": null,
+   "place": "nyc",
+   "source": {
+    "title": "The 17 Goals",
+    "publisher": "United Nations",
+    "url": "https://sdgs.un.org/goals"
+   },
+   "threads": [
+    {
+     "id": 20191,
+     "why": "The goals were adopted in 2015 with 2030 as their deadline."
+    }
+   ]
+  },
+  {
+   "id": 90006,
+   "kind": "projection",
+   "year": 2032,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "title": "Warming Passes 1.5 °C",
+   "body": "The IPCC's best estimate is that the world passes 1.5 °C of warming above pre-industrial levels, averaged over twenty years, in the early 2030s, in almost every scenario it studied. It is a projection with a range, not a fixed date.",
+   "when": "Likely early 2030s (best estimates 2030–2035)",
+   "range": [
+    2030,
+    2035
+   ],
+   "place": null,
+   "source": {
+    "title": "What the new IPCC report says about when world may pass 1.5C and 2C",
+    "publisher": "Carbon Brief",
+    "url": "https://www.carbonbrief.org/analysis-what-the-new-ipcc-report-says-about-when-world-may-pass-1-5c-and-2c"
+   },
+   "threads": [
+    {
+     "id": 20197,
+     "why": "The Paris Agreement aimed to limit warming to 1.5 °C if possible."
+    },
+    {
+     "id": 5336,
+     "why": "The carbon dioxide behind the warming, measured since 1958."
+    }
+   ]
+  },
+  {
+   "id": 90007,
+   "kind": "scheduled",
+   "year": 2032,
+   "month": 7,
+   "day": 23,
+   "precision": "day",
+   "domain": "sport",
+   "title": "The Brisbane Olympics",
+   "body": "Brisbane hosts the Games from 23 July to 8 August, with events across Queensland.",
+   "when": "23 July – 8 August 2032",
+   "range": null,
+   "place": "brisbane",
+   "source": {
+    "title": "Brisbane 2032",
+    "publisher": "Australian Olympic Committee",
+    "url": "https://olympics.com.au/games/brisbane-2032"
+   },
+   "threads": [
+    {
+     "id": 20011,
+     "why": "Australia last hosted in Sydney in 2000."
+    }
+   ]
+  },
+  {
+   "id": 90008,
+   "kind": "scheduled",
+   "year": 2038,
+   "month": 1,
+   "day": 19,
+   "precision": "day",
+   "domain": "tech",
+   "title": "The Year 2038 Problem",
+   "body": "At 03:14:07 UTC, older computer systems that count time as seconds since 1970 in a 32-bit number run out of room and may jump back to 1901, unless they have been updated.",
+   "when": "19 January 2038",
+   "range": null,
+   "place": null,
+   "source": {
+    "title": "Year 2038 problem",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Year_2038_problem"
+   },
+   "threads": [
+    {
+     "id": 20000,
+     "why": "Y2K was the last time a counting limit in computers came due."
+    }
+   ]
+  },
+  {
+   "id": 90009,
+   "kind": "anniversary",
+   "year": 2044,
+   "month": 4,
+   "day": 27,
+   "precision": "day",
+   "domain": "politics",
+   "title": "Fifty Years of Democracy",
+   "body": "South Africa marks fifty years since its first democratic election.",
+   "when": "27 April 2044",
+   "range": null,
+   "place": "pretoria",
+   "source": {
+    "title": "South African general election, 1994",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/1994_South_African_general_election"
+   },
+   "threads": [
+    {
+     "id": 2185,
+     "why": "The election of 27 April 1994."
+    }
+   ]
+  },
+  {
+   "id": 90010,
+   "kind": "anniversary",
+   "year": 2045,
+   "month": 10,
+   "day": 24,
+   "precision": "day",
+   "domain": "politics",
+   "title": "The UN at 100",
+   "body": "The United Nations turns a hundred, counted from the day its Charter came into force.",
+   "when": "24 October 2045",
+   "range": null,
+   "place": "nyc",
+   "source": {
+    "title": "United Nations Charter",
+    "publisher": "United Nations",
+    "url": "https://www.un.org/en/about-us/un-charter"
+   },
+   "threads": [
+    {
+     "id": 5164,
+     "why": "The Charter, signed in 1945."
+    }
+   ]
+  },
+  {
+   "id": 90011,
+   "kind": "goal",
+   "year": 2050,
+   "month": 12,
+   "day": 31,
+   "precision": "year",
+   "domain": "earth",
+   "title": "Net Zero, the Target",
+   "body": "To keep warming near 1.5 °C, the IPCC found the world's carbon dioxide emissions would need to reach net zero around 2050. Many countries have adopted that date as their target.",
+   "when": "Around 2050",
+   "range": null,
+   "place": null,
+   "source": {
+    "title": "Global Warming of 1.5 °C: Summary for Policymakers",
+    "publisher": "IPCC",
+    "url": "https://www.ipcc.ch/sr15/chapter/spm/"
+   },
+   "threads": [
+    {
+     "id": 20197,
+     "why": "The target follows from the Paris goal."
+    },
+    {
+     "id": 20269,
+     "why": "Glasgow pressed countries to set net-zero dates."
+    }
+   ]
+  },
+  {
+   "id": 90012,
+   "kind": "scheduled",
+   "year": 2061,
+   "month": 7,
+   "day": 28,
+   "precision": "day",
+   "domain": "space",
+   "title": "Halley's Comet Returns",
+   "body": "Halley's Comet reaches the closest point to the Sun on its 76-year orbit and should be far better placed for viewing than in 1986.",
+   "when": "Perihelion 28 July 2061",
+   "range": null,
+   "place": null,
+   "source": {
+    "title": "Halley's Comet",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet"
+   },
+   "threads": [
+    {
+     "id": 206,
+     "why": "Its last visit, in 1986."
+    },
+    {
+     "id": 12132,
+     "why": "Its return in 1758 proved Halley's prediction."
+    }
+   ]
+  },
+  {
+   "id": 90013,
+   "kind": "goal",
+   "year": 2063,
+   "month": 5,
+   "day": 25,
+   "precision": "year",
+   "domain": "politics",
+   "title": "Agenda 2063",
+   "body": "The African Union's plan for 'an integrated, prosperous and peaceful Africa, driven by its own citizens', pledged in 2013 on the fiftieth anniversary of the OAU, runs to the OAU's centenary.",
+   "when": "By 2063",
+   "range": null,
+   "place": "addisababa",
+   "source": {
+    "title": "Agenda 2063: The Africa We Want",
+    "publisher": "African Union",
+    "url": "https://au.int/en/agenda2063/overview"
+   },
+   "threads": [
+    {
+     "id": 5264,
+     "why": "The OAU was founded in 1963; 2063 is its hundredth year."
+    },
+    {
+     "id": 20032,
+     "why": "The African Union, which set the agenda, replaced the OAU."
+    }
+   ]
+  },
+  {
+   "id": 90014,
+   "kind": "projection",
+   "year": 2085,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "society",
+   "title": "Peak Population",
+   "body": "The UN projects the world's population will peak at about 10.3 billion in the mid-2080s, then slowly fall to about 10.2 billion by 2100. It puts the chance that the peak comes this century at about 80 per cent.",
+   "when": "Mid-2080s",
+   "range": [
+    2083,
+    2087
+   ],
+   "place": null,
+   "source": {
+    "title": "World Population Prospects 2024: Key Messages",
+    "publisher": "United Nations",
+    "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+   },
+   "threads": [
+    {
+     "id": 20283,
+     "why": "Eight billion was reached in 2022."
+    },
+    {
+     "id": 12165,
+     "why": "Malthus warned in 1798 that population would outgrow food."
+    }
+   ]
+  },
+  {
+   "id": 90015,
+   "kind": "projection",
+   "year": 2100,
+   "month": 1,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "title": "Seas Rise",
+   "body": "By 2100, the IPCC expects global sea level to be roughly 0.3 to 0.6 metres higher than around 2000 if emissions fall fast, and roughly 0.6 to 1 metre higher if they keep climbing. Higher rises, from melting ice sheets, cannot be ruled out.",
+   "when": "By 2100 (likely ranges)",
+   "range": null,
+   "place": null,
+   "source": {
+    "title": "Climate Change 2021, Summary for Policymakers, Figure SPM.8",
+    "publisher": "IPCC",
+    "url": "https://www.ipcc.ch/report/ar6/wg1/figures/summary-for-policymakers/figure-spm-8"
+   },
+   "threads": [
+    {
+     "id": 5336,
+     "why": "Rising carbon dioxide drives the warming that raises the seas."
+    },
+    {
+     "id": 20197,
+     "why": "How high depends on whether the Paris goals are met."
+    }
+   ]
+  },
+  {
+   "id": 90016,
+   "kind": "projection",
+   "year": 2070,
+   "month": 1,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "title": "Another Tambora?",
+   "body": "Ice cores suggest about a one-in-six chance of an eruption as large as Tambora's within a hundred years. Volcanologists warn the world has no plan for one.",
+   "when": "About 1 in 6 by the 2120s",
+   "range": null,
+   "place": null,
+   "source": {
+    "title": "Prepare now for big eruptions (reported by the University of Birmingham)",
+    "publisher": "University of Birmingham",
+    "url": "https://www.birmingham.ac.uk/news-archive/2022/risk-of-volcano-catastrophe-a-roll-of-the-dice-say-experts"
+   },
+   "threads": [
+    {
+     "id": 10028,
+     "why": "The last eruption this size was Tambora, in 1815."
+    },
+    {
+     "id": 10179,
+     "why": "Krakatoa was smaller than Tambora but still cooled the world."
+    },
+    {
+     "id": 21901,
+     "why": "Anak Krakatau erupted again in 2026."
+    }
+   ]
+  }
+ ]
+}
