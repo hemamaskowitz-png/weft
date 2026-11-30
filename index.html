@@ -19,6 +19,7 @@
   .hud-search .ws-wrap { max-width: 380px; }
   .ws-input::-webkit-search-cancel-button { display: none; }
   .era-btn, .hud-link { background: rgba(19,29,46,0.85); border: 1px solid var(--border); color: var(--dim); font-family: 'Space Mono', monospace; font-size: 0.65rem; padding: 0.5rem 0.9rem; border-radius: 8px; cursor: pointer; text-decoration: none; transition: all 0.15s; }
+  .era-btn.ahead { border-style: dashed; border-color: rgba(232,200,120,0.45); color: #e8c878; }
   .era-btn.active { background: rgba(122,92,224,0.3); color: var(--bright); border-color: rgba(122,92,224,0.5); }
   .era-btn:hover, .hud-link:hover { color: var(--bright); }
   .era-btn.mode { color: #e8c878; border-color: rgba(232,200,120,0.4); margin-right: 0.4rem; }
@@ -246,6 +247,11 @@
   .wp-ev .d { width: 8px; height: 8px; border-radius: 50%; }
   .wp-ev .y { font-family: 'Space Mono', monospace; font-size: 0.58rem; color: #5a6a80; }
   .wp-ev.life { cursor: default; border-style: dashed; color: #e8c878; }
+  .wp-ev .why { grid-column: 2 / 4; font-size: 0.66rem; color: #8a9ab8; line-height: 1.4; }
+  .wp-ev.fut { border-style: dashed; }
+  .wp-fut-note { font-size: 0.68rem; color: #8a9ab8; line-height: 1.5; margin-top: 0.6rem; border-left: 2px dashed #e8c87866; padding-left: 0.6rem; }
+  .wp-fut-src { display: block; margin-top: 0.7rem; font-size: 0.72rem; color: #e8c878; text-decoration: none; }
+  .wp-fut-src small { display: block; color: #5a6a80; font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; }
   .wp-link { display: inline-block; margin-top: 1rem; font-family: 'Space Mono', monospace; font-size: 0.6rem; padding: 0.35rem 0.7rem; border: 1px solid rgba(232,200,120,0.35); color: #e8c878; border-radius: 6px; text-decoration: none; }
   .wp-note { margin-top: 0.8rem; font-size: 0.62rem; color: #5a6a80; line-height: 1.4; }
   @media (max-width: 700px) {
@@ -285,6 +291,7 @@
   .hol-chip:hover { background: rgba(232,200,120,0.16); }
   .hol-chip small { color: #8a9ab8; font-size: 0.62rem; }
   .hol-wrap { margin-bottom: 0.6rem; }
+  .hol-chip.fut-chip { border-style: dashed; }
   .wp-hnote { font-size: 0.8rem; color: #c8d4e8; line-height: 1.55; margin-top: 0.7rem; }
   .src-label { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.12em; text-transform: uppercase; color: #5a6a80; margin-bottom: 0.35rem; }
   .src-item { display: block; text-decoration: none; padding: 0.4rem 0.55rem; margin-bottom: 0.3rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); transition: border-color 0.15s, background 0.15s; }
@@ -584,6 +591,77 @@ window.WeftWho = (() => {
 
 
   // ── Holidays: a day people keep returning to, and the thread of events behind it ──
+  // ── Why a thread exists: its kind and a one-line reason, read from the side of the event you're on ──
+  const TH_KIND = {
+    L: { fwd: 'Led to', back: 'Grew out of', noun: 'Led to' },
+    M: { fwd: 'Made possible', back: 'Made possible by', noun: 'Made possible' },
+    A: { fwd: 'Answered by', back: 'Answers', noun: 'Answered' },
+    E: { fwd: 'Echoed by', back: 'Echoes', noun: 'Echo' },
+  };
+  function threadInfo(x, y) {
+    const t = D && D.threadWhy && D.threadWhy[Math.min(x, y) + '-' + Math.max(x, y)];
+    return t ? { type: t.type, why: t.why, from: t.from, kind: TH_KIND[t.type] } : null;
+  }
+  // label for the thread seen from event `fromId`
+  function threadLabel(fromId, otherId) {
+    const t = threadInfo(fromId, otherId);
+    if (!t || !t.kind) return '';
+    return t.from === fromId ? t.kind.fwd : t.kind.back;
+  }
+  // ── Looking ahead: scheduled, projected, promised, remembered. Fenced off from the record, never a forecast of Weft's own ──
+  const FUT_NOTE = 'Looking ahead is not history. These are dates already set, projections with their ranges, goals people have promised, and anniversaries. Each names its source; none is a prediction of ours.';
+  function futureEvents() { return (D && D.future && D.future.events) || []; }
+  function futKind(f) { return ((D.future && D.future.kinds) || {})[f.kind] || 'Looking ahead'; }
+  function futRow(f) {
+    const d = D.domains[f.domain] || { color: '#888' };
+    const b = document.createElement('button'); b.className = 'wp-ev fut';
+    b.innerHTML = `<span class="d" style="background:${d.color}"></span><span></span><span class="y"></span><span class="why"></span>`;
+    b.children[1].textContent = f.title; b.children[2].textContent = f.year; b.children[3].textContent = futKind(f) + ' · ' + f.when;
+    b.addEventListener('click', () => openFuture(f.id));
+    return b;
+  }
+  function openFuture(fid) {
+    const f = futureEvents().find(x => x.id === fid); if (!f) return;
+    const byId = new Map(D.events.map(e => [e.id, e]));
+    const pl = D.places[f.place];
+    body().innerHTML = `
+      <div class="wp-kind">Looking ahead &middot; ${esc(futKind(f))}</div>
+      <div class="wp-name"></div>
+      <div class="wp-desc"></div>
+      <div class="wp-hnote"></div>
+      <a class="wp-fut-src" target="_blank" rel="noopener"><small>Source</small></a>
+      <div class="wp-fut-note">${esc(FUT_NOTE)}</div>
+      <div class="wp-sec">Threads back into Weft</div>
+      <div class="wp-events" id="wpEvents"></div>
+      <div class="wp-sec">More looking ahead</div>
+      <div class="wp-events" id="wpMore"></div>`;
+    body().querySelector('.wp-name').textContent = f.title;
+    body().querySelector('.wp-desc').textContent = f.when + (pl ? ' · ' + pl.name + ', ' + pl.country : '');
+    body().querySelector('.wp-hnote').textContent = f.body;
+    const src = body().querySelector('.wp-fut-src'); src.href = f.source.url; src.append(f.source.title + ' · ' + f.source.publisher + ' \u2197');
+    const list = body().querySelector('#wpEvents');
+    (f.threads || []).forEach(t => {
+      const e = byId.get(t.id); if (!e) return;
+      const r = eventRow(e); const w = document.createElement('span'); w.className = 'why'; w.textContent = t.why; r.appendChild(w); list.appendChild(r);
+    });
+    const more = body().querySelector('#wpMore');
+    futureEvents().filter(x => x.id !== f.id).forEach(x => more.appendChild(futRow(x)));
+    panel().classList.add('on'); panel().scrollTop = 0;
+    onClose();
+  }
+  function openFutureList() {
+    body().innerHTML = `
+      <div class="wp-kind">Looking ahead</div>
+      <div class="wp-name">What's coming</div>
+      <div class="wp-fut-note">${esc(FUT_NOTE)}</div>
+      <div class="wp-events" id="wpMore" style="margin-top:0.8rem"></div>`;
+    const more = body().querySelector('#wpMore');
+    futureEvents().forEach(x => more.appendChild(futRow(x)));
+    panel().classList.add('on'); panel().scrollTop = 0;
+    onClose();
+  }
+  // future items that thread back to a given event
+  function futureFor(id) { return futureEvents().filter(f => (f.threads || []).some(t => t.id === id)); }
   function holidaysFor(id) { return (D.holidays || []).filter(h => h.events.includes(id)); }
   function openHoliday(hid) {
     const h = (D.holidays || []).find(x => x.id === hid); if (!h) return;
@@ -619,6 +697,7 @@ window.WeftWho = (() => {
       }),
       pp: Object.entries(D.people).map(([k, p]) => ({ k, p, name: fold(p.name), hay: fold(p.name + ' ' + (p.desc || '')) })),
       pl: Object.entries(D.places).map(([k, p]) => ({ k, p, name: fold(p.name), hay: fold(p.name + ' ' + p.country) })),
+      fu: futureEvents().map(f => ({ f, title: fold(f.title), hay: fold([f.title, f.body, f.when, futKind(f), 'future looking ahead coming next', (D.places[f.place] || {}).name].join(' ')) })),
       hol: (D.holidays || []).map(h => ({ h, name: fold(h.name), hay: fold([h.name, h.country, h.country === 'United Kingdom' ? 'uk britain british' : h.country === 'United States' ? 'usa us america american' : 'sa', h.date, h.type, 'holiday holidays public national day'].join(' ')) })),
     };
   }
@@ -659,7 +738,8 @@ window.WeftWho = (() => {
     const events = idx.ev.filter(x => dateHit(x.e, date) && (!words.length || all(x.hay)))
       .sort((a, b) => words.length && !date ? (all(b.title) - all(a.title)) || (evKey(a.e) - evKey(b.e)) : evKey(a.e) - evKey(b.e))
       .map(x => x.e);
-    return { date, words, people, places, holidays, events };
+    const future = idx.fu.filter(x => dateHit(x.f, date) && (!words.length || all(x.hay))).map(x => x.f);
+    return { date, words, people, places, holidays, events, future };
   }
   function mountSearch(input, list, hooks = {}) {
     const clear = input.parentElement.querySelector('.ws-clear');
@@ -678,6 +758,7 @@ window.WeftWho = (() => {
       if (r.holidays.length) { head('Holidays'); r.holidays.slice(0, 12).forEach(h => add(`<span class="i">📅</span><span class="t">${esc(h.name)}<span class="s">${esc(h.country)} · ${esc(h.date)}</span></span>`, () => { openHoliday(h.id); if (innerWidth >= 700 && h.origin) onJump(h.origin); })); }
       if (r.people.length) { head('People'); r.people.slice(0, 6).forEach(k => { const p = D.people[k]; add(`<span class="i">👤</span><span class="t">${esc(p.name)}<span class="s">${esc(p.desc || '')}</span></span>`, () => openPerson(k)); }); }
       if (r.places.length) { head('Places'); r.places.slice(0, 5).forEach(k => { const p = D.places[k]; add(`<span class="i">📍</span><span class="t">${esc(p.name)}<span class="s">${esc(p.country)}</span></span>`, () => openPlace(k)); }); }
+      if (r.future.length) { head('Looking ahead'); r.future.slice(0, 8).forEach(f => add(`<span class="i">🔭</span><span class="t">${esc(f.title)}<span class="s">${esc(futKind(f))} · ${esc(f.when)}</span></span>`, () => { openFuture(f.id); if (hooks.onFuture && innerWidth >= 700) hooks.onFuture(f.id); })); }
       const MAX = 60;
       if (r.events.length) {
         head(`Events · ${r.events.length}${r.events.length > MAX ? ' (first ' + MAX + ')' : ''}`);
@@ -713,6 +794,9 @@ window.WeftWho = (() => {
     const out = { domains: m.domains, files: m.files, regions: m.regions || [], countryRegions: m.countryRegions || {}, placeRegions: m.placeRegions || {}, events: [], people: {}, places: {} };
     parts.forEach(p => { if (!p) return; out.events.push(...p.events); Object.assign(out.people, p.people); Object.assign(out.places, p.places); });
     out.holidays = m.holidays ? ((await get(m.holidays).catch(() => null)) || {}).holidays || [] : [];
+    out.future = { events: [], kinds: {} };
+    if (m.future) { const fu = await get(m.future).catch(() => null); if (fu) { out.future = fu; Object.entries(fu.places || {}).forEach(([k, v]) => { if (!out.places[k]) out.places[k] = v; }); } }
+    out.threadWhy = m.threads ? ((await get(m.threads).catch(() => null)) || {}).threads || {} : {};
     out.events.sort((a, b) => (a.year - b.year) || (a.month - b.month) || (a.day - b.day) || (a.id - b.id));
     return out;
   }
@@ -728,6 +812,14 @@ window.WeftWho = (() => {
       const w = document.createElement('div'); w.className = 'hol-wrap';
       hs.forEach(h => { const b = document.createElement('button'); b.className = 'hol-chip';
         b.innerHTML = `📅 ${esc(h.name)} <small>${esc(h.country)} · ${esc(h.date)}</small>`; b.addEventListener('click', () => openHoliday(h.id)); w.appendChild(b); });
+      el.appendChild(w);
+    }
+    const fs = ev ? futureFor(ev.id) : [];
+    if (fs.length) {
+      const lab = document.createElement('div'); lab.className = 'src-label'; lab.textContent = 'Looking ahead'; el.appendChild(lab);
+      const w = document.createElement('div'); w.className = 'hol-wrap';
+      fs.forEach(f => { const b = document.createElement('button'); b.className = 'hol-chip fut-chip';
+        b.innerHTML = `🔭 ${esc(f.title)} <small>${esc(f.when)}</small>`; b.addEventListener('click', () => openFuture(f.id)); w.appendChild(b); });
       el.appendChild(w);
     }
     const list = (ev && ev.sources) || [];
@@ -791,7 +883,7 @@ window.WeftWho = (() => {
   }
   function getLens() { return lensKey; }
 
-  return { openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
+  return { futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
 })();
 </script>
 <!--/WEFT-WHO-->
@@ -895,6 +987,7 @@ function build() {
   const events = ALL_EVENTS;
   const { xL, xR } = bounds();
   const posById = new Map();
+  const laneYZ = {};
 
   halos = [];
   let laneIdx = 0;
@@ -906,6 +999,7 @@ function build() {
       // Staggered height: a non-repeating wave so neighbouring lanes never sit in a flat sheet.
       const y = Math.sin(laneIdx * 2.39996) * STAGGER + Math.cos(laneIdx * 0.9) * (STAGGER * 0.35);
       const col = new THREE.Color(d.color);
+      laneYZ[key] = { y, z };
 
       if (li === 0) {
         const gl = textSprite(grp.name, { size: 30, color: '#8a9ab8', mono: true });
@@ -987,13 +1081,94 @@ function build() {
       const curve = new THREE.QuadraticBezierCurve3(a, mid, b);
       const geo = new THREE.BufferGeometry().setFromPoints(curve.getPoints(len < 600 ? 40 : 90));
       const op = len < 600 ? 0.5 : Math.max(0.14, 0.5 - (len - 600) / 6000);
-      const line = new THREE.Line(geo, new THREE.LineBasicMaterial({ color: 0xcfd8ff, transparent: true, opacity: op }));
+      // an echo is a rhyme between two moments, not a cause, so it is drawn dotted
+      const info = WeftWho.threadInfo(ev.id, id2), echo = info && info.type === 'E';
+      const line = new THREE.Line(geo, echo
+        ? new THREE.LineDashedMaterial({ color: 0xcfd8ff, dashSize: 3, gapSize: 4, transparent: true, opacity: op })
+        : new THREE.LineBasicMaterial({ color: 0xcfd8ff, transparent: true, opacity: op }));
+      if (echo) line.computeLineDistances();
       line.userData = { thread: [ev, evById.get(id2)], baseOp: op };
       world.add(line); threadLines.push(line);
     });
   });
+  buildFuture(posById, laneYZ);
   applyLens();
   if (typeof drawLife === 'function') drawLife();
+}
+
+// ── LOOKING AHEAD ──────────────────────────────────────────────────────────────
+// Past the lane names lies a fenced-off stretch of loom for what is scheduled, projected, promised or due
+// to be remembered. It mirrors the past's scale, starts after a gap so it can't be mistaken for the record,
+// and everything in it is faint, dashed and labelled. Its threads run back into the past, dotted.
+const FUT_X0 = 230, FUT_END = 2101;
+const xFut = t => FUT_X0 + W0 * K * Math.log(1 + Math.max(0, t - TNOW) / K);
+const tOfXFut = x => TNOW + K * (Math.exp(Math.max(0, x - FUT_X0) / (W0 * K)) - 1);
+let futurePos = new Map();
+function buildFuture(posById, laneYZ) {
+  futurePos = new Map();
+  const fut = WeftWho.futureEvents();
+  if (!fut.length) return;
+  const xE = xFut(FUT_END);
+  // the fence: a dashed gold gate and its name
+  { const g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(FUT_X0 - 30, -STAGGER - 20, 40), new THREE.Vector3(FUT_X0 - 30, STAGGER + 60, -DEPTH - 20)]);
+    const ln = new THREE.Line(g, new THREE.LineDashedMaterial({ color: GOLD, dashSize: 6, gapSize: 6, transparent: true, opacity: 0.5 })); ln.computeLineDistances(); world.add(ln); }
+  const head = textSprite('LOOKING AHEAD \u2192', { size: 34, color: '#e8c878', mono: true });
+  head.position.set(FUT_X0 + head.scale.x / 2, STAGGER + 70, 10); world.add(head);
+  const sub = textSprite('scheduled \u00b7 projected \u00b7 promised \u00b7 remembered \u2014 not history', { size: 20, color: '#8a9ab8' });
+  sub.position.set(FUT_X0 + sub.scale.x / 2, STAGGER + 52, 10); world.add(sub);
+  // the lanes carry on, dashed and faint
+  Object.entries(laneYZ).forEach(([key, { y, z }]) => {
+    const g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(FUT_X0, y, z), new THREE.Vector3(xE, y, z)]);
+    const ln = new THREE.Line(g, new THREE.LineDashedMaterial({ color: new THREE.Color(DOMAINS[key].color), dashSize: 10, gapSize: 14, transparent: true, opacity: 0.12 }));
+    ln.computeLineDistances(); world.add(ln);
+  });
+  // years
+  [2030, 2040, 2050, 2060, 2075, 2100].forEach(yr => {
+    if (yr <= TNOW) return;
+    const yl = textSprite(String(yr), { size: 34, color: '#8a7a54', mono: true });
+    yl.position.set(xFut(yr), -STAGGER - 34, 40); world.add(yl);
+  });
+  fut.forEach(f => {
+    const L = laneYZ[f.domain]; if (!L) return;
+    const col = new THREE.Color(DOMAINS[f.domain].color);
+    const x = xFut(evT(f)), pos = new THREE.Vector3(x, L.y + (seeded(f.id) - 0.5) * 11, L.z + (seeded(f.id * 7 + 3) - 0.5) * 15);
+    const r = 4.2;
+    const mesh = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 12), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.45 }));
+    mesh.position.copy(pos); mesh.userData.ev = f; mesh.userData.fut = true; world.add(mesh); pickables.push(mesh);
+    const ring = new THREE.Sprite(new THREE.SpriteMaterial({ map: ringTex, color: GOLD, transparent: true, opacity: 0.7, depthWrite: false }));
+    ring.scale.set(r * 5.2, r * 5.2, 1); ring.position.copy(pos); world.add(ring); mesh.userData.ring = ring;
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: haloTex, color: col, transparent: true, opacity: 0.25, depthWrite: false }));
+    halo.scale.set(7 * r, 7 * r, 1); halo.position.copy(pos); world.add(halo);
+    const lab = textSprite(f.title, { size: 38, color: '#d8c89a' });
+    lab.position.copy(pos).add(new THREE.Vector3(lab.scale.x / 2 + 8, 6, 0)); world.add(lab);
+    futurePos.set(f.id, pos);
+    // a projection's range: a faint bar along its lane
+    if (f.range) {
+      const a = Math.max(xFut(f.range[0]), FUT_X0), b = xFut(f.range[1]);
+      const g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(a, pos.y, pos.z), new THREE.Vector3(b, pos.y, pos.z)]);
+      world.add(new THREE.Line(g, new THREE.LineBasicMaterial({ color: GOLD, transparent: true, opacity: 0.45 })));
+      [a, b].forEach(xx => { const t = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(xx, pos.y - 5, pos.z), new THREE.Vector3(xx, pos.y + 5, pos.z)]);
+        world.add(new THREE.Line(t, new THREE.LineBasicMaterial({ color: GOLD, transparent: true, opacity: 0.45 }))); });
+    }
+    // threads back into the record, dotted gold
+    (f.threads || []).forEach(t => {
+      const p2 = posById.get(t.id); if (!p2) return;
+      const len = pos.distanceTo(p2), mid = pos.clone().add(p2).multiplyScalar(0.5);
+      mid.y += len < 600 ? Math.min(110, len * 0.2 + 12) : 110 + (len - 600) * 0.32;
+      const geo = new THREE.BufferGeometry().setFromPoints(new THREE.QuadraticBezierCurve3(p2, mid, pos).getPoints(len < 600 ? 40 : 90));
+      const ln = new THREE.Line(geo, new THREE.LineDashedMaterial({ color: GOLD, dashSize: 4, gapSize: 6, transparent: true, opacity: len < 600 ? 0.4 : Math.max(0.12, 0.4 - (len - 600) / 8000) }));
+      ln.computeLineDistances(); world.add(ln);
+    });
+  });
+}
+async function goAhead(id) {
+  const f = id && WeftWho.futureEvents().find(x => x.id === id);
+  const tx = f ? xFut(evT(f)) : xFut(2030);
+  const dist = f ? 650 : 1250;
+  if (mode === 'globe') await setMode('loom');
+  controls.target.set(tx, -STAGGER * 0.4, -DEPTH / 2);
+  camera.position.set(tx + dist * 0.28, dist * 0.32, -DEPTH / 2 + dist * 0.92);
+  card.classList.remove('on');
 }
 
 // ── Region lens: the chosen region's events stay bright, the rest of the world fades back.
@@ -1002,7 +1177,7 @@ function applyLens() {
   const on = !!WeftWho.getLens();
   pickables.forEach(m => {
     const inL = WeftWho.inLens(m.userData.ev);
-    m.material.opacity = inL ? 1 : 0.1;
+    m.material.opacity = m.userData.fut ? (inL ? 0.45 : 0.06) : inL ? 1 : 0.1;
     if (m.userData.halo) m.userData.halo.userData.dim = inL ? 1 : 0.08;
     if (m.userData.ring) m.userData.ring.material.opacity = inL ? 0.85 : 0.08;
   });
@@ -1061,7 +1236,8 @@ canvas.addEventListener('click', e => {
   mouse.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
   tipXY = [e.clientX, e.clientY]; touchPick = e.pointerType === 'touch';
   updateHover(true);
-  if (hovered) openCard(hovered.userData.ev);
+  if (hovered && hovered.userData.fut) { card.classList.remove('on'); WeftWho.openFuture(hovered.userData.ev.id); }
+  else if (hovered) openCard(hovered.userData.ev);
   else if (hoveredThread) { const line = hoveredThread; openThread(...line.userData.thread); selectThread(line); }
 });
 let touchPick = false, hoverDirty = true, usingTouch = false;
@@ -1130,12 +1306,13 @@ function updateHover(force) {
   if (hovered) {
     const ev = hovered.userData.ev;
     tip.querySelector('.tip-t').textContent = ev.title;
-    tip.querySelector('.tip-d').textContent = `${WeftWho.fmtEvDate(ev)} · ${DOMAINS[ev.domain].label}${ev.art ? ' · art' : ''}`;
+    tip.querySelector('.tip-d').textContent = hovered.userData.fut ? `Looking ahead · ${ev.when}` : `${WeftWho.fmtEvDate(ev)} · ${DOMAINS[ev.domain].label}${ev.art ? ' · art' : ''}`;
     tip.classList.toggle('on', !usingTouch); canvas.style.cursor = 'pointer';
   } else if (hoveredThread) {
     const [a, b] = threadEnds(...hoveredThread.userData.thread);
     tip.querySelector('.tip-t').textContent = `${a.title} → ${b.title}`;
-    tip.querySelector('.tip-d').textContent = `thread · ${yearOf(a)} → ${yearOf(b)} · click for both ends`;
+    const ti = WeftWho.threadInfo(a.id, b.id);
+    tip.querySelector('.tip-d').textContent = `${ti ? ti.kind.noun.toLowerCase() : 'thread'} · ${yearOf(a)} → ${yearOf(b)} · click for why`;
     tip.classList.toggle('on', !usingTouch); canvas.style.cursor = 'pointer';
   } else { tip.classList.remove('on'); canvas.style.cursor = 'grab'; }
   placeTip();
@@ -1155,14 +1332,15 @@ function openThread(x, y) {
   const [a, b] = threadEnds(x, y);
   currentFocusId = null;
   document.getElementById('cDomIcon').textContent = '〰';
-  const dl = document.getElementById('cDomLabel'); dl.textContent = 'Thread'; dl.style.color = '#e8c878';
-  document.getElementById('cTitle').textContent = `${a.title} → ${b.title}`;
+  const info = WeftWho.threadInfo(a.id, b.id);
+  const dl = document.getElementById('cDomLabel'); dl.textContent = info ? `Thread · ${info.kind.noun}` : 'Thread'; dl.style.color = '#e8c878';
+  document.getElementById('cTitle').textContent = `${a.title} ${info && info.type === 'E' ? '↔' : '→'} ${b.title}`;
   const yrs = b.year - a.year;
   document.getElementById('cDate').textContent = `${WeftWho.fmtEvDate(a)} → ${WeftWho.fmtEvDate(b)}` + (yrs > 0 ? ` · ${yrs} year${yrs === 1 ? '' : 's'} apart` : ' · the same year');
   const resp = (b.respondsTo || []).includes(a.id);
-  document.getElementById('cBody').textContent = resp
-    ? `${b.title} was made in response to ${a.title}.`
-    : `These two moments are joined in Weft: one led to, shaped or answered the other. Follow either end to read its story.`;
+  document.getElementById('cBody').textContent = info ? info.why
+    : resp ? `${b.title} was made in response to ${a.title}.`
+    : `These two moments are joined in Weft. Follow either end to read its story.`;
   const im = document.getElementById('cImg'); im.innerHTML = ''; im.style.display = 'none';
   document.getElementById('cWiki').style.display = 'none';
   document.getElementById('cReport').href = `report.html?id=${a.id}`;
@@ -1384,11 +1562,15 @@ function makeEraButtons() {
   });
   const n = document.createElement('button'); n.className = 'era-btn'; n.dataset.era = 'now'; n.textContent = 'Today';
   n.addEventListener('click', goNow); box.appendChild(n);
+  if (WeftWho.futureEvents().length) {
+    const a = document.createElement('button'); a.className = 'era-btn ahead'; a.dataset.era = 'ahead'; a.textContent = 'Ahead \u2192'; a.title = 'Looking ahead: scheduled, projected, promised';
+    a.addEventListener('click', () => { goAhead(); WeftWho.openFutureList(); }); box.appendChild(a);
+  }
 }
 function syncEraButtons() {
   const t = mode === 'globe' ? globeT : tOfX(controls.target.x);
   const c = CENTURIES.find(c => t >= c.from && t < c.to + 1);
-  const active = t > TNOW - 1 ? 'now' : c ? c.name : '';
+  const active = mode !== 'globe' && controls.target.x > FUT_X0 - 60 ? 'ahead' : t > TNOW - 1 ? 'now' : c ? c.name : '';
   document.querySelectorAll('.era-btn[data-era]').forEach(b => b.classList.toggle('active', b.dataset.era === active));
   document.getElementById('to2d').href = WeftWho.withLens('timeline.html' + (t > TNOW - 1 ? '' : '?year=' + Math.floor(t)));
 }
@@ -1453,7 +1635,7 @@ function syncSliders() {
   } else if (!draggingTime) {
     const t = (controls.target.x - xL) / (xR - xL);
     timeSlider.value = Math.max(0, Math.min(1000, t * 1000));
-    document.getElementById('timeNow').textContent = xToLabel(Math.max(xL, Math.min(xR, controls.target.x)));
+    document.getElementById('timeNow').textContent = controls.target.x > FUT_X0 - 60 ? 'Ahead \u00b7 ' + Math.floor(tOfXFut(controls.target.x)) : xToLabel(Math.max(xL, Math.min(xR, controls.target.x)));
   }
   if (!draggingZoom) zoomSlider.value = distToZoom(camera.position.distanceTo(controls.target));
   syncEraButtons();
@@ -1785,7 +1967,7 @@ document.getElementById('modeBtn').addEventListener('click', () => setMode(mode 
       onClose: () => { lifeState = null; drawLife(); },
       onGlobe: async ev => { await setMode('globe'); focusGlobe(ev); },
     });
-    WeftWho.mountSearch(document.getElementById('wsInput'), document.getElementById('wsList'));
+    WeftWho.mountSearch(document.getElementById('wsInput'), document.getElementById('wsList'), { onFuture: id => goAhead(id) });
     WeftWho.mountLens(document.getElementById('lensSel'), () => { applyLens(); if (mode === 'globe') updateGlobeTime(true); });
     build();
     makeEraButtons();
