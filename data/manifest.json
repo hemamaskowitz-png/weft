@@ -151,6 +151,11 @@
    "label": "Society & Culture",
    "icon": "🌍",
    "color": "#78e8a0"
+  },
+  "language": {
+   "label": "Language",
+   "icon": "🔤",
+   "color": "#ffb347"
   }
  },
  "hidden": [
@@ -798,5 +803,7 @@
  },
  "holidays": "data/holidays.json",
  "threads": "data/threads.json",
- "future": "data/future.json"
+ "future": "data/future.json",
+ "spans": "data/spans.json",
+ "additions": "data/additions/index.json"
 }

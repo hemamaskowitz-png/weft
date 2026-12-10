@@ -1,0 +1,25 @@
+name: Community additions
+on:
+  pull_request:
+    paths: ['data/additions/**']
+  push:
+    branches: [main]
+    paths: ['data/additions/**', '!data/additions/index.json']
+permissions:
+  contents: write
+jobs:
+  check-and-index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Check additions and rebuild the index
+        run: python scripts/build_additions.py
+      - name: Save the index (main only)
+        if: github.event_name == 'push'
+        run: |
+          git config user.name "weft-bot"
+          git config user.email "weft-bot@users.noreply.github.com"
+          git add data/additions/index.json
+          git diff --cached --quiet || (git commit -m "Rebuild community additions index" && git push)

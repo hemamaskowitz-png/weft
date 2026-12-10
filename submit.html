@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add an event · Weft</title>
+<meta name="robots" content="noindex">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap');
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg: #080c14; --bg-card: #131d2e; --border: rgba(255,255,255,0.1); --text: #c8d4e8; --text-dim: #5a6a80; --text-mid: #8a9ab8; --text-bright: #e8f0ff; --gold: #e8c878; --red: #e05c5c; }
+  html, body { background: var(--bg); }
+  body { color: var(--text); font-family: 'Space Grotesk', system-ui, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: var(--gold); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .top { display: flex; align-items: center; justify-content: space-between; padding: 0.8rem 1.25rem; border-bottom: 1px solid var(--border); }
+  .brand { font-family: 'Space Mono', monospace; letter-spacing: 0.2em; color: var(--text-bright); font-size: 0.95rem; }
+  .top nav a { font-family: 'Space Mono', monospace; font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 0.45rem 0.7rem; margin-left: 0.3rem; }
+  main { max-width: 620px; margin: 0 auto; padding: 2.6rem 1.25rem 4rem; }
+  .eyebrow { font-family: 'Space Mono', monospace; font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); color: var(--text-bright); font-weight: 600; line-height: 1.1; margin: 0.5rem 0 0.8rem; letter-spacing: -0.01em; }
+  .intro { color: var(--text-mid); margin-bottom: 1.8rem; }
+
+  .about { background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--c, var(--gold)); border-radius: 10px; padding: 0.8rem 1rem; margin-bottom: 1.4rem; display: none; }
+  .about.on { display: block; }
+  .about .k { font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); }
+  .about .t { color: var(--text-bright); font-weight: 600; }
+  .about .d { font-family: 'Space Mono', monospace; font-size: 0.66rem; color: var(--text-mid); }
+
+  label { display: block; font-size: 0.86rem; color: var(--text-bright); font-weight: 500; margin: 1.1rem 0 0.35rem; }
+  label span { font-weight: 400; color: var(--text-dim); font-size: 0.78rem; }
+  input[type=text], input[type=email], input[type=url], textarea, select {
+    width: 100%; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 10px; color: var(--text-bright);
+    font-family: inherit; font-size: 16px; padding: 0.65rem 0.8rem; outline: none; }
+  textarea { min-height: 130px; resize: vertical; line-height: 1.5; }
+  input:focus, textarea:focus, select:focus { border-color: rgba(232,200,120,0.6); background: rgba(255,255,255,0.07); }
+  select option { background: #131d2e; }
+  .hint { font-size: 0.75rem; color: var(--text-dim); margin-top: 0.3rem; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  button { margin-top: 1.6rem; width: 100%; background: var(--gold); color: #1a1408; border: none; border-radius: 10px; font-family: 'Space Mono', monospace; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; padding: 0.9rem; cursor: pointer; }
+  button:disabled { opacity: 0.5; cursor: default; }
+  .msg { margin-top: 1rem; font-size: 0.88rem; display: none; padding: 0.8rem 1rem; border-radius: 10px; }
+  .msg.err { display: block; color: #ffd0d0; background: rgba(224,92,92,0.12); border: 1px solid rgba(224,92,92,0.35); }
+  .done { display: none; text-align: center; padding: 2rem 0; }
+  .done.on { display: block; }
+  .done h2 { color: var(--text-bright); font-size: 1.5rem; margin-bottom: 0.5rem; }
+  .done p { color: var(--text-mid); margin-bottom: 1.2rem; }
+  .privacy { margin-top: 1.4rem; font-size: 0.75rem; color: var(--text-dim); }
+
+  .row { display: flex; gap: 0.6rem; } .row > div { flex: 1; }
+  .preview { background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--gold); border-radius: 10px; padding: 0.8rem 1rem; margin-top: 0.8rem; display: none; }
+  .preview.on { display: block; } .preview .t { color: var(--text-bright); font-weight: 600; } .preview .b { font-size: 0.85rem; color: var(--text-mid); margin-top: 0.3rem; }
+  .preview .k { font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); }
+  .check { display: flex; gap: 0.6rem; align-items: flex-start; margin-top: 1.2rem; font-size: 0.82rem; color: var(--text-mid); }
+  .check input { margin-top: 0.25rem; }
+  .terms { font-size: 0.78rem; color: var(--text-mid); margin-top: 0.6rem; }
+  .terms li { margin: 0.25rem 0 0 1.1rem; }
+  .off { background: rgba(232,200,120,0.08); border: 1px solid rgba(232,200,120,0.3); border-radius: 10px; padding: 0.8rem 1rem; font-size: 0.86rem; margin-bottom: 1rem; display: none; }
+  .off.on { display: block; }
+  .ok { display: block; color: #d0ffd8; background: rgba(92,224,140,0.1); border: 1px solid rgba(92,224,140,0.35); }
+  .smallbtn { margin-top: 0.5rem; width: auto; padding: 0.55rem 0.9rem; font-size: 0.66rem; background: rgba(255,255,255,0.06); color: var(--text-bright); border: 1px solid var(--border); }
+</style>
+</head>
+<body>
+<div class="top">
+  <a class="brand" href="index.html">WEFT</a>
+  <nav><a href="index.html">The loom</a><a href="about.html">About</a></nav>
+</div>
+<main>
+  <div class="eyebrow">Community</div>
+  <h1>Add an event</h1>
+  <p class="intro">Know something important that's missing? Add it from its Wikipedia article. The title and text come straight from Wikipedia's summary, so every addition rests on a checked source. It appears on the loom marked "Community".</p>
+  <div class="off" id="offNote">Adding events isn't switched on yet. Please check back soon.</div>
+  <div class="msg" id="doneMsg"></div>
+  <form id="f" novalidate>
+    <label for="wiki">Wikipedia article <span>(English Wikipedia)</span></label>
+    <input type="url" id="wiki" placeholder="https://en.wikipedia.org/wiki/..." required>
+    <button type="button" class="smallbtn" id="look">Check the article</button>
+    <div class="preview" id="pv"><div class="k">What will appear</div><div class="t" id="pvT"></div><div class="b" id="pvB"></div></div>
+    <div class="row">
+      <div><label for="year">Year</label><input type="text" id="year" inputmode="numeric" placeholder="1955" required></div>
+      <div><label for="month">Month <span>(optional)</span></label><select id="month"><option value="">–</option></select></div>
+      <div><label for="day">Day <span>(optional)</span></label><select id="day"><option value="">–</option></select></div>
+    </div>
+    <label for="lane">Lane</label>
+    <select id="lane" required><option value="">Choose the strand of life it belongs to</option></select>
+    <label for="email">Your email <span>(never shown; used to confirm and to limit how many you can add a day)</span></label>
+    <input type="email" id="email" autocomplete="email" required>
+    <div id="ts" style="margin-top:1.1rem"></div>
+    <ul class="terms">
+      <li>It must be a real, notable event, and the date must match the article.</li>
+      <li>Your first few additions get a quick check before they go live. After that, yours go straight in.</li>
+      <li>You can add up to three a day.</li>
+      <li>The text comes from Wikipedia and is shared under its licence (CC BY-SA).</li>
+    </ul>
+    <label class="check"><input type="checkbox" id="terms"> <span>I agree that this is accurate to the best of my knowledge, and that Weft may remove anything that isn't.</span></label>
+    <button type="submit" id="send">Add to Weft</button>
+    <div class="msg" id="msg"></div>
+  </form>
+  <p class="privacy">Your email is stored only as a one-way fingerprint next to your additions, so Weft can count them. It's never published or shared.</p>
+</main>
+<script>
+// Fill these in once the Cloudflare Worker and Turnstile widget are set up (see submissions/SETUP.md)
+const WORKER_URL = '';        // e.g. https://weft-submit.<your-subdomain>.workers.dev
+const TURNSTILE_SITEKEY = ''; // the site key from your Turnstile widget
+
+const $ = id => document.getElementById(id);
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+MONTHS.forEach((m, i) => $('month').insertAdjacentHTML('beforeend', `<option value="${i + 1}">${m}</option>`));
+for (let d = 1; d <= 31; d++) $('day').insertAdjacentHTML('beforeend', `<option value="${d}">${d}</option>`);
+fetch('data/manifest.json').then(r => r.json()).then(m => Object.entries(m.domains).forEach(([k, v]) =>
+  $('lane').insertAdjacentHTML('beforeend', `<option value="${k}">${v.icon} ${v.label}</option>`)));
+const done = new URLSearchParams(location.search).get('done');
+if (done) { const el = $('doneMsg'); el.className = 'msg ' + (done === 'expired' ? 'err' : 'ok');
+  el.textContent = done === 'live' ? 'Confirmed. Your addition will be on the loom within a few minutes.'
+    : done === 'review' ? 'Confirmed. Your addition gets a quick check before it goes live.' : 'That confirmation link has expired or was already used.'; }
+const ON = WORKER_URL && TURNSTILE_SITEKEY;
+if (!ON) { $('offNote').classList.add('on'); $('send').disabled = true; }
+else {
+  const s = document.createElement('script'); s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js'; s.async = true; document.head.appendChild(s);
+  $('ts').innerHTML = `<div class="cf-turnstile" data-sitekey="${TURNSTILE_SITEKEY}" data-theme="dark"></div>`;
+}
+// preview: show exactly what Wikipedia's summary gives, before sending
+$('look').addEventListener('click', async () => {
+  const m = $('wiki').value.trim().match(/^https?:\/\/en\.(?:m\.)?wikipedia\.org\/wiki\/([^?#]+)/);
+  const pv = $('pv'); pv.classList.add('on');
+  if (!m) { $('pvT').textContent = 'That is not an English Wikipedia link.'; $('pvB').textContent = ''; return; }
+  $('pvT').textContent = 'Looking it up…'; $('pvB').textContent = '';
+  try {
+    const s = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(decodeURIComponent(m[1]))).then(r => { if (!r.ok) throw 0; return r.json(); });
+    if (s.type === 'disambiguation') { $('pvT').textContent = 'That is a disambiguation page. Please link to the specific article.'; return; }
+    $('pvT').textContent = s.title;
+    const p = (s.extract || '').match(/[^.!?]+[.!?]+(\s|$)/g) || [s.extract || ''];
+    $('pvB').textContent = p.slice(0, 2).join('').trim();
+  } catch (e) { $('pvT').textContent = 'That article could not be found.'; }
+});
+$('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const msg = $('msg'); msg.className = 'msg';
+  const err = t => { msg.textContent = t; msg.className = 'msg err'; };
+  if (!ON) return;
+  const year = $('year').value.trim();
+  if (!/^-?\d{1,4}$/.test(year)) return err('Please give the year as a number.');
+  if (!$('lane').value) return err('Please choose a lane.');
+  if (!$('terms').checked) return err('Please agree to the terms.');
+  const token = (document.querySelector('[name="cf-turnstile-response"]') || {}).value || '';
+  const precision = $('day').value && $('month').value ? 'day' : $('month').value ? 'month' : 'year';
+  $('send').disabled = true; $('send').textContent = 'Sending…';
+  try {
+    const r = await fetch(WORKER_URL + '/submit', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ wiki: $('wiki').value.trim(), year, month: $('month').value, day: $('day').value, precision,
+        lane: $('lane').value, email: $('email').value.trim(), terms: true, token }) }).then(r => r.json());
+    if (!r.ok) throw new Error(r.error);
+    msg.textContent = r.message; msg.className = 'msg ok'; $('f').reset(); $('pv').classList.remove('on');
+  } catch (x) { err(x.message || 'That did not send. Please try again.'); }
+  $('send').disabled = false; $('send').textContent = 'Add to Weft';
+  if (window.turnstile) turnstile.reset();
+});
+</script>
+</body>
+</html>

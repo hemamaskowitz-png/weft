@@ -6520,6 +6520,27 @@
    "imageCredit": null
   },
   {
+   "id": 22000,
+   "year": 2023,
+   "month": 7,
+   "day": 19,
+   "precision": "day",
+   "domain": "language",
+   "position": "mid",
+   "title": "Sign Language Becomes Official",
+   "body": "South African Sign Language becomes the country's 12th official language when the constitutional amendment is signed into law at the Union Buildings.",
+   "wiki": "https://en.wikipedia.org/wiki/South_African_Sign_Language",
+   "image": null,
+   "imageCredit": null,
+   "place": "pretoria",
+   "people": [
+    "Cyril_Ramaphosa"
+   ],
+   "threads": [
+    2216
+   ]
+  },
+  {
    "year": 2023,
    "month": 7,
    "day": 26,
@@ -8110,6 +8131,161 @@
    "name": "Opal Lee",
    "desc": "American activist known as the grandmother of Juneteenth",
    "wiki": "https://en.wikipedia.org/wiki/Opal_Lee"
+  },
+  "Mata_Hari": {
+   "name": "Mata Hari",
+   "desc": "Dutch dancer executed by France as a German spy",
+   "wiki": "https://en.wikipedia.org/wiki/Mata_Hari"
+  },
+  "Grigori_Rasputin": {
+   "name": "Grigori Rasputin",
+   "desc": "Russian mystic close to the tsar's family",
+   "wiki": "https://en.wikipedia.org/wiki/Grigori_Rasputin"
+  },
+  "Blackbeard": {
+   "name": "Blackbeard",
+   "desc": "English pirate",
+   "wiki": "https://en.wikipedia.org/wiki/Blackbeard"
+  },
+  "Grace_Darling": {
+   "name": "Grace Darling",
+   "desc": "English lighthouse keeper's daughter",
+   "wiki": "https://en.wikipedia.org/wiki/Grace_Darling"
+  },
+  "Billy_the_Kid": {
+   "name": "Billy the Kid",
+   "desc": "American outlaw",
+   "wiki": "https://en.wikipedia.org/wiki/Billy_the_Kid"
+  },
+  "Ned_Kelly": {
+   "name": "Ned Kelly",
+   "desc": "Australian bushranger",
+   "wiki": "https://en.wikipedia.org/wiki/Ned_Kelly"
+  },
+  "Harry_Houdini": {
+   "name": "Harry Houdini",
+   "desc": "Hungarian-American escape artist",
+   "wiki": "https://en.wikipedia.org/wiki/Harry_Houdini"
+  },
+  "Al_Capone": {
+   "name": "Al Capone",
+   "desc": "American gangster",
+   "wiki": "https://en.wikipedia.org/wiki/Al_Capone"
+  },
+  "Bonnie_and_Clyde": {
+   "name": "Bonnie and Clyde",
+   "desc": "American outlaw couple",
+   "wiki": "https://en.wikipedia.org/wiki/Bonnie_and_Clyde"
+  },
+  "Mary_Seacole": {
+   "name": "Mary Seacole",
+   "desc": "Jamaican nurse and businesswoman",
+   "wiki": "https://en.wikipedia.org/wiki/Mary_Seacole"
+  },
+  "J._R._R._Tolkien": {
+   "name": "J. R. R. Tolkien",
+   "desc": "English writer and scholar of languages",
+   "wiki": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
+  },
+  "Agatha_Christie": {
+   "name": "Agatha Christie",
+   "desc": "English crime writer",
+   "wiki": "https://en.wikipedia.org/wiki/Agatha_Christie"
+  },
+  "Ian_Fleming": {
+   "name": "Ian Fleming",
+   "desc": "English writer, creator of James Bond",
+   "wiki": "https://en.wikipedia.org/wiki/Ian_Fleming"
+  },
+  "Alfred_Hitchcock": {
+   "name": "Alfred Hitchcock",
+   "desc": "English film director",
+   "wiki": "https://en.wikipedia.org/wiki/Alfred_Hitchcock"
+  },
+  "Stan_Lee": {
+   "name": "Stan Lee",
+   "desc": "American comic-book writer",
+   "wiki": "https://en.wikipedia.org/wiki/Stan_Lee"
+  },
+  "Jack_Kirby": {
+   "name": "Jack Kirby",
+   "desc": "American comic-book artist",
+   "wiki": "https://en.wikipedia.org/wiki/Jack_Kirby"
+  },
+  "Walt_Disney": {
+   "name": "Walt Disney",
+   "desc": "American animator and producer",
+   "wiki": "https://en.wikipedia.org/wiki/Walt_Disney"
+  },
+  "Marilyn_Monroe": {
+   "name": "Marilyn Monroe",
+   "desc": "American actor",
+   "wiki": "https://en.wikipedia.org/wiki/Marilyn_Monroe"
+  },
+  "Umm_Kulthum": {
+   "name": "Umm Kulthum",
+   "desc": "Egyptian singer",
+   "wiki": "https://en.wikipedia.org/wiki/Umm_Kulthum"
+  },
+  "Fela_Kuti": {
+   "name": "Fela Kuti",
+   "desc": "Nigerian musician, creator of Afrobeat",
+   "wiki": "https://en.wikipedia.org/wiki/Fela_Kuti"
+  },
+  "Funmilayo_Ransome-Kuti": {
+   "name": "Funmilayo Ransome-Kuti",
+   "desc": "Nigerian activist and campaigner for women's rights",
+   "wiki": "https://en.wikipedia.org/wiki/Funmilayo_Ransome-Kuti"
+  },
+  "Brenda_Fassie": {
+   "name": "Brenda Fassie",
+   "desc": "South African singer",
+   "wiki": "https://en.wikipedia.org/wiki/Brenda_Fassie"
+  },
+  "Pablo_Escobar": {
+   "name": "Pablo Escobar",
+   "desc": "Colombian drug lord",
+   "wiki": "https://en.wikipedia.org/wiki/Pablo_Escobar"
+  },
+  "Osamu_Tezuka": {
+   "name": "Osamu Tezuka",
+   "desc": "Japanese manga artist",
+   "wiki": "https://en.wikipedia.org/wiki/Osamu_Tezuka"
+  },
+  "Coco_Chanel": {
+   "name": "Coco Chanel",
+   "desc": "French fashion designer",
+   "wiki": "https://en.wikipedia.org/wiki/Coco_Chanel"
+  },
+  "Noah_Webster": {
+   "name": "Noah Webster",
+   "desc": "American lexicographer",
+   "wiki": "https://en.wikipedia.org/wiki/Noah_Webster"
+  },
+  "James_Murray_(lexicographer)": {
+   "name": "James Murray",
+   "desc": "Scottish lexicographer",
+   "wiki": "https://en.wikipedia.org/wiki/James_Murray_(lexicographer)"
+  },
+  "Karel_Čapek": {
+   "name": "Karel Čapek",
+   "desc": "Czech writer",
+   "wiki": "https://en.wikipedia.org/wiki/Karel_%C4%8Capek"
+  },
+  "Mustafa_Kemal_Atatürk": {
+   "name": "Mustafa Kemal Atatürk",
+   "desc": "Founder of the Turkish Republic",
+   "wiki": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk"
+  },
+  "Eliezer_Ben-Yehuda": {
+   "name": "Eliezer Ben-Yehuda",
+   "desc": "Lexicographer of modern Hebrew",
+   "wiki": "https://en.wikipedia.org/wiki/Eliezer_Ben-Yehuda"
+  },
+  "C._J._Langenhoven": {
+   "name": "C. J. Langenhoven",
+   "desc": "Afrikaans writer and politician",
+   "wiki": "https://en.wikipedia.org/wiki/C._J._Langenhoven"
   }
  },
  "places": {
@@ -9306,6 +9482,60 @@
    "country": "Indonesia",
    "lat": -6.1,
    "lon": 105.42
+  },
+  "petrograd": {
+   "name": "Petrograd (St Petersburg)",
+   "country": "Russia",
+   "lat": 59.93,
+   "lon": 30.36
+  },
+  "medellin": {
+   "name": "Medellín",
+   "country": "Colombia",
+   "lat": 6.24,
+   "lon": -75.58
+  },
+  "newhaven": {
+   "name": "New Haven, Connecticut",
+   "country": "United States",
+   "lat": 41.31,
+   "lon": -72.92
+  },
+  "vincennes": {
+   "name": "Vincennes",
+   "country": "France",
+   "lat": 48.85,
+   "lon": 2.44
+  },
+  "farne": {
+   "name": "Farne Islands",
+   "country": "United Kingdom",
+   "lat": 55.63,
+   "lon": -1.62
+  },
+  "fortsumner": {
+   "name": "Fort Sumner, New Mexico",
+   "country": "United States",
+   "lat": 34.47,
+   "lon": -104.24
+  },
+  "ocracoke": {
+   "name": "Ocracoke Inlet, North Carolina",
+   "country": "United States",
+   "lat": 35.07,
+   "lon": -76.03
+  },
+  "bienville": {
+   "name": "Bienville Parish, Louisiana",
+   "country": "United States",
+   "lat": 32.35,
+   "lon": -93.06
+  },
+  "whitechapel": {
+   "name": "Whitechapel, London",
+   "country": "United Kingdom",
+   "lat": 51.52,
+   "lon": -0.06
   }
  }
 }

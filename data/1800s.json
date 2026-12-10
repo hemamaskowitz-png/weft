@@ -1547,6 +1547,27 @@
    "imageCredit": null
   },
   {
+   "id": 11800,
+   "year": 1828,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "Webster's American Dictionary",
+   "body": "Noah Webster publishes his American Dictionary of the English Language, with spellings such as 'color' and 'center' that set American English apart.",
+   "wiki": "https://en.wikipedia.org/wiki/An_American_Dictionary_of_the_English_Language",
+   "image": null,
+   "imageCredit": null,
+   "place": "newhaven",
+   "people": [
+    "Noah_Webster"
+   ],
+   "threads": [
+    12127
+   ]
+  },
+  {
    "year": 1828,
    "month": 7,
    "day": 15,
@@ -2149,6 +2170,25 @@
    "imageCredit": null
   },
   {
+   "id": 11805,
+   "year": 1838,
+   "month": 9,
+   "day": 7,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Grace Darling's Rescue",
+   "body": "Grace Darling and her father row out in a storm from their lighthouse to rescue survivors of the wrecked steamer Forfarshire. She becomes a national heroine.",
+   "wiki": "https://en.wikipedia.org/wiki/Grace_Darling",
+   "image": null,
+   "imageCredit": null,
+   "place": "farne",
+   "people": [
+    "Grace_Darling"
+   ],
+   "threads": []
+  },
+  {
    "year": 1838,
    "month": 12,
    "day": 1,
@@ -2188,6 +2228,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 11801,
+   "year": 1839,
+   "month": 3,
+   "day": 23,
+   "precision": "day",
+   "domain": "language",
+   "position": "mid",
+   "title": "'OK' in Print",
+   "body": "The Boston Morning Post prints 'o.k.' as a joke abbreviation of 'oll korrect'. It goes on to become one of the most used words in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/OK",
+   "image": null,
+   "imageCredit": null,
+   "place": "boston",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1839,
@@ -2573,6 +2630,23 @@
     "caribbean",
     "southern-asia"
    ]
+  },
+  {
+   "id": 11802,
+   "year": 1845,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "Afrikaans in Arabic Script",
+   "body": "The Hidayat al-Islam, the earliest dated text in Arabic-script Afrikaans, comes from Cape Town's Muslim schools, decades before Afrikaans was printed in the Latin alphabet.",
+   "wiki": "https://en.wikipedia.org/wiki/Arabic_Afrikaans",
+   "image": null,
+   "imageCredit": null,
+   "place": "capetown",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1845,
@@ -3207,6 +3281,27 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 11806,
+   "year": 1855,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Mary Seacole's British Hotel",
+   "body": "Turned down by the War Office, Jamaican nurse Mary Seacole travels to the Crimea at her own expense and opens the British Hotel near Balaclava, feeding and nursing soldiers.",
+   "wiki": "https://en.wikipedia.org/wiki/Mary_Seacole",
+   "image": null,
+   "imageCredit": null,
+   "place": "balaclava",
+   "people": [
+    "Mary_Seacole"
+   ],
+   "threads": [
+    10104
+   ]
   },
   {
    "year": 1855,
@@ -4862,7 +4957,7 @@
    "month": 8,
    "day": 14,
    "precision": "day",
-   "domain": "society",
+   "domain": "language",
    "title": "Afrikaans in Print",
    "body": "In Paarl, the Genootskap van Regte Afrikaners is founded to have Afrikaans recognised as a language. Its newspaper, Die Afrikaanse Patriot, follows.",
    "wiki": "https://en.wikipedia.org/wiki/Genootskap_van_Regte_Afrikaners",
@@ -4870,7 +4965,9 @@
    "people": [
     "S._J._du_Toit"
    ],
-   "threads": [],
+   "threads": [
+    11802
+   ],
    "id": 10159,
    "position": "mid",
    "image": null,
@@ -5336,6 +5433,25 @@
    "imageCredit": null
   },
   {
+   "id": 11807,
+   "year": 1880,
+   "month": 11,
+   "day": 11,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Ned Kelly Hanged",
+   "body": "The bushranger Ned Kelly, captured after a shoot-out in home-made armour, is hanged in Melbourne. He becomes an Australian folk hero.",
+   "wiki": "https://en.wikipedia.org/wiki/Ned_Kelly",
+   "image": null,
+   "imageCredit": null,
+   "place": "melbourne",
+   "people": [
+    "Ned_Kelly"
+   ],
+   "threads": []
+  },
+  {
    "year": 1881,
    "month": 1,
    "day": 1,
@@ -5419,6 +5535,46 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 11803,
+   "year": 1881,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "Reviving Hebrew",
+   "body": "Eliezer Ben-Yehuda settles in Jerusalem and insists on speaking only Hebrew at home. His work helps turn a language of prayer and study into an everyday spoken language.",
+   "wiki": "https://en.wikipedia.org/wiki/Revival_of_the_Hebrew_language",
+   "image": null,
+   "imageCredit": null,
+   "place": "jerusalem",
+   "people": [
+    "Eliezer_Ben-Yehuda"
+   ],
+   "threads": []
+  },
+  {
+   "id": 11808,
+   "year": 1881,
+   "month": 7,
+   "day": 14,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Billy the Kid Killed",
+   "body": "Sheriff Pat Garrett shoots the outlaw Billy the Kid at Fort Sumner, New Mexico. Dime novels and later films turn him into a Wild West legend.",
+   "wiki": "https://en.wikipedia.org/wiki/Billy_the_Kid",
+   "image": null,
+   "imageCredit": null,
+   "place": "fortsumner",
+   "people": [
+    "Billy_the_Kid"
+   ],
+   "threads": [
+    11807
+   ]
   },
   {
    "year": 1882,
@@ -5540,6 +5696,27 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 11804,
+   "year": 1884,
+   "month": 2,
+   "day": 1,
+   "precision": "day",
+   "domain": "language",
+   "position": "mid",
+   "title": "The Oxford English Dictionary Begins",
+   "body": "The first part of what becomes the Oxford English Dictionary, covering A to 'ant', is published under James Murray. The last part appears in 1928.",
+   "wiki": "https://en.wikipedia.org/wiki/Oxford_English_Dictionary",
+   "image": null,
+   "imageCredit": null,
+   "place": "oxford",
+   "people": [
+    "James_Murray_(lexicographer)"
+   ],
+   "threads": [
+    11800
+   ]
   },
   {
    "year": 1884,
@@ -5845,7 +6022,7 @@
    "month": 7,
    "day": 26,
    "precision": "day",
-   "domain": "society",
+   "domain": "language",
    "title": "Esperanto",
    "body": "Eye doctor L. L. Zamenhof publishes a booklet in Warsaw introducing an easy, neutral language he hopes will help peoples understand each other.",
    "wiki": "https://en.wikipedia.org/wiki/Esperanto",
@@ -5938,6 +6115,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 11809,
+   "year": 1888,
+   "month": 8,
+   "day": 31,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "The Whitechapel Murders",
+   "body": "The killing of Mary Ann Nichols begins a series of murders of women in London's East End blamed on 'Jack the Ripper', who is never identified.",
+   "wiki": "https://en.wikipedia.org/wiki/Whitechapel_murders",
+   "image": null,
+   "imageCredit": null,
+   "place": "whitechapel",
+   "people": [],
+   "threads": [
+    10190
+   ]
   },
   {
    "year": 1889,
@@ -6717,7 +6913,8 @@
    ],
    "threads": [
     5045,
-    10206
+    10206,
+    11803
    ],
    "id": 11095,
    "position": "mid",
@@ -8015,6 +8212,166 @@
    "name": "John Lubbock",
    "desc": "British banker, politician and scientist",
    "wiki": "https://en.wikipedia.org/wiki/John_Lubbock%2C_1st_Baron_Avebury"
+  },
+  "Mata_Hari": {
+   "name": "Mata Hari",
+   "desc": "Dutch dancer executed by France as a German spy",
+   "wiki": "https://en.wikipedia.org/wiki/Mata_Hari"
+  },
+  "Grigori_Rasputin": {
+   "name": "Grigori Rasputin",
+   "desc": "Russian mystic close to the tsar's family",
+   "wiki": "https://en.wikipedia.org/wiki/Grigori_Rasputin"
+  },
+  "Blackbeard": {
+   "name": "Blackbeard",
+   "desc": "English pirate",
+   "wiki": "https://en.wikipedia.org/wiki/Blackbeard"
+  },
+  "Grace_Darling": {
+   "name": "Grace Darling",
+   "desc": "English lighthouse keeper's daughter",
+   "wiki": "https://en.wikipedia.org/wiki/Grace_Darling"
+  },
+  "Billy_the_Kid": {
+   "name": "Billy the Kid",
+   "desc": "American outlaw",
+   "wiki": "https://en.wikipedia.org/wiki/Billy_the_Kid"
+  },
+  "Ned_Kelly": {
+   "name": "Ned Kelly",
+   "desc": "Australian bushranger",
+   "wiki": "https://en.wikipedia.org/wiki/Ned_Kelly"
+  },
+  "Harry_Houdini": {
+   "name": "Harry Houdini",
+   "desc": "Hungarian-American escape artist",
+   "wiki": "https://en.wikipedia.org/wiki/Harry_Houdini"
+  },
+  "Al_Capone": {
+   "name": "Al Capone",
+   "desc": "American gangster",
+   "wiki": "https://en.wikipedia.org/wiki/Al_Capone"
+  },
+  "Bonnie_and_Clyde": {
+   "name": "Bonnie and Clyde",
+   "desc": "American outlaw couple",
+   "wiki": "https://en.wikipedia.org/wiki/Bonnie_and_Clyde"
+  },
+  "Mary_Seacole": {
+   "name": "Mary Seacole",
+   "desc": "Jamaican nurse and businesswoman",
+   "wiki": "https://en.wikipedia.org/wiki/Mary_Seacole"
+  },
+  "J._R._R._Tolkien": {
+   "name": "J. R. R. Tolkien",
+   "desc": "English writer and scholar of languages",
+   "wiki": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
+  },
+  "Agatha_Christie": {
+   "name": "Agatha Christie",
+   "desc": "English crime writer",
+   "wiki": "https://en.wikipedia.org/wiki/Agatha_Christie"
+  },
+  "Ian_Fleming": {
+   "name": "Ian Fleming",
+   "desc": "English writer, creator of James Bond",
+   "wiki": "https://en.wikipedia.org/wiki/Ian_Fleming"
+  },
+  "Alfred_Hitchcock": {
+   "name": "Alfred Hitchcock",
+   "desc": "English film director",
+   "wiki": "https://en.wikipedia.org/wiki/Alfred_Hitchcock"
+  },
+  "Stan_Lee": {
+   "name": "Stan Lee",
+   "desc": "American comic-book writer",
+   "wiki": "https://en.wikipedia.org/wiki/Stan_Lee"
+  },
+  "Jack_Kirby": {
+   "name": "Jack Kirby",
+   "desc": "American comic-book artist",
+   "wiki": "https://en.wikipedia.org/wiki/Jack_Kirby"
+  },
+  "Walt_Disney": {
+   "name": "Walt Disney",
+   "desc": "American animator and producer",
+   "wiki": "https://en.wikipedia.org/wiki/Walt_Disney"
+  },
+  "Marilyn_Monroe": {
+   "name": "Marilyn Monroe",
+   "desc": "American actor",
+   "wiki": "https://en.wikipedia.org/wiki/Marilyn_Monroe"
+  },
+  "Umm_Kulthum": {
+   "name": "Umm Kulthum",
+   "desc": "Egyptian singer",
+   "wiki": "https://en.wikipedia.org/wiki/Umm_Kulthum"
+  },
+  "Fela_Kuti": {
+   "name": "Fela Kuti",
+   "desc": "Nigerian musician, creator of Afrobeat",
+   "wiki": "https://en.wikipedia.org/wiki/Fela_Kuti"
+  },
+  "Funmilayo_Ransome-Kuti": {
+   "name": "Funmilayo Ransome-Kuti",
+   "desc": "Nigerian activist and campaigner for women's rights",
+   "wiki": "https://en.wikipedia.org/wiki/Funmilayo_Ransome-Kuti"
+  },
+  "Brenda_Fassie": {
+   "name": "Brenda Fassie",
+   "desc": "South African singer",
+   "wiki": "https://en.wikipedia.org/wiki/Brenda_Fassie"
+  },
+  "Pablo_Escobar": {
+   "name": "Pablo Escobar",
+   "desc": "Colombian drug lord",
+   "wiki": "https://en.wikipedia.org/wiki/Pablo_Escobar"
+  },
+  "Osamu_Tezuka": {
+   "name": "Osamu Tezuka",
+   "desc": "Japanese manga artist",
+   "wiki": "https://en.wikipedia.org/wiki/Osamu_Tezuka"
+  },
+  "Coco_Chanel": {
+   "name": "Coco Chanel",
+   "desc": "French fashion designer",
+   "wiki": "https://en.wikipedia.org/wiki/Coco_Chanel"
+  },
+  "Noah_Webster": {
+   "name": "Noah Webster",
+   "desc": "American lexicographer",
+   "wiki": "https://en.wikipedia.org/wiki/Noah_Webster"
+  },
+  "James_Murray_(lexicographer)": {
+   "name": "James Murray",
+   "desc": "Scottish lexicographer",
+   "wiki": "https://en.wikipedia.org/wiki/James_Murray_(lexicographer)"
+  },
+  "Karel_Čapek": {
+   "name": "Karel Čapek",
+   "desc": "Czech writer",
+   "wiki": "https://en.wikipedia.org/wiki/Karel_%C4%8Capek"
+  },
+  "Mustafa_Kemal_Atatürk": {
+   "name": "Mustafa Kemal Atatürk",
+   "desc": "Founder of the Turkish Republic",
+   "wiki": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk"
+  },
+  "Eliezer_Ben-Yehuda": {
+   "name": "Eliezer Ben-Yehuda",
+   "desc": "Lexicographer of modern Hebrew",
+   "wiki": "https://en.wikipedia.org/wiki/Eliezer_Ben-Yehuda"
+  },
+  "C._J._Langenhoven": {
+   "name": "C. J. Langenhoven",
+   "desc": "Afrikaans writer and politician",
+   "wiki": "https://en.wikipedia.org/wiki/C._J._Langenhoven"
+  },
+  "Cyril_Ramaphosa": {
+   "name": "Cyril Ramaphosa",
+   "desc": "President of South Africa",
+   "wiki": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa"
   }
  },
  "places": {
@@ -9295,6 +9652,60 @@
    "country": "United States",
    "lat": 38.88,
    "lon": -77.07
+  },
+  "petrograd": {
+   "name": "Petrograd (St Petersburg)",
+   "country": "Russia",
+   "lat": 59.93,
+   "lon": 30.36
+  },
+  "medellin": {
+   "name": "Medellín",
+   "country": "Colombia",
+   "lat": 6.24,
+   "lon": -75.58
+  },
+  "newhaven": {
+   "name": "New Haven, Connecticut",
+   "country": "United States",
+   "lat": 41.31,
+   "lon": -72.92
+  },
+  "vincennes": {
+   "name": "Vincennes",
+   "country": "France",
+   "lat": 48.85,
+   "lon": 2.44
+  },
+  "farne": {
+   "name": "Farne Islands",
+   "country": "United Kingdom",
+   "lat": 55.63,
+   "lon": -1.62
+  },
+  "fortsumner": {
+   "name": "Fort Sumner, New Mexico",
+   "country": "United States",
+   "lat": 34.47,
+   "lon": -104.24
+  },
+  "ocracoke": {
+   "name": "Ocracoke Inlet, North Carolina",
+   "country": "United States",
+   "lat": 35.07,
+   "lon": -76.03
+  },
+  "bienville": {
+   "name": "Bienville Parish, Louisiana",
+   "country": "United States",
+   "lat": 32.35,
+   "lon": -93.06
+  },
+  "whitechapel": {
+   "name": "Whitechapel, London",
+   "country": "United Kingdom",
+   "lat": 51.52,
+   "lon": -0.06
   }
  }
 }

@@ -11,17 +11,20 @@
   html, body { height: 100%; background: var(--bg); color: var(--text); font-family: 'Space Grotesk', system-ui, sans-serif; overflow: hidden; }
   @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap');
   #scene { position: fixed; inset: 0; }
-  #hud { position: fixed; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; padding: 0.8rem 1.2rem; pointer-events: none; z-index: 5; }
+  #hud { position: fixed; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; row-gap: 0.5rem; align-items: center; justify-content: space-between; padding: 0.8rem 1.2rem; pointer-events: none; z-index: 5; }
   .hud-title { font-family: 'Space Mono', monospace; font-weight: 700; font-size: 1.6rem; letter-spacing: 0.1em; color: transparent; background: linear-gradient(135deg,#4a7fc0,#7a5ce0 50%,#c05ca0); -webkit-background-clip: text; background-clip: text; }
   .hud-sub { font-size: 0.6rem; color: var(--dim); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 0.15rem; }
   .era-bar { display: flex; gap: 0.4rem; pointer-events: auto; }
-  .hud-search { flex: 1; display: flex; justify-content: center; padding: 0 1.2rem; pointer-events: auto; min-width: 0; }
+  .hud-search { flex: 1 1 240px; display: flex; justify-content: center; padding: 0 1.2rem; pointer-events: auto; min-width: 240px; }
+  .era-bar { margin-left: auto; }
   .hud-search .ws-wrap { max-width: 380px; }
   .ws-input::-webkit-search-cancel-button { display: none; }
   .era-btn, .hud-link { background: rgba(19,29,46,0.85); border: 1px solid var(--border); color: var(--dim); font-family: 'Space Mono', monospace; font-size: 0.65rem; padding: 0.5rem 0.9rem; border-radius: 8px; cursor: pointer; text-decoration: none; transition: all 0.15s; }
   .era-btn.ahead { border-style: dashed; border-color: rgba(232,200,120,0.45); color: #e8c878; }
   .era-btn.active { background: rgba(122,92,224,0.3); color: var(--bright); border-color: rgba(122,92,224,0.5); }
   .era-btn:hover, .hud-link:hover { color: var(--bright); }
+  .era-btn.thr { margin-right: 0.4rem; }
+  .era-btn.thr.on { color: var(--bright); border-color: rgba(207,216,255,0.45); }
   .era-btn.mode { color: #e8c878; border-color: rgba(232,200,120,0.4); margin-right: 0.4rem; }
   #playBtn { background: none; border: 1px solid var(--border); color: var(--bright); border-radius: 50%; width: 24px; height: 24px; font-size: 0.6rem; cursor: pointer; line-height: 1; padding: 0; flex-shrink: 0; }
   #playBtn:hover { border-color: rgba(122,92,224,0.6); }
@@ -73,12 +76,56 @@
     #hud { flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0.7rem 0.6rem; }
     .hud-sub { display: none; }
     .hud-search { padding: 0; order: 3; }
+    .era-bar { margin-left: 0; }
+    .hud-search { min-width: 0; }
     .hud-search .ws-wrap { max-width: none; }
     .era-bar { overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
     .era-bar::-webkit-scrollbar { display: none; }
     .era-btn, .hud-link { flex-shrink: 0; padding: 0.45rem 0.7rem; }
     #card { top: auto; bottom: 150px; right: 0.6rem; left: 0.6rem; width: auto; max-height: 50vh; }
   }
+
+  /* Phones held sideways: the menus move into a slim column on the left and the loom gets the full height */
+  @media (orientation: landscape) and (max-height: 500px) {
+    #hud { top: 0; bottom: 0; right: auto; width: 178px; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0.45rem;
+      padding: 0.55rem 0.5rem; overflow-y: auto; pointer-events: auto; background: linear-gradient(90deg, rgba(8,12,20,0.88), rgba(8,12,20,0.55)); scrollbar-width: none; }
+    #hud::-webkit-scrollbar { display: none; }
+    .hud-title { font-size: 1.15rem; } .hud-sub { display: none; }
+    .hud-search { padding: 0; flex: none; } .hud-search .ws-wrap { max-width: none; }
+    .hud-search { min-width: 0; }
+    .era-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem; margin-left: 0; }
+    .era-bar > *, #eraBtns > * { width: 100%; text-align: center; margin-right: 0 !important; box-sizing: border-box; }
+    #modeBtn, #thrBtn, #lensSel { grid-column: span 2; }
+    .era-btn, .hud-link { padding: 0.32rem 0.4rem; font-size: 0.58rem; }
+    #nav { left: 190px; right: 0.5rem; bottom: 0.4rem; justify-content: flex-end; }
+    .nav-time { flex: 1; max-width: none; width: auto; padding: 0.45rem 0.8rem 0.55rem; }
+    .zoom-track { height: 70px; } .zoom-track input { width: 70px; }
+    #help { display: none; }
+    #card { top: 0.5rem; bottom: auto; left: auto; right: 0.5rem; width: 300px; max-height: calc(100vh - 1rem); }
+    #tip { display: none; }
+    .intro-card { max-height: 92vh; overflow-y: auto; }
+  }
+
+  /* ── My weft: personal subjects and moments, kept in this browser ── */
+  .era-btn.mine { color: #e8c878; }
+  .mine-add { display: inline-block; margin: 0.8rem 0 0 0.8rem; background: none; border: 1px dashed rgba(232,200,120,0.5); color: #e8c878; font-family: 'Space Mono', monospace; font-size: 0.58rem; padding: 0.3rem 0.55rem; border-radius: 6px; cursor: pointer; }
+  .mine-pick { display: none; margin-top: 0.5rem; padding: 0.5rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(255,255,255,0.03); }
+  .mine-pick.on { display: block; }
+  .mine-pick button, #mine button { background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: var(--text); font-family: inherit; font-size: 0.72rem; padding: 0.35rem 0.6rem; border-radius: 7px; cursor: pointer; margin: 0.15rem 0.2rem 0.15rem 0; }
+  .mine-pick button.in { border-color: #e8c878; color: #e8c878; }
+  .mine-pick input, .mine-form input { width: 100%; background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 7px; color: var(--bright); font: inherit; font-size: 16px; padding: 0.4rem 0.55rem; margin-top: 0.3rem; }
+  #mine { position: fixed; top: 70px; left: 1rem; width: 320px; max-width: calc(100vw - 2rem); max-height: calc(100vh - 120px); overflow-y: auto; background: rgba(19,29,46,0.96); border: 1px solid rgba(232,200,120,0.3); border-radius: 14px; padding: 1rem 1.1rem; z-index: 8; display: none; }
+  #mine.on { display: block; }
+  #mine h3 { font-size: 0.95rem; color: var(--bright); margin: 0.9rem 0 0.3rem; font-weight: 600; }
+  .mine-k { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.12em; text-transform: uppercase; color: #e8c878; }
+  .mine-soft { font-size: 0.72rem; color: #8a9ab8; line-height: 1.5; margin: 0.2rem 0 0.4rem; }
+  .mine-item { display: flex; align-items: center; gap: 0.4rem; padding: 0.3rem 0; border-bottom: 1px solid var(--border); font-size: 0.78rem; }
+  .mine-item .n { flex: 1; cursor: pointer; } .mine-item .n.on { color: #e8c878; } .mine-item small { color: #5a6a80; font-family: 'Space Mono', monospace; font-size: 0.55rem; }
+  #mine .mine-item button { padding: 0.15rem 0.4rem; font-size: 0.65rem; margin: 0; }
+  .mine-row { display: flex; gap: 0.4rem; align-items: center; } .mine-row input { flex: 1; }
+  .mine-io { margin-top: 0.8rem; } .mine-imp { background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: var(--text); font-size: 0.72rem; padding: 0.35rem 0.6rem; border-radius: 7px; cursor: pointer; }
+  @media (max-width: 600px) { #mine { top: auto; bottom: 150px; left: 0.6rem; right: 0.6rem; width: auto; max-height: 55vh; } }
+  @media (orientation: landscape) and (max-height: 500px) { #mine { top: 0.5rem; left: 190px; max-height: calc(100vh - 1rem); } }
 
   /* ── First-visit introduction ── */
   #intro { position: fixed; inset: 0; z-index: 30; display: none; align-items: center; justify-content: center; padding: 1rem;
@@ -134,12 +181,30 @@
   </div>
   <div class="era-bar">
     <button class="era-btn mode" id="modeBtn">&#9711; Globe</button>
+    <button class="era-btn thr" id="thrBtn" title="Show every thread, or only those of the dot you pick">&#12336; Quiet</button>
     <select class="lens-select" id="lensSel"></select>
     <span id="eraBtns" style="display:contents"></span>
     <a class="hud-link" id="to2d" href="timeline.html">2D &rarr;</a>
     <button class="era-btn" id="helpBtn" aria-label="How Weft works" title="How Weft works">?</button>
+    <button class="era-btn mine" id="mineBtn" title="Your own subjects and moments">My weft</button>
     <a class="hud-link" href="about.html">About</a>
   </div>
+</div>
+<div id="mine" aria-label="My weft">
+  <button class="card-close" id="mineClose">&#10005;</button>
+  <div class="mine-k">My weft &middot; saved in this browser only</div>
+  <h3>My subjects</h3>
+  <p class="mine-soft">Gather events into your own subjects: Beethoven, your town, a school project. Open a card and press &ldquo;+ My subjects&rdquo;. Pick a subject here to light up just its events.</p>
+  <div id="mineSubjects"></div>
+  <h3>My own moments</h3>
+  <p class="mine-soft">Add moments from your own life. They appear on a gold &ldquo;You&rdquo; lane above the loom, visible only to you.</p>
+  <div id="mineEvents"></div>
+  <form id="mineForm" class="mine-form">
+    <input id="mfTitle" placeholder="What happened" maxlength="80" required>
+    <div class="mine-row"><input id="mfDate" type="date" min="1700-01-01" required><button type="submit">Add</button></div>
+  </form>
+  <div class="mine-row mine-io"><button id="mineExport">Save to a file</button><label class="mine-imp">Load a file<input type="file" id="mineImport" accept="application/json" hidden></label></div>
+  <p class="mine-soft">Nothing here leaves your device. Save a file to keep a copy or move it to another device.</p>
 </div>
 <div id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
   <div class="intro-card">
@@ -156,7 +221,7 @@
       <ul class="intro-legend">
         <li><span class="sw"><svg width="34" height="24" viewBox="0 0 34 24"><circle cx="7" cy="12" r="3" fill="#5cb0e0"/><circle cx="22" cy="12" r="7" fill="#e05c5c"/></svg></span><span>Each star is an event. The more threads it has, the bigger it grows.</span></li>
         <li><span class="sw"><svg width="34" height="24" viewBox="0 0 34 24"><circle cx="17" cy="12" r="4" fill="#c070e0"/><circle cx="17" cy="12" r="8" fill="none" stroke="#fff" stroke-width="1.5"/></svg></span><span>A white ring is art or a book made in response to what was happening.</span></li>
-        <li><span class="sw"><svg width="34" height="24" viewBox="0 0 34 24"><path d="M3 20 Q17 -6 31 20" fill="none" stroke="#e8c878" stroke-width="2"/></svg></span><span>Arcs are threads. Hover over or tap one to see what it joins.</span></li>
+        <li><span class="sw"><svg width="34" height="24" viewBox="0 0 34 24"><path d="M3 20 Q17 -6 31 20" fill="none" stroke="#e8c878" stroke-width="2"/></svg></span><span>Threads stay faint until you pick a star: then its threads light up and show what it led to, made possible, answered or echoed. The Quiet button shows them all.</span></li>
       </ul>
     </div>
     <div class="intro-step">
@@ -198,6 +263,8 @@
   <div class="card-body" id="cBody"></div>
   <a class="card-link" id="cWiki" target="_blank" rel="noopener">&rarr; Wikipedia</a>
   <a class="report-link" id="cReport" target="_blank" rel="noopener">Report an error</a>
+  <button class="mine-add" id="cMine" title="Save this event to one of your own subjects">+ My subjects</button>
+  <div class="mine-pick" id="cMinePick"></div>
   <div class="src-row" id="cSources"></div>
   <div class="resp-row" id="cResp"></div>
   <div class="card-threads" id="cThreads"></div>
@@ -292,6 +359,9 @@
   .hol-chip small { color: #8a9ab8; font-size: 0.62rem; }
   .hol-wrap { margin-bottom: 0.6rem; }
   .hol-chip.fut-chip { border-style: dashed; }
+  .span-note { font-size: 0.72rem; line-height: 1.5; color: #a8b4c8; margin-bottom: 0.6rem; padding-left: 0.6rem; border-left: 3px solid #ffb347; }
+  .span-note b { color: #ffb347; font-weight: 600; }
+  .span-note.community { border-left-color: #78e8a0; } .span-note.community b { color: #78e8a0; margin-right: 0.3rem; } .span-note a { color: #8a9ab8; }
   .wp-hnote { font-size: 0.8rem; color: #c8d4e8; line-height: 1.55; margin-top: 0.7rem; }
   .src-label { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.12em; text-transform: uppercase; color: #5a6a80; margin-bottom: 0.35rem; }
   .src-item { display: block; text-decoration: none; padding: 0.4rem 0.55rem; margin-bottom: 0.3rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); transition: border-color 0.15s, background 0.15s; }
@@ -610,6 +680,7 @@ window.WeftWho = (() => {
   }
   // ── Looking ahead: scheduled, projected, promised, remembered. Fenced off from the record, never a forecast of Weft's own ──
   const FUT_NOTE = 'Looking ahead is not history. These are dates already set, projections with their ranges, goals people have promised, and anniversaries. Each names its source; none is a prediction of ours.';
+  function spans() { return (D && D.spans) || []; }
   function futureEvents() { return (D && D.future && D.future.events) || []; }
   function futKind(f) { return ((D.future && D.future.kinds) || {})[f.kind] || 'Looking ahead'; }
   function futRow(f) {
@@ -794,9 +865,20 @@ window.WeftWho = (() => {
     const out = { domains: m.domains, files: m.files, regions: m.regions || [], countryRegions: m.countryRegions || {}, placeRegions: m.placeRegions || {}, events: [], people: {}, places: {} };
     parts.forEach(p => { if (!p) return; out.events.push(...p.events); Object.assign(out.people, p.people); Object.assign(out.places, p.places); });
     out.holidays = m.holidays ? ((await get(m.holidays).catch(() => null)) || {}).holidays || [] : [];
+    out.spans = m.spans ? ((await get(m.spans).catch(() => null)) || {}).spans || [] : [];
     out.future = { events: [], kinds: {} };
     if (m.future) { const fu = await get(m.future).catch(() => null); if (fu) { out.future = fu; Object.entries(fu.places || {}).forEach(([k, v]) => { if (!out.places[k]) out.places[k] = v; }); } }
     out.threadWhy = m.threads ? ((await get(m.threads).catch(() => null)) || {}).threads || {} : {};
+    // community additions: one small index, read once
+    if (m.additions) {
+      const ad = await get(m.additions).catch(() => null);
+      const ids = new Set(out.events.map(e => e.id));
+      ((ad && ad.events) || []).forEach(e => {
+        if (ids.has(e.id) || !out.domains[e.domain]) return;
+        e.community = true; e.people = e.people || []; e.threads = e.threads || [];
+        out.events.push(e);
+      });
+    }
     out.events.sort((a, b) => (a.year - b.year) || (a.month - b.month) || (a.day - b.day) || (a.id - b.id));
     return out;
   }
@@ -814,6 +896,19 @@ window.WeftWho = (() => {
         b.innerHTML = `📅 ${esc(h.name)} <small>${esc(h.country)} · ${esc(h.date)}</small>`; b.addEventListener('click', () => openHoliday(h.id)); w.appendChild(b); });
       el.appendChild(w);
     }
+    if (ev && ev.community) {
+      const c = document.createElement('div'); c.className = 'span-note community';
+      c.innerHTML = '<b>Community</b> Added by a Weft member from Wikipedia. <a href="submit.html">Add one yourself</a>';
+      el.appendChild(c);
+    }
+    // a language or other long growth this event belongs to
+    spans().filter(sp => ev && (sp.events || []).includes(ev.id)).forEach(sp => {
+      const lab = document.createElement('div'); lab.className = 'src-label'; lab.textContent = 'Part of'; el.appendChild(lab);
+      const w = document.createElement('div'); w.className = 'span-note';
+      w.innerHTML = '<b></b><span></span> <a target="_blank" rel="noopener">Read more \u2197</a>';
+      w.querySelector('b').textContent = sp.title + ': '; w.querySelector('span').textContent = sp.body; w.querySelector('a').href = sp.wiki;
+      el.appendChild(w);
+    });
     const fs = ev ? futureFor(ev.id) : [];
     if (fs.length) {
       const lab = document.createElement('div'); lab.className = 'src-label'; lab.textContent = 'Looking ahead'; el.appendChild(lab);
@@ -883,7 +978,7 @@ window.WeftWho = (() => {
   }
   function getLens() { return lensKey; }
 
-  return { futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
+  return { spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
 })();
 </script>
 <!--/WEFT-WHO-->
@@ -901,7 +996,7 @@ const GROUPS = [
   { name: 'SCIENCE',        keys: ['space','physics','biology','earth','disasters'] },
   { name: 'MAKING & MOVING',keys: ['tech','transport','exploration','games'] },
   { name: 'ARTS',           keys: ['visualart','theatre','music','film','literature','architecture','fashion'] },
-  { name: 'LIFE',           keys: ['food','religion','sport','people','society'] },
+  { name: 'LIFE',           keys: ['food','religion','sport','people','society','language'] },
 ];
 // ── TIME SCALE ─────────────────────────────────────────────────────────────────
 // One continuous loom from the earliest century on file to today. It stretches: a year near the present
@@ -953,6 +1048,12 @@ const world = new THREE.Group();
 scene.add(world);
 
 // Text sprite helper
+// Threads bow backwards, behind the loom, rather than up into the sky: the view stays clear,
+// and from the usual front view they read as a soft fan receding into the distance.
+function arcLift(mid, len) {
+  const h = len < 600 ? Math.min(110, len * 0.2 + 12) : 110 + (len - 600) * 0.32;
+  mid.z -= h; mid.y += Math.min(h, 40) * 0.25;
+}
 function textSprite(text, { size = 26, color = '#c8d4e8', mono = false } = {}) {
   const c = document.createElement('canvas'), x = c.getContext('2d');
   const font = `${mono ? '700' : '500'} ${size}px ${mono ? '"Space Mono", monospace' : '"Space Grotesk", sans-serif'}`;
@@ -971,8 +1072,10 @@ function textSprite(text, { size = 26, color = '#c8d4e8', mono = false } = {}) {
 }
 
 // Layout constants
-const LANE_Z = 20, GROUP_EXTRA = 18, STAGGER = 42, LABEL_K = 2.4;
-const DEPTH = 24 * LANE_Z + 4 * GROUP_EXTRA;
+// lanes are spread out in depth more than in height, so the loom still fits an upright phone
+const LANE_Z = 30, GROUP_EXTRA = 44, STAGGER = 46, LABEL_K = 2.4;
+const N_LANES = GROUPS.reduce((n, g) => n + g.keys.length, 0);
+const DEPTH = (N_LANES - 1) * LANE_Z + (GROUPS.length - 1) * GROUP_EXTRA;
 let halos = [];
 function seeded(n) { const x = Math.sin(n * 12.9898) * 43758.5453; return x - Math.floor(x); }
 
@@ -1078,7 +1181,7 @@ function build() {
       if (!a || !b) return;
       // short threads hug the loom; long ones (across decades or centuries) arch high over it, fainter
       const len = a.distanceTo(b), mid = a.clone().add(b).multiplyScalar(0.5);
-      mid.y += len < 600 ? Math.min(110, len * 0.2 + 12) : 110 + (len - 600) * 0.32;
+      arcLift(mid, len);
       const curve = new THREE.QuadraticBezierCurve3(a, mid, b);
       const geo = new THREE.BufferGeometry().setFromPoints(curve.getPoints(len < 600 ? 40 : 90));
       const op = len < 600 ? 0.5 : Math.max(0.14, 0.5 - (len - 600) / 6000);
@@ -1092,9 +1195,125 @@ function build() {
       world.add(line); threadLines.push(line);
     });
   });
+  buildSpans(laneYZ);
+  buildMine(posById);
   buildFuture(posById, laneYZ);
   applyLens();
   if (typeof drawLife === 'function') drawLife();
+}
+
+// ── MY WEFT ────────────────────────────────────────────────────────────────────
+// Personal subjects (lists of Weft events) and personal moments (a gold "You" lane above the loom).
+// Kept only in this browser; a file can be saved and loaded to keep or move it.
+let MINE = { subjects: [], events: [] }, mineSubject = null, mineGroup = null;
+try { MINE = Object.assign(MINE, JSON.parse(localStorage.getItem('weft-mine') || '{}')); } catch (x) {}
+function saveMine() { try { localStorage.setItem('weft-mine', JSON.stringify(MINE)); } catch (x) {} }
+function buildMine(posById) {
+  if (!MINE.events.length) return;
+  const y = STAGGER + 70, z = 30;
+  const xs = MINE.events.map(e => xOfT(fracYear(e.year, e.month, e.day)));
+  const g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(Math.min(...xs) - 200, y, z), new THREE.Vector3(0, y, z)]);
+  world.add(new THREE.Line(g, new THREE.LineBasicMaterial({ color: GOLD, transparent: true, opacity: 0.35 })));
+  const lab = textSprite('You', { size: 26, color: '#e8c878', mono: true }); lab.position.set(14 + lab.scale.x / 2, y + 5, z); world.add(lab);
+  MINE.events.forEach((e, i) => {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(2.6, 16, 10), new THREE.MeshBasicMaterial({ color: GOLD }));
+    m.position.set(xs[i], y, z); world.add(m);
+    const t = textSprite(e.title, { size: 20, color: '#e8c878' }); t.position.set(xs[i] + t.scale.x / 2 + 6, y + 7, z); world.add(t);
+  });
+}
+function renderMine() {
+  const subj = document.getElementById('mineSubjects'), evs = document.getElementById('mineEvents');
+  subj.innerHTML = MINE.subjects.length ? '' : '<p class="mine-soft"><i>No subjects yet.</i></p>';
+  MINE.subjects.forEach((sub, i) => {
+    const r = document.createElement('div'); r.className = 'mine-item';
+    r.innerHTML = '<span class="n"></span><small></small><button title="Delete subject">&#10005;</button>';
+    r.querySelector('.n').textContent = sub.name; r.querySelector('small').textContent = sub.events.length + (sub.events.length === 1 ? ' event' : ' events');
+    r.querySelector('.n').classList.toggle('on', mineSubject && mineSubject._i === i);
+    r.querySelector('.n').addEventListener('click', () => {
+      if (mineSubject && mineSubject._i === i) mineSubject = null; else { mineSubject = new Set(sub.events); mineSubject._i = i; }
+      applyLens(); renderMine();
+    });
+    r.querySelector('button').addEventListener('click', () => { if (mineSubject && mineSubject._i === i) mineSubject = null; MINE.subjects.splice(i, 1); saveMine(); applyLens(); renderMine(); });
+    subj.appendChild(r);
+  });
+  evs.innerHTML = MINE.events.length ? '' : '<p class="mine-soft"><i>No moments yet.</i></p>';
+  MINE.events.forEach((e, i) => {
+    const r = document.createElement('div'); r.className = 'mine-item';
+    r.innerHTML = '<span class="n"></span><small></small><button title="Delete">&#10005;</button>';
+    r.querySelector('.n').textContent = e.title; r.querySelector('small').textContent = `${e.day} ${MONTH_NAMES[e.month - 1].slice(0, 3)} ${e.year}`;
+    r.querySelector('.n').addEventListener('click', () => goTo(fracYear(e.year, e.month, e.day)));
+    r.querySelector('button').addEventListener('click', () => { MINE.events.splice(i, 1); saveMine(); build(); renderMine(); });
+    evs.appendChild(r);
+  });
+}
+function mountMine() {
+  const panel = document.getElementById('mine');
+  document.getElementById('mineBtn').addEventListener('click', () => { panel.classList.toggle('on'); renderMine(); });
+  document.getElementById('mineClose').addEventListener('click', () => panel.classList.remove('on'));
+  document.getElementById('mineForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const t = document.getElementById('mfTitle').value.trim(), d = document.getElementById('mfDate').value;
+    if (!t || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+    const [y, m, dd] = d.split('-').map(Number);
+    if (y < T0) return;
+    MINE.events.push({ title: t, year: y, month: m, day: dd }); MINE.events.sort((a, b) => a.year - b.year || a.month - b.month || a.day - b.day);
+    saveMine(); e.target.reset(); build(); renderMine();
+  });
+  document.getElementById('mineExport').addEventListener('click', () => {
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(MINE, null, 1)], { type: 'application/json' }));
+    a.download = 'my-weft.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  });
+  document.getElementById('mineImport').addEventListener('change', async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try { const d = JSON.parse(await f.text());
+      MINE = { subjects: Array.isArray(d.subjects) ? d.subjects.filter(x => x && x.name && Array.isArray(x.events)) : [],
+               events: Array.isArray(d.events) ? d.events.filter(x => x && x.title && x.year) : [] };
+      saveMine(); mineSubject = null; build(); renderMine();
+    } catch (x) { alert('That file could not be read.'); }
+  });
+  // on a card: add the event to a subject
+  const pick = document.getElementById('cMinePick');
+  document.getElementById('cMine').addEventListener('click', () => {
+    const id = currentFocusId; if (id == null) return;
+    pick.innerHTML = '';
+    MINE.subjects.forEach(sub => {
+      const b = document.createElement('button'); const has = sub.events.includes(id);
+      b.textContent = (has ? '\u2713 ' : '+ ') + sub.name; b.classList.toggle('in', has);
+      b.addEventListener('click', () => { if (has) sub.events = sub.events.filter(x => x !== id); else sub.events.push(id); saveMine(); pick.classList.remove('on'); if (mineSubject) { const k = mineSubject._i; mineSubject = new Set(MINE.subjects[k].events); mineSubject._i = k; applyLens(); } });
+      pick.appendChild(b);
+    });
+    const inp = document.createElement('input'); inp.placeholder = 'New subject, then Enter'; inp.maxLength = 40;
+    inp.addEventListener('keydown', k => { if (k.key !== 'Enter' || !inp.value.trim()) return; MINE.subjects.push({ name: inp.value.trim(), events: [id] }); saveMine(); pick.classList.remove('on'); });
+    pick.appendChild(inp); pick.classList.toggle('on');
+  });
+}
+
+// ── SPANS ──────────────────────────────────────────────────────────────────────
+// Things that grow rather than happen, like languages: a slightly thicker strand under the lane that fades in
+// from nothing and is solid once established. Its events still sit on the lane as ordinary dots.
+function buildSpans(laneYZ) {
+  (WeftWho.spans ? WeftWho.spans() : []).forEach((sp, i) => {
+    const L = laneYZ[sp.lane]; if (!L) return;
+    const col = new THREE.Color(DOMAINS[sp.lane].color);
+    const y = L.y - 7 - i * 5, z = L.z + 6;
+    const t0 = Math.max(sp.from, T0), t1 = Math.max(sp.full, t0 + 1), tEnd = sp.to ? Math.min(sp.to, TNOW) : TNOW;
+    const N = 14;   // fade-in drawn as short pieces of rising strength
+    for (let k = 0; k < N; k++) {
+      const ta = t0 + (t1 - t0) * k / N, tb = t0 + (t1 - t0) * (k + 1) / N;
+      addSpanPiece(xOfT(ta), xOfT(tb), y, z, col, 0.03 + 0.34 * (k + 1) / N);
+    }
+    if (tEnd > t1) addSpanPiece(xOfT(t1), xOfT(tEnd), y, z, col, 0.38);
+    const lab = textSprite(sp.title, { size: 22, color: DOMAINS[sp.lane].color });
+    lab.position.set(xOfT(t1) + lab.scale.x / 2 + 6, y - 5, z); world.add(lab);
+  });
+}
+// three fine strands side by side: reads as a slightly thicker thread, but never swells into a beam up close
+function addSpanPiece(xa, xb, y, z, col, op) {
+  if (xb - xa < 0.5) return;
+  [-0.45, 0.45].forEach(dy => {
+    const g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(xa, y + dy, z), new THREE.Vector3(xb, y + dy, z)]);
+    world.add(new THREE.Line(g, new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: op })));
+  });
 }
 
 // ── LOOKING AHEAD ──────────────────────────────────────────────────────────────
@@ -1156,7 +1375,7 @@ function buildFuture(posById, laneYZ) {
     (f.threads || []).forEach(t => {
       const p2 = posById.get(t.id); if (!p2) return;
       const len = pos.distanceTo(p2), mid = pos.clone().add(p2).multiplyScalar(0.5);
-      mid.y += len < 600 ? Math.min(110, len * 0.2 + 12) : 110 + (len - 600) * 0.32;
+      arcLift(mid, len);
       const geo = new THREE.BufferGeometry().setFromPoints(new THREE.QuadraticBezierCurve3(p2, mid, pos).getPoints(len < 600 ? 40 : 90));
       const ln = new THREE.Line(geo, new THREE.LineDashedMaterial({ color: GOLD, dashSize: 4, gapSize: 6, transparent: true, opacity: len < 600 ? 0.4 : Math.max(0.12, 0.4 - (len - 600) / 8000) }));
       ln.computeLineDistances(); world.add(ln);
@@ -1175,19 +1394,44 @@ async function goAhead(id) {
 
 // ── Region lens: the chosen region's events stay bright, the rest of the world fades back.
 // Threads that leave the region stay visible, so you can still see what it was tied to.
+// ── Quiet threads: faint until you pick a dot, then its threads light up. A switch shows them all. ──
+let showAllThreads = false, previewId = null;
+try { showAllThreads = localStorage.getItem('weft-threads') === 'all'; } catch (x) {}
+const QUIET = 0.035;
+let litMeshes = [];
+function refreshThreads() {
+  const on = !!WeftWho.getLens(), lit = currentFocusId || previewId;
+  threadLines.forEach(l => {
+    if (l === selectedThread || l === hoveredThread) return;
+    const [a, b] = l.userData.thread, ia = WeftWho.inLens(a), ib = WeftWho.inLens(b);
+    let op;
+    if (lit != null) op = (a.id === lit || b.id === lit) ? (currentFocusId ? 0.95 : 0.7) : (showAllThreads ? Math.min(0.1, l.userData.baseOp) : QUIET * 0.6);
+    else if (!showAllThreads) op = on && (ia || ib) ? QUIET * 2 : QUIET;
+    else op = !on ? l.userData.baseOp : (ia && ib) ? Math.max(0.55, l.userData.baseOp) : (ia || ib) ? Math.max(0.3, l.userData.baseOp) : 0.015;
+    l.material.opacity = op;
+  });
+  // the dots at the far ends of a lit dot's threads swell a little, so you can see where they lead
+  litMeshes.forEach(m => { if (m !== hovered) m.scale.setScalar(1); }); litMeshes = [];
+  if (lit != null) {
+    const ids = THREAD_MAP.get(lit) || new Set();
+    pickables.forEach(m => { if (!m.userData.fut && ids.has(m.userData.ev.id)) { if (m !== hovered) m.scale.setScalar(1.35); litMeshes.push(m); } });
+  }
+}
+function setShowAll(v) {
+  showAllThreads = v;
+  try { localStorage.setItem('weft-threads', v ? 'all' : 'quiet'); } catch (x) {}
+  const b = document.getElementById('thrBtn'); if (b) { b.textContent = v ? '\u3030 All threads' : '\u3030 Quiet'; b.classList.toggle('on', v); }
+  refreshThreads();
+}
 function applyLens() {
   const on = !!WeftWho.getLens();
   pickables.forEach(m => {
-    const inL = WeftWho.inLens(m.userData.ev);
+    const inL = WeftWho.inLens(m.userData.ev) && (!mineSubject || m.userData.fut || mineSubject.has(m.userData.ev.id));
     m.material.opacity = m.userData.fut ? (inL ? 0.45 : 0.06) : inL ? 1 : 0.1;
     if (m.userData.halo) m.userData.halo.userData.dim = inL ? 1 : 0.08;
     if (m.userData.ring) m.userData.ring.material.opacity = inL ? 0.85 : 0.08;
   });
-  threadLines.forEach(l => {
-    if (l === selectedThread || l === hoveredThread) return;
-    const [a, b] = l.userData.thread, ia = WeftWho.inLens(a), ib = WeftWho.inLens(b);
-    l.material.opacity = !on ? l.userData.baseOp : (ia && ib) ? Math.max(0.55, l.userData.baseOp) : (ia || ib) ? Math.max(0.3, l.userData.baseOp) : 0.015;
-  });
+  refreshThreads();
 }
 
 // A thread whose other end lies outside the span on screen: a strand heading off the edge, labelled
@@ -1292,7 +1536,7 @@ function updateHover(force) {
   // no star under the pointer: look for a thread, with a margin that grows as you pull back
   let line = null;
   if (!obj) {
-    const lines = mode === 'globe' ? globeArcs.filter(l => l.material.opacity > 0.2) : threadLines;
+    const lines = mode === 'globe' ? globeArcs.filter(l => l.material.opacity > 0.2) : threadLines.filter(l => l.material.opacity > 0.2);
     const dist = camera.position.distanceTo(controls.target);
     ray.params.Line.threshold = (mode === 'globe' ? 2.5 : Math.max(2, dist * 0.012)) * (touchPick ? 2.5 : 1);
     const blockers = mode === 'globe' && globeSphere ? [globeSphere] : [];
@@ -1300,9 +1544,12 @@ function updateHover(force) {
     if (th && th.object !== globeSphere) line = th.object;
   }
   if (obj !== hovered) {
-    if (hovered) hovered.scale.setScalar(hovered.userData.base || 1);
+    if (hovered) hovered.scale.setScalar(litMeshes.includes(hovered) ? 1.35 : (hovered.userData.base || 1));
     hovered = obj;
     if (hovered) hovered.scale.setScalar(1.45);
+    // on a desktop, resting on a dot previews its threads; on a phone, the tap does it
+    const pid = hovered && !usingTouch && !hovered.userData.fut && hovered.userData.ev ? hovered.userData.ev.id : null;
+    if (pid !== previewId && mode !== 'globe') { previewId = pid; refreshThreads(); }
   }
   setThreadHover(line);
   if (hovered) {
@@ -1333,6 +1580,7 @@ function openThread(x, y) {
   fitCard();
   const [a, b] = threadEnds(x, y);
   currentFocusId = null;
+  document.getElementById('cMine').style.display = 'none'; document.getElementById('cMinePick').classList.remove('on');
   document.getElementById('cDomIcon').textContent = '〰';
   const info = WeftWho.threadInfo(a.id, b.id);
   const dl = document.getElementById('cDomLabel'); dl.textContent = info ? `Thread · ${info.kind.noun}` : 'Thread'; dl.style.color = '#e8c878';
@@ -1363,7 +1611,7 @@ function openThread(x, y) {
 
 // ── CARD ───────────────────────────────────────────────────────────────────────
 const card = document.getElementById('card');
-document.getElementById('cardClose').addEventListener('click', () => { card.classList.remove('on'); currentFocusId = null; });
+document.getElementById('cardClose').addEventListener('click', () => { card.classList.remove('on'); currentFocusId = null; refreshThreads(); });
 // when the card closes, however it closes, the thread lets go
 new MutationObserver(() => { if (!card.classList.contains('on')) clearThreadSelection(); }).observe(card, { attributes: true, attributeFilter: ['class'] });
 // Keep the card clear of the time and zoom controls: it ends just above them, whatever the screen size.
@@ -1387,6 +1635,8 @@ addEventListener('resize', fitCard);
 function openCard(ev) {
   clearThreadSelection();
   currentFocusId = ev.id;
+  document.getElementById('cMine').style.display = ''; document.getElementById('cMinePick').classList.remove('on');
+  refreshThreads();
   fitCard();
   const d = DOMAINS[ev.domain];
   document.getElementById('cDomIcon').textContent = d.icon;
@@ -1703,6 +1953,9 @@ document.getElementById('helpBtn').addEventListener('click', () => openIntro(fal
 function resize() {
   renderer.setSize(innerWidth, innerHeight);
   camera.aspect = innerWidth / innerHeight;
+  // on a phone held sideways the menus sit in a column on the left, so the view's centre moves right to match
+  const side = matchMedia('(orientation: landscape) and (max-height: 500px)').matches ? 178 : 0;
+  if (side) camera.setViewOffset(innerWidth, innerHeight, -side / 2, 0, innerWidth, innerHeight); else camera.clearViewOffset();
   camera.updateProjectionMatrix();
 }
 addEventListener('resize', resize);
@@ -1944,6 +2197,9 @@ function drawGlobePath() {
 }
 
 document.getElementById('modeBtn').addEventListener('click', () => setMode(mode === 'globe' ? 'loom' : 'globe'));
+document.getElementById('thrBtn').addEventListener('click', () => setShowAll(!showAllThreads));
+mountMine();
+setShowAll(showAllThreads);
 
 // ── DATA ───────────────────────────────────────────────────────────────────────
 (async () => {

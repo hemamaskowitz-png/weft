@@ -1,0 +1,59 @@
+{
+ "about": "Spans: things that grow over time, such as languages. Each fades in from 'from' and is fully established by 'full'; 'to' is null while it lasts.",
+ "spans": [
+  {
+   "id": "afrikaans",
+   "lane": "language",
+   "title": "Afrikaans",
+   "full": 1875,
+   "to": null,
+   "body": "Grew from Cape Dutch as spoken by enslaved people, the Khoekhoe, Cape Muslims and settlers. First written in Arabic script; recognised as a language in its own right from the 1870s; official from 1925. Today it is the home language of most coloured South Africans as well as of Afrikaners.",
+   "wiki": "https://en.wikipedia.org/wiki/Afrikaans",
+   "events": [
+    11802,
+    10159,
+    7001
+   ],
+   "from": 1700
+  },
+  {
+   "id": "modern-hebrew",
+   "lane": "language",
+   "title": "Modern Hebrew",
+   "full": 1922,
+   "to": null,
+   "body": "Revived from a written language of prayer and study into an everyday spoken language from the 1880s.",
+   "wiki": "https://en.wikipedia.org/wiki/Modern_Hebrew",
+   "events": [
+    11803
+   ],
+   "from": 1881
+  },
+  {
+   "id": "esperanto",
+   "lane": "language",
+   "title": "Esperanto",
+   "full": 1905,
+   "to": null,
+   "body": "A language built to be easy and neutral, launched by L. L. Zamenhof in 1887. It never became a world language, but it still has speakers today.",
+   "wiki": "https://en.wikipedia.org/wiki/Esperanto",
+   "events": [
+    10189
+   ],
+   "from": 1887
+  },
+  {
+   "id": "indonesian",
+   "lane": "language",
+   "title": "Indonesian",
+   "full": 1945,
+   "to": null,
+   "body": "Standardised from Malay, a trading language spoken across the islands, and pledged as the language of unity by the Youth Pledge of 1928. Official since independence.",
+   "wiki": "https://en.wikipedia.org/wiki/Indonesian_language",
+   "events": [
+    6054
+   ],
+   "from": 1928
+  }
+ ]
+}

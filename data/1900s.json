@@ -1785,6 +1785,25 @@
    "imageCredit": null
   },
   {
+   "id": 7004,
+   "year": 1916,
+   "month": 12,
+   "day": 30,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Rasputin Killed",
+   "body": "Nobles who blame the mystic Grigori Rasputin for his hold over the tsar's family kill him in Petrograd. The monarchy falls about ten weeks later.",
+   "wiki": "https://en.wikipedia.org/wiki/Grigori_Rasputin",
+   "image": null,
+   "imageCredit": null,
+   "place": "petrograd",
+   "people": [
+    "Grigori_Rasputin"
+   ],
+   "threads": []
+  },
+  {
    "year": 1917,
    "month": 3,
    "day": 15,
@@ -1798,7 +1817,8 @@
     "Nicholas_II"
    ],
    "threads": [
-    5011
+    5011,
+    7004
    ],
    "id": 5041,
    "position": "mid",
@@ -1887,6 +1907,27 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7005,
+   "year": 1917,
+   "month": 10,
+   "day": 15,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Mata Hari Executed",
+   "body": "The Dutch dancer Mata Hari is shot by a French firing squad at Vincennes, convicted as a German spy on evidence historians now consider thin.",
+   "wiki": "https://en.wikipedia.org/wiki/Mata_Hari",
+   "image": null,
+   "imageCredit": null,
+   "place": "vincennes",
+   "people": [
+    "Mata_Hari"
+   ],
+   "threads": [
+    1307
+   ]
   },
   {
    "year": 1917,
@@ -2339,6 +2380,65 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7006,
+   "year": 1920,
+   "month": 10,
+   "day": 1,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Agatha Christie Begins",
+   "body": "The Mysterious Affair at Styles introduces Hercule Poirot. Agatha Christie goes on to become the best-selling novelist of all time.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Mysterious_Affair_at_Styles",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Agatha_Christie"
+   ],
+   "threads": []
+  },
+  {
+   "id": 7000,
+   "year": 1921,
+   "month": 1,
+   "day": 25,
+   "precision": "day",
+   "domain": "language",
+   "position": "mid",
+   "title": "The Word 'Robot'",
+   "body": "Karel Čapek's play R.U.R. premieres in Prague, introducing the word 'robot', from the Czech for forced labour.",
+   "wiki": "https://en.wikipedia.org/wiki/R.U.R.",
+   "image": null,
+   "imageCredit": null,
+   "place": "prague",
+   "people": [
+    "Karel_Čapek"
+   ],
+   "threads": []
+  },
+  {
+   "id": 7007,
+   "year": 1921,
+   "month": 5,
+   "day": 5,
+   "precision": "year",
+   "domain": "fashion",
+   "position": "mid",
+   "title": "Chanel No. 5",
+   "body": "Coco Chanel launches a perfume made with synthetic aldehydes, in a plain bottle. It becomes one of the best-known fragrances in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Chanel_No._5",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Coco_Chanel"
+   ],
+   "threads": [
+    5087
+   ]
   },
   {
    "year": 1921,
@@ -2822,6 +2922,27 @@
    "imageCredit": null
   },
   {
+   "id": 7001,
+   "year": 1925,
+   "month": 5,
+   "day": 8,
+   "precision": "day",
+   "domain": "language",
+   "position": "mid",
+   "title": "Afrikaans Becomes Official",
+   "body": "At a joint sitting of Parliament, a bill introduced by C. J. Langenhoven declares that 'Dutch' in the constitution includes Afrikaans, making it an official language alongside English.",
+   "wiki": "https://en.wikipedia.org/wiki/Official_Languages_of_the_Union_Act,_1925",
+   "image": null,
+   "imageCredit": null,
+   "place": "capetown",
+   "people": [
+    "C._J._Langenhoven"
+   ],
+   "threads": [
+    10159
+   ]
+  },
+  {
    "year": 1925,
    "month": 7,
    "day": 1,
@@ -2974,6 +3095,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7008,
+   "year": 1926,
+   "month": 10,
+   "day": 31,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Houdini Dies",
+   "body": "The escape artist Harry Houdini dies in Detroit of peritonitis. He also spent his last years exposing fake mediums.",
+   "wiki": "https://en.wikipedia.org/wiki/Harry_Houdini",
+   "image": null,
+   "imageCredit": null,
+   "place": "detroit",
+   "people": [
+    "Harry_Houdini"
+   ],
+   "threads": []
   },
   {
    "year": 1927,
@@ -3260,6 +3400,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7002,
+   "year": 1928,
+   "month": 11,
+   "day": 1,
+   "precision": "day",
+   "domain": "language",
+   "position": "mid",
+   "title": "Turkish Changes Its Alphabet",
+   "body": "Turkey's parliament replaces the Arabic script with a new Latin alphabet. Atatürk tours the country teaching it, and adult 'nation's schools' open in the new year.",
+   "wiki": "https://en.wikipedia.org/wiki/Turkish_alphabet_reform",
+   "image": null,
+   "imageCredit": null,
+   "place": "ankara",
+   "people": [
+    "Mustafa_Kemal_Atatürk"
+   ],
+   "threads": [
+    5074,
+    6054
+   ]
   },
   {
    "year": 1928,
@@ -3573,6 +3735,27 @@
    "imageCredit": null
   },
   {
+   "id": 7009,
+   "year": 1931,
+   "month": 10,
+   "day": 17,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "Al Capone Convicted",
+   "body": "Chicago gangster Al Capone, never convicted for his violence, is found guilty of tax evasion and later sent to Alcatraz.",
+   "wiki": "https://en.wikipedia.org/wiki/Al_Capone",
+   "image": null,
+   "imageCredit": null,
+   "place": "chicago",
+   "people": [
+    "Al_Capone"
+   ],
+   "threads": [
+    5060
+   ]
+  },
+  {
    "year": 1932,
    "month": 3,
    "day": 19,
@@ -3736,6 +3919,27 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7010,
+   "year": 1934,
+   "month": 5,
+   "day": 23,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Bonnie and Clyde Killed",
+   "body": "Police ambush and kill the outlaws Bonnie Parker and Clyde Barrow in Louisiana, ending a crime spree that newspapers followed across Depression-era America.",
+   "wiki": "https://en.wikipedia.org/wiki/Bonnie_and_Clyde",
+   "image": null,
+   "imageCredit": null,
+   "place": "bienville",
+   "people": [
+    "Bonnie_and_Clyde"
+   ],
+   "threads": [
+    5098
+   ]
   },
   {
    "year": 1934,
@@ -4098,6 +4302,25 @@
    "imageCredit": null
   },
   {
+   "id": 7011,
+   "year": 1937,
+   "month": 9,
+   "day": 21,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "The Hobbit",
+   "body": "J. R. R. Tolkien, an Oxford professor of Old English, publishes his children's story of Bilbo Baggins.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Hobbit",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "J._R._R._Tolkien"
+   ],
+   "threads": []
+  },
+  {
    "year": 1937,
    "month": 10,
    "day": 15,
@@ -4136,6 +4359,28 @@
    "imageCredit": null
   },
   {
+   "id": 7012,
+   "year": 1937,
+   "month": 12,
+   "day": 21,
+   "precision": "day",
+   "domain": "film",
+   "position": "mid",
+   "title": "Snow White and the Seven Dwarfs",
+   "body": "Disney's Snow White premieres in Los Angeles: the first full-length cel-animated feature film. Many in Hollywood had called it 'Disney's folly'.",
+   "wiki": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+   "image": null,
+   "imageCredit": null,
+   "place": "la",
+   "people": [
+    "Walt_Disney"
+   ],
+   "threads": [
+    5095,
+    10023
+   ]
+  },
+  {
    "year": 1938,
    "month": 3,
    "day": 18,
@@ -4155,6 +4400,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7013,
+   "year": 1938,
+   "month": 4,
+   "day": 18,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Superman Appears",
+   "body": "Action Comics No. 1 introduces Superman, created by Jerry Siegel and Joe Shuster. The superhero comic is born.",
+   "wiki": "https://en.wikipedia.org/wiki/Action_Comics_1",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1938,
@@ -6054,6 +6316,25 @@
    "imageCredit": null
   },
   {
+   "id": 7014,
+   "year": 1952,
+   "month": 4,
+   "day": 1,
+   "precision": "year",
+   "domain": "visualart",
+   "position": "mid",
+   "title": "Astro Boy",
+   "body": "Osamu Tezuka's robot boy first appears in manga. Tezuka's style shapes Japanese manga and anime for generations.",
+   "wiki": "https://en.wikipedia.org/wiki/Astro_Boy",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [
+    "Osamu_Tezuka"
+   ],
+   "threads": []
+  },
+  {
    "year": 1952,
    "month": 4,
    "day": 9,
@@ -6153,6 +6434,27 @@
    "imageCredit": null
   },
   {
+   "id": 7015,
+   "year": 1952,
+   "month": 11,
+   "day": 25,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "The Mousetrap Opens",
+   "body": "Agatha Christie's murder mystery opens in London's West End. It becomes the longest-running play in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Mousetrap",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Agatha_Christie"
+   ],
+   "threads": [
+    7006
+   ]
+  },
+  {
    "year": 1952,
    "month": 12,
    "day": 5,
@@ -6209,6 +6511,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7016,
+   "year": 1953,
+   "month": 4,
+   "day": 13,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Casino Royale",
+   "body": "Ian Fleming, a former naval intelligence officer, publishes his first James Bond novel.",
+   "wiki": "https://en.wikipedia.org/wiki/Casino_Royale_(novel)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Ian_Fleming"
+   ],
+   "threads": []
   },
   {
    "year": 1953,
@@ -6410,6 +6731,27 @@
    "imageCredit": null
   },
   {
+   "id": 7017,
+   "year": 1954,
+   "month": 7,
+   "day": 29,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "The Lord of the Rings",
+   "body": "The Fellowship of the Ring, the first part of Tolkien's sequel to The Hobbit, is published. The trilogy shapes modern fantasy writing and gaming.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "J._R._R._Tolkien"
+   ],
+   "threads": [
+    7011
+   ]
+  },
+  {
    "year": 1954,
    "month": 11,
    "day": 1,
@@ -6427,6 +6769,27 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7018,
+   "year": 1954,
+   "month": 11,
+   "day": 3,
+   "precision": "day",
+   "domain": "film",
+   "position": "mid",
+   "title": "Godzilla",
+   "body": "Ishirō Honda's film of a monster woken by nuclear tests opens in Tokyo, months after a Japanese fishing crew was poisoned by fallout from an American H-bomb test.",
+   "wiki": "https://en.wikipedia.org/wiki/Godzilla_(1954_film)",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [],
+   "threads": [
+    5166,
+    5175,
+    7014
+   ]
   },
   {
    "year": 1955,
@@ -6639,6 +7002,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7003,
+   "year": 1956,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "Simplified Chinese Characters",
+   "body": "The People's Republic introduces simplified forms of hundreds of characters to make reading and writing easier to learn. Taiwan and Hong Kong keep the traditional forms.",
+   "wiki": "https://en.wikipedia.org/wiki/Simplified_Chinese_characters",
+   "image": null,
+   "imageCredit": null,
+   "place": "beijing",
+   "people": [],
+   "threads": [
+    5201,
+    12079
+   ]
   },
   {
    "year": 1956,
@@ -7290,6 +7673,25 @@
    "imageCredit": null
   },
   {
+   "id": 7019,
+   "year": 1960,
+   "month": 6,
+   "day": 16,
+   "precision": "day",
+   "domain": "film",
+   "position": "mid",
+   "title": "Psycho",
+   "body": "Alfred Hitchcock's Psycho premieres in New York. Its shower scene and its killing of the star halfway through change the thriller.",
+   "wiki": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Alfred_Hitchcock"
+   ],
+   "threads": []
+  },
+  {
    "year": 1960,
    "month": 6,
    "day": 30,
@@ -7492,6 +7894,28 @@
    "imageCredit": null
   },
   {
+   "id": 7020,
+   "year": 1961,
+   "month": 8,
+   "day": 8,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "The Fantastic Four",
+   "body": "Stan Lee and Jack Kirby's Fantastic Four No. 1 goes on sale: superheroes who argue and worry like real people. Marvel's universe of characters follows.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Fantastic_Four_(comic_book)",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Stan_Lee",
+    "Jack_Kirby"
+   ],
+   "threads": [
+    7013
+   ]
+  },
+  {
    "year": 1961,
    "month": 8,
    "day": 13,
@@ -7632,6 +8056,25 @@
    "imageCredit": null
   },
   {
+   "id": 7021,
+   "year": 1962,
+   "month": 8,
+   "day": 4,
+   "precision": "day",
+   "domain": "film",
+   "position": "mid",
+   "title": "Marilyn Monroe Dies",
+   "body": "Marilyn Monroe is found dead at her home in Los Angeles, aged 36. The coroner rules it a probable suicide.",
+   "wiki": "https://en.wikipedia.org/wiki/Marilyn_Monroe",
+   "image": null,
+   "imageCredit": null,
+   "place": "la",
+   "people": [
+    "Marilyn_Monroe"
+   ],
+   "threads": []
+  },
+  {
    "year": 1962,
    "month": 8,
    "day": 5,
@@ -7708,6 +8151,27 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7022,
+   "year": 1962,
+   "month": 10,
+   "day": 5,
+   "precision": "day",
+   "domain": "film",
+   "position": "mid",
+   "title": "Dr. No",
+   "body": "The first James Bond film, with Sean Connery, opens in London. It becomes one of the longest-running film series.",
+   "wiki": "https://en.wikipedia.org/wiki/Dr._No_(film)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Ian_Fleming"
+   ],
+   "threads": [
+    7016
+   ]
   },
   {
    "year": 1962,
@@ -10363,6 +10827,25 @@
    "people": []
   },
   {
+   "id": 7023,
+   "year": 1975,
+   "month": 2,
+   "day": 3,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Umm Kulthum Dies",
+   "body": "The Egyptian singer Umm Kulthum dies in Cairo. Her monthly radio concerts had held the Arab world; millions are reported to have joined her funeral.",
+   "wiki": "https://en.wikipedia.org/wiki/Umm_Kulthum",
+   "image": null,
+   "imageCredit": null,
+   "place": "cairo",
+   "people": [
+    "Umm_Kulthum"
+   ],
+   "threads": []
+  },
+  {
    "id": 2072,
    "year": 1975,
    "month": 4,
@@ -10729,7 +11212,8 @@
    "image": null,
    "imageCredit": null,
    "threads": [
-    2105
+    2105,
+    7001
    ],
    "place": "soweto",
    "people": [
@@ -10950,6 +11434,28 @@
     "Renzo_Piano",
     "Richard_Rogers",
     "Georges_Pompidou"
+   ]
+  },
+  {
+   "id": 7024,
+   "year": 1977,
+   "month": 2,
+   "day": 18,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Kalakuta Republic Burned",
+   "body": "About a thousand soldiers storm Fela Kuti's compound in Lagos after his album Zombie mocks the military. Fela is beaten, his mother Funmilayo Ransome-Kuti is thrown from a window, and the compound is burned.",
+   "wiki": "https://en.wikipedia.org/wiki/Kalakuta_Republic",
+   "image": null,
+   "imageCredit": null,
+   "place": "lagos",
+   "people": [
+    "Fela_Kuti",
+    "Funmilayo_Ransome-Kuti"
+   ],
+   "threads": [
+    5302
    ]
   },
   {
@@ -13686,6 +14192,27 @@
    ],
    "art": true,
    "respondsTo": []
+  },
+  {
+   "id": 7025,
+   "year": 1983,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "music",
+   "position": "mid",
+   "title": "Weekend Special",
+   "body": "Brenda Fassie and the Big Dudes release 'Weekend Special', a hit across Africa that makes Fassie one of South Africa's biggest stars.",
+   "wiki": "https://en.wikipedia.org/wiki/Brenda_Fassie",
+   "image": null,
+   "imageCredit": null,
+   "place": "johannesburg",
+   "people": [
+    "Brenda_Fassie"
+   ],
+   "threads": [
+    20364
+   ]
   },
   {
    "id": 1077,
@@ -18720,6 +19247,25 @@
    "threads": [
     2150
    ]
+  },
+  {
+   "id": 7026,
+   "year": 1993,
+   "month": 12,
+   "day": 2,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Pablo Escobar Killed",
+   "body": "Colombian police kill the drug lord Pablo Escobar on a Medellín rooftop, after years of bombings and killings by his cartel.",
+   "wiki": "https://en.wikipedia.org/wiki/Pablo_Escobar",
+   "image": null,
+   "imageCredit": null,
+   "place": "medellin",
+   "people": [
+    "Pablo_Escobar"
+   ],
+   "threads": []
   },
   {
    "id": 3054,
@@ -23814,6 +24360,146 @@
    "name": "Stevie Wonder",
    "desc": "American musician",
    "wiki": "https://en.wikipedia.org/wiki/Stevie_Wonder"
+  },
+  "Mata_Hari": {
+   "name": "Mata Hari",
+   "desc": "Dutch dancer executed by France as a German spy",
+   "wiki": "https://en.wikipedia.org/wiki/Mata_Hari"
+  },
+  "Grigori_Rasputin": {
+   "name": "Grigori Rasputin",
+   "desc": "Russian mystic close to the tsar's family",
+   "wiki": "https://en.wikipedia.org/wiki/Grigori_Rasputin"
+  },
+  "Blackbeard": {
+   "name": "Blackbeard",
+   "desc": "English pirate",
+   "wiki": "https://en.wikipedia.org/wiki/Blackbeard"
+  },
+  "Grace_Darling": {
+   "name": "Grace Darling",
+   "desc": "English lighthouse keeper's daughter",
+   "wiki": "https://en.wikipedia.org/wiki/Grace_Darling"
+  },
+  "Billy_the_Kid": {
+   "name": "Billy the Kid",
+   "desc": "American outlaw",
+   "wiki": "https://en.wikipedia.org/wiki/Billy_the_Kid"
+  },
+  "Ned_Kelly": {
+   "name": "Ned Kelly",
+   "desc": "Australian bushranger",
+   "wiki": "https://en.wikipedia.org/wiki/Ned_Kelly"
+  },
+  "Harry_Houdini": {
+   "name": "Harry Houdini",
+   "desc": "Hungarian-American escape artist",
+   "wiki": "https://en.wikipedia.org/wiki/Harry_Houdini"
+  },
+  "Al_Capone": {
+   "name": "Al Capone",
+   "desc": "American gangster",
+   "wiki": "https://en.wikipedia.org/wiki/Al_Capone"
+  },
+  "Bonnie_and_Clyde": {
+   "name": "Bonnie and Clyde",
+   "desc": "American outlaw couple",
+   "wiki": "https://en.wikipedia.org/wiki/Bonnie_and_Clyde"
+  },
+  "Mary_Seacole": {
+   "name": "Mary Seacole",
+   "desc": "Jamaican nurse and businesswoman",
+   "wiki": "https://en.wikipedia.org/wiki/Mary_Seacole"
+  },
+  "J._R._R._Tolkien": {
+   "name": "J. R. R. Tolkien",
+   "desc": "English writer and scholar of languages",
+   "wiki": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
+  },
+  "Agatha_Christie": {
+   "name": "Agatha Christie",
+   "desc": "English crime writer",
+   "wiki": "https://en.wikipedia.org/wiki/Agatha_Christie"
+  },
+  "Ian_Fleming": {
+   "name": "Ian Fleming",
+   "desc": "English writer, creator of James Bond",
+   "wiki": "https://en.wikipedia.org/wiki/Ian_Fleming"
+  },
+  "Alfred_Hitchcock": {
+   "name": "Alfred Hitchcock",
+   "desc": "English film director",
+   "wiki": "https://en.wikipedia.org/wiki/Alfred_Hitchcock"
+  },
+  "Stan_Lee": {
+   "name": "Stan Lee",
+   "desc": "American comic-book writer",
+   "wiki": "https://en.wikipedia.org/wiki/Stan_Lee"
+  },
+  "Jack_Kirby": {
+   "name": "Jack Kirby",
+   "desc": "American comic-book artist",
+   "wiki": "https://en.wikipedia.org/wiki/Jack_Kirby"
+  },
+  "Marilyn_Monroe": {
+   "name": "Marilyn Monroe",
+   "desc": "American actor",
+   "wiki": "https://en.wikipedia.org/wiki/Marilyn_Monroe"
+  },
+  "Umm_Kulthum": {
+   "name": "Umm Kulthum",
+   "desc": "Egyptian singer",
+   "wiki": "https://en.wikipedia.org/wiki/Umm_Kulthum"
+  },
+  "Funmilayo_Ransome-Kuti": {
+   "name": "Funmilayo Ransome-Kuti",
+   "desc": "Nigerian activist and campaigner for women's rights",
+   "wiki": "https://en.wikipedia.org/wiki/Funmilayo_Ransome-Kuti"
+  },
+  "Brenda_Fassie": {
+   "name": "Brenda Fassie",
+   "desc": "South African singer",
+   "wiki": "https://en.wikipedia.org/wiki/Brenda_Fassie"
+  },
+  "Pablo_Escobar": {
+   "name": "Pablo Escobar",
+   "desc": "Colombian drug lord",
+   "wiki": "https://en.wikipedia.org/wiki/Pablo_Escobar"
+  },
+  "Osamu_Tezuka": {
+   "name": "Osamu Tezuka",
+   "desc": "Japanese manga artist",
+   "wiki": "https://en.wikipedia.org/wiki/Osamu_Tezuka"
+  },
+  "Noah_Webster": {
+   "name": "Noah Webster",
+   "desc": "American lexicographer",
+   "wiki": "https://en.wikipedia.org/wiki/Noah_Webster"
+  },
+  "James_Murray_(lexicographer)": {
+   "name": "James Murray",
+   "desc": "Scottish lexicographer",
+   "wiki": "https://en.wikipedia.org/wiki/James_Murray_(lexicographer)"
+  },
+  "Karel_Čapek": {
+   "name": "Karel Čapek",
+   "desc": "Czech writer",
+   "wiki": "https://en.wikipedia.org/wiki/Karel_%C4%8Capek"
+  },
+  "Eliezer_Ben-Yehuda": {
+   "name": "Eliezer Ben-Yehuda",
+   "desc": "Lexicographer of modern Hebrew",
+   "wiki": "https://en.wikipedia.org/wiki/Eliezer_Ben-Yehuda"
+  },
+  "C._J._Langenhoven": {
+   "name": "C. J. Langenhoven",
+   "desc": "Afrikaans writer and politician",
+   "wiki": "https://en.wikipedia.org/wiki/C._J._Langenhoven"
+  },
+  "Cyril_Ramaphosa": {
+   "name": "Cyril Ramaphosa",
+   "desc": "President of South Africa",
+   "wiki": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa"
   }
  },
  "places": {
@@ -26270,6 +26956,60 @@
    "country": "Indonesia",
    "lat": -6.1,
    "lon": 105.42
+  },
+  "petrograd": {
+   "name": "Petrograd (St Petersburg)",
+   "country": "Russia",
+   "lat": 59.93,
+   "lon": 30.36
+  },
+  "medellin": {
+   "name": "Medellín",
+   "country": "Colombia",
+   "lat": 6.24,
+   "lon": -75.58
+  },
+  "newhaven": {
+   "name": "New Haven, Connecticut",
+   "country": "United States",
+   "lat": 41.31,
+   "lon": -72.92
+  },
+  "vincennes": {
+   "name": "Vincennes",
+   "country": "France",
+   "lat": 48.85,
+   "lon": 2.44
+  },
+  "farne": {
+   "name": "Farne Islands",
+   "country": "United Kingdom",
+   "lat": 55.63,
+   "lon": -1.62
+  },
+  "fortsumner": {
+   "name": "Fort Sumner, New Mexico",
+   "country": "United States",
+   "lat": 34.47,
+   "lon": -104.24
+  },
+  "ocracoke": {
+   "name": "Ocracoke Inlet, North Carolina",
+   "country": "United States",
+   "lat": 35.07,
+   "lon": -76.03
+  },
+  "bienville": {
+   "name": "Bienville Parish, Louisiana",
+   "country": "United States",
+   "lat": 32.35,
+   "lon": -93.06
+  },
+  "whitechapel": {
+   "name": "Whitechapel, London",
+   "country": "United Kingdom",
+   "lat": 51.52,
+   "lon": -0.06
   }
  }
 }

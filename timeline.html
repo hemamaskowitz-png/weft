@@ -413,6 +413,9 @@
   .hol-chip small { color: #8a9ab8; font-size: 0.62rem; }
   .hol-wrap { margin-bottom: 0.6rem; }
   .hol-chip.fut-chip { border-style: dashed; }
+  .span-note { font-size: 0.72rem; line-height: 1.5; color: #a8b4c8; margin-bottom: 0.6rem; padding-left: 0.6rem; border-left: 3px solid #ffb347; }
+  .span-note b { color: #ffb347; font-weight: 600; }
+  .span-note.community { border-left-color: #78e8a0; } .span-note.community b { color: #78e8a0; margin-right: 0.3rem; } .span-note a { color: #8a9ab8; }
   .wp-hnote { font-size: 0.8rem; color: #c8d4e8; line-height: 1.55; margin-top: 0.7rem; }
   .src-label { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.12em; text-transform: uppercase; color: #5a6a80; margin-bottom: 0.35rem; }
   .src-item { display: block; text-decoration: none; padding: 0.4rem 0.55rem; margin-bottom: 0.3rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); transition: border-color 0.15s, background 0.15s; }
@@ -731,6 +734,7 @@ window.WeftWho = (() => {
   }
   // ── Looking ahead: scheduled, projected, promised, remembered. Fenced off from the record, never a forecast of Weft's own ──
   const FUT_NOTE = 'Looking ahead is not history. These are dates already set, projections with their ranges, goals people have promised, and anniversaries. Each names its source; none is a prediction of ours.';
+  function spans() { return (D && D.spans) || []; }
   function futureEvents() { return (D && D.future && D.future.events) || []; }
   function futKind(f) { return ((D.future && D.future.kinds) || {})[f.kind] || 'Looking ahead'; }
   function futRow(f) {
@@ -915,9 +919,20 @@ window.WeftWho = (() => {
     const out = { domains: m.domains, files: m.files, regions: m.regions || [], countryRegions: m.countryRegions || {}, placeRegions: m.placeRegions || {}, events: [], people: {}, places: {} };
     parts.forEach(p => { if (!p) return; out.events.push(...p.events); Object.assign(out.people, p.people); Object.assign(out.places, p.places); });
     out.holidays = m.holidays ? ((await get(m.holidays).catch(() => null)) || {}).holidays || [] : [];
+    out.spans = m.spans ? ((await get(m.spans).catch(() => null)) || {}).spans || [] : [];
     out.future = { events: [], kinds: {} };
     if (m.future) { const fu = await get(m.future).catch(() => null); if (fu) { out.future = fu; Object.entries(fu.places || {}).forEach(([k, v]) => { if (!out.places[k]) out.places[k] = v; }); } }
     out.threadWhy = m.threads ? ((await get(m.threads).catch(() => null)) || {}).threads || {} : {};
+    // community additions: one small index, read once
+    if (m.additions) {
+      const ad = await get(m.additions).catch(() => null);
+      const ids = new Set(out.events.map(e => e.id));
+      ((ad && ad.events) || []).forEach(e => {
+        if (ids.has(e.id) || !out.domains[e.domain]) return;
+        e.community = true; e.people = e.people || []; e.threads = e.threads || [];
+        out.events.push(e);
+      });
+    }
     out.events.sort((a, b) => (a.year - b.year) || (a.month - b.month) || (a.day - b.day) || (a.id - b.id));
     return out;
   }
@@ -935,6 +950,19 @@ window.WeftWho = (() => {
         b.innerHTML = `📅 ${esc(h.name)} <small>${esc(h.country)} · ${esc(h.date)}</small>`; b.addEventListener('click', () => openHoliday(h.id)); w.appendChild(b); });
       el.appendChild(w);
     }
+    if (ev && ev.community) {
+      const c = document.createElement('div'); c.className = 'span-note community';
+      c.innerHTML = '<b>Community</b> Added by a Weft member from Wikipedia. <a href="submit.html">Add one yourself</a>';
+      el.appendChild(c);
+    }
+    // a language or other long growth this event belongs to
+    spans().filter(sp => ev && (sp.events || []).includes(ev.id)).forEach(sp => {
+      const lab = document.createElement('div'); lab.className = 'src-label'; lab.textContent = 'Part of'; el.appendChild(lab);
+      const w = document.createElement('div'); w.className = 'span-note';
+      w.innerHTML = '<b></b><span></span> <a target="_blank" rel="noopener">Read more \u2197</a>';
+      w.querySelector('b').textContent = sp.title + ': '; w.querySelector('span').textContent = sp.body; w.querySelector('a').href = sp.wiki;
+      el.appendChild(w);
+    });
     const fs = ev ? futureFor(ev.id) : [];
     if (fs.length) {
       const lab = document.createElement('div'); lab.className = 'src-label'; lab.textContent = 'Looking ahead'; el.appendChild(lab);
@@ -1004,7 +1032,7 @@ window.WeftWho = (() => {
   }
   function getLens() { return lensKey; }
 
-  return { futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
+  return { spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
 })();
 </script>
 <!--/WEFT-WHO-->

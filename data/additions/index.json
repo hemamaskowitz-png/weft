@@ -1,0 +1,4 @@
+{
+ "about": "Community additions. Each addition is its own file in this folder; this index is rebuilt automatically by the GitHub Action and is the only file the site reads.",
+ "events": []
+}
