@@ -181,7 +181,7 @@
   </div>
   <div class="era-bar">
     <button class="era-btn mode" id="modeBtn">&#9711; Globe</button>
-    <button class="era-btn thr" id="thrBtn" title="Show every thread, or only those of the dot you pick">&#12336; Quiet</button>
+    <button class="era-btn thr" id="thrBtn" title="Key threads: direct links within 50 years. All threads: every link, including echoes and long ones.">&#12336; Key threads</button>
     <select class="lens-select" id="lensSel"></select>
     <span id="eraBtns" style="display:contents"></span>
     <a class="hud-link" id="to2d" href="timeline.html">2D &rarr;</a>
@@ -221,7 +221,7 @@
       <ul class="intro-legend">
         <li><span class="sw"><svg width="34" height="24" viewBox="0 0 34 24"><circle cx="7" cy="12" r="3" fill="#5cb0e0"/><circle cx="22" cy="12" r="7" fill="#e05c5c"/></svg></span><span>Each star is an event. The more threads it has, the bigger it grows.</span></li>
         <li><span class="sw"><svg width="34" height="24" viewBox="0 0 34 24"><circle cx="17" cy="12" r="4" fill="#c070e0"/><circle cx="17" cy="12" r="8" fill="none" stroke="#fff" stroke-width="1.5"/></svg></span><span>A white ring is art or a book made in response to what was happening.</span></li>
-        <li><span class="sw"><svg width="34" height="24" viewBox="0 0 34 24"><path d="M3 20 Q17 -6 31 20" fill="none" stroke="#e8c878" stroke-width="2"/></svg></span><span>Threads stay faint until you pick a star: then its threads light up and show what it led to, made possible, answered or echoed. The Quiet button shows them all.</span></li>
+        <li><span class="sw"><svg width="34" height="24" viewBox="0 0 34 24"><path d="M3 20 Q17 -6 31 20" fill="none" stroke="#e8c878" stroke-width="2"/></svg></span><span>Arcs are threads: what led to, made possible or answered what. Echoes and links across more than fifty years appear when you pick a star, or press All threads.</span></li>
       </ul>
     </div>
     <div class="intro-step">
@@ -1048,11 +1048,10 @@ const world = new THREE.Group();
 scene.add(world);
 
 // Text sprite helper
-// Threads bow backwards, behind the loom, rather than up into the sky: the view stays clear,
-// and from the usual front view they read as a soft fan receding into the distance.
+// Threads arch up over the loom, but never higher than a low ceiling, so long ones don't tower over everything.
 function arcLift(mid, len) {
   const h = len < 600 ? Math.min(110, len * 0.2 + 12) : 110 + (len - 600) * 0.32;
-  mid.z -= h; mid.y += Math.min(h, 40) * 0.25;
+  mid.y += Math.min(h, 170);
 }
 function textSprite(text, { size = 26, color = '#c8d4e8', mono = false } = {}) {
   const c = document.createElement('canvas'), x = c.getContext('2d');
@@ -1191,7 +1190,9 @@ function build() {
         ? new THREE.LineDashedMaterial({ color: 0xcfd8ff, dashSize: 3, gapSize: 4, transparent: true, opacity: op })
         : new THREE.LineBasicMaterial({ color: 0xcfd8ff, transparent: true, opacity: op }));
       if (echo) line.computeLineDistances();
-      line.userData = { thread: [ev, evById.get(id2)], baseOp: op };
+      // "key" threads show by default: direct links (not echoes) within fifty years. The rest wait for a click.
+      const yrs = Math.abs(evT(ev) - evT(evById.get(id2)));
+      line.userData = { thread: [ev, evById.get(id2)], baseOp: op, key: !echo && yrs <= 50 };
       world.add(line); threadLines.push(line);
     });
   });
@@ -1404,9 +1405,10 @@ function refreshThreads() {
   threadLines.forEach(l => {
     if (l === selectedThread || l === hoveredThread) return;
     const [a, b] = l.userData.thread, ia = WeftWho.inLens(a), ib = WeftWho.inLens(b);
+    const shown = showAllThreads || l.userData.key;
     let op;
-    if (lit != null) op = (a.id === lit || b.id === lit) ? (currentFocusId ? 0.95 : 0.7) : (showAllThreads ? Math.min(0.1, l.userData.baseOp) : QUIET * 0.6);
-    else if (!showAllThreads) op = on && (ia || ib) ? QUIET * 2 : QUIET;
+    if (lit != null) op = (a.id === lit || b.id === lit) ? (currentFocusId ? 0.95 : 0.7) : (shown ? Math.min(0.08, l.userData.baseOp) : 0);
+    else if (!shown) op = 0;
     else op = !on ? l.userData.baseOp : (ia && ib) ? Math.max(0.55, l.userData.baseOp) : (ia || ib) ? Math.max(0.3, l.userData.baseOp) : 0.015;
     l.material.opacity = op;
   });
@@ -1420,7 +1422,7 @@ function refreshThreads() {
 function setShowAll(v) {
   showAllThreads = v;
   try { localStorage.setItem('weft-threads', v ? 'all' : 'quiet'); } catch (x) {}
-  const b = document.getElementById('thrBtn'); if (b) { b.textContent = v ? '\u3030 All threads' : '\u3030 Quiet'; b.classList.toggle('on', v); }
+  const b = document.getElementById('thrBtn'); if (b) { b.textContent = v ? '\u3030 All threads' : '\u3030 Key threads'; b.classList.toggle('on', v); }
   refreshThreads();
 }
 function applyLens() {
