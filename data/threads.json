@@ -1100,7 +1100,7 @@
 "2088-3031": {
 "from": 2088,
 "type": "A",
-"why": "The musical is set during the Soweto uprising."
+"why": "Sarafina! is set in the Soweto uprising."
 },
 "2088-3110": {
 "from": 2088,
@@ -5841,6 +5841,136 @@
 "from": 7025,
 "type": "E",
 "why": "Two South African singers whose voices carried across Africa and beyond."
+},
+"10157-11826": {
+"from": 11826,
+"type": "L",
+"why": "A critic mocked Monet's title, and the name Impressionism stuck."
+},
+"10126-11825": {
+"from": 10126,
+"type": "E",
+"why": "Manet was the star of the Salon des Refusés; two years later Olympia caused another scandal."
+},
+"10011-11823": {
+"from": 10011,
+"type": "L",
+"why": "The Temeraire fought at Trafalgar; Turner painted her last voyage."
+},
+"10063-11824": {
+"from": 10063,
+"type": "E",
+"why": "Two of Japan's great woodblock series, by Hokusai and then Hiroshige."
+},
+"11824-11829": {
+"from": 11824,
+"type": "M",
+"why": "Van Gogh collected and copied Hiroshige's prints, and Japanese art shaped his colour and line."
+},
+"10192-11829": {
+"from": 10192,
+"type": "E",
+"why": "Two of Van Gogh's best-known paintings, a year apart."
+},
+"5041-7101": {
+"from": 7101,
+"type": "E",
+"why": "Malevich's break with the past came two years before Russia's revolution."
+},
+"5098-7105": {
+"from": 5098,
+"type": "E",
+"why": "Painted as the Depression began, it was read as a portrait of rural America's grit."
+},
+"5110-7108": {
+"from": 5110,
+"type": "E",
+"why": "Kahlo painted The Two Fridas the year she and Rivera divorced."
+},
+"5148-7109": {
+"from": 5148,
+"type": "E",
+"why": "Hopper finished Nighthawks weeks after Pearl Harbor."
+},
+"5304-7112": {
+"from": 5304,
+"type": "E",
+"why": "Two Pop Art icons of the early 1960s, soup cans and comics."
+},
+"2149-7116": {
+"from": 2149,
+"type": "E",
+"why": "Mahlangu's Art Car was painted the year apartheid's laws were repealed."
+},
+"20110-22012": {
+"from": 20110,
+"type": "L",
+"why": "Wiley's portrait shows the president who took office in 2009."
+},
+"7120-7121": {
+"from": 7120,
+"type": "M",
+"why": "Show Boat proved a musical could tell a serious story; Oklahoma! made story and song one."
+},
+"5335-7121": {
+"from": 7121,
+"type": "L",
+"why": "The story-driven musical that Oklahoma! began led to West Side Story's drama told through dance."
+},
+"7122-20188": {
+"from": 7122,
+"type": "E",
+"why": "Hamilton won eleven Tony Awards in 2016, one short of the record."
+},
+"5225-7123": {
+"from": 5225,
+"type": "E",
+"why": "King Kong celebrated Sophiatown while the township was being torn down."
+},
+"7123-20364": {
+"from": 7123,
+"type": "L",
+"why": "King Kong launched Makeba's international career."
+},
+"5275-7124": {
+"from": 5275,
+"type": "A",
+"why": "Hair brought the anti-war movement onto the Broadway stage."
+},
+"21-7125": {
+"from": 21,
+"type": "A",
+"why": "Rent is about young people living, and dying, with HIV."
+},
+"10019-11831": {
+"from": 10019,
+"type": "E",
+"why": "Appert's sealed, heated food kept; Pasteur showed why: heat kills the microbes."
+},
+"10176-11831": {
+"from": 11831,
+"type": "M",
+"why": "Pasteur's work on microbes paved the way for germ theory, which Koch confirmed."
+},
+"7127-7128": {
+"from": 7127,
+"type": "M",
+"why": "Blumenthal put the new science of cooking into practice in a restaurant kitchen."
+},
+"7128-22013": {
+"from": 7128,
+"type": "L",
+"why": "Ten years after opening, the Fat Duck was named the best restaurant in the world."
+},
+"20338-22013": {
+"from": 22013,
+"type": "E",
+"why": "Two experimental kitchens named the world's best, five years apart."
+},
+"7127-20340": {
+"from": 7127,
+"type": "E",
+"why": "Food science moved from the kitchen into the laboratory."
 }
 }
 }

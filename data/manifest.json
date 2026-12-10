@@ -92,8 +92,13 @@
    "icon": "🎮",
    "color": "#9fe84a"
   },
+  "fineart": {
+   "label": "Fine Art",
+   "icon": "🖼️",
+   "color": "#e8b8ff"
+  },
   "visualart": {
-   "label": "Visual Art",
+   "label": "Visual Art & Artists",
    "icon": "🎨",
    "color": "#c87de8"
   },
@@ -101,6 +106,11 @@
    "label": "Theatre & Performance",
    "icon": "🎭",
    "color": "#e85ca8"
+  },
+  "musicals": {
+   "label": "Musical Theatre",
+   "icon": "🎶",
+   "color": "#ff7a9a"
   },
   "music": {
    "label": "Music",

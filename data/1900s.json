@@ -499,7 +499,7 @@
    "month": 7,
    "day": 1,
    "precision": "year",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "Les Demoiselles d'Avignon",
    "body": "Pablo Picasso paints five women in broken, angular planes, with faces drawing on African and Iberian masks. It points the way to Cubism.",
    "wiki": "https://en.wikipedia.org/wiki/Les_Demoiselles_d'Avignon",
@@ -512,6 +512,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7100,
+   "year": 1907,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Kiss",
+   "body": "Klimt's lovers wrapped in gold leaf, painted in 1907 and 1908, at the height of his 'golden period'.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [
+    "Gustav_Klimt"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "year": 1908,
@@ -1637,6 +1657,28 @@
    "imageCredit": null
   },
   {
+   "id": 7101,
+   "year": 1915,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Black Square",
+   "body": "Malevich shows a black square on white in Petrograd, hung high in a corner where Russian homes hang an icon. Painting turns fully abstract.",
+   "wiki": "https://en.wikipedia.org/wiki/Black_Square_(painting)",
+   "image": null,
+   "imageCredit": null,
+   "place": "petrograd",
+   "people": [
+    "Kazimir_Malevich"
+   ],
+   "threads": [
+    5041
+   ],
+   "art": true
+  },
+  {
    "year": 1916,
    "month": 2,
    "day": 5,
@@ -1851,7 +1893,7 @@
    "month": 4,
    "day": 15,
    "precision": "month",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "Duchamp's Fountain",
    "body": "Marcel Duchamp submits a porcelain urinal signed 'R. Mutt' to an art exhibition in New York. It is rejected — and becomes one of the most influential works of modern art.",
    "wiki": "https://en.wikipedia.org/wiki/Fountain_(Duchamp)",
@@ -2734,6 +2776,26 @@
    "imageCredit": null
   },
   {
+   "id": 7102,
+   "year": 1923,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Bird in Space",
+   "body": "Brâncuși's polished bronze of a bird's flight. In 1928 an American court rules it is art, not a taxable piece of metal.",
+   "wiki": "https://en.wikipedia.org/wiki/Bird_in_Space",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Constantin_Brâncuși"
+   ],
+   "threads": [],
+   "art": true
+  },
+  {
    "year": 1923,
    "month": 9,
    "day": 1,
@@ -3271,6 +3333,26 @@
    "imageCredit": null
   },
   {
+   "id": 7120,
+   "year": 1927,
+   "month": 12,
+   "day": 27,
+   "precision": "day",
+   "domain": "musicals",
+   "position": "mid",
+   "title": "Show Boat",
+   "body": "Jerome Kern and Oscar Hammerstein's Show Boat opens on Broadway: a musical with a serious story, including racism on the Mississippi.",
+   "wiki": "https://en.wikipedia.org/wiki/Show_Boat",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Jerome_Kern",
+    "Oscar_Hammerstein_II"
+   ],
+   "threads": []
+  },
+  {
    "id": 6900,
    "year": 1927,
    "month": 12,
@@ -3289,6 +3371,26 @@
    "imageCredit": null,
    "people": [],
    "respondsTo": []
+  },
+  {
+   "id": 7103,
+   "year": 1928,
+   "month": 1,
+   "day": 11,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Abaporu",
+   "body": "Tarsila do Amaral's giant-footed figure inspires Brazil's Anthropophagic Manifesto: devour European art and make something Brazilian.",
+   "wiki": "https://en.wikipedia.org/wiki/Abaporu",
+   "image": null,
+   "imageCredit": null,
+   "place": "saopaulo",
+   "people": [
+    "Tarsila_do_Amaral"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "year": 1928,
@@ -3487,6 +3589,26 @@
    "imageCredit": null
   },
   {
+   "id": 7104,
+   "year": 1929,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Treachery of Images",
+   "body": "Magritte paints a pipe and writes under it 'Ceci n'est pas une pipe': this is not a pipe, only a picture of one.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Treachery_of_Images",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "René_Magritte"
+   ],
+   "threads": [],
+   "art": true
+  },
+  {
    "year": 1929,
    "month": 10,
    "day": 24,
@@ -3650,6 +3772,28 @@
    "imageCredit": null
   },
   {
+   "id": 7105,
+   "year": 1930,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "American Gothic",
+   "body": "Grant Wood's farmer and daughter with a pitchfork win a prize in Chicago and become one of the most parodied paintings.",
+   "wiki": "https://en.wikipedia.org/wiki/American_Gothic",
+   "image": null,
+   "imageCredit": null,
+   "place": "chicago",
+   "people": [
+    "Grant_Wood"
+   ],
+   "threads": [
+    5098
+   ],
+   "art": true
+  },
+  {
    "year": 1931,
    "month": 5,
    "day": 1,
@@ -3673,7 +3817,7 @@
    "month": 7,
    "day": 1,
    "precision": "year",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "Diego Rivera's Murals",
    "body": "Mexican muralist Diego Rivera, whose public walls tell Mexico's history from the side of workers and Indigenous people, is honoured with a solo show at New York's Museum of Modern Art.",
    "wiki": "https://en.wikipedia.org/wiki/Diego_Rivera",
@@ -3693,6 +3837,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7106,
+   "year": 1931,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Persistence of Memory",
+   "body": "Dalí's melting clocks in a dream landscape: the best-known Surrealist painting.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Salvador_Dalí"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "year": 1931,
@@ -4005,6 +4169,26 @@
    "imageCredit": null
   },
   {
+   "id": 7107,
+   "year": 1935,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Three Girls",
+   "body": "Back in India from Paris, Amrita Sher-Gil paints three young women in saris; it wins the Bombay Art Society's gold medal in 1937.",
+   "wiki": "https://en.wikipedia.org/wiki/Three_Girls_(painting)",
+   "image": null,
+   "imageCredit": null,
+   "place": "amritsar",
+   "people": [
+    "Amrita_Sher-Gil"
+   ],
+   "threads": [],
+   "art": true
+  },
+  {
    "year": 1935,
    "month": 9,
    "day": 15,
@@ -4218,7 +4402,7 @@
    "month": 6,
    "day": 15,
    "precision": "month",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "Guernica",
    "body": "Picasso paints a huge black, white and grey canvas of screaming people and animals for the Spanish pavilion at the Paris World's Fair.",
    "wiki": "https://en.wikipedia.org/wiki/Guernica_(Picasso)",
@@ -4597,6 +4781,28 @@
    "imageCredit": null
   },
   {
+   "id": 7108,
+   "year": 1939,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Two Fridas",
+   "body": "Frida Kahlo paints two versions of herself holding hands, their hearts exposed, the year she divorces Diego Rivera.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Two_Fridas",
+   "image": null,
+   "imageCredit": null,
+   "place": "mexicocity",
+   "people": [
+    "Frida_Kahlo"
+   ],
+   "threads": [
+    5110
+   ],
+   "art": true
+  },
+  {
    "year": 1939,
    "month": 9,
    "day": 1,
@@ -4851,6 +5057,28 @@
    ]
   },
   {
+   "id": 7109,
+   "year": 1942,
+   "month": 1,
+   "day": 15,
+   "precision": "month",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Nighthawks",
+   "body": "Edward Hopper's late-night diner, finished weeks after Pearl Harbor: loneliness in the American city.",
+   "wiki": "https://en.wikipedia.org/wiki/Nighthawks",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Edward_Hopper"
+   ],
+   "threads": [
+    5148
+   ],
+   "art": true
+  },
+  {
    "year": 1942,
    "month": 1,
    "day": 20,
@@ -4996,6 +5224,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7121,
+   "year": 1943,
+   "month": 3,
+   "day": 31,
+   "precision": "day",
+   "domain": "musicals",
+   "position": "mid",
+   "title": "Oklahoma!",
+   "body": "Rodgers and Hammerstein's first musical, where songs and dance move the story forward. It sets the pattern for decades.",
+   "wiki": "https://en.wikipedia.org/wiki/Oklahoma!",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Richard_Rodgers",
+    "Oscar_Hammerstein_II"
+   ],
+   "threads": [
+    7120
+   ]
   },
   {
    "year": 1943,
@@ -5647,6 +5897,23 @@
    "imageCredit": null
   },
   {
+   "id": 7122,
+   "year": 1947,
+   "month": 4,
+   "day": 6,
+   "precision": "day",
+   "domain": "musicals",
+   "position": "mid",
+   "title": "The First Tony Awards",
+   "body": "The American Theatre Wing gives its first awards for Broadway, named after the actress and producer Antoinette Perry.",
+   "wiki": "https://en.wikipedia.org/wiki/1st_Tony_Awards",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1947,
    "month": 4,
    "day": 15,
@@ -6278,6 +6545,26 @@
    ]
   },
   {
+   "id": 7110,
+   "year": 1950,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Autumn Rhythm",
+   "body": "Jackson Pollock drips and pours paint on a canvas laid on the floor: Abstract Expressionism at its peak.",
+   "wiki": "https://en.wikipedia.org/wiki/Autumn_Rhythm_(Number_30)",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Jackson_Pollock"
+   ],
+   "threads": [],
+   "art": true
+  },
+  {
    "year": 1951,
    "month": 7,
    "day": 1,
@@ -6371,6 +6658,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7111,
+   "year": 1952,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Chinese Girl",
+   "body": "Cape Town painter Vladimir Tretchikoff's blue-faced portrait becomes one of the best-selling art prints ever.",
+   "wiki": "https://en.wikipedia.org/wiki/Chinese_Girl",
+   "image": null,
+   "imageCredit": null,
+   "place": "capetown",
+   "people": [
+    "Vladimir_Tretchikoff"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "year": 1952,
@@ -7216,7 +7523,7 @@
    "month": 9,
    "day": 26,
    "precision": "day",
-   "domain": "theatre",
+   "domain": "musicals",
    "title": "West Side Story",
    "body": "Romeo and Juliet moves to the gang streets of New York's Upper West Side, with music by Leonard Bernstein and lyrics by Stephen Sondheim.",
    "wiki": "https://en.wikipedia.org/wiki/West_Side_Story",
@@ -7224,7 +7531,9 @@
    "people": [
     "Leonard_Bernstein"
    ],
-   "threads": [],
+   "threads": [
+    7121
+   ],
    "id": 5335,
    "position": "mid",
    "image": null,
@@ -7470,6 +7779,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7123,
+   "year": 1959,
+   "month": 2,
+   "day": 2,
+   "precision": "day",
+   "domain": "musicals",
+   "position": "mid",
+   "title": "King Kong",
+   "body": "An 'all-African jazz opera' about a boxer from Sophiatown opens at Wits University's Great Hall, one of the few venues allowed a mixed audience. It launches Miriam Makeba and Hugh Masekela.",
+   "wiki": "https://en.wikipedia.org/wiki/King_Kong_(1959_musical)",
+   "image": null,
+   "imageCredit": null,
+   "place": "johannesburg",
+   "people": [
+    "Todd_Matshikiza",
+    "Miriam_Makeba"
+   ],
+   "threads": [
+    5225
+   ]
   },
   {
    "year": 1959,
@@ -8003,7 +8334,7 @@
    "month": 7,
    "day": 1,
    "precision": "year",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "Warhol's Soup Cans",
    "body": "Andy Warhol shows 32 paintings of Campbell's soup cans in Los Angeles. Pop art makes the mass-produced everyday into art.",
    "wiki": "https://en.wikipedia.org/wiki/Campbell's_Soup_Cans",
@@ -8299,6 +8630,28 @@
    "imageCredit": null
   },
   {
+   "id": 7112,
+   "year": 1963,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Whaam!",
+   "body": "Roy Lichtenstein blows up a war comic panel into a giant painting, dots and all: Pop Art.",
+   "wiki": "https://en.wikipedia.org/wiki/Whaam!",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Roy_Lichtenstein"
+   ],
+   "threads": [
+    5304
+   ],
+   "art": true
+  },
+  {
    "year": 1963,
    "month": 8,
    "day": 28,
@@ -8592,6 +8945,26 @@
    ]
   },
   {
+   "id": 7113,
+   "year": 1965,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Kusama's Infinity Mirror Room",
+   "body": "Yayoi Kusama fills a mirrored room with polka-dotted forms that seem to go on forever.",
+   "wiki": "https://en.wikipedia.org/wiki/Infinity_Mirror_Rooms",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Yayoi_Kusama"
+   ],
+   "threads": [],
+   "art": true
+  },
+  {
    "year": 1965,
    "month": 10,
    "day": 1,
@@ -8868,6 +9241,26 @@
    "imageCredit": null
   },
   {
+   "id": 7114,
+   "year": 1967,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "A Bigger Splash",
+   "body": "David Hockney paints the splash of an unseen diver in a Los Angeles swimming pool.",
+   "wiki": "https://en.wikipedia.org/wiki/A_Bigger_Splash_(painting)",
+   "image": null,
+   "imageCredit": null,
+   "place": "la",
+   "people": [
+    "David_Hockney"
+   ],
+   "threads": [],
+   "art": true
+  },
+  {
    "year": 1967,
    "month": 10,
    "day": 9,
@@ -8966,6 +9359,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 7124,
+   "year": 1968,
+   "month": 4,
+   "day": 29,
+   "precision": "day",
+   "domain": "musicals",
+   "position": "mid",
+   "title": "Hair",
+   "body": "The 'American tribal love-rock musical' opens on Broadway, bringing the counterculture and the anti-war movement to the stage.",
+   "wiki": "https://en.wikipedia.org/wiki/Hair_(musical)",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    5275
+   ]
   },
   {
    "year": 1968,
@@ -12058,7 +12470,7 @@
    "month": 3,
    "day": 14,
    "precision": "day",
-   "domain": "visualart",
+   "domain": "fineart",
    "position": "mid",
    "title": "The Dinner Party",
    "body": "Judy Chicago's triangular banquet table, with 39 place settings for women of history and 999 more names on the porcelain floor, opens in San Francisco. A landmark of feminist art, built to answer women's erasure from the record.",
@@ -12993,7 +13405,7 @@
    "year": 1981,
    "month": 5,
    "day": 11,
-   "domain": "theatre",
+   "domain": "musicals",
    "position": "mid",
    "title": "Cats Opens in the West End",
    "body": "Andrew Lloyd Webber sets T. S. Eliot's poems to music at the New London Theatre. Critics are baffled; audiences queue for 21 years.",
@@ -13659,6 +14071,26 @@
    "threads": [
     2122
    ]
+  },
+  {
+   "id": 7115,
+   "year": 1982,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Basquiat's Skull",
+   "body": "Jean-Michel Basquiat paints a skull-like head. In 2017 it sells for US$110.5 million, then a record for an American artist.",
+   "wiki": "https://en.wikipedia.org/wiki/Untitled_(1982_Basquiat_painting)",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Jean-Michel_Basquiat"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "id": 1055,
@@ -14568,7 +15000,7 @@
    "year": 1984,
    "month": 3,
    "day": 27,
-   "domain": "theatre",
+   "domain": "musicals",
    "position": "lower",
    "title": "Starlight Express Opens",
    "body": "Lloyd Webber's trains-on-roller-skates spectacle opens at the Apollo Victoria, with the entire theatre rebuilt as a racetrack.",
@@ -15531,7 +15963,7 @@
    "year": 1985,
    "month": 10,
    "day": 8,
-   "domain": "theatre",
+   "domain": "musicals",
    "position": "lower",
    "title": "Les Misérables Opens in London",
    "body": "The RSC's musical of Hugo's novel opens at the Barbican to sniffy reviews — and becomes the longest-running musical in West End history.",
@@ -16077,7 +16509,7 @@
    "year": 1986,
    "month": 10,
    "day": 17,
-   "domain": "theatre",
+   "domain": "musicals",
    "position": "mid",
    "title": "Phantom of the Opera Opens in London",
    "body": "Andrew Lloyd Webber's The Phantom of the Opera opens at Her Majesty's Theatre. It becomes the longest-running show in Broadway history when it transfers to New York in 1988.",
@@ -16439,7 +16871,7 @@
    "month": 7,
    "day": 1,
    "precision": "year",
-   "domain": "theatre",
+   "domain": "musicals",
    "position": "mid",
    "title": "Sarafina!",
    "body": "Mbongeni Ngema's musical about schoolchildren in the Soweto uprising opens at the Market Theatre, then on Broadway. Its young cast sings mbaqanga and gospel about guns and classrooms.",
@@ -17009,6 +17441,26 @@
    "threads": [
     19
    ]
+  },
+  {
+   "id": 7127,
+   "year": 1988,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "food",
+   "position": "mid",
+   "title": "Molecular Gastronomy",
+   "body": "Physicist Nicholas Kurti and chemist Hervé This name a new science of what happens to food when it is cooked.",
+   "wiki": "https://en.wikipedia.org/wiki/Molecular_gastronomy",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Nicholas_Kurti",
+    "Hervé_This"
+   ],
+   "threads": []
   },
   {
    "id": 1116,
@@ -18417,6 +18869,28 @@
    ]
   },
   {
+   "id": 7116,
+   "year": 1991,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Esther Mahlangu's Art Car",
+   "body": "BMW commissions Ndebele artist Esther Mahlangu to paint a car. She is the first woman and the first African to make a BMW Art Car.",
+   "wiki": "https://en.wikipedia.org/wiki/Esther_Mahlangu",
+   "image": null,
+   "imageCredit": null,
+   "place": "botshabelo",
+   "people": [
+    "Esther_Mahlangu"
+   ],
+   "threads": [
+    2149
+   ],
+   "art": true
+  },
+  {
    "id": 2151,
    "year": 1991,
    "month": 7,
@@ -19775,6 +20249,27 @@
    ]
   },
   {
+   "id": 7128,
+   "year": 1995,
+   "month": 8,
+   "day": 16,
+   "precision": "day",
+   "domain": "food",
+   "position": "mid",
+   "title": "The Fat Duck Opens",
+   "body": "Heston Blumenthal opens a bistro in an old pub in Bray. Asking why cooks do what they do, he brings science and liquid nitrogen into the kitchen.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Fat_Duck",
+   "image": null,
+   "imageCredit": null,
+   "place": "bray",
+   "people": [
+    "Heston_Blumenthal"
+   ],
+   "threads": [
+    7127
+   ]
+  },
+  {
    "id": 2200,
    "year": 1995,
    "month": 8,
@@ -20022,6 +20517,27 @@
      "publisher": "The Irish Times",
      "url": "https://www.irishtimes.com/news/truth-commission-first-cases-heard-in-april-1996-1.1038747"
     }
+   ]
+  },
+  {
+   "id": 7125,
+   "year": 1996,
+   "month": 4,
+   "day": 29,
+   "precision": "day",
+   "domain": "musicals",
+   "position": "mid",
+   "title": "Rent",
+   "body": "Jonathan Larson's musical about young artists living with HIV moves to Broadway. Larson had died suddenly on the day of its first preview, months earlier.",
+   "wiki": "https://en.wikipedia.org/wiki/Rent_(musical)",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Jonathan_Larson"
+   ],
+   "threads": [
+    21
    ]
   },
   {
@@ -20426,6 +20942,25 @@
    ]
   },
   {
+   "id": 7126,
+   "year": 1997,
+   "month": 11,
+   "day": 13,
+   "precision": "day",
+   "domain": "musicals",
+   "position": "mid",
+   "title": "The Lion King",
+   "body": "Disney's stage musical opens on Broadway, with Zulu chants and music by South Africa's Lebo M. It becomes the highest-grossing Broadway show.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Lion_King_(musical)",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [
+    "Lebo_M"
+   ],
+   "threads": []
+  },
+  {
    "id": 2230,
    "year": 1997,
    "month": 12,
@@ -20458,6 +20993,26 @@
     "Leonardo_DiCaprio",
     "Kate_Winslet"
    ]
+  },
+  {
+   "id": 7117,
+   "year": 1998,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Angel of the North",
+   "body": "Antony Gormley's steel angel, 20 metres high with wings 54 metres wide, goes up beside the A1 in Gateshead.",
+   "wiki": "https://en.wikipedia.org/wiki/Angel_of_the_North",
+   "image": null,
+   "imageCredit": null,
+   "place": "gateshead",
+   "people": [
+    "Antony_Gormley"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "id": 2232,
@@ -20921,6 +21476,26 @@
    ],
    "art": true,
    "respondsTo": []
+  },
+  {
+   "id": 7118,
+   "year": 1999,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Maman",
+   "body": "Louise Bourgeois's giant steel spider, a tribute to her mother, a weaver.",
+   "wiki": "https://en.wikipedia.org/wiki/Maman_(sculpture)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Louise_Bourgeois"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "id": 2252,
@@ -24500,6 +25075,211 @@
    "name": "Cyril Ramaphosa",
    "desc": "President of South Africa",
    "wiki": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa"
+  },
+  "Jean-Honoré_Fragonard": {
+   "name": "Jean-Honoré Fragonard",
+   "desc": "French painter",
+   "wiki": "https://en.wikipedia.org/wiki/Jean-Honor%C3%A9_Fragonard"
+  },
+  "Thomas_Gainsborough": {
+   "name": "Thomas Gainsborough",
+   "desc": "English painter",
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Gainsborough"
+  },
+  "Jacques-Louis_David": {
+   "name": "Jacques-Louis David",
+   "desc": "French painter",
+   "wiki": "https://en.wikipedia.org/wiki/Jacques-Louis_David"
+  },
+  "Caspar_David_Friedrich": {
+   "name": "Caspar David Friedrich",
+   "desc": "German Romantic painter",
+   "wiki": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+  },
+  "Théodore_Géricault": {
+   "name": "Théodore Géricault",
+   "desc": "French painter",
+   "wiki": "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
+  },
+  "John_Constable": {
+   "name": "John Constable",
+   "desc": "English painter",
+   "wiki": "https://en.wikipedia.org/wiki/John_Constable"
+  },
+  "J._M._W._Turner": {
+   "name": "J. M. W. Turner",
+   "desc": "English painter",
+   "wiki": "https://en.wikipedia.org/wiki/J._M._W._Turner"
+  },
+  "Hiroshige": {
+   "name": "Hiroshige",
+   "desc": "Japanese woodblock artist",
+   "wiki": "https://en.wikipedia.org/wiki/Hiroshige"
+  },
+  "Auguste_Rodin": {
+   "name": "Auguste Rodin",
+   "desc": "French sculptor",
+   "wiki": "https://en.wikipedia.org/wiki/Auguste_Rodin"
+  },
+  "Georges_Seurat": {
+   "name": "Georges Seurat",
+   "desc": "French painter",
+   "wiki": "https://en.wikipedia.org/wiki/Georges_Seurat"
+  },
+  "Paul_Gauguin": {
+   "name": "Paul Gauguin",
+   "desc": "French painter",
+   "wiki": "https://en.wikipedia.org/wiki/Paul_Gauguin"
+  },
+  "Gustav_Klimt": {
+   "name": "Gustav Klimt",
+   "desc": "Austrian painter",
+   "wiki": "https://en.wikipedia.org/wiki/Gustav_Klimt"
+  },
+  "Kazimir_Malevich": {
+   "name": "Kazimir Malevich",
+   "desc": "Russian painter",
+   "wiki": "https://en.wikipedia.org/wiki/Kazimir_Malevich"
+  },
+  "Constantin_Brâncuși": {
+   "name": "Constantin Brâncuși",
+   "desc": "Romanian sculptor",
+   "wiki": "https://en.wikipedia.org/wiki/Constantin_Br%C3%A2ncu%C8%99i"
+  },
+  "Tarsila_do_Amaral": {
+   "name": "Tarsila do Amaral",
+   "desc": "Brazilian painter",
+   "wiki": "https://en.wikipedia.org/wiki/Tarsila_do_Amaral"
+  },
+  "René_Magritte": {
+   "name": "René Magritte",
+   "desc": "Belgian painter",
+   "wiki": "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte"
+  },
+  "Grant_Wood": {
+   "name": "Grant Wood",
+   "desc": "American painter",
+   "wiki": "https://en.wikipedia.org/wiki/Grant_Wood"
+  },
+  "Salvador_Dalí": {
+   "name": "Salvador Dalí",
+   "desc": "Spanish painter",
+   "wiki": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+  },
+  "Amrita_Sher-Gil": {
+   "name": "Amrita Sher-Gil",
+   "desc": "Hungarian-Indian painter",
+   "wiki": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil"
+  },
+  "Edward_Hopper": {
+   "name": "Edward Hopper",
+   "desc": "American painter",
+   "wiki": "https://en.wikipedia.org/wiki/Edward_Hopper"
+  },
+  "Jackson_Pollock": {
+   "name": "Jackson Pollock",
+   "desc": "American painter",
+   "wiki": "https://en.wikipedia.org/wiki/Jackson_Pollock"
+  },
+  "Vladimir_Tretchikoff": {
+   "name": "Vladimir Tretchikoff",
+   "desc": "Cape Town painter",
+   "wiki": "https://en.wikipedia.org/wiki/Vladimir_Tretchikoff"
+  },
+  "Roy_Lichtenstein": {
+   "name": "Roy Lichtenstein",
+   "desc": "American pop artist",
+   "wiki": "https://en.wikipedia.org/wiki/Roy_Lichtenstein"
+  },
+  "Yayoi_Kusama": {
+   "name": "Yayoi Kusama",
+   "desc": "Japanese artist",
+   "wiki": "https://en.wikipedia.org/wiki/Yayoi_Kusama"
+  },
+  "David_Hockney": {
+   "name": "David Hockney",
+   "desc": "English painter",
+   "wiki": "https://en.wikipedia.org/wiki/David_Hockney"
+  },
+  "Jean-Michel_Basquiat": {
+   "name": "Jean-Michel Basquiat",
+   "desc": "American painter",
+   "wiki": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat"
+  },
+  "Esther_Mahlangu": {
+   "name": "Esther Mahlangu",
+   "desc": "South African Ndebele artist",
+   "wiki": "https://en.wikipedia.org/wiki/Esther_Mahlangu"
+  },
+  "Antony_Gormley": {
+   "name": "Antony Gormley",
+   "desc": "English sculptor",
+   "wiki": "https://en.wikipedia.org/wiki/Antony_Gormley"
+  },
+  "Louise_Bourgeois": {
+   "name": "Louise Bourgeois",
+   "desc": "French-American sculptor",
+   "wiki": "https://en.wikipedia.org/wiki/Louise_Bourgeois"
+  },
+  "El_Anatsui": {
+   "name": "El Anatsui",
+   "desc": "Ghanaian sculptor",
+   "wiki": "https://en.wikipedia.org/wiki/El_Anatsui"
+  },
+  "Kehinde_Wiley": {
+   "name": "Kehinde Wiley",
+   "desc": "American painter",
+   "wiki": "https://en.wikipedia.org/wiki/Kehinde_Wiley"
+  },
+  "Marina_Abramović": {
+   "name": "Marina Abramović",
+   "desc": "Serbian performance artist",
+   "wiki": "https://en.wikipedia.org/wiki/Marina_Abramovi%C4%87"
+  },
+  "Jerome_Kern": {
+   "name": "Jerome Kern",
+   "desc": "American composer",
+   "wiki": "https://en.wikipedia.org/wiki/Jerome_Kern"
+  },
+  "Oscar_Hammerstein_II": {
+   "name": "Oscar Hammerstein II",
+   "desc": "American lyricist",
+   "wiki": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II"
+  },
+  "Richard_Rodgers": {
+   "name": "Richard Rodgers",
+   "desc": "American composer",
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Rodgers"
+  },
+  "Todd_Matshikiza": {
+   "name": "Todd Matshikiza",
+   "desc": "South African composer and journalist",
+   "wiki": "https://en.wikipedia.org/wiki/Todd_Matshikiza"
+  },
+  "Jonathan_Larson": {
+   "name": "Jonathan Larson",
+   "desc": "American composer",
+   "wiki": "https://en.wikipedia.org/wiki/Jonathan_Larson"
+  },
+  "Lebo_M": {
+   "name": "Lebo M",
+   "desc": "South African composer and singer",
+   "wiki": "https://en.wikipedia.org/wiki/Lebo_M"
+  },
+  "Heston_Blumenthal": {
+   "name": "Heston Blumenthal",
+   "desc": "English chef",
+   "wiki": "https://en.wikipedia.org/wiki/Heston_Blumenthal"
+  },
+  "Nicholas_Kurti": {
+   "name": "Nicholas Kurti",
+   "desc": "Hungarian-born physicist",
+   "wiki": "https://en.wikipedia.org/wiki/Nicholas_Kurti"
+  },
+  "Hervé_This": {
+   "name": "Hervé This",
+   "desc": "French physical chemist",
+   "wiki": "https://en.wikipedia.org/wiki/Herv%C3%A9_This"
   }
  },
  "places": {
@@ -27010,6 +27790,36 @@
    "country": "United Kingdom",
    "lat": 51.52,
    "lon": -0.06
+  },
+  "saintremy": {
+   "name": "Saint-Rémy-de-Provence",
+   "country": "France",
+   "lat": 43.79,
+   "lon": 4.83
+  },
+  "gateshead": {
+   "name": "Gateshead",
+   "country": "United Kingdom",
+   "lat": 54.91,
+   "lon": -1.59
+  },
+  "botshabelo": {
+   "name": "Botshabelo, Mpumalanga",
+   "country": "South Africa",
+   "lat": -25.65,
+   "lon": 29.37
+  },
+  "bray": {
+   "name": "Bray, Berkshire",
+   "country": "United Kingdom",
+   "lat": 51.51,
+   "lon": -0.7
+  },
+  "venice": {
+   "name": "Venice",
+   "country": "Italy",
+   "lat": 45.44,
+   "lon": 12.33
   }
  }
 }

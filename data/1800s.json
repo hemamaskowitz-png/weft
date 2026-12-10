@@ -771,7 +771,7 @@
    "month": 7,
    "day": 1,
    "precision": "year",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "The Third of May 1808",
    "body": "Goya paints the French firing squad and its victims, one with arms flung wide. It has been called the first modern painting of war.",
    "wiki": "https://en.wikipedia.org/wiki/The_Third_of_May_1808",
@@ -1067,6 +1067,26 @@
    "imageCredit": null
   },
   {
+   "id": 11820,
+   "year": 1818,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Wanderer above the Sea of Fog",
+   "body": "Caspar David Friedrich's lone figure on a rocky peak, painted in about 1818, becomes the image of Romanticism.",
+   "wiki": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Caspar_David_Friedrich"
+   ],
+   "threads": [],
+   "art": true
+  },
+  {
    "year": 1818,
    "month": 9,
    "day": 15,
@@ -1145,6 +1165,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 11821,
+   "year": 1819,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Raft of the Medusa",
+   "body": "Géricault shows survivors of a French shipwreck abandoned on a raft, a scandal the government wanted forgotten.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Théodore_Géricault"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "year": 1819,
@@ -1242,6 +1282,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 11822,
+   "year": 1821,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Hay Wain",
+   "body": "John Constable's farm cart crossing a Suffolk stream. Ignored in London, it wins a gold medal in Paris in 1824.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Hay_Wain",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "John_Constable"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "year": 1821,
@@ -1840,7 +1900,7 @@
    "month": 10,
    "day": 15,
    "precision": "month",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "Liberty Leading the People",
    "body": "Delacroix paints a bare-breasted Liberty carrying the tricolour over the barricades of the July Revolution.",
    "wiki": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People",
@@ -1884,7 +1944,7 @@
    "month": 7,
    "day": 1,
    "precision": "year",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "The Great Wave",
    "body": "Around 1831, Hokusai publishes a woodblock print of a huge wave about to crash over boats, with Mount Fuji tiny in the distance.",
    "wiki": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
@@ -2245,6 +2305,28 @@
    "place": "boston",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 11823,
+   "year": 1839,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Fighting Temeraire",
+   "body": "Turner paints a warship that fought at Trafalgar being towed by a steam tug to be broken up: the age of sail giving way to steam.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "J._M._W._Turner"
+   ],
+   "threads": [
+    10011
+   ],
+   "art": true
   },
   {
    "year": 1839,
@@ -3382,6 +3464,28 @@
    "imageCredit": null
   },
   {
+   "id": 11824,
+   "year": 1856,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "One Hundred Famous Views of Edo",
+   "body": "Hiroshige begins his last great series of woodblock prints of Edo, now Tokyo. Van Gogh later copies two of them.",
+   "wiki": "https://en.wikipedia.org/wiki/One_Hundred_Famous_Views_of_Edo",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [
+    "Hiroshige"
+   ],
+   "threads": [
+    10063
+   ],
+   "art": true
+  },
+  {
    "year": 1856,
    "month": 7,
    "day": 12,
@@ -3936,6 +4040,28 @@
    "imageCredit": null
   },
   {
+   "id": 11825,
+   "year": 1863,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Olympia",
+   "body": "Manet paints a nude who stares straight at the viewer. Shown in 1865, it causes an uproar.",
+   "wiki": "https://en.wikipedia.org/wiki/Olympia_(Manet)",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Édouard_Manet"
+   ],
+   "threads": [
+    10126
+   ],
+   "art": true
+  },
+  {
    "year": 1863,
    "month": 7,
    "day": 12,
@@ -4031,6 +4157,27 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 11831,
+   "year": 1864,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "food",
+   "position": "mid",
+   "title": "Pasteurisation",
+   "body": "Louis Pasteur shows that gently heating wine kills the microbes that spoil it. The method, later used for milk, is named after him.",
+   "wiki": "https://en.wikipedia.org/wiki/Pasteurization",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Louis_Pasteur"
+   ],
+   "threads": [
+    10019
+   ]
   },
   {
    "year": 1864,
@@ -4484,7 +4631,7 @@
    "month": 7,
    "day": 1,
    "precision": "year",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "The Execution of Emperor Maximilian",
    "body": "Manet paints the firing squad several times over, dressing the soldiers like French troops. The French government bans the work from being shown.",
    "wiki": "https://en.wikipedia.org/wiki/The_Execution_of_Emperor_Maximilian",
@@ -4801,6 +4948,26 @@
    "imageCredit": null
   },
   {
+   "id": 11826,
+   "year": 1872,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Impression, Sunrise",
+   "body": "Monet's misty view of Le Havre harbour. A critic mocks its title, and the name 'Impressionism' sticks.",
+   "wiki": "https://en.wikipedia.org/wiki/Impression,_Sunrise",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Claude_Monet"
+   ],
+   "threads": [],
+   "art": true
+  },
+  {
    "year": 1872,
    "month": 11,
    "day": 30,
@@ -4909,7 +5076,8 @@
     "Claude_Monet"
    ],
    "threads": [
-    10126
+    10126,
+    11826
    ],
    "id": 10157,
    "position": "mid",
@@ -5433,6 +5601,26 @@
    "imageCredit": null
   },
   {
+   "id": 11827,
+   "year": 1880,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Thinker",
+   "body": "Rodin designs a seated figure lost in thought for his Gates of Hell; cast on its own, it becomes one of the most famous sculptures.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Thinker",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Auguste_Rodin"
+   ],
+   "threads": [],
+   "art": true
+  },
+  {
    "id": 11807,
    "year": 1880,
    "month": 11,
@@ -5607,7 +5795,8 @@
     "Robert_Koch"
    ],
    "threads": [
-    10136
+    10136,
+    11831
    ],
    "id": 10176,
    "position": "mid",
@@ -5717,6 +5906,26 @@
    "threads": [
     11800
    ]
+  },
+  {
+   "id": 11828,
+   "year": 1884,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "A Sunday on La Grande Jatte",
+   "body": "Seurat begins his huge painting of Parisians by the Seine, built from tiny dots of colour.",
+   "wiki": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Georges_Seurat"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "year": 1884,
@@ -6100,7 +6309,7 @@
    "month": 8,
    "day": 15,
    "precision": "month",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "Van Gogh's Sunflowers",
    "body": "In Arles, waiting for Gauguin to join him, Vincent van Gogh paints sunflowers in a vase to decorate his room.",
    "wiki": "https://en.wikipedia.org/wiki/Sunflowers_(Van_Gogh_series)",
@@ -6172,6 +6381,29 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 11829,
+   "year": 1889,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Starry Night",
+   "body": "Painted from memory at the asylum in Saint-Rémy, where Van Gogh had admitted himself.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Starry_Night",
+   "image": null,
+   "imageCredit": null,
+   "place": "saintremy",
+   "people": [
+    "Vincent_van_Gogh"
+   ],
+   "threads": [
+    10192,
+    11824
+   ],
+   "art": true
   },
   {
    "year": 1889,
@@ -6364,7 +6596,7 @@
    "month": 7,
    "day": 1,
    "precision": "year",
-   "domain": "visualart",
+   "domain": "fineart",
    "title": "The Scream",
    "body": "Edvard Munch paints a figure clutching its face under a blood-red sky, from his memory of feeling 'an infinite scream passing through nature'.",
    "wiki": "https://en.wikipedia.org/wiki/The_Scream",
@@ -6897,6 +7129,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 11830,
+   "year": 1897,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Where Do We Come From?",
+   "body": "In Tahiti, Gauguin paints his largest work, which he meant as his last statement on life.",
+   "wiki": "https://en.wikipedia.org/wiki/Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F",
+   "image": null,
+   "imageCredit": null,
+   "place": "tahiti",
+   "people": [
+    "Paul_Gauguin"
+   ],
+   "threads": [],
+   "art": true
   },
   {
    "year": 1897,
@@ -8372,6 +8624,211 @@
    "name": "Cyril Ramaphosa",
    "desc": "President of South Africa",
    "wiki": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa"
+  },
+  "Jean-Honoré_Fragonard": {
+   "name": "Jean-Honoré Fragonard",
+   "desc": "French painter",
+   "wiki": "https://en.wikipedia.org/wiki/Jean-Honor%C3%A9_Fragonard"
+  },
+  "Thomas_Gainsborough": {
+   "name": "Thomas Gainsborough",
+   "desc": "English painter",
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Gainsborough"
+  },
+  "Jacques-Louis_David": {
+   "name": "Jacques-Louis David",
+   "desc": "French painter",
+   "wiki": "https://en.wikipedia.org/wiki/Jacques-Louis_David"
+  },
+  "Caspar_David_Friedrich": {
+   "name": "Caspar David Friedrich",
+   "desc": "German Romantic painter",
+   "wiki": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+  },
+  "Théodore_Géricault": {
+   "name": "Théodore Géricault",
+   "desc": "French painter",
+   "wiki": "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
+  },
+  "John_Constable": {
+   "name": "John Constable",
+   "desc": "English painter",
+   "wiki": "https://en.wikipedia.org/wiki/John_Constable"
+  },
+  "J._M._W._Turner": {
+   "name": "J. M. W. Turner",
+   "desc": "English painter",
+   "wiki": "https://en.wikipedia.org/wiki/J._M._W._Turner"
+  },
+  "Hiroshige": {
+   "name": "Hiroshige",
+   "desc": "Japanese woodblock artist",
+   "wiki": "https://en.wikipedia.org/wiki/Hiroshige"
+  },
+  "Auguste_Rodin": {
+   "name": "Auguste Rodin",
+   "desc": "French sculptor",
+   "wiki": "https://en.wikipedia.org/wiki/Auguste_Rodin"
+  },
+  "Georges_Seurat": {
+   "name": "Georges Seurat",
+   "desc": "French painter",
+   "wiki": "https://en.wikipedia.org/wiki/Georges_Seurat"
+  },
+  "Paul_Gauguin": {
+   "name": "Paul Gauguin",
+   "desc": "French painter",
+   "wiki": "https://en.wikipedia.org/wiki/Paul_Gauguin"
+  },
+  "Gustav_Klimt": {
+   "name": "Gustav Klimt",
+   "desc": "Austrian painter",
+   "wiki": "https://en.wikipedia.org/wiki/Gustav_Klimt"
+  },
+  "Kazimir_Malevich": {
+   "name": "Kazimir Malevich",
+   "desc": "Russian painter",
+   "wiki": "https://en.wikipedia.org/wiki/Kazimir_Malevich"
+  },
+  "Constantin_Brâncuși": {
+   "name": "Constantin Brâncuși",
+   "desc": "Romanian sculptor",
+   "wiki": "https://en.wikipedia.org/wiki/Constantin_Br%C3%A2ncu%C8%99i"
+  },
+  "Tarsila_do_Amaral": {
+   "name": "Tarsila do Amaral",
+   "desc": "Brazilian painter",
+   "wiki": "https://en.wikipedia.org/wiki/Tarsila_do_Amaral"
+  },
+  "René_Magritte": {
+   "name": "René Magritte",
+   "desc": "Belgian painter",
+   "wiki": "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte"
+  },
+  "Grant_Wood": {
+   "name": "Grant Wood",
+   "desc": "American painter",
+   "wiki": "https://en.wikipedia.org/wiki/Grant_Wood"
+  },
+  "Salvador_Dalí": {
+   "name": "Salvador Dalí",
+   "desc": "Spanish painter",
+   "wiki": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+  },
+  "Amrita_Sher-Gil": {
+   "name": "Amrita Sher-Gil",
+   "desc": "Hungarian-Indian painter",
+   "wiki": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil"
+  },
+  "Edward_Hopper": {
+   "name": "Edward Hopper",
+   "desc": "American painter",
+   "wiki": "https://en.wikipedia.org/wiki/Edward_Hopper"
+  },
+  "Jackson_Pollock": {
+   "name": "Jackson Pollock",
+   "desc": "American painter",
+   "wiki": "https://en.wikipedia.org/wiki/Jackson_Pollock"
+  },
+  "Vladimir_Tretchikoff": {
+   "name": "Vladimir Tretchikoff",
+   "desc": "Cape Town painter",
+   "wiki": "https://en.wikipedia.org/wiki/Vladimir_Tretchikoff"
+  },
+  "Roy_Lichtenstein": {
+   "name": "Roy Lichtenstein",
+   "desc": "American pop artist",
+   "wiki": "https://en.wikipedia.org/wiki/Roy_Lichtenstein"
+  },
+  "Yayoi_Kusama": {
+   "name": "Yayoi Kusama",
+   "desc": "Japanese artist",
+   "wiki": "https://en.wikipedia.org/wiki/Yayoi_Kusama"
+  },
+  "David_Hockney": {
+   "name": "David Hockney",
+   "desc": "English painter",
+   "wiki": "https://en.wikipedia.org/wiki/David_Hockney"
+  },
+  "Jean-Michel_Basquiat": {
+   "name": "Jean-Michel Basquiat",
+   "desc": "American painter",
+   "wiki": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat"
+  },
+  "Esther_Mahlangu": {
+   "name": "Esther Mahlangu",
+   "desc": "South African Ndebele artist",
+   "wiki": "https://en.wikipedia.org/wiki/Esther_Mahlangu"
+  },
+  "Antony_Gormley": {
+   "name": "Antony Gormley",
+   "desc": "English sculptor",
+   "wiki": "https://en.wikipedia.org/wiki/Antony_Gormley"
+  },
+  "Louise_Bourgeois": {
+   "name": "Louise Bourgeois",
+   "desc": "French-American sculptor",
+   "wiki": "https://en.wikipedia.org/wiki/Louise_Bourgeois"
+  },
+  "El_Anatsui": {
+   "name": "El Anatsui",
+   "desc": "Ghanaian sculptor",
+   "wiki": "https://en.wikipedia.org/wiki/El_Anatsui"
+  },
+  "Kehinde_Wiley": {
+   "name": "Kehinde Wiley",
+   "desc": "American painter",
+   "wiki": "https://en.wikipedia.org/wiki/Kehinde_Wiley"
+  },
+  "Marina_Abramović": {
+   "name": "Marina Abramović",
+   "desc": "Serbian performance artist",
+   "wiki": "https://en.wikipedia.org/wiki/Marina_Abramovi%C4%87"
+  },
+  "Jerome_Kern": {
+   "name": "Jerome Kern",
+   "desc": "American composer",
+   "wiki": "https://en.wikipedia.org/wiki/Jerome_Kern"
+  },
+  "Oscar_Hammerstein_II": {
+   "name": "Oscar Hammerstein II",
+   "desc": "American lyricist",
+   "wiki": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II"
+  },
+  "Richard_Rodgers": {
+   "name": "Richard Rodgers",
+   "desc": "American composer",
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Rodgers"
+  },
+  "Todd_Matshikiza": {
+   "name": "Todd Matshikiza",
+   "desc": "South African composer and journalist",
+   "wiki": "https://en.wikipedia.org/wiki/Todd_Matshikiza"
+  },
+  "Jonathan_Larson": {
+   "name": "Jonathan Larson",
+   "desc": "American composer",
+   "wiki": "https://en.wikipedia.org/wiki/Jonathan_Larson"
+  },
+  "Lebo_M": {
+   "name": "Lebo M",
+   "desc": "South African composer and singer",
+   "wiki": "https://en.wikipedia.org/wiki/Lebo_M"
+  },
+  "Heston_Blumenthal": {
+   "name": "Heston Blumenthal",
+   "desc": "English chef",
+   "wiki": "https://en.wikipedia.org/wiki/Heston_Blumenthal"
+  },
+  "Nicholas_Kurti": {
+   "name": "Nicholas Kurti",
+   "desc": "Hungarian-born physicist",
+   "wiki": "https://en.wikipedia.org/wiki/Nicholas_Kurti"
+  },
+  "Hervé_This": {
+   "name": "Hervé This",
+   "desc": "French physical chemist",
+   "wiki": "https://en.wikipedia.org/wiki/Herv%C3%A9_This"
   }
  },
  "places": {
@@ -9706,6 +10163,36 @@
    "country": "United Kingdom",
    "lat": 51.52,
    "lon": -0.06
+  },
+  "saintremy": {
+   "name": "Saint-Rémy-de-Provence",
+   "country": "France",
+   "lat": 43.79,
+   "lon": 4.83
+  },
+  "gateshead": {
+   "name": "Gateshead",
+   "country": "United Kingdom",
+   "lat": 54.91,
+   "lon": -1.59
+  },
+  "botshabelo": {
+   "name": "Botshabelo, Mpumalanga",
+   "country": "South Africa",
+   "lat": -25.65,
+   "lon": 29.37
+  },
+  "bray": {
+   "name": "Bray, Berkshire",
+   "country": "United Kingdom",
+   "lat": 51.51,
+   "lon": -0.7
+  },
+  "venice": {
+   "name": "Venice",
+   "country": "Italy",
+   "lat": 45.44,
+   "lon": 12.33
   }
  }
 }

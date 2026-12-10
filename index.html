@@ -995,7 +995,7 @@ const GROUPS = [
   { name: 'POWER & MONEY',  keys: ['politics','conflict','economics','law'] },
   { name: 'SCIENCE',        keys: ['space','physics','biology','earth','disasters'] },
   { name: 'MAKING & MOVING',keys: ['tech','transport','exploration','games'] },
-  { name: 'ARTS',           keys: ['visualart','theatre','music','film','literature','architecture','fashion'] },
+  { name: 'ARTS',           keys: ['fineart','visualart','theatre','musicals','music','film','literature','architecture','fashion'] },
   { name: 'LIFE',           keys: ['food','religion','sport','people','society','language'] },
 ];
 // ── TIME SCALE ─────────────────────────────────────────────────────────────────
@@ -1292,20 +1292,28 @@ function mountMine() {
 // ── SPANS ──────────────────────────────────────────────────────────────────────
 // Things that grow rather than happen, like languages: a slightly thicker strand under the lane that fades in
 // from nothing and is solid once established. Its events still sit on the lane as ordinary dots.
+// All languages share the one Language lane. A language's band is hidden until one of its moments is picked,
+// then it fades in along the lane under that moment, with its name at the start.
+let spanGroups = [];
 function buildSpans(laneYZ) {
-  (WeftWho.spans ? WeftWho.spans() : []).forEach((sp, i) => {
+  spanGroups = [];
+  (WeftWho.spans ? WeftWho.spans() : []).forEach(sp => {
     const L = laneYZ[sp.lane]; if (!L) return;
     const col = new THREE.Color(DOMAINS[sp.lane].color);
-    const y = L.y - 7 - i * 5, z = L.z + 6;
+    const y = L.y - 5, z = L.z;
+    const grp = new THREE.Group(); grp.visible = false; grp.userData.events = new Set(sp.events || []);
+    world.add(grp); spanGroups.push(grp);
+    const add = world.add.bind(world); world.add = o => grp.add(o);
     const t0 = Math.max(sp.from, T0), t1 = Math.max(sp.full, t0 + 1), tEnd = sp.to ? Math.min(sp.to, TNOW) : TNOW;
     const N = 14;   // fade-in drawn as short pieces of rising strength
     for (let k = 0; k < N; k++) {
       const ta = t0 + (t1 - t0) * k / N, tb = t0 + (t1 - t0) * (k + 1) / N;
-      addSpanPiece(xOfT(ta), xOfT(tb), y, z, col, 0.03 + 0.34 * (k + 1) / N);
+      addSpanPiece(xOfT(ta), xOfT(tb), y, z, col, 0.05 + 0.6 * (k + 1) / N);
     }
-    if (tEnd > t1) addSpanPiece(xOfT(t1), xOfT(tEnd), y, z, col, 0.38);
-    const lab = textSprite(sp.title, { size: 22, color: DOMAINS[sp.lane].color });
-    lab.position.set(xOfT(t1) + lab.scale.x / 2 + 6, y - 5, z); world.add(lab);
+    if (tEnd > t1) addSpanPiece(xOfT(t1), xOfT(tEnd), y, z, col, 0.65);
+    const lab = textSprite(sp.title + ' \u2192', { size: 22, color: DOMAINS[sp.lane].color });
+    lab.position.set(xOfT(t0) + lab.scale.x / 2 + 6, y - 7, z); world.add(lab);
+    world.add = add;
   });
 }
 // three fine strands side by side: reads as a slightly thicker thread, but never swells into a beam up close
@@ -1412,6 +1420,7 @@ function refreshThreads() {
     else op = !on ? l.userData.baseOp : (ia && ib) ? Math.max(0.55, l.userData.baseOp) : (ia || ib) ? Math.max(0.3, l.userData.baseOp) : 0.015;
     l.material.opacity = op;
   });
+  spanGroups.forEach(g => { g.visible = lit != null && g.userData.events.has(lit); });
   // the dots at the far ends of a lit dot's threads swell a little, so you can see where they lead
   litMeshes.forEach(m => { if (m !== hovered) m.scale.setScalar(1); }); litMeshes = [];
   if (lit != null) {
