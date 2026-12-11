@@ -8196,6 +8196,326 @@
 "from": 40532,
 "type": "L",
 "why": "Brandenburg's rise from Fehrbellin led to a crown."
+},
+"41321-41333": {
+"from": 41321,
+"type": "L",
+"why": "Oglethorpe founded Georgia's first town."
+},
+"41313-41333": {
+"from": 41313,
+"type": "E",
+"why": "Salzburg's exiled Protestants found refuge in Georgia."
+},
+"41331-41383": {
+"from": 41331,
+"type": "L",
+"why": "The war ended with the Treaty of Vienna."
+},
+"41331-41342": {
+"from": 41331,
+"type": "L",
+"why": "The war brought Spain back into southern Italy."
+},
+"12122-41343": {
+"from": 41343,
+"type": "E",
+"why": "Revival in England and America in the 1730s."
+},
+"41042-41350": {
+"from": 41042,
+"type": "E",
+"why": "Freedom of the press in colonial America."
+},
+"40621-41350": {
+"from": 40621,
+"type": "E",
+"why": "Press freedom: England in 1695, New York in 1735."
+},
+"41142-41301": {
+"from": 41142,
+"type": "E",
+"why": "Temperature scales: Fahrenheit, Réaumur, Celsius."
+},
+"41301-41420": {
+"from": 41301,
+"type": "E",
+"why": "Temperature scales of the 1700s."
+},
+"41120-41362": {
+"from": 41120,
+"type": "L",
+"why": "Twenty years after England's last witch trial, the law changed."
+},
+"12170-41380": {
+"from": 41380,
+"type": "L",
+"why": "Herculaneum came first, then Pompeii."
+},
+"41390-41412": {
+"from": 41390,
+"type": "L",
+"why": "Britain's war with Spain led to the attack on Cartagena."
+},
+"41400-41401": {
+"from": 41401,
+"type": "L",
+"why": "Frederick attacked as soon as Maria Theresa inherited."
+},
+"41130-41401": {
+"from": 41130,
+"type": "L",
+"why": "The Pragmatic Sanction let Maria Theresa inherit."
+},
+"41400-41424": {
+"from": 41400,
+"type": "L",
+"why": "Austria gave up Silesia at Breslau."
+},
+"41424-41480": {
+"from": 41424,
+"type": "E",
+"why": "The War of the Austrian Succession."
+},
+"41451-41480": {
+"from": 41451,
+"type": "E",
+"why": "The War of the Austrian Succession."
+},
+"41452-41480": {
+"from": 41452,
+"type": "L",
+"why": "Louisbourg was handed back to France in 1748."
+},
+"41461-41480": {
+"from": 41461,
+"type": "L",
+"why": "Madras was handed back to Britain in 1748."
+},
+"41452-41580": {
+"from": 41452,
+"type": "E",
+"why": "Louisbourg changed hands twice."
+},
+"41452-41491": {
+"from": 41452,
+"type": "A",
+"why": "Britain built Halifax to counter Louisbourg."
+},
+"12613-41450": {
+"from": 41450,
+"type": "L",
+"why": "The Jacobite rising ended at Culloden."
+},
+"41150-41450": {
+"from": 41150,
+"type": "E",
+"why": "The Jacobite risings."
+},
+"41251-41410": {
+"from": 41251,
+"type": "L",
+"why": "Bering's second expedition reached Alaska."
+},
+"41280-41410": {
+"from": 41280,
+"type": "L",
+"why": "Bering's search for America."
+},
+"41402-41422": {
+"from": 41402,
+"type": "L",
+"why": "Fielding began Joseph Andrews as a parody of Pamela."
+},
+"41402-41472": {
+"from": 41402,
+"type": "E",
+"why": "Richardson's novels in letters."
+},
+"305-41430": {
+"from": 41430,
+"type": "L",
+"why": "Jefferson grew up to draft the Declaration."
+},
+"12045-41510": {
+"from": 41510,
+"type": "L",
+"why": "Franklin's electrical letters led to the kite experiment."
+},
+"41294-41510": {
+"from": 41294,
+"type": "E",
+"why": "Early electrical experiments."
+},
+"41211-41481": {
+"from": 41211,
+"type": "E",
+"why": "Montesquieu's two great books."
+},
+"41360-41482": {
+"from": 41360,
+"type": "E",
+"why": "Euler's mathematics."
+},
+"12069-41502": {
+"from": 41502,
+"type": "L",
+"why": "The new border led to the Guaraní War."
+},
+"12028-41513": {
+"from": 41513,
+"type": "L",
+"why": "Clive's rise from Arcot led to Plassey."
+},
+"12028-41560": {
+"from": 41560,
+"type": "L",
+"why": "Clive retook Calcutta and won at Plassey."
+},
+"41540-41551": {
+"from": 41540,
+"type": "L",
+"why": "The war Washington started brought Braddock's army."
+},
+"12131-41540": {
+"from": 41540,
+"type": "L",
+"why": "The clash in Pennsylvania grew into a world war."
+},
+"41551-41582": {
+"from": 41551,
+"type": "L",
+"why": "After Braddock's defeat, the British finally took Fort Duquesne."
+},
+"41572-41580": {
+"from": 41572,
+"type": "E",
+"why": "The war for North America."
+},
+"12046-41580": {
+"from": 41580,
+"type": "L",
+"why": "Louisbourg opened the way to Quebec."
+},
+"12131-41562": {
+"from": 41562,
+"type": "L",
+"why": "The new alliances shaped the Seven Years' War."
+},
+"12131-41571": {
+"from": 12131,
+"type": "E",
+"why": "Frederick's greatest victory."
+},
+"12131-41581": {
+"from": 12131,
+"type": "E",
+"why": "The Seven Years' War in Europe."
+},
+"12131-41591": {
+"from": 12131,
+"type": "E",
+"why": "The Seven Years' War."
+},
+"12131-41592": {
+"from": 12131,
+"type": "E",
+"why": "Britain's year of victories, 1759."
+},
+"305-41541": {
+"from": 41541,
+"type": "E",
+"why": "Colonial unity, first proposed at Albany."
+},
+"40016-41550": {
+"from": 40016,
+"type": "E",
+"why": "Acadia, from French settlement to expulsion."
+},
+"302-41593": {
+"from": 41593,
+"type": "L",
+"why": "Smith's first book came seventeen years before The Wealth of Nations."
+},
+"41232-41593": {
+"from": 41232,
+"type": "L",
+"why": "Adam Smith grew up to write moral philosophy."
+},
+"302-41583": {
+"from": 41583,
+"type": "M",
+"why": "Smith met Quesnay and learned from the physiocrats."
+},
+"41323-41561": {
+"from": 41323,
+"type": "E",
+"why": "Haydn and Mozart, friends and the great composers of Vienna."
+},
+"301-41374": {
+"from": 41374,
+"type": "L",
+"why": "Paine grew up to write Common Sense."
+},
+"41322-41540": {
+"from": 41322,
+"type": "L",
+"why": "Washington's first command started a war."
+},
+"41243-41552": {
+"from": 41243,
+"type": "E",
+"why": "Russia's first academy and university."
+},
+"12145-41490": {
+"from": 41490,
+"type": "L",
+"why": "Goethe grew up to write Werther."
+},
+"12028-41421": {
+"from": 41421,
+"type": "E",
+"why": "Bengal weakened by Maratha raids before Plassey."
+},
+"12080-41504": {
+"from": 12080,
+"type": "L",
+"why": "Qing control of Tibet, set in 1720, tightened after the riot."
+},
+"12041-41361": {
+"from": 41361,
+"type": "L",
+"why": "Qianlong's armies destroyed the Dzungars."
+},
+"12083-41361": {
+"from": 41361,
+"type": "L",
+"why": "Qianlong limited Western trade to Canton."
+},
+"41221-41361": {
+"from": 41221,
+"type": "L",
+"why": "Yongzheng's son Qianlong took the throne."
+},
+"41253-41303": {
+"from": 41253,
+"type": "E",
+"why": "Russia's empresses of the 1700s."
+},
+"41303-41411": {
+"from": 41303,
+"type": "E",
+"why": "Russia's empresses of the 1700s."
+},
+"41392-41492": {
+"from": 41392,
+"type": "E",
+"why": "Handel supported the Foundling Hospital with concerts."
+},
+"12128-41460": {
+"from": 41460,
+"type": "E",
+"why": "Great earthquakes of the mid-1700s."
 }
 }
 }

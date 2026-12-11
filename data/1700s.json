@@ -3100,6 +3100,78 @@
    ]
   },
   {
+   "id": 41303,
+   "year": 1730,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Empress Anna",
+   "body": "Russia's nobles offer the throne to Anna, on terms limiting her power. She tears them up.",
+   "wiki": "https://en.wikipedia.org/wiki/Anna_of_Russia",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [],
+   "threads": [
+    41253
+   ]
+  },
+  {
+   "id": 41300,
+   "year": 1730,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Dōjima Rice Exchange",
+   "body": "The shogunate licenses Osaka's rice exchange, where traders deal in rice to be delivered later: one of the first futures markets.",
+   "wiki": "https://en.wikipedia.org/wiki/D%C5%8Djima_Rice_Exchange",
+   "image": null,
+   "imageCredit": null,
+   "place": "osaka",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41301,
+   "year": 1730,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The Réaumur Scale",
+   "body": "René de Réaumur sets out a temperature scale with water freezing at 0 and boiling at 80.",
+   "wiki": "https://en.wikipedia.org/wiki/R%C3%A9aumur_scale",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    41142
+   ]
+  },
+  {
+   "id": 41302,
+   "year": 1730,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "The Seasons",
+   "body": "James Thomson completes his long poem on the year, a model for nature poetry.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Seasons_(Thomson)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 12606,
    "year": 1730,
    "month": 9,
@@ -3117,6 +3189,74 @@
    "threads": [
     12020
    ]
+  },
+  {
+   "id": 41310,
+   "year": 1731,
+   "month": 1,
+   "day": 15,
+   "precision": "month",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Gentleman's Magazine",
+   "body": "Edward Cave starts a monthly miscellany and calls it a 'magazine', the first use of the word in that sense.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Gentleman's_Magazine",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41311,
+   "year": 1731,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "transport",
+   "position": "mid",
+   "title": "The Octant",
+   "body": "John Hadley shows a mirror instrument for measuring the angle of the sun or stars at sea.",
+   "wiki": "https://en.wikipedia.org/wiki/Octant_(instrument)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41312,
+   "year": 1731,
+   "month": 7,
+   "day": 1,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Library Company",
+   "body": "Benjamin Franklin and friends found a subscription library in Philadelphia.",
+   "wiki": "https://en.wikipedia.org/wiki/Library_Company_of_Philadelphia",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41314,
+   "year": 1731,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Manon Lescaut",
+   "body": "The Abbé Prévost's novel of a young man ruined by love.",
+   "wiki": "https://en.wikipedia.org/wiki/Manon_Lescaut",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1731,
@@ -3139,6 +3279,108 @@
    "imageCredit": null
   },
   {
+   "id": 41313,
+   "year": 1731,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Salzburg Protestants",
+   "body": "The Archbishop of Salzburg orders about 20,000 Protestants out of his lands. Many go to Prussia, some to Georgia.",
+   "wiki": "https://en.wikipedia.org/wiki/Salzburg_Protestants",
+   "image": null,
+   "imageCredit": null,
+   "place": "salzburg",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41322,
+   "year": 1732,
+   "month": 2,
+   "day": 22,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "George Washington Born",
+   "body": "Washington is born in Westmoreland County, Virginia.",
+   "wiki": "https://en.wikipedia.org/wiki/George_Washington",
+   "image": null,
+   "imageCredit": null,
+   "place": "westmoreland",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41323,
+   "year": 1732,
+   "month": 3,
+   "day": 31,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Haydn Born",
+   "body": "Joseph Haydn, later 'father of the symphony', is born in Rohrau, Austria.",
+   "wiki": "https://en.wikipedia.org/wiki/Joseph_Haydn",
+   "image": null,
+   "imageCredit": null,
+   "place": "rohrau",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41321,
+   "year": 1732,
+   "month": 6,
+   "day": 9,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Georgia Chartered",
+   "body": "George II charters Georgia, a colony meant for debtors and as a buffer against Spanish Florida.",
+   "wiki": "https://en.wikipedia.org/wiki/Province_of_Georgia",
+   "image": null,
+   "imageCredit": null,
+   "place": "savannah",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41324,
+   "year": 1732,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Kyōhō Famine",
+   "body": "Locusts destroy rice crops in western Japan, and famine follows.",
+   "wiki": "https://en.wikipedia.org/wiki/Ky%C5%8Dh%C5%8D_famine",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41320,
+   "year": 1732,
+   "month": 12,
+   "day": 7,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "Covent Garden Opens",
+   "body": "John Rich opens his theatre at Covent Garden, now the Royal Opera House site.",
+   "wiki": "https://en.wikipedia.org/wiki/Royal_Opera_House",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 12607,
    "year": 1732,
    "month": 12,
@@ -3155,6 +3397,94 @@
    "people": [
     "Benjamin_Franklin"
    ],
+   "threads": []
+  },
+  {
+   "id": 41333,
+   "year": 1733,
+   "month": 2,
+   "day": 12,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Savannah Founded",
+   "body": "James Oglethorpe lands with settlers and founds Savannah, with the agreement of the Yamacraw leader Tomochichi.",
+   "wiki": "https://en.wikipedia.org/wiki/James_Oglethorpe",
+   "image": null,
+   "imageCredit": null,
+   "place": "savannah",
+   "people": [],
+   "threads": [
+    41313,
+    41321
+   ]
+  },
+  {
+   "id": 41332,
+   "year": 1733,
+   "month": 5,
+   "day": 17,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Molasses Act",
+   "body": "Britain taxes molasses from French islands, a tax its American colonists largely smuggle around.",
+   "wiki": "https://en.wikipedia.org/wiki/Molasses_Act",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41330,
+   "year": 1733,
+   "month": 5,
+   "day": 26,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Flying Shuttle",
+   "body": "John Kay patents a shuttle that lets one weaver do the work of two. It speeds up the textile industry.",
+   "wiki": "https://en.wikipedia.org/wiki/Flying_shuttle",
+   "image": null,
+   "imageCredit": null,
+   "place": "bury",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41331,
+   "year": 1733,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The War of the Polish Succession",
+   "body": "Europe goes to war over who should be king of Poland.",
+   "wiki": "https://en.wikipedia.org/wiki/War_of_the_Polish_Succession",
+   "image": null,
+   "imageCredit": null,
+   "place": "warsaw",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41334,
+   "year": 1733,
+   "month": 8,
+   "day": 28,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "La Serva Padrona",
+   "body": "Pergolesi's short comic opera, about a maid who tricks her master into marriage, is first played in Naples.",
+   "wiki": "https://en.wikipedia.org/wiki/La_serva_padrona",
+   "image": null,
+   "imageCredit": null,
+   "place": "naples",
+   "people": [],
    "threads": []
   },
   {
@@ -3175,6 +3505,25 @@
    "imageCredit": null
   },
   {
+   "id": 41342,
+   "year": 1734,
+   "month": 5,
+   "day": 25,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Bitonto",
+   "body": "Spain wins southern Italy from Austria. Charles of Bourbon becomes king of Naples.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Bitonto",
+   "image": null,
+   "imageCredit": null,
+   "place": "bitonto",
+   "people": [],
+   "threads": [
+    41331
+   ]
+  },
+  {
    "id": 12608,
    "year": 1734,
    "month": 7,
@@ -3191,6 +3540,57 @@
    "people": [
     "Voltaire"
    ],
+   "threads": []
+  },
+  {
+   "id": 41340,
+   "year": 1734,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "society",
+   "position": "mid",
+   "title": "Göttingen University",
+   "body": "The University of Göttingen opens, soon a leader of the German Enlightenment.",
+   "wiki": "https://en.wikipedia.org/wiki/University_of_G%C3%B6ttingen",
+   "image": null,
+   "imageCredit": null,
+   "place": "gottingen",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41341,
+   "year": 1734,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "An Essay on Man",
+   "body": "Alexander Pope completes his philosophical poem: 'Whatever is, is right'.",
+   "wiki": "https://en.wikipedia.org/wiki/An_Essay_on_Man",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41343,
+   "year": 1734,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Great Awakening",
+   "body": "Revival breaks out in Northampton, Massachusetts, under Jonathan Edwards, and spreads through the colonies.",
+   "wiki": "https://en.wikipedia.org/wiki/First_Great_Awakening",
+   "image": null,
+   "imageCredit": null,
+   "place": "northampton_ma",
+   "people": [],
    "threads": []
   },
   {
@@ -3234,6 +3634,60 @@
    "imageCredit": null
   },
   {
+   "id": 41352,
+   "year": 1735,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "Measuring the Earth",
+   "body": "French scientists set out for Peru (now Ecuador) to measure the Earth's shape at the equator.",
+   "wiki": "https://en.wikipedia.org/wiki/French_Geodesic_Mission",
+   "image": null,
+   "imageCredit": null,
+   "place": "quito",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41350,
+   "year": 1735,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Zenger Trial",
+   "body": "A New York jury acquits the printer John Peter Zenger of libel because what he printed was true.",
+   "wiki": "https://en.wikipedia.org/wiki/John_Peter_Zenger",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    40621,
+    41042
+   ]
+  },
+  {
+   "id": 41353,
+   "year": 1735,
+   "month": 8,
+   "day": 23,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Les Indes Galantes",
+   "body": "Rameau's spectacular opera-ballet, set in Turkey, Peru, Persia and North America.",
+   "wiki": "https://en.wikipedia.org/wiki/Les_Indes_galantes",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 12609,
    "year": 1736,
    "month": 3,
@@ -3250,6 +3704,112 @@
    "people": [
     "Nader_Shah"
    ],
+   "threads": []
+  },
+  {
+   "id": 41362,
+   "year": 1736,
+   "month": 6,
+   "day": 24,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The End of Witchcraft Trials",
+   "body": "Britain's new Witchcraft Act comes into force: people may now only be charged with pretending to use magic.",
+   "wiki": "https://en.wikipedia.org/wiki/Witchcraft_Act_1735",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41120
+   ]
+  },
+  {
+   "id": 41360,
+   "year": 1736,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The Seven Bridges of Königsberg",
+   "body": "Leonhard Euler proves you can't cross all seven of Königsberg's bridges once each, founding graph theory.",
+   "wiki": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
+   "image": null,
+   "imageCredit": null,
+   "place": "konigsberg",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41361,
+   "year": 1736,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Qianlong Emperor",
+   "body": "Qianlong begins a 60-year reign, when Qing China reaches its greatest size.",
+   "wiki": "https://en.wikipedia.org/wiki/Qianlong_Emperor",
+   "image": null,
+   "imageCredit": null,
+   "place": "beijing",
+   "people": [],
+   "threads": [
+    41221
+   ]
+  },
+  {
+   "id": 41363,
+   "year": 1736,
+   "month": 9,
+   "day": 7,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Porteous Riots",
+   "body": "An Edinburgh mob drags Captain Porteous from jail and lynches him for ordering his men to fire on a crowd.",
+   "wiki": "https://en.wikipedia.org/wiki/Porteous_Riots",
+   "image": null,
+   "imageCredit": null,
+   "place": "edinburgh",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41374,
+   "year": 1737,
+   "month": 1,
+   "day": 29,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Thomas Paine Born",
+   "body": "The future author of Common Sense is born in Thetford, England.",
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Paine",
+   "image": null,
+   "imageCredit": null,
+   "place": "thetford",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41372,
+   "year": 1737,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Marathas Reach Delhi",
+   "body": "The Maratha general Baji Rao raids the outskirts of Delhi.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1737)",
+   "image": null,
+   "imageCredit": null,
+   "place": "newdelhi",
+   "people": [],
    "threads": []
   },
   {
@@ -3270,6 +3830,74 @@
    "threads": []
   },
   {
+   "id": 41373,
+   "year": 1737,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Ochakov Taken",
+   "body": "Russian forces storm the Ottoman fortress of Ochakov on the Black Sea.",
+   "wiki": "https://en.wikipedia.org/wiki/Siege_of_Ochakov_(1737)",
+   "image": null,
+   "imageCredit": null,
+   "place": "ochakiv",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41370,
+   "year": 1737,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Calcutta Cyclone",
+   "body": "A cyclone and flood strike Calcutta. Reported deaths vary widely and are uncertain.",
+   "wiki": "https://en.wikipedia.org/wiki/1737_Calcutta_cyclone",
+   "image": null,
+   "imageCredit": null,
+   "place": "kolkata",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41371,
+   "year": 1737,
+   "month": 11,
+   "day": 4,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "The Teatro di San Carlo",
+   "body": "Naples opens the San Carlo, now the oldest working opera house in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Teatro_di_San_Carlo",
+   "image": null,
+   "imageCredit": null,
+   "place": "naples",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41382,
+   "year": 1738,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Vaucanson's Automata",
+   "body": "Jacques de Vaucanson shows a life-size mechanical flute player; his digesting duck follows.",
+   "wiki": "https://en.wikipedia.org/wiki/Jacques_de_Vaucanson",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1738,
    "month": 5,
    "day": 24,
@@ -3282,11 +3910,66 @@
    "people": [
     "John_Wesley"
    ],
-   "threads": [],
+   "threads": [
+    41343
+   ],
    "id": 12122,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41380,
+   "year": 1738,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Herculaneum Uncovered",
+   "body": "Workers digging for the king of Naples begin uncovering Herculaneum, buried by Vesuvius in AD 79.",
+   "wiki": "https://en.wikipedia.org/wiki/Herculaneum",
+   "image": null,
+   "imageCredit": null,
+   "place": "herculaneum",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41381,
+   "year": 1738,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Hydrodynamica",
+   "body": "Daniel Bernoulli shows that faster-flowing fluids have lower pressure, the principle that later explains how wings lift.",
+   "wiki": "https://en.wikipedia.org/wiki/Hydrodynamica",
+   "image": null,
+   "imageCredit": null,
+   "place": "basel",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41383,
+   "year": 1738,
+   "month": 11,
+   "day": 18,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Vienna",
+   "body": "The war over the Polish crown ends. Lorraine passes towards France.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1738)",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": [
+    41331
+   ]
   },
   {
    "year": 1739,
@@ -3329,6 +4012,23 @@
    "imageCredit": null
   },
   {
+   "id": 41391,
+   "year": 1739,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "society",
+   "position": "mid",
+   "title": "A Treatise of Human Nature",
+   "body": "David Hume's first book argues that reason is 'the slave of the passions'.",
+   "wiki": "https://en.wikipedia.org/wiki/A_Treatise_of_Human_Nature",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1739,
    "month": 9,
    "day": 9,
@@ -3344,6 +4044,40 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41390,
+   "year": 1739,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The War of Jenkins' Ear",
+   "body": "Britain goes to war with Spain, citing a captain whose ear was cut off by Spanish coastguards.",
+   "wiki": "https://en.wikipedia.org/wiki/War_of_Jenkins'_Ear",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41392,
+   "year": 1739,
+   "month": 10,
+   "day": 17,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Foundling Hospital",
+   "body": "Thomas Coram gets a charter for a home for abandoned babies in London. Handel and Hogarth support it.",
+   "wiki": "https://en.wikipedia.org/wiki/Foundling_Hospital",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1740,
@@ -3403,6 +4137,80 @@
    "imageCredit": null
   },
   {
+   "id": 41401,
+   "year": 1740,
+   "month": 10,
+   "day": 20,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Maria Theresa",
+   "body": "Twenty-three-year-old Maria Theresa inherits the Habsburg lands. Her neighbours attack at once.",
+   "wiki": "https://en.wikipedia.org/wiki/Maria_Theresa",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": [
+    41130
+   ]
+  },
+  {
+   "id": 41402,
+   "year": 1740,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Pamela",
+   "body": "Samuel Richardson's novel in letters about a servant girl resisting her master is a huge success.",
+   "wiki": "https://en.wikipedia.org/wiki/Pamela%3B_or,_Virtue_Rewarded",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41400,
+   "year": 1740,
+   "month": 12,
+   "day": 16,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Frederick Invades Silesia",
+   "body": "Frederick the Great seizes the rich Austrian province of Silesia.",
+   "wiki": "https://en.wikipedia.org/wiki/First_Silesian_War",
+   "image": null,
+   "imageCredit": null,
+   "place": "wroclaw",
+   "people": [],
+   "threads": [
+    41401
+   ]
+  },
+  {
+   "id": 41412,
+   "year": 1741,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Cartagena de Indias",
+   "body": "Spain's Blas de Lezo beats off a huge British attack on Cartagena.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Cartagena_de_Indias",
+   "image": null,
+   "imageCredit": null,
+   "place": "cartagena",
+   "people": [],
+   "threads": [
+    41390
+   ]
+  },
+  {
    "year": 1741,
    "month": 7,
    "day": 8,
@@ -3422,6 +4230,62 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41410,
+   "year": 1741,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Bering Reaches Alaska",
+   "body": "Vitus Bering's expedition reaches Alaska. On the way back he dies, shipwrecked, on an island that now bears his name.",
+   "wiki": "https://en.wikipedia.org/wiki/Vitus_Bering",
+   "image": null,
+   "imageCredit": null,
+   "place": "kayakisland",
+   "people": [],
+   "threads": [
+    41251,
+    41280
+   ]
+  },
+  {
+   "id": 41413,
+   "year": 1741,
+   "month": 8,
+   "day": 10,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Colachel",
+   "body": "The Indian kingdom of Travancore defeats the Dutch East India Company.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Colachel",
+   "image": null,
+   "imageCredit": null,
+   "place": "colachel",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41411,
+   "year": 1741,
+   "month": 12,
+   "day": 6,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Empress Elizabeth",
+   "body": "Peter the Great's daughter Elizabeth seizes Russia's throne in a palace coup.",
+   "wiki": "https://en.wikipedia.org/wiki/Elizabeth_of_Russia",
+   "image": null,
+   "imageCredit": null,
+   "place": "stpetersburg",
+   "people": [],
+   "threads": [
+    41303
+   ]
   },
   {
    "year": 1742,
@@ -3445,6 +4309,114 @@
    "imageCredit": null
   },
   {
+   "id": 41424,
+   "year": 1742,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Breslau",
+   "body": "Austria hands most of Silesia to Prussia.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Breslau",
+   "image": null,
+   "imageCredit": null,
+   "place": "wroclaw",
+   "people": [],
+   "threads": [
+    41400
+   ]
+  },
+  {
+   "id": 41420,
+   "year": 1742,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The Celsius Scale",
+   "body": "Anders Celsius proposes a 100-degree temperature scale. It is later turned upside down to the one used today.",
+   "wiki": "https://en.wikipedia.org/wiki/Celsius",
+   "image": null,
+   "imageCredit": null,
+   "place": "uppsala",
+   "people": [],
+   "threads": [
+    41301
+   ]
+  },
+  {
+   "id": 41421,
+   "year": 1742,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Marathas Raid Bengal",
+   "body": "Maratha horsemen begin years of raids on Bengal.",
+   "wiki": "https://en.wikipedia.org/wiki/Maratha_invasions_of_Bengal",
+   "image": null,
+   "imageCredit": null,
+   "place": "bengal",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41422,
+   "year": 1742,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Joseph Andrews",
+   "body": "Henry Fielding's comic novel starts as a parody of Pamela.",
+   "wiki": "https://en.wikipedia.org/wiki/Joseph_Andrews",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41402
+   ]
+  },
+  {
+   "id": 41423,
+   "year": 1742,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "games",
+   "position": "mid",
+   "title": "Hoyle on Whist",
+   "body": "Edmond Hoyle publishes rules for the card game whist. 'According to Hoyle' enters the language.",
+   "wiki": "https://en.wikipedia.org/wiki/Edmond_Hoyle",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41430,
+   "year": 1743,
+   "month": 4,
+   "day": 13,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Thomas Jefferson Born",
+   "body": "Jefferson is born at Shadwell in Virginia.",
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+   "image": null,
+   "imageCredit": null,
+   "place": "shadwell",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 12611,
    "year": 1743,
    "month": 6,
@@ -3458,6 +4430,74 @@
    "image": null,
    "imageCredit": null,
    "place": null,
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41432,
+   "year": 1743,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The American Philosophical Society",
+   "body": "Franklin founds a society in Philadelphia for 'useful knowledge'.",
+   "wiki": "https://en.wikipedia.org/wiki/American_Philosophical_Society",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41433,
+   "year": 1743,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Åbo",
+   "body": "Sweden loses more of Finland to Russia.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_%C3%85bo",
+   "image": null,
+   "imageCredit": null,
+   "place": "turku",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41431,
+   "year": 1743,
+   "month": 8,
+   "day": 26,
+   "precision": "day",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Lavoisier Born",
+   "body": "Antoine Lavoisier, the future founder of modern chemistry, is born in Paris.",
+   "wiki": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41440,
+   "year": 1744,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Anson Returns",
+   "body": "George Anson returns from a voyage round the world with Spanish treasure; most of his men died on the way.",
+   "wiki": "https://en.wikipedia.org/wiki/Anson's_voyage_around_the_world",
+   "image": null,
+   "imageCredit": null,
+   "place": "portsmouth",
    "people": [],
    "threads": []
   },
@@ -3501,6 +4541,110 @@
    "imageCredit": null
   },
   {
+   "id": 41442,
+   "year": 1744,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "A Little Pretty Pocket-Book",
+   "body": "John Newbery publishes a book for children to enjoy. It includes a rhyme about 'base-ball'.",
+   "wiki": "https://en.wikipedia.org/wiki/A_Little_Pretty_Pocket-Book",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41441,
+   "year": 1744,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Treaty of Lancaster",
+   "body": "The Iroquois Six Nations sign a treaty with Virginia, Maryland and Pennsylvania.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Lancaster",
+   "image": null,
+   "imageCredit": null,
+   "place": "lancaster_pa",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41451,
+   "year": 1745,
+   "month": 5,
+   "day": 11,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Fontenoy",
+   "body": "France's Maurice de Saxe beats the British and their allies.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Fontenoy",
+   "image": null,
+   "imageCredit": null,
+   "place": "fontenoy",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41452,
+   "year": 1745,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Louisbourg Taken",
+   "body": "New England militia capture the French fortress of Louisbourg.",
+   "wiki": "https://en.wikipedia.org/wiki/Siege_of_Louisbourg_(1745)",
+   "image": null,
+   "imageCredit": null,
+   "place": "louisbourg",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41453,
+   "year": 1745,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Madame de Pompadour",
+   "body": "Jeanne Poisson becomes Louis XV's mistress, and a patron of the arts and of the Encyclopédie.",
+   "wiki": "https://en.wikipedia.org/wiki/Madame_de_Pompadour",
+   "image": null,
+   "imageCredit": null,
+   "place": "versailles",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41450,
+   "year": 1745,
+   "month": 9,
+   "day": 21,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Prestonpans",
+   "body": "Bonnie Prince Charlie's Jacobite army routs government troops in minutes.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Prestonpans",
+   "image": null,
+   "imageCredit": null,
+   "place": "prestonpans",
+   "people": [],
+   "threads": [
+    41150
+   ]
+  },
+  {
    "id": 12612,
    "year": 1745,
    "month": 10,
@@ -3518,6 +4662,23 @@
    "threads": []
   },
   {
+   "id": 41463,
+   "year": 1746,
+   "month": 3,
+   "day": 30,
+   "precision": "day",
+   "domain": "visualart",
+   "position": "mid",
+   "title": "Goya Born",
+   "body": "Francisco Goya is born in the village of Fuendetodos in Aragon.",
+   "wiki": "https://en.wikipedia.org/wiki/Francisco_Goya",
+   "image": null,
+   "imageCredit": null,
+   "place": "fuendetodos",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 12613,
    "year": 1746,
    "month": 4,
@@ -3531,6 +4692,129 @@
    "image": null,
    "imageCredit": null,
    "place": null,
+   "people": [],
+   "threads": [
+    41450
+   ]
+  },
+  {
+   "id": 41461,
+   "year": 1746,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The French Take Madras",
+   "body": "French forces capture Madras from the British.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Madras",
+   "image": null,
+   "imageCredit": null,
+   "place": "chennai",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41462,
+   "year": 1746,
+   "month": 10,
+   "day": 22,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "Princeton Founded",
+   "body": "The College of New Jersey, later Princeton, is chartered.",
+   "wiki": "https://en.wikipedia.org/wiki/Princeton_University",
+   "image": null,
+   "imageCredit": null,
+   "place": "princeton",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41460,
+   "year": 1746,
+   "month": 10,
+   "day": 28,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Lima Earthquake",
+   "body": "An earthquake and tsunami destroy Lima and its port, Callao.",
+   "wiki": "https://en.wikipedia.org/wiki/1746_Lima%E2%80%93Callao_earthquake",
+   "image": null,
+   "imageCredit": null,
+   "place": "lima",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41470,
+   "year": 1747,
+   "month": 5,
+   "day": 20,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Lind's Scurvy Trial",
+   "body": "James Lind tests six treatments for scurvy on sailors. Those given oranges and lemons recover: one of the first controlled trials.",
+   "wiki": "https://en.wikipedia.org/wiki/James_Lind",
+   "image": null,
+   "imageCredit": null,
+   "place": "portsmouth",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41471,
+   "year": 1747,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "food",
+   "position": "mid",
+   "title": "Sugar From Beets",
+   "body": "Andreas Marggraf finds that beets contain the same sugar as cane.",
+   "wiki": "https://en.wikipedia.org/wiki/Andreas_Sigismund_Marggraf",
+   "image": null,
+   "imageCredit": null,
+   "place": "berlin",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41472,
+   "year": 1747,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Clarissa",
+   "body": "Samuel Richardson begins publishing Clarissa, one of the longest novels in English.",
+   "wiki": "https://en.wikipedia.org/wiki/Clarissa",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41402
+   ]
+  },
+  {
+   "id": 41473,
+   "year": 1747,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "society",
+   "position": "mid",
+   "title": "Man a Machine",
+   "body": "La Mettrie argues that humans are machines, with no soul apart from the body.",
+   "wiki": "https://en.wikipedia.org/wiki/Man_a_Machine",
+   "image": null,
+   "imageCredit": null,
+   "place": "leiden",
    "people": [],
    "threads": []
   },
@@ -3566,11 +4850,51 @@
    "wiki": "https://en.wikipedia.org/wiki/Pompeii",
    "place": "pompeii",
    "people": [],
-   "threads": [],
+   "threads": [
+    41380
+   ],
    "id": 12170,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41481,
+   "year": 1748,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Spirit of the Laws",
+   "body": "Montesquieu argues for separating the powers of government. The US Constitution later follows him.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Spirit_of_Law",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva",
+   "people": [],
+   "threads": [
+    41211
+   ]
+  },
+  {
+   "id": 41482,
+   "year": 1748,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Euler's Introduction to Analysis",
+   "body": "Euler's book puts the number e and the sine and cosine at the heart of mathematics.",
+   "wiki": "https://en.wikipedia.org/wiki/Introductio_in_analysin_infinitorum",
+   "image": null,
+   "imageCredit": null,
+   "place": "lausanne",
+   "people": [],
+   "threads": [
+    41360
+   ]
   },
   {
    "year": 1748,
@@ -3596,6 +4920,28 @@
    "imageCredit": null
   },
   {
+   "id": 41480,
+   "year": 1748,
+   "month": 10,
+   "day": 18,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Aix-la-Chapelle",
+   "body": "The War of the Austrian Succession ends. Madras goes back to Britain, Louisbourg to France.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Aix-la-Chapelle_(1748)",
+   "image": null,
+   "imageCredit": null,
+   "place": "aachen",
+   "people": [],
+   "threads": [
+    41424,
+    41451,
+    41452,
+    41461
+   ]
+  },
+  {
    "id": 12614,
    "year": 1749,
    "month": 2,
@@ -3613,6 +4959,44 @@
    "threads": []
   },
   {
+   "id": 41492,
+   "year": 1749,
+   "month": 4,
+   "day": 27,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Music for the Royal Fireworks",
+   "body": "Handel's music accompanies fireworks in London's Green Park, part of which catch fire.",
+   "wiki": "https://en.wikipedia.org/wiki/Music_for_the_Royal_Fireworks",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41392
+   ]
+  },
+  {
+   "id": 41491,
+   "year": 1749,
+   "month": 6,
+   "day": 21,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Halifax Founded",
+   "body": "Britain founds Halifax in Nova Scotia to counter French Louisbourg.",
+   "wiki": "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia",
+   "image": null,
+   "imageCredit": null,
+   "place": "halifax",
+   "people": [],
+   "threads": [
+    41452
+   ]
+  },
+  {
    "id": 12615,
    "year": 1749,
    "month": 7,
@@ -3626,6 +5010,40 @@
    "image": null,
    "imageCredit": null,
    "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41490,
+   "year": 1749,
+   "month": 8,
+   "day": 28,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Goethe Born",
+   "body": "Johann Wolfgang von Goethe is born in Frankfurt.",
+   "wiki": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe",
+   "image": null,
+   "imageCredit": null,
+   "place": "frankfurt",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41502,
+   "year": 1750,
+   "month": 1,
+   "day": 13,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Madrid",
+   "body": "Spain and Portugal redraw their South American borders, which leads to the Guaraní War.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Madrid_(1750)",
+   "image": null,
+   "imageCredit": null,
+   "place": "madrid",
    "people": [],
    "threads": []
   },
@@ -3664,6 +5082,93 @@
    ]
   },
   {
+   "id": 41500,
+   "year": 1750,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "society",
+   "position": "mid",
+   "title": "Rousseau's First Discourse",
+   "body": "Rousseau wins a prize arguing that the arts and sciences have corrupted morals.",
+   "wiki": "https://en.wikipedia.org/wiki/Discourse_on_the_Arts_and_Sciences",
+   "image": null,
+   "imageCredit": null,
+   "place": "dijon",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41503,
+   "year": 1750,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Iron Act",
+   "body": "Britain limits iron finishing in its American colonies to protect English makers.",
+   "wiki": "https://en.wikipedia.org/wiki/Iron_Act",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41504,
+   "year": 1750,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Lhasa Riot",
+   "body": "Tibetans kill the Qing residents in Lhasa. Qing troops restore control.",
+   "wiki": "https://en.wikipedia.org/wiki/Lhasa_riot_of_1750",
+   "image": null,
+   "imageCredit": null,
+   "place": "lhasa",
+   "people": [],
+   "threads": [
+    12080
+   ]
+  },
+  {
+   "id": 41501,
+   "year": 1750,
+   "month": 11,
+   "day": 18,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "Westminster Bridge",
+   "body": "London's second bridge over the Thames opens.",
+   "wiki": "https://en.wikipedia.org/wiki/Westminster_Bridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41511,
+   "year": 1751,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Gin Lane",
+   "body": "Hogarth's prints set the misery of gin-soaked London against healthy Beer Street.",
+   "wiki": "https://en.wikipedia.org/wiki/Beer_Street_and_Gin_Lane",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1751,
    "month": 6,
    "day": 28,
@@ -3681,6 +5186,59 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41510,
+   "year": 1751,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Franklin's Experiments",
+   "body": "Franklin's letters on electricity are published in London.",
+   "wiki": "https://en.wikipedia.org/wiki/Experiments_and_Observations_on_Electricity",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41294
+   ]
+  },
+  {
+   "id": 41512,
+   "year": 1751,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Nickel",
+   "body": "Axel Cronstedt isolates a new metal, nickel.",
+   "wiki": "https://en.wikipedia.org/wiki/Nickel",
+   "image": null,
+   "imageCredit": null,
+   "place": "stockholm",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41513,
+   "year": 1751,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Siege of Arcot",
+   "body": "Robert Clive seizes and holds Arcot against a much larger force.",
+   "wiki": "https://en.wikipedia.org/wiki/Siege_of_Arcot",
+   "image": null,
+   "imageCredit": null,
+   "place": "arcot",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1752,
@@ -3715,12 +5273,81 @@
     "Benjamin_Franklin"
    ],
    "threads": [
-    10000
+    10000,
+    41510
    ],
    "id": 12045,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41522,
+   "year": 1752,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Digestion Is Chemistry",
+   "body": "Réaumur shows that stomach juices dissolve food: digestion is chemical, not just grinding.",
+   "wiki": "https://en.wikipedia.org/wiki/Ren%C3%A9_Antoine_Ferchault_de_R%C3%A9aumur",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41521,
+   "year": 1752,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "music",
+   "position": "mid",
+   "title": "The Quarrel of the Buffoons",
+   "body": "An Italian comic opera in Paris sets off a war of pamphlets over French against Italian music.",
+   "wiki": "https://en.wikipedia.org/wiki/Querelle_des_Bouffons",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41520,
+   "year": 1752,
+   "month": 9,
+   "day": 14,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "Britain Changes Calendar",
+   "body": "Britain and its colonies switch to the Gregorian calendar: 2 September is followed by 14 September.",
+   "wiki": "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41523,
+   "year": 1752,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Liberty Bell",
+   "body": "A bell arrives in Philadelphia for the State House. It cracks on first being rung.",
+   "wiki": "https://en.wikipedia.org/wiki/Liberty_Bell",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": []
   },
   {
    "id": 12617,
@@ -3759,6 +5386,93 @@
    "threads": []
   },
   {
+   "id": 41530,
+   "year": 1753,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Marriage Act",
+   "body": "England requires weddings to take place in church after banns, ending secret marriages. Couples elope to Scotland.",
+   "wiki": "https://en.wikipedia.org/wiki/Marriage_Act_1753",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41531,
+   "year": 1753,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "visualart",
+   "position": "mid",
+   "title": "The Analysis of Beauty",
+   "body": "Hogarth sets out his theory of beauty, built on the S-shaped 'line of beauty'.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Analysis_of_Beauty",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41532,
+   "year": 1753,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Jew Bill",
+   "body": "Parliament lets Jews be naturalised, then repeals the act after a public outcry.",
+   "wiki": "https://en.wikipedia.org/wiki/Jewish_Naturalisation_Act_1753",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41540,
+   "year": 1754,
+   "month": 5,
+   "day": 28,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Jumonville Glen",
+   "body": "Young George Washington's troops ambush a French party in Pennsylvania. The French and Indian War begins.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Jumonville_Glen",
+   "image": null,
+   "imageCredit": null,
+   "place": "uniontown",
+   "people": [],
+   "threads": [
+    41322
+   ]
+  },
+  {
+   "id": 41541,
+   "year": 1754,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Albany Congress",
+   "body": "Delegates from seven colonies meet. Franklin proposes a union: 'Join, or Die'.",
+   "wiki": "https://en.wikipedia.org/wiki/Albany_Congress",
+   "image": null,
+   "imageCredit": null,
+   "place": "albany",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1754,
    "month": 7,
    "day": 1,
@@ -3769,11 +5483,66 @@
    "wiki": "https://en.wikipedia.org/wiki/Guarani_War",
    "place": "missions",
    "people": [],
-   "threads": [],
+   "threads": [
+    41502
+   ],
    "id": 12069,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41543,
+   "year": 1754,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Chippendale's Director",
+   "body": "Thomas Chippendale publishes his furniture designs, copied on both sides of the Atlantic.",
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Chippendale",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41542,
+   "year": 1754,
+   "month": 10,
+   "day": 31,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "Columbia Founded",
+   "body": "King's College, later Columbia University, is chartered in New York.",
+   "wiki": "https://en.wikipedia.org/wiki/Columbia_University",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41552,
+   "year": 1755,
+   "month": 1,
+   "day": 25,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "Moscow University",
+   "body": "Russia's first university is founded in Moscow.",
+   "wiki": "https://en.wikipedia.org/wiki/Moscow_State_University",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [],
+   "threads": [
+    41243
+   ]
   },
   {
    "year": 1755,
@@ -3806,7 +5575,8 @@
    "place": "dzungaria",
    "people": [],
    "threads": [
-    12038
+    12038,
+    41361
    ],
    "regions": [
     "eastern-asia",
@@ -3816,6 +5586,44 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41551,
+   "year": 1755,
+   "month": 7,
+   "day": 9,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Braddock's Defeat",
+   "body": "A British army is ambushed and routed near Fort Duquesne. Washington survives.",
+   "wiki": "https://en.wikipedia.org/wiki/Braddock_Expedition",
+   "image": null,
+   "imageCredit": null,
+   "place": "uniontown",
+   "people": [],
+   "threads": [
+    41540
+   ]
+  },
+  {
+   "id": 41550,
+   "year": 1755,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "people",
+   "position": "mid",
+   "title": "The Expulsion of the Acadians",
+   "body": "Britain begins deporting about 11,000 French-speaking Acadians from Nova Scotia. Some reach Louisiana: the Cajuns.",
+   "wiki": "https://en.wikipedia.org/wiki/Expulsion_of_the_Acadians",
+   "image": null,
+   "imageCredit": null,
+   "place": "portroyal_ns",
+   "people": [],
+   "threads": [
+    40016
+   ]
   },
   {
    "year": 1755,
@@ -3828,11 +5636,32 @@
    "wiki": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
    "place": "lisbon",
    "people": [],
-   "threads": [],
+   "threads": [
+    41460
+   ],
    "id": 12128,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41561,
+   "year": 1756,
+   "month": 1,
+   "day": 27,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Mozart Born",
+   "body": "Wolfgang Amadeus Mozart is born in Salzburg.",
+   "wiki": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+   "image": null,
+   "imageCredit": null,
+   "place": "salzburg",
+   "people": [],
+   "threads": [
+    41323
+   ]
   },
   {
    "year": 1756,
@@ -3856,6 +5685,40 @@
    "imageCredit": null
   },
   {
+   "id": 41562,
+   "year": 1756,
+   "month": 5,
+   "day": 1,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Diplomatic Revolution",
+   "body": "Old enemies France and Austria become allies; Britain sides with Prussia.",
+   "wiki": "https://en.wikipedia.org/wiki/Diplomatic_Revolution",
+   "image": null,
+   "imageCredit": null,
+   "place": "versailles",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41560,
+   "year": 1756,
+   "month": 6,
+   "day": 20,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Black Hole of Calcutta",
+   "body": "After the Nawab of Bengal takes Calcutta, British prisoners are held overnight in a tiny cell; many die.",
+   "wiki": "https://en.wikipedia.org/wiki/Black_Hole_of_Calcutta",
+   "image": null,
+   "imageCredit": null,
+   "place": "kolkata",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1756,
    "month": 8,
    "day": 29,
@@ -3870,7 +5733,9 @@
    ],
    "threads": [
     12028,
-    12046
+    12046,
+    41540,
+    41562
    ],
    "regions": [
     "western-europe",
@@ -3898,6 +5763,23 @@
    ]
   },
   {
+   "id": 41570,
+   "year": 1757,
+   "month": 3,
+   "day": 28,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "Damiens Executed",
+   "body": "The man who stabbed Louis XV is tortured and torn apart in public in Paris.",
+   "wiki": "https://en.wikipedia.org/wiki/Robert-Fran%C3%A7ois_Damiens",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1757,
    "month": 6,
    "day": 23,
@@ -3912,7 +5794,10 @@
     "Siraj_ud-Daulah"
    ],
    "threads": [
-    10109
+    10109,
+    41421,
+    41513,
+    41560
    ],
    "id": 12028,
    "position": "mid",
@@ -3933,12 +5818,124 @@
     "Qianlong_Emperor"
    ],
    "threads": [
-    10074
+    10074,
+    41361
    ],
    "id": 12083,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41572,
+   "year": 1757,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Fort William Henry",
+   "body": "The French take Fort William Henry. Their Native allies then attack the surrendering garrison.",
+   "wiki": "https://en.wikipedia.org/wiki/Siege_of_Fort_William_Henry",
+   "image": null,
+   "imageCredit": null,
+   "place": "lakegeorge",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41571,
+   "year": 1757,
+   "month": 11,
+   "day": 5,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Rossbach",
+   "body": "Frederick the Great crushes a French and imperial army twice the size of his own.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Rossbach",
+   "image": null,
+   "imageCredit": null,
+   "place": "rossbach",
+   "people": [],
+   "threads": [
+    12131
+   ]
+  },
+  {
+   "id": 41583,
+   "year": 1758,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Economic Table",
+   "body": "François Quesnay draws money flowing through the economy like blood through a body.",
+   "wiki": "https://en.wikipedia.org/wiki/Tableau_%C3%A9conomique",
+   "image": null,
+   "imageCredit": null,
+   "place": "versailles",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41580,
+   "year": 1758,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Louisbourg Falls Again",
+   "body": "The British take Louisbourg, opening the way to Quebec.",
+   "wiki": "https://en.wikipedia.org/wiki/Siege_of_Louisbourg_(1758)",
+   "image": null,
+   "imageCredit": null,
+   "place": "louisbourg",
+   "people": [],
+   "threads": [
+    41452,
+    41572
+   ]
+  },
+  {
+   "id": 41581,
+   "year": 1758,
+   "month": 8,
+   "day": 25,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Zorndorf",
+   "body": "Prussians and Russians fight one of the bloodiest battles of the war to a standstill.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Zorndorf",
+   "image": null,
+   "imageCredit": null,
+   "place": "sarbinowo",
+   "people": [],
+   "threads": [
+    12131
+   ]
+  },
+  {
+   "id": 41582,
+   "year": 1758,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Fort Duquesne Falls",
+   "body": "The French blow up Fort Duquesne and retreat. The British rebuild it as Fort Pitt, later Pittsburgh.",
+   "wiki": "https://en.wikipedia.org/wiki/Fort_Duquesne",
+   "image": null,
+   "imageCredit": null,
+   "place": "pittsburgh",
+   "people": [],
+   "threads": [
+    41551
+   ]
   },
   {
    "year": 1758,
@@ -3988,6 +5985,61 @@
    "imageCredit": null
   },
   {
+   "id": 41594,
+   "year": 1759,
+   "month": 5,
+   "day": 1,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Wedgwood",
+   "body": "Josiah Wedgwood starts his pottery in Burslem. His factory methods help start mass production.",
+   "wiki": "https://en.wikipedia.org/wiki/Wedgwood",
+   "image": null,
+   "imageCredit": null,
+   "place": "burslem",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41593,
+   "year": 1759,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Theory of Moral Sentiments",
+   "body": "Adam Smith's first book argues that sympathy for others is the root of morality.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Theory_of_Moral_Sentiments",
+   "image": null,
+   "imageCredit": null,
+   "place": "edinburgh",
+   "people": [],
+   "threads": [
+    41232
+   ]
+  },
+  {
+   "id": 41591,
+   "year": 1759,
+   "month": 8,
+   "day": 1,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Minden",
+   "body": "British and German infantry defeat French cavalry.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Minden",
+   "image": null,
+   "imageCredit": null,
+   "place": "minden",
+   "people": [],
+   "threads": [
+    12131
+   ]
+  },
+  {
    "year": 1759,
    "month": 9,
    "day": 13,
@@ -4002,12 +6054,49 @@
     "Louis-Joseph_de_Montcalm"
    ],
    "threads": [
-    10138
+    10138,
+    41580
    ],
    "id": 12046,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41592,
+   "year": 1759,
+   "month": 11,
+   "day": 20,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Quiberon Bay",
+   "body": "The British navy destroys a French fleet in a storm, ending plans to invade Britain.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Quiberon_Bay",
+   "image": null,
+   "imageCredit": null,
+   "place": "quiberon",
+   "people": [],
+   "threads": [
+    12131
+   ]
+  },
+  {
+   "id": 41590,
+   "year": 1759,
+   "month": 12,
+   "day": 31,
+   "precision": "day",
+   "domain": "food",
+   "position": "mid",
+   "title": "Guinness",
+   "body": "Arthur Guinness signs a 9,000-year lease on a Dublin brewery.",
+   "wiki": "https://en.wikipedia.org/wiki/St._James's_Gate_Brewery",
+   "image": null,
+   "imageCredit": null,
+   "place": "dublin",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1760,
@@ -4793,7 +6882,9 @@
    "people": [
     "Johann_Wolfgang_von_Goethe"
    ],
-   "threads": [],
+   "threads": [
+    41490
+   ],
    "id": 12145,
    "position": "mid",
    "image": null,
@@ -4846,7 +6937,8 @@
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Common_Sense_1776_Cover_Page.jpg/800px-Common_Sense_1776_Cover_Page.jpg",
    "imageCredit": "Wikimedia Commons",
    "threads": [
-    305
+    305,
+    41374
    ],
    "place": "philadelphia",
    "people": [
@@ -4887,7 +6979,9 @@
     "Adam_Smith"
    ],
    "threads": [
-    12140
+    12140,
+    41583,
+    41593
    ]
   },
   {
@@ -4969,7 +7063,9 @@
     "Benjamin_Franklin"
    ],
    "threads": [
-    12052
+    12052,
+    41430,
+    41541
    ],
    "sources": [
     {
@@ -8689,6 +10785,270 @@
    "country": "United States",
    "lat": 31.56,
    "lon": -91.4
+  },
+  "moscow": {
+   "name": "Moscow",
+   "country": "Russia",
+   "lat": 55.76,
+   "lon": 37.62
+  },
+  "salzburg": {
+   "name": "Salzburg",
+   "country": "Austria",
+   "lat": 47.8,
+   "lon": 13.04
+  },
+  "westmoreland": {
+   "name": "Westmoreland County, Virginia",
+   "country": "United States",
+   "lat": 38.19,
+   "lon": -76.93
+  },
+  "rohrau": {
+   "name": "Rohrau",
+   "country": "Austria",
+   "lat": 48.07,
+   "lon": 16.86
+  },
+  "bury": {
+   "name": "Bury",
+   "country": "United Kingdom",
+   "lat": 53.59,
+   "lon": -2.3
+  },
+  "gottingen": {
+   "name": "Göttingen",
+   "country": "Germany",
+   "lat": 51.54,
+   "lon": 9.93
+  },
+  "bitonto": {
+   "name": "Bitonto",
+   "country": "Italy",
+   "lat": 41.11,
+   "lon": 16.69
+  },
+  "northampton_ma": {
+   "name": "Northampton, Massachusetts",
+   "country": "United States",
+   "lat": 42.32,
+   "lon": -72.63
+  },
+  "ochakiv": {
+   "name": "Ochakiv",
+   "country": "Ukraine",
+   "lat": 46.61,
+   "lon": 31.54
+  },
+  "thetford": {
+   "name": "Thetford",
+   "country": "United Kingdom",
+   "lat": 52.41,
+   "lon": 0.75
+  },
+  "herculaneum": {
+   "name": "Herculaneum",
+   "country": "Italy",
+   "lat": 40.81,
+   "lon": 14.35
+  },
+  "wroclaw": {
+   "name": "Wrocław (Breslau)",
+   "country": "Poland",
+   "lat": 51.11,
+   "lon": 17.03
+  },
+  "kayakisland": {
+   "name": "Kayak Island",
+   "country": "United States",
+   "lat": 59.9,
+   "lon": -144.4
+  },
+  "cartagena": {
+   "name": "Cartagena",
+   "country": "Colombia",
+   "lat": 10.39,
+   "lon": -75.48
+  },
+  "colachel": {
+   "name": "Colachel",
+   "country": "India",
+   "lat": 8.18,
+   "lon": 77.25
+  },
+  "uppsala": {
+   "name": "Uppsala",
+   "country": "Sweden",
+   "lat": 59.86,
+   "lon": 17.64
+  },
+  "bengal": {
+   "name": "Bengal",
+   "country": "India",
+   "lat": 23.0,
+   "lon": 89.0
+  },
+  "shadwell": {
+   "name": "Shadwell, Virginia",
+   "country": "United States",
+   "lat": 38.01,
+   "lon": -78.42
+  },
+  "turku": {
+   "name": "Turku",
+   "country": "Finland",
+   "lat": 60.45,
+   "lon": 22.27
+  },
+  "portsmouth": {
+   "name": "Portsmouth",
+   "country": "United Kingdom",
+   "lat": 50.8,
+   "lon": -1.09
+  },
+  "lancaster_pa": {
+   "name": "Lancaster, Pennsylvania",
+   "country": "United States",
+   "lat": 40.04,
+   "lon": -76.31
+  },
+  "prestonpans": {
+   "name": "Prestonpans",
+   "country": "United Kingdom",
+   "lat": 55.96,
+   "lon": -2.98
+  },
+  "fontenoy": {
+   "name": "Fontenoy",
+   "country": "Belgium",
+   "lat": 50.57,
+   "lon": 3.48
+  },
+  "louisbourg": {
+   "name": "Louisbourg",
+   "country": "Canada",
+   "lat": 45.92,
+   "lon": -59.97
+  },
+  "lima": {
+   "name": "Lima",
+   "country": "Peru",
+   "lat": -12.05,
+   "lon": -77.04
+  },
+  "chennai": {
+   "name": "Chennai",
+   "country": "India",
+   "lat": 13.08,
+   "lon": 80.27
+  },
+  "princeton": {
+   "name": "Princeton",
+   "country": "United States",
+   "lat": 40.35,
+   "lon": -74.66
+  },
+  "fuendetodos": {
+   "name": "Fuendetodos",
+   "country": "Spain",
+   "lat": 41.35,
+   "lon": -0.96
+  },
+  "aachen": {
+   "name": "Aachen",
+   "country": "Germany",
+   "lat": 50.78,
+   "lon": 6.08
+  },
+  "lausanne": {
+   "name": "Lausanne",
+   "country": "Switzerland",
+   "lat": 46.52,
+   "lon": 6.63
+  },
+  "frankfurt": {
+   "name": "Frankfurt",
+   "country": "Germany",
+   "lat": 50.11,
+   "lon": 8.68
+  },
+  "halifax": {
+   "name": "Halifax",
+   "country": "Canada",
+   "lat": 44.65,
+   "lon": -63.58
+  },
+  "dijon": {
+   "name": "Dijon",
+   "country": "France",
+   "lat": 47.32,
+   "lon": 5.04
+  },
+  "arcot": {
+   "name": "Arcot",
+   "country": "India",
+   "lat": 12.9,
+   "lon": 79.32
+  },
+  "uniontown": {
+   "name": "Near Uniontown, Pennsylvania",
+   "country": "United States",
+   "lat": 39.88,
+   "lon": -79.65
+  },
+  "albany": {
+   "name": "Albany, New York",
+   "country": "United States",
+   "lat": 42.65,
+   "lon": -73.76
+  },
+  "portroyal_ns": {
+   "name": "Port Royal, Nova Scotia",
+   "country": "Canada",
+   "lat": 44.71,
+   "lon": -65.61
+  },
+  "rossbach": {
+   "name": "Rossbach",
+   "country": "Germany",
+   "lat": 51.25,
+   "lon": 11.9
+  },
+  "lakegeorge": {
+   "name": "Lake George, New York",
+   "country": "United States",
+   "lat": 43.42,
+   "lon": -73.71
+  },
+  "sarbinowo": {
+   "name": "Sarbinowo (Zorndorf)",
+   "country": "Poland",
+   "lat": 52.63,
+   "lon": 14.64
+  },
+  "pittsburgh": {
+   "name": "Pittsburgh",
+   "country": "United States",
+   "lat": 40.44,
+   "lon": -80.0
+  },
+  "minden": {
+   "name": "Minden",
+   "country": "Germany",
+   "lat": 52.29,
+   "lon": 8.92
+  },
+  "quiberon": {
+   "name": "Quiberon Bay",
+   "country": "France",
+   "lat": 47.5,
+   "lon": -3.0
+  },
+  "burslem": {
+   "name": "Burslem",
+   "country": "United Kingdom",
+   "lat": 53.04,
+   "lon": -2.2
   }
  }
 }
