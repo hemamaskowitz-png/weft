@@ -199,6 +199,23 @@
    "imageCredit": null
   },
   {
+   "id": 43020,
+   "year": 1902,
+   "month": 1,
+   "day": 30,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Anglo-Japanese Alliance",
+   "body": "Britain ends its 'splendid isolation' with an alliance with Japan.",
+   "wiki": "https://en.wikipedia.org/wiki/Anglo-Japanese_Alliance",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1902,
    "month": 5,
    "day": 8,
@@ -557,6 +574,23 @@
    "imageCredit": null
   },
   {
+   "id": 43060,
+   "year": 1906,
+   "month": 2,
+   "day": 10,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "HMS Dreadnought",
+   "body": "Britain launches a battleship so advanced it makes every other obsolete, sparking a naval race.",
+   "wiki": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)",
+   "image": null,
+   "imageCredit": null,
+   "place": "portsmouth",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1906,
    "month": 4,
    "day": 18,
@@ -689,6 +723,23 @@
    ],
    "threads": [],
    "art": true
+  },
+  {
+   "id": 43070,
+   "year": 1907,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Hague Conventions",
+   "body": "A second peace conference at The Hague sets rules of war.",
+   "wiki": "https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907",
+   "image": null,
+   "imageCredit": null,
+   "place": "hague",
+   "people": [],
+   "threads": []
   },
   {
    "id": 7209,
@@ -906,6 +957,25 @@
    "place": "dover",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 43090,
+   "year": 1909,
+   "month": 9,
+   "day": 20,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The South Africa Act",
+   "body": "Britain's parliament passes the act creating the Union of South Africa, with votes for white men only in most of it.",
+   "wiki": "https://en.wikipedia.org/wiki/South_Africa_Act_1909",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    5007
+   ]
   },
   {
    "id": 7213,
@@ -4526,6 +4596,25 @@
    "people": [],
    "threads": [
     5113
+   ]
+  },
+  {
+   "id": 43340,
+   "year": 1934,
+   "month": 8,
+   "day": 2,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Hitler Becomes Führer",
+   "body": "When President Hindenburg dies, Hitler merges the offices of president and chancellor.",
+   "wiki": "https://en.wikipedia.org/wiki/F%C3%BChrer",
+   "image": null,
+   "imageCredit": null,
+   "place": "berlin",
+   "people": [],
+   "threads": [
+    7224
    ]
   },
   {
@@ -28831,6 +28920,12 @@
    "country": "Switzerland",
    "lat": 47.56,
    "lon": 7.59
+  },
+  "hague": {
+   "name": "The Hague",
+   "country": "Netherlands",
+   "lat": 52.08,
+   "lon": 4.3
   }
  }
 }

@@ -8966,6 +8966,276 @@
 "from": 41611,
 "type": "E",
 "why": "Rousseau's two great books of 1761–62."
+},
+"42010-42020": {
+"from": 42010,
+"type": "L",
+"why": "Napoleon sent an army to undo Toussaint's rule."
+},
+"11901-42020": {
+"from": 42020,
+"type": "E",
+"why": "Napoleon's attempt to restore slavery."
+},
+"11902-42000": {
+"from": 42000,
+"type": "L",
+"why": "Marengo helped force the peace."
+},
+"10018-42051": {
+"from": 42051,
+"type": "E",
+"why": "Beethoven's great symphonies."
+},
+"10048-42051": {
+"from": 42051,
+"type": "E",
+"why": "Beethoven's symphonies, from the Eroica to the Ninth."
+},
+"11096-42061": {
+"from": 11096,
+"type": "L",
+"why": "After Austria, Napoleon crushed Prussia."
+},
+"42061-42070": {
+"from": 42061,
+"type": "L",
+"why": "Napoleon's victories forced the peace of Tilsit."
+},
+"42060-42072": {
+"from": 42060,
+"type": "L",
+"why": "Napoleon invaded Portugal to close it to British trade."
+},
+"10015-42072": {
+"from": 42072,
+"type": "L",
+"why": "The French occupation sparked Madrid's rising."
+},
+"42072-42131": {
+"from": 42072,
+"type": "L",
+"why": "The Peninsular War ended at Vitoria."
+},
+"42121-42130": {
+"from": 42121,
+"type": "L",
+"why": "After Russia, Napoleon was beaten at Leipzig."
+},
+"10022-42121": {
+"from": 10022,
+"type": "L",
+"why": "The invasion's great battle."
+},
+"42130-42140": {
+"from": 42130,
+"type": "L",
+"why": "Leipzig led to Napoleon's abdication."
+},
+"10043-42140": {
+"from": 42140,
+"type": "E",
+"why": "Napoleon's two exiles."
+},
+"42122-42202": {
+"from": 42122,
+"type": "L",
+"why": "Riego's revolt restored the 1812 constitution."
+},
+"42122-42160": {
+"from": 42122,
+"type": "E",
+"why": "Liberal ideas in Spain and its former colonies."
+},
+"11046-42160": {
+"from": 42160,
+"type": "L",
+"why": "From independent Argentina, San Martín crossed the Andes."
+},
+"11046-42180": {
+"from": 11046,
+"type": "L",
+"why": "San Martín's crossing freed Chile."
+},
+"10036-42162": {
+"from": 42162,
+"type": "L",
+"why": "The ghost-story contest produced Frankenstein."
+},
+"10032-42162": {
+"from": 42162,
+"type": "L",
+"why": "The cold summer kept the writers indoors."
+},
+"11916-42142": {
+"from": 42142,
+"type": "E",
+"why": "Stephenson's locomotives."
+},
+"10050-42142": {
+"from": 42142,
+"type": "L",
+"why": "Stephenson's engines ran on the first public railway."
+},
+"42201-42210": {
+"from": 42201,
+"type": "L",
+"why": "Ørsted's discovery led to Faraday's motor."
+},
+"10078-42220": {
+"from": 42220,
+"type": "L",
+"why": "Babbage's engines inspired Ada Lovelace."
+},
+"42112-42221": {
+"from": 42112,
+"type": "E",
+"why": "Slave revolts and plots in the US South."
+},
+"10067-42232": {
+"from": 42232,
+"type": "L",
+"why": "The Demerara rebellion pushed Britain towards abolition."
+},
+"42332-42591": {
+"from": 42332,
+"type": "E",
+"why": "The American abolition movement."
+},
+"42332-42450": {
+"from": 42332,
+"type": "E",
+"why": "Douglass became a leading voice of abolition."
+},
+"42320-42381": {
+"from": 42320,
+"type": "L",
+"why": "Ignored by the president, the ruling did not stop Cherokee removal."
+},
+"10082-42370": {
+"from": 42370,
+"type": "E",
+"why": "The electric telegraph in Britain and America."
+},
+"10053-42380": {
+"from": 10053,
+"type": "E",
+"why": "Early photography."
+},
+"10094-42502": {
+"from": 42502,
+"type": "L",
+"why": "The Jintian rising became the Taiping Rebellion."
+},
+"11929-42501": {
+"from": 42501,
+"type": "E",
+"why": "Part of the Compromise of 1850."
+},
+"42511-42520": {
+"from": 42511,
+"type": "L",
+"why": "The coup led to the empire."
+},
+"42520-42700": {
+"from": 42520,
+"type": "L",
+"why": "The Second Empire ended at Sedan."
+},
+"11806-42530": {
+"from": 42530,
+"type": "L",
+"why": "Mary Seacole nursed soldiers in the Crimean War."
+},
+"10109-42580": {
+"from": 10109,
+"type": "L",
+"why": "After the rebellion, the Crown took over India."
+},
+"10129-42592": {
+"from": 42592,
+"type": "L",
+"why": "Dunant's horror at Solferino led to the Geneva Convention."
+},
+"10122-42591": {
+"from": 42591,
+"type": "L",
+"why": "John Brown's raid deepened the split that led to war."
+},
+"11933-42620": {
+"from": 42620,
+"type": "L",
+"why": "Bismarck's war with Austria."
+},
+"42620-42700": {
+"from": 42620,
+"type": "L",
+"why": "Bismarck's war with France."
+},
+"10116-42661": {
+"from": 10116,
+"type": "E",
+"why": "Mendel and Darwin: heredity and evolution."
+},
+"42660-42701": {
+"from": 42660,
+"type": "E",
+"why": "Rights for Black Americans, and terror to deny them."
+},
+"10076-42741": {
+"from": 10076,
+"type": "E",
+"why": "Modern post."
+},
+"10173-42800": {
+"from": 42800,
+"type": "L",
+"why": "The Transvaal won the war at Majuba."
+},
+"10197-42901": {
+"from": 42901,
+"type": "L",
+"why": "Rhodes sent the Pioneer Column north."
+},
+"5007-43090": {
+"from": 5007,
+"type": "L",
+"why": "After the war, the colonies were united."
+},
+"7224-43340": {
+"from": 7224,
+"type": "L",
+"why": "After purging rivals, Hitler took supreme power."
+},
+"10025-42111": {
+"from": 42111,
+"type": "E",
+"why": "Jane Austen's novels."
+},
+"42361-42383": {
+"from": 42361,
+"type": "E",
+"why": "Dickens's early novels."
+},
+"10079-42383": {
+"from": 42383,
+"type": "E",
+"why": "Dickens's novels."
+},
+"11075-42490": {
+"from": 11075,
+"type": "L",
+"why": "The Sikh empire Ranjit Singh built was annexed by Britain."
+},
+"42031-42170": {
+"from": 42031,
+"type": "L",
+"why": "Wars that broke the Marathas."
+},
+"10084-42460": {
+"from": 10084,
+"type": "L",
+"why": "The Irish famine pushed Britain to repeal the Corn Laws."
 }
 }
 }
