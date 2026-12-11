@@ -37,10 +37,20 @@ def main():
             if 'missing' in p or 'invalid' in p: missing.append(asked)
             elif 'disambiguation' in p.get('pageprops', {}): disamb.append(asked)
         time.sleep(0.5)
+    def suggest(t):
+        # top search results, to help pick the right article
+        q = urllib.parse.urlencode({'action': 'query', 'format': 'json', 'list': 'search', 'srsearch': t, 'srlimit': 4})
+        try:
+            r = json.load(urllib.request.urlopen(urllib.request.Request(f'{API}?{q}', headers=UA), timeout=30))
+            time.sleep(0.3)
+            return [h['title'] for h in r['query']['search']]
+        except Exception:
+            return []
     def section(name, ts):
         out = [f'## {name} ({len(ts)})', '']
         for t in sorted(ts):
             out.append(f'- `{t}`: ' + '; '.join(links[titles.get(t, '')] or ['?']))
+            out.append('  - try: ' + ' | '.join(suggest(t)))
         return out
     lines = ['# Broken Wikipedia links', '', f'Checked {len(titles)} links on {time.strftime("%Y-%m-%d")}.', '']
     lines += section('Page does not exist', missing) + [''] + section('Disambiguation page', disamb)
