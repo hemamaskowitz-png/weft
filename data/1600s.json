@@ -1,0 +1,2579 @@
+{
+ "century": "1600s",
+ "events": [
+  {
+   "id": 30000,
+   "year": 1600,
+   "month": 2,
+   "day": 17,
+   "precision": "day",
+   "domain": "religion",
+   "position": "mid",
+   "title": "Giordano Bruno Burned",
+   "body": "The Inquisition burns the philosopher Giordano Bruno in Rome for heresy; he had argued the stars were other suns with their own worlds.",
+   "wiki": "https://en.wikipedia.org/wiki/Giordano_Bruno",
+   "image": null,
+   "imageCredit": null,
+   "place": "rome",
+   "people": [
+    "Giordano_Bruno"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30001,
+   "year": 1600,
+   "month": 2,
+   "day": 19,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Huaynaputina Erupts",
+   "body": "The largest volcanic eruption in South America's recorded history buries villages in southern Peru and chills the northern summer.",
+   "wiki": "https://en.wikipedia.org/wiki/Huaynaputina",
+   "image": null,
+   "imageCredit": null,
+   "place": "arequipa",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30002,
+   "year": 1600,
+   "month": 10,
+   "day": 21,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Sekigahara",
+   "body": "Tokugawa Ieyasu wins the battle that makes him master of Japan.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
+   "image": null,
+   "imageCredit": null,
+   "place": "sekigahara",
+   "people": [
+    "Tokugawa_Ieyasu"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30003,
+   "year": 1600,
+   "month": 12,
+   "day": 31,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The East India Company",
+   "body": "Elizabeth I charters the English East India Company to trade in Asia. It ends up ruling much of India.",
+   "wiki": "https://en.wikipedia.org/wiki/East_India_Company",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Elizabeth_I"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30004,
+   "year": 1601,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Russian Famine",
+   "body": "After the cold summers that followed Huaynaputina, crops fail across Russia. Perhaps a third of the population dies in the famine of 1601–1603, which fuels the Time of Troubles.",
+   "wiki": "https://en.wikipedia.org/wiki/Russian_famine_of_1601%E2%80%931603",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [],
+   "threads": [
+    30001
+   ]
+  },
+  {
+   "id": 30005,
+   "year": 1602,
+   "month": 3,
+   "day": 20,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Dutch East India Company",
+   "body": "The VOC is founded in Amsterdam. Its shares, traded on the Amsterdam exchange, make it the first great public company.",
+   "wiki": "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30006,
+   "year": 1603,
+   "month": 3,
+   "day": 24,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Elizabeth I Dies",
+   "body": "The queen dies and James VI of Scotland inherits England's throne, uniting the two crowns.",
+   "wiki": "https://en.wikipedia.org/wiki/Union_of_the_Crowns",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Elizabeth_I"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30007,
+   "year": 1603,
+   "month": 3,
+   "day": 24,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Tokugawa Shogunate",
+   "body": "Ieyasu is named shogun and rules from Edo, now Tokyo. His family keeps power and peace for 265 years.",
+   "wiki": "https://en.wikipedia.org/wiki/Tokugawa_shogunate",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [
+    "Tokugawa_Ieyasu"
+   ],
+   "threads": [
+    30002
+   ]
+  },
+  {
+   "id": 30008,
+   "year": 1603,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "Hamlet in Print",
+   "body": "The first printed edition of Shakespeare's Hamlet appears.",
+   "wiki": "https://en.wikipedia.org/wiki/Hamlet",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "William_Shakespeare"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30009,
+   "year": 1605,
+   "month": 1,
+   "day": 16,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Don Quixote",
+   "body": "Cervantes publishes the first part of the story of a man who reads too many romances and sets out as a knight. It is often called the first modern novel.",
+   "wiki": "https://en.wikipedia.org/wiki/Don_Quixote",
+   "image": null,
+   "imageCredit": null,
+   "place": "madrid",
+   "people": [
+    "Miguel_de_Cervantes"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30010,
+   "year": 1605,
+   "month": 10,
+   "day": 27,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Akbar Dies",
+   "body": "The Mughal emperor Akbar, who welcomed many faiths at his court, dies after nearly 50 years on the throne.",
+   "wiki": "https://en.wikipedia.org/wiki/Akbar",
+   "image": null,
+   "imageCredit": null,
+   "place": "agra",
+   "people": [
+    "Akbar"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30011,
+   "year": 1605,
+   "month": 11,
+   "day": 5,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Gunpowder Plot",
+   "body": "Guy Fawkes is caught guarding barrels of gunpowder under Parliament, part of a Catholic plot to kill James I.",
+   "wiki": "https://en.wikipedia.org/wiki/Gunpowder_Plot",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30012,
+   "year": 1606,
+   "month": 2,
+   "day": 26,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Duyfken Reaches Australia",
+   "body": "Willem Janszoon's ship lands on Cape York: the first recorded European landing in Australia.",
+   "wiki": "https://en.wikipedia.org/wiki/Duyfken",
+   "image": null,
+   "imageCredit": null,
+   "place": "capeyork",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30013,
+   "year": 1607,
+   "month": 2,
+   "day": 24,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Monteverdi's Orfeo",
+   "body": "Claudio Monteverdi's L'Orfeo is performed in Mantua: the first great opera.",
+   "wiki": "https://en.wikipedia.org/wiki/L'Orfeo",
+   "image": null,
+   "imageCredit": null,
+   "place": "mantua",
+   "people": [
+    "Claudio_Monteverdi"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30014,
+   "year": 1607,
+   "month": 5,
+   "day": 14,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Jamestown",
+   "body": "English settlers found Jamestown in Virginia, the first lasting English colony in America, on Powhatan land.",
+   "wiki": "https://en.wikipedia.org/wiki/Jamestown,_Virginia",
+   "image": null,
+   "imageCredit": null,
+   "place": "jamestown",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30015,
+   "year": 1608,
+   "month": 7,
+   "day": 3,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Quebec Founded",
+   "body": "Samuel de Champlain founds Quebec on the St Lawrence River.",
+   "wiki": "https://en.wikipedia.org/wiki/Quebec_City",
+   "image": null,
+   "imageCredit": null,
+   "place": "quebec",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30016,
+   "year": 1608,
+   "month": 10,
+   "day": 2,
+   "precision": "day",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The Telescope",
+   "body": "Spectacle maker Hans Lipperhey applies for a patent on a tube that makes distant things look near.",
+   "wiki": "https://en.wikipedia.org/wiki/Hans_Lipperhey",
+   "image": null,
+   "imageCredit": null,
+   "place": "middelburg",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30019,
+   "year": 1609,
+   "month": 4,
+   "day": 5,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Satsuma Invades Ryukyu",
+   "body": "Japan's Satsuma domain conquers the Ryukyu Kingdom, now Okinawa, which is made to serve both Japan and China.",
+   "wiki": "https://en.wikipedia.org/wiki/Invasion_of_Ryukyu",
+   "image": null,
+   "imageCredit": null,
+   "place": "shuri",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30018,
+   "year": 1609,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "space",
+   "position": "mid",
+   "title": "Kepler's New Astronomy",
+   "body": "Johannes Kepler shows that Mars moves in an ellipse, not a circle.",
+   "wiki": "https://en.wikipedia.org/wiki/Astronomia_nova",
+   "image": null,
+   "imageCredit": null,
+   "place": "prague",
+   "people": [
+    "Johannes_Kepler"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30017,
+   "year": 1609,
+   "month": 9,
+   "day": 22,
+   "precision": "day",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Moriscos Expelled",
+   "body": "Spain begins expelling the Moriscos, starting in Valencia, descendants of Muslims who had been forced to convert. About 300,000 are driven out by 1614.",
+   "wiki": "https://en.wikipedia.org/wiki/Expulsion_of_the_Moriscos",
+   "image": null,
+   "imageCredit": null,
+   "place": "valencia",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30020,
+   "year": 1610,
+   "month": 3,
+   "day": 13,
+   "precision": "day",
+   "domain": "space",
+   "position": "mid",
+   "title": "The Starry Messenger",
+   "body": "Galileo publishes what his telescope shows: mountains on the Moon, countless stars and four moons circling Jupiter.",
+   "wiki": "https://en.wikipedia.org/wiki/Sidereus_Nuncius",
+   "image": null,
+   "imageCredit": null,
+   "place": "padua",
+   "people": [
+    "Galileo_Galilei"
+   ],
+   "threads": [
+    30016
+   ]
+  },
+  {
+   "id": 30021,
+   "year": 1610,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "food",
+   "position": "mid",
+   "title": "Tea Reaches Europe",
+   "body": "Dutch ships bring the first tea from Asia to Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_tea",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30022,
+   "year": 1610,
+   "month": 8,
+   "day": 2,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Hudson Bay",
+   "body": "Henry Hudson sails into the great bay later named after him. The next year his crew mutinies and sets him adrift.",
+   "wiki": "https://en.wikipedia.org/wiki/Henry_Hudson",
+   "image": null,
+   "imageCredit": null,
+   "place": "hudsonbay",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30023,
+   "year": 1611,
+   "month": 5,
+   "day": 2,
+   "precision": "month",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The King James Bible",
+   "body": "The Authorised Version of the Bible is published in England. Its language shapes English for centuries.",
+   "wiki": "https://en.wikipedia.org/wiki/King_James_Version",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30024,
+   "year": 1613,
+   "month": 2,
+   "day": 21,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Romanovs",
+   "body": "An assembly elects 16-year-old Michael Romanov as tsar, ending the Time of Troubles. His family rules until 1917.",
+   "wiki": "https://en.wikipedia.org/wiki/Michael_of_Russia",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [],
+   "threads": [
+    30004
+   ]
+  },
+  {
+   "id": 30025,
+   "year": 1614,
+   "month": 4,
+   "day": 5,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Pocahontas Marries",
+   "body": "Pocahontas, daughter of the Powhatan chief, marries the settler John Rolfe, bringing a brief peace. She dies in England in 1617.",
+   "wiki": "https://en.wikipedia.org/wiki/Pocahontas",
+   "image": null,
+   "imageCredit": null,
+   "place": "jamestown",
+   "people": [
+    "Pocahontas"
+   ],
+   "threads": [
+    30014
+   ]
+  },
+  {
+   "id": 30026,
+   "year": 1614,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Logarithms",
+   "body": "John Napier publishes logarithms, turning long multiplication into simple addition for astronomers and navigators.",
+   "wiki": "https://en.wikipedia.org/wiki/John_Napier",
+   "image": null,
+   "imageCredit": null,
+   "place": "edinburgh",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30027,
+   "year": 1616,
+   "month": 4,
+   "day": 23,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Shakespeare and Cervantes Die",
+   "body": "England's and Spain's greatest writers die within days of each other. Both deaths are often dated 23 April, but England and Spain used different calendars.",
+   "wiki": "https://en.wikipedia.org/wiki/William_Shakespeare",
+   "image": null,
+   "imageCredit": null,
+   "place": "stratford",
+   "people": [
+    "William_Shakespeare",
+    "Miguel_de_Cervantes"
+   ],
+   "threads": [
+    30009
+   ]
+  },
+  {
+   "id": 30028,
+   "year": 1616,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Nurhaci Founds the Later Jin",
+   "body": "The Jurchen leader Nurhaci declares a new state in Manchuria. His heirs rename it Qing and conquer China.",
+   "wiki": "https://en.wikipedia.org/wiki/Later_Jin_(1616%E2%80%931636)",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Nurhaci"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30029,
+   "year": 1618,
+   "month": 5,
+   "day": 23,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Defenestration of Prague",
+   "body": "Bohemian Protestants throw two royal officials out of a castle window. The quarrel grows into the Thirty Years' War.",
+   "wiki": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague",
+   "image": null,
+   "imageCredit": null,
+   "place": "prague",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30030,
+   "year": 1619,
+   "month": 5,
+   "day": 30,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Batavia Founded",
+   "body": "The Dutch East India Company seizes Jayakarta and builds Batavia, now Jakarta, as its capital in Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/Batavia,_Dutch_East_Indies",
+   "image": null,
+   "imageCredit": null,
+   "place": "jakarta",
+   "people": [],
+   "threads": [
+    30005
+   ]
+  },
+  {
+   "id": 30031,
+   "year": 1619,
+   "month": 8,
+   "day": 25,
+   "precision": "month",
+   "domain": "people",
+   "position": "mid",
+   "title": "Enslaved Africans in Virginia",
+   "body": "About 20 Africans, taken from a Portuguese slave ship, are sold at Point Comfort in Virginia: the first recorded Africans in English North America.",
+   "wiki": "https://en.wikipedia.org/wiki/Slavery_in_the_colonial_history_of_the_United_States",
+   "image": null,
+   "imageCredit": null,
+   "place": "jamestown",
+   "people": [],
+   "threads": [
+    30014
+   ]
+  },
+  {
+   "id": 30032,
+   "year": 1620,
+   "month": 11,
+   "day": 11,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Mayflower Compact",
+   "body": "Before landing at Plymouth, the Pilgrims sign an agreement to govern themselves by majority rule.",
+   "wiki": "https://en.wikipedia.org/wiki/Mayflower_Compact",
+   "image": null,
+   "imageCredit": null,
+   "place": "plymouth_ma",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30033,
+   "year": 1622,
+   "month": 4,
+   "day": 22,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Hormuz Taken",
+   "body": "Persian and English forces drive the Portuguese from Hormuz, their stronghold in the Gulf for a century.",
+   "wiki": "https://en.wikipedia.org/wiki/Capture_of_Ormuz_(1622)",
+   "image": null,
+   "imageCredit": null,
+   "place": "hormuz",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30034,
+   "year": 1623,
+   "month": 11,
+   "day": 8,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "The First Folio",
+   "body": "Two of Shakespeare's fellow actors publish 36 of his plays. Without it, half of them would be lost.",
+   "wiki": "https://en.wikipedia.org/wiki/First_Folio",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "William_Shakespeare"
+   ],
+   "threads": [
+    30027
+   ]
+  },
+  {
+   "id": 30035,
+   "year": 1624,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Queen Nzinga",
+   "body": "Nzinga becomes ruler of Ndongo in Angola and resists the Portuguese for almost 40 years.",
+   "wiki": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba",
+   "image": null,
+   "imageCredit": null,
+   "place": "luanda",
+   "people": [
+    "Nzinga_of_Ndongo_and_Matamba"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30036,
+   "year": 1626,
+   "month": 5,
+   "day": 24,
+   "precision": "month",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Manhattan Bought",
+   "body": "Peter Minuit of the Dutch West India Company buys Manhattan from the Lenape for goods valued at 60 guilders: New Amsterdam grows there.",
+   "wiki": "https://en.wikipedia.org/wiki/Peter_Minuit",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30037,
+   "year": 1626,
+   "month": 11,
+   "day": 18,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "St Peter's Basilica",
+   "body": "The new St Peter's in Rome is consecrated, 120 years after building began, under Michelangelo's dome.",
+   "wiki": "https://en.wikipedia.org/wiki/St._Peter's_Basilica",
+   "image": null,
+   "imageCredit": null,
+   "place": "vatican",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30038,
+   "year": 1628,
+   "month": 6,
+   "day": 7,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Petition of Right",
+   "body": "Parliament forces Charles I to accept limits: no taxes without Parliament's consent, no imprisonment without cause.",
+   "wiki": "https://en.wikipedia.org/wiki/Petition_of_Right",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30039,
+   "year": 1628,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Circulation of the Blood",
+   "body": "William Harvey shows that the heart pumps blood around the body in a circuit.",
+   "wiki": "https://en.wikipedia.org/wiki/William_Harvey",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30040,
+   "year": 1629,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "Women Banned From Kabuki",
+   "body": "Japan's shogunate bans women from the kabuki stage. Men take the female roles, as they still do.",
+   "wiki": "https://en.wikipedia.org/wiki/Kabuki",
+   "image": null,
+   "imageCredit": null,
+   "place": "kyoto",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30041,
+   "year": 1630,
+   "month": 9,
+   "day": 7,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Boston Founded",
+   "body": "Puritans of the Massachusetts Bay Colony settle Boston.",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_Boston",
+   "image": null,
+   "imageCredit": null,
+   "place": "boston",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30042,
+   "year": 1631,
+   "month": 12,
+   "day": 16,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Vesuvius Erupts",
+   "body": "Mount Vesuvius erupts after centuries of quiet, killing about 3,000 to 6,000 people around Naples.",
+   "wiki": "https://en.wikipedia.org/wiki/1631_eruption_of_Mount_Vesuvius",
+   "image": null,
+   "imageCredit": null,
+   "place": "naples",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30043,
+   "year": 1632,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Taj Mahal Begun",
+   "body": "Shah Jahan begins a white marble tomb in Agra for his wife Mumtaz Mahal, who died in childbirth.",
+   "wiki": "https://en.wikipedia.org/wiki/Taj_Mahal",
+   "image": null,
+   "imageCredit": null,
+   "place": "agra",
+   "people": [
+    "Shah_Jahan"
+   ],
+   "threads": [
+    30010
+   ]
+  },
+  {
+   "id": 30044,
+   "year": 1633,
+   "month": 6,
+   "day": 22,
+   "precision": "day",
+   "domain": "space",
+   "position": "mid",
+   "title": "Galileo Recants",
+   "body": "The Inquisition forces Galileo to deny that the Earth moves around the Sun. He spends his last years under house arrest.",
+   "wiki": "https://en.wikipedia.org/wiki/Galileo_affair",
+   "image": null,
+   "imageCredit": null,
+   "place": "rome",
+   "people": [
+    "Galileo_Galilei"
+   ],
+   "threads": [
+    30020
+   ]
+  },
+  {
+   "id": 30045,
+   "year": 1636,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Gondar Founded",
+   "body": "Emperor Fasilides makes Gondar Ethiopia's capital and builds its castles.",
+   "wiki": "https://en.wikipedia.org/wiki/Fasil_Ghebbi",
+   "image": null,
+   "imageCredit": null,
+   "place": "gondar",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30046,
+   "year": 1637,
+   "month": 2,
+   "day": 3,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Tulip Mania Collapses",
+   "body": "In the Netherlands, prices for rare tulip bulbs, some worth more than a house, suddenly crash.",
+   "wiki": "https://en.wikipedia.org/wiki/Tulip_mania",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": [
+    30005
+   ]
+  },
+  {
+   "id": 30047,
+   "year": 1637,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Descartes's Method",
+   "body": "René Descartes publishes his Discourse on the Method: doubt everything you can, and build knowledge from what remains.",
+   "wiki": "https://en.wikipedia.org/wiki/Discourse_on_the_Method",
+   "image": null,
+   "imageCredit": null,
+   "place": "leiden",
+   "people": [
+    "René_Descartes"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30048,
+   "year": 1637,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "music",
+   "position": "mid",
+   "title": "The First Public Opera House",
+   "body": "The Teatro San Cassiano opens in Venice: opera for paying audiences, not just courts.",
+   "wiki": "https://en.wikipedia.org/wiki/Teatro_San_Cassiano",
+   "image": null,
+   "imageCredit": null,
+   "place": "venice",
+   "people": [],
+   "threads": [
+    30013
+   ]
+  },
+  {
+   "id": 30049,
+   "year": 1637,
+   "month": 12,
+   "day": 17,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Shimabara Rebellion",
+   "body": "Mostly Christian peasants in Japan rise against heavy taxes. The shogunate crushes them and bans Christianity harder.",
+   "wiki": "https://en.wikipedia.org/wiki/Shimabara_Rebellion",
+   "image": null,
+   "imageCredit": null,
+   "place": "shimabara",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30050,
+   "year": 1639,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Japan Closes Its Doors",
+   "body": "Japan expels the Portuguese. For two centuries only the Dutch and Chinese may trade, at Nagasaki.",
+   "wiki": "https://en.wikipedia.org/wiki/Sakoku",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [],
+   "threads": [
+    30007,
+    30049
+   ]
+  },
+  {
+   "id": 30051,
+   "year": 1640,
+   "month": 12,
+   "day": 1,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Portugal Breaks From Spain",
+   "body": "Portuguese nobles overthrow Spanish rule after 60 years and crown John IV.",
+   "wiki": "https://en.wikipedia.org/wiki/Portuguese_Restoration_War",
+   "image": null,
+   "imageCredit": null,
+   "place": "lisbon",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30052,
+   "year": 1641,
+   "month": 1,
+   "day": 14,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Malacca Falls to the Dutch",
+   "body": "After a long siege, the Dutch take Malacca from the Portuguese, gaining control of the strait.",
+   "wiki": "https://en.wikipedia.org/wiki/Capture_of_Malacca_(1641)",
+   "image": null,
+   "imageCredit": null,
+   "place": "malacca",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30053,
+   "year": 1642,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Night Watch",
+   "body": "Rembrandt finishes his huge group portrait of an Amsterdam militia company, full of movement and shadow.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Night_Watch",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [
+    "Rembrandt"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30054,
+   "year": 1642,
+   "month": 8,
+   "day": 22,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The English Civil War",
+   "body": "Charles I raises his standard at Nottingham. King and Parliament go to war.",
+   "wiki": "https://en.wikipedia.org/wiki/First_English_Civil_War",
+   "image": null,
+   "imageCredit": null,
+   "place": "nottingham",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30055,
+   "year": 1642,
+   "month": 12,
+   "day": 13,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Tasman Reaches Aotearoa",
+   "body": "Abel Tasman sights New Zealand's South Island, weeks after reaching Tasmania. A clash with Māori leaves four of his crew dead.",
+   "wiki": "https://en.wikipedia.org/wiki/Abel_Tasman",
+   "image": null,
+   "imageCredit": null,
+   "place": "aotearoa_south",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30056,
+   "year": 1643,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The Barometer",
+   "body": "Evangelista Torricelli shows that the air has weight, holding up a column of mercury in a tube.",
+   "wiki": "https://en.wikipedia.org/wiki/Evangelista_Torricelli",
+   "image": null,
+   "imageCredit": null,
+   "place": "florence",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30057,
+   "year": 1644,
+   "month": 6,
+   "day": 6,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Qing Take Beijing",
+   "body": "After the last Ming emperor hangs himself as rebels seize Beijing, Manchu armies enter the city. The Qing rule China until 1912.",
+   "wiki": "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing",
+   "image": null,
+   "imageCredit": null,
+   "place": "beijing",
+   "people": [],
+   "threads": [
+    30028
+   ]
+  },
+  {
+   "id": 30058,
+   "year": 1648,
+   "month": 10,
+   "day": 24,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Peace of Westphalia",
+   "body": "Treaties end the Thirty Years' War, which killed millions in Central Europe, and set rules for sovereign states.",
+   "wiki": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+   "image": null,
+   "imageCredit": null,
+   "place": "munster",
+   "people": [],
+   "threads": [
+    30029
+   ]
+  },
+  {
+   "id": 30059,
+   "year": 1649,
+   "month": 1,
+   "day": 30,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Charles I Executed",
+   "body": "Parliament has the king beheaded outside the Banqueting House. England becomes a republic.",
+   "wiki": "https://en.wikipedia.org/wiki/Execution_of_Charles_I",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30054
+   ]
+  },
+  {
+   "id": 30060,
+   "year": 1652,
+   "month": 4,
+   "day": 6,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Van Riebeeck at the Cape",
+   "body": "Jan van Riebeeck lands at Table Bay to build a refreshment station for VOC ships. It grows into a colony on Khoekhoe land.",
+   "wiki": "https://en.wikipedia.org/wiki/Jan_van_Riebeeck",
+   "image": null,
+   "imageCredit": null,
+   "place": "capetown",
+   "people": [
+    "Jan_van_Riebeeck"
+   ],
+   "threads": [
+    30005
+   ]
+  },
+  {
+   "id": 30061,
+   "year": 1652,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "food",
+   "position": "mid",
+   "title": "London's First Coffee House",
+   "body": "Pasqua Rosée opens London's first coffee house. Coffee houses become places for news, business and debate.",
+   "wiki": "https://en.wikipedia.org/wiki/English_coffeehouses_in_the_17th_and_18th_centuries",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30062,
+   "year": 1652,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Quakers",
+   "body": "George Fox gathers followers in the north of England who seek God without priests.",
+   "wiki": "https://en.wikipedia.org/wiki/Quakers",
+   "image": null,
+   "imageCredit": null,
+   "place": "yorkshire",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30063,
+   "year": 1654,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The Mathematics of Chance",
+   "body": "Letters between Blaise Pascal and Pierre de Fermat about a gambling problem found probability theory.",
+   "wiki": "https://en.wikipedia.org/wiki/Problem_of_points",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30064,
+   "year": 1656,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Las Meninas",
+   "body": "Velázquez paints the Spanish princess with her maids, and himself at his easel, in a puzzle of looks and mirrors.",
+   "wiki": "https://en.wikipedia.org/wiki/Las_Meninas",
+   "image": null,
+   "imageCredit": null,
+   "place": "madrid",
+   "people": [
+    "Diego_Velázquez"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30065,
+   "year": 1656,
+   "month": 12,
+   "day": 25,
+   "precision": "month",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Pendulum Clock",
+   "body": "Christiaan Huygens builds the first pendulum clock, accurate to within a minute a day.",
+   "wiki": "https://en.wikipedia.org/wiki/Pendulum_clock",
+   "image": null,
+   "imageCredit": null,
+   "place": "hague",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30066,
+   "year": 1658,
+   "month": 3,
+   "day": 28,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Slavery at the Cape",
+   "body": "The Amersfoort lands enslaved people taken from a Portuguese ship off Angola at the Cape, the first large group brought to the colony.",
+   "wiki": "https://en.wikipedia.org/wiki/Slavery_in_South_Africa",
+   "image": null,
+   "imageCredit": null,
+   "place": "capetown",
+   "people": [],
+   "threads": [
+    30060
+   ]
+  },
+  {
+   "id": 30067,
+   "year": 1658,
+   "month": 7,
+   "day": 31,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Aurangzeb Seizes the Throne",
+   "body": "Aurangzeb defeats his brothers and imprisons his father, Shah Jahan, in Agra Fort, within sight of the Taj Mahal.",
+   "wiki": "https://en.wikipedia.org/wiki/Aurangzeb",
+   "image": null,
+   "imageCredit": null,
+   "place": "agra",
+   "people": [
+    "Aurangzeb"
+   ],
+   "threads": [
+    30043
+   ]
+  },
+  {
+   "id": 30068,
+   "year": 1659,
+   "month": 5,
+   "day": 15,
+   "precision": "year",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The First Khoekhoe–Dutch War",
+   "body": "Khoekhoe herders fight the Dutch settlers who are taking their grazing land at the Cape.",
+   "wiki": "https://en.wikipedia.org/wiki/Khoikhoi%E2%80%93Dutch_Wars",
+   "image": null,
+   "imageCredit": null,
+   "place": "capetown",
+   "people": [],
+   "threads": [
+    30060
+   ]
+  },
+  {
+   "id": 30069,
+   "year": 1660,
+   "month": 5,
+   "day": 29,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Restoration",
+   "body": "Charles II returns to London as king, eleven years after his father's execution.",
+   "wiki": "https://en.wikipedia.org/wiki/Stuart_Restoration",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30059
+   ]
+  },
+  {
+   "id": 30070,
+   "year": 1660,
+   "month": 11,
+   "day": 28,
+   "precision": "day",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The Royal Society",
+   "body": "Twelve men meet in London and found a society for 'improving natural knowledge' by experiment.",
+   "wiki": "https://en.wikipedia.org/wiki/Royal_Society",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30071,
+   "year": 1662,
+   "month": 2,
+   "day": 1,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Koxinga Takes Taiwan",
+   "body": "The Ming loyalist Koxinga drives the Dutch out of Taiwan after a nine-month siege.",
+   "wiki": "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia",
+   "image": null,
+   "imageCredit": null,
+   "place": "tainan",
+   "people": [
+    "Koxinga"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30072,
+   "year": 1662,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Last Dodo Sighting",
+   "body": "Shipwrecked Dutch sailors report dodos on an islet off Mauritius: the last widely accepted sighting.",
+   "wiki": "https://en.wikipedia.org/wiki/Dodo",
+   "image": null,
+   "imageCredit": null,
+   "place": "mauritius",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30073,
+   "year": 1662,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Boyle's Law",
+   "body": "Robert Boyle shows that squeezing a gas raises its pressure in proportion.",
+   "wiki": "https://en.wikipedia.org/wiki/Boyle's_law",
+   "image": null,
+   "imageCredit": null,
+   "place": "oxford",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30075,
+   "year": 1664,
+   "month": 5,
+   "day": 12,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "Tartuffe",
+   "body": "Molière's comedy about a religious hypocrite plays at Versailles. Church pressure gets it banned for five years.",
+   "wiki": "https://en.wikipedia.org/wiki/Tartuffe",
+   "image": null,
+   "imageCredit": null,
+   "place": "versailles",
+   "people": [
+    "Molière"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30074,
+   "year": 1664,
+   "month": 9,
+   "day": 8,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "New Amsterdam Becomes New York",
+   "body": "The Dutch hand New Amsterdam to an English fleet; it is renamed after the Duke of York.",
+   "wiki": "https://en.wikipedia.org/wiki/New_Amsterdam",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    30036
+   ]
+  },
+  {
+   "id": 30076,
+   "year": 1665,
+   "month": 1,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Micrographia",
+   "body": "Robert Hooke publishes drawings from his microscope, including a flea, and names the 'cells' he sees in cork.",
+   "wiki": "https://en.wikipedia.org/wiki/Micrographia",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30077,
+   "year": 1665,
+   "month": 6,
+   "day": 7,
+   "precision": "month",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Great Plague of London",
+   "body": "Plague kills about 100,000 people in London, nearly a quarter of the city.",
+   "wiki": "https://en.wikipedia.org/wiki/Great_Plague_of_London",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30079,
+   "year": 1665,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Girl with a Pearl Earring",
+   "body": "Johannes Vermeer paints a girl in a turban looking over her shoulder, in about 1665.",
+   "wiki": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+   "image": null,
+   "imageCredit": null,
+   "place": "delft",
+   "people": [
+    "Johannes_Vermeer"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30078,
+   "year": 1665,
+   "month": 10,
+   "day": 29,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Mbwila",
+   "body": "Portuguese forces defeat the Kingdom of Kongo and kill its king, António I. Kongo collapses into decades of civil war.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Mbwila",
+   "image": null,
+   "imageCredit": null,
+   "place": "mbwila",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30082,
+   "year": 1666,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "music",
+   "position": "mid",
+   "title": "Stradivari's First Violins",
+   "body": "Antonio Stradivari, in Cremona, labels the earliest of his known violins.",
+   "wiki": "https://en.wikipedia.org/wiki/Antonio_Stradivari",
+   "image": null,
+   "imageCredit": null,
+   "place": "cremona",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30080,
+   "year": 1666,
+   "month": 9,
+   "day": 2,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Great Fire of London",
+   "body": "A fire starts in a bakery in Pudding Lane and burns for four days, destroying most of the old city.",
+   "wiki": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30077
+   ]
+  },
+  {
+   "id": 30081,
+   "year": 1666,
+   "month": 9,
+   "day": 16,
+   "precision": "day",
+   "domain": "religion",
+   "position": "mid",
+   "title": "Sabbatai Zevi Converts",
+   "body": "The self-proclaimed messiah Sabbatai Zevi, followed by Jews across Europe and the Ottoman world, converts to Islam under threat of death.",
+   "wiki": "https://en.wikipedia.org/wiki/Sabbatai_Zevi",
+   "image": null,
+   "imageCredit": null,
+   "place": "istanbul",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30083,
+   "year": 1667,
+   "month": 8,
+   "day": 20,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Paradise Lost",
+   "body": "John Milton, now blind, publishes his epic poem of the fall of Adam and Eve.",
+   "wiki": "https://en.wikipedia.org/wiki/Paradise_Lost",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "John_Milton"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30084,
+   "year": 1670,
+   "month": 5,
+   "day": 2,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Hudson's Bay Company",
+   "body": "Charles II grants a company the fur trade of all the lands draining into Hudson Bay. It still exists.",
+   "wiki": "https://en.wikipedia.org/wiki/Hudson's_Bay_Company",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30015
+   ]
+  },
+  {
+   "id": 30085,
+   "year": 1674,
+   "month": 6,
+   "day": 6,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Shivaji Crowned",
+   "body": "Shivaji is crowned in Raigad, founding the Maratha Empire that later breaks Mughal power.",
+   "wiki": "https://en.wikipedia.org/wiki/Shivaji",
+   "image": null,
+   "imageCredit": null,
+   "place": "raigad",
+   "people": [
+    "Shivaji"
+   ],
+   "threads": [
+    30067
+   ]
+  },
+  {
+   "id": 30086,
+   "year": 1675,
+   "month": 6,
+   "day": 22,
+   "precision": "month",
+   "domain": "space",
+   "position": "mid",
+   "title": "The Royal Observatory",
+   "body": "Charles II founds an observatory at Greenwich to solve the problem of finding longitude at sea.",
+   "wiki": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30088,
+   "year": 1676,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The Speed of Light",
+   "body": "Ole Rømer works out from Jupiter's moons that light takes time to travel.",
+   "wiki": "https://en.wikipedia.org/wiki/R%C3%B8mer's_determination_of_the_speed_of_light",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30087,
+   "year": 1676,
+   "month": 10,
+   "day": 9,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Microbes Seen",
+   "body": "Antonie van Leeuwenhoek writes to the Royal Society that he has seen 'little animals' in water through his lenses.",
+   "wiki": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+   "image": null,
+   "imageCredit": null,
+   "place": "delft",
+   "people": [
+    "Antonie_van_Leeuwenhoek"
+   ],
+   "threads": [
+    30076
+   ]
+  },
+  {
+   "id": 30089,
+   "year": 1678,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "The Pilgrim's Progress",
+   "body": "John Bunyan, written partly in prison, publishes his allegory of a Christian's journey.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Pilgrim's_Progress",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30090,
+   "year": 1679,
+   "month": 5,
+   "day": 27,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "Habeas Corpus",
+   "body": "England's Habeas Corpus Act makes it unlawful to hold a prisoner without bringing them before a court.",
+   "wiki": "https://en.wikipedia.org/wiki/Habeas_Corpus_Act_1679",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30038
+   ]
+  },
+  {
+   "id": 30091,
+   "year": 1680,
+   "month": 8,
+   "day": 10,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Pueblo Revolt",
+   "body": "Pueblo peoples in New Mexico, led by Popé, drive out the Spanish for twelve years.",
+   "wiki": "https://en.wikipedia.org/wiki/Pueblo_Revolt",
+   "image": null,
+   "imageCredit": null,
+   "place": "santafe",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30092,
+   "year": 1682,
+   "month": 5,
+   "day": 6,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Court Moves to Versailles",
+   "body": "Louis XIV moves his court into the palace of Versailles, binding the nobles to him.",
+   "wiki": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
+   "image": null,
+   "imageCredit": null,
+   "place": "versailles",
+   "people": [
+    "Louis_XIV"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30093,
+   "year": 1683,
+   "month": 9,
+   "day": 12,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Siege of Vienna",
+   "body": "A relief army led by Poland's King John III Sobieski breaks the Ottoman siege of Vienna.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Vienna",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30094,
+   "year": 1684,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Calculus Published",
+   "body": "Leibniz publishes his calculus. Newton, who had worked it out earlier, later accuses him of copying.",
+   "wiki": "https://en.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy",
+   "image": null,
+   "imageCredit": null,
+   "place": "leipzig",
+   "people": [
+    "Gottfried_Wilhelm_Leibniz"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30095,
+   "year": 1685,
+   "month": 10,
+   "day": 22,
+   "precision": "day",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Edict of Nantes Revoked",
+   "body": "Louis XIV outlaws Protestantism in France. About 200,000 Huguenots flee abroad.",
+   "wiki": "https://en.wikipedia.org/wiki/Edict_of_Fontainebleau",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Louis_XIV"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30096,
+   "year": 1687,
+   "month": 7,
+   "day": 5,
+   "precision": "day",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Newton's Principia",
+   "body": "Isaac Newton sets out his laws of motion and universal gravitation.",
+   "wiki": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Isaac_Newton"
+   ],
+   "threads": [
+    30018,
+    30070
+   ]
+  },
+  {
+   "id": 30097,
+   "year": 1688,
+   "month": 4,
+   "day": 15,
+   "precision": "month",
+   "domain": "people",
+   "position": "mid",
+   "title": "Huguenots at the Cape",
+   "body": "Huguenot refugees begin arriving at the Cape and settle in what becomes Franschhoek, bringing wine-making skills.",
+   "wiki": "https://en.wikipedia.org/wiki/Huguenots_in_South_Africa",
+   "image": null,
+   "imageCredit": null,
+   "place": "franschhoek",
+   "people": [],
+   "threads": [
+    30095
+   ]
+  },
+  {
+   "id": 30098,
+   "year": 1688,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Oroonoko",
+   "body": "Aphra Behn, one of the first women to earn a living by writing, publishes her story of an enslaved African prince.",
+   "wiki": "https://en.wikipedia.org/wiki/Oroonoko",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Aphra_Behn"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30099,
+   "year": 1688,
+   "month": 12,
+   "day": 23,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Glorious Revolution",
+   "body": "James II flees to France as William of Orange takes the throne with his wife Mary.",
+   "wiki": "https://en.wikipedia.org/wiki/Glorious_Revolution",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30069
+   ]
+  },
+  {
+   "id": 30102,
+   "year": 1689,
+   "month": 5,
+   "day": 16,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Bashō's Narrow Road",
+   "body": "The poet Matsuo Bashō sets out on the journey north that becomes his haiku travel diary, The Narrow Road to the Deep North.",
+   "wiki": "https://en.wikipedia.org/wiki/Oku_no_Hosomichi",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [
+    "Matsuo_Bashō"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30103,
+   "year": 1689,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "music",
+   "position": "mid",
+   "title": "Dido and Aeneas",
+   "body": "Henry Purcell's short opera, with Dido's lament 'When I am laid in earth', is performed at a girls' school in London.",
+   "wiki": "https://en.wikipedia.org/wiki/Dido_and_Aeneas",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Henry_Purcell"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30101,
+   "year": 1689,
+   "month": 8,
+   "day": 27,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Nerchinsk",
+   "body": "Russia and Qing China sign their first treaty, fixing their border along the Amur.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Nerchinsk",
+   "image": null,
+   "imageCredit": null,
+   "place": "nerchinsk",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30100,
+   "year": 1689,
+   "month": 12,
+   "day": 16,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Bill of Rights",
+   "body": "England's Bill of Rights limits the Crown and guarantees free elections and free speech in Parliament.",
+   "wiki": "https://en.wikipedia.org/wiki/Bill_of_Rights_1689",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30099
+   ]
+  },
+  {
+   "id": 30104,
+   "year": 1692,
+   "month": 3,
+   "day": 1,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Salem Witch Trials",
+   "body": "Accusations of witchcraft spread in Salem, Massachusetts. Nineteen people are hanged.",
+   "wiki": "https://en.wikipedia.org/wiki/Salem_witch_trials",
+   "image": null,
+   "imageCredit": null,
+   "place": "salem",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30105,
+   "year": 1693,
+   "month": 1,
+   "day": 11,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Sicily Earthquake",
+   "body": "An earthquake destroys towns across eastern Sicily, killing about 60,000 people. Many are rebuilt in Baroque style.",
+   "wiki": "https://en.wikipedia.org/wiki/1693_Sicily_earthquake",
+   "image": null,
+   "imageCredit": null,
+   "place": "catania",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30106,
+   "year": 1694,
+   "month": 7,
+   "day": 27,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Bank of England",
+   "body": "The Bank of England is founded to lend money to the government for war with France.",
+   "wiki": "https://en.wikipedia.org/wiki/Bank_of_England",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30107,
+   "year": 1695,
+   "month": 11,
+   "day": 20,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "Zumbi of Palmares Killed",
+   "body": "Zumbi, leader of Palmares, a community of people who escaped slavery in Brazil, is killed. 20 November is now Black Consciousness Day in Brazil.",
+   "wiki": "https://en.wikipedia.org/wiki/Zumbi",
+   "image": null,
+   "imageCredit": null,
+   "place": "palmares",
+   "people": [
+    "Zumbi"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30108,
+   "year": 1697,
+   "month": 3,
+   "day": 20,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Peter the Great's Grand Embassy",
+   "body": "Tsar Peter travels through Europe in disguise, working in Dutch shipyards to learn how to modernise Russia.",
+   "wiki": "https://en.wikipedia.org/wiki/Grand_Embassy_of_Peter_the_Great",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [
+    "Peter_the_Great"
+   ],
+   "threads": []
+  },
+  {
+   "id": 30109,
+   "year": 1698,
+   "month": 7,
+   "day": 2,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Savery's Steam Pump",
+   "body": "Thomas Savery patents a steam-powered pump to drain water from mines.",
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Savery",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 30110,
+   "year": 1699,
+   "month": 1,
+   "day": 26,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Karlowitz",
+   "body": "The Ottoman Empire gives up Hungary, the first time it cedes large lands in Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Karlowitz",
+   "image": null,
+   "imageCredit": null,
+   "place": "karlowitz",
+   "people": [],
+   "threads": [
+    30093
+   ]
+  }
+ ],
+ "people": {
+  "Giordano_Bruno": {
+   "name": "Giordano Bruno",
+   "desc": "Italian philosopher",
+   "wiki": "https://en.wikipedia.org/wiki/Giordano_Bruno"
+  },
+  "Tokugawa_Ieyasu": {
+   "name": "Tokugawa Ieyasu",
+   "desc": "First Tokugawa shogun of Japan",
+   "wiki": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu"
+  },
+  "Elizabeth_I": {
+   "name": "Elizabeth I",
+   "desc": "Queen of England 1558–1603",
+   "wiki": "https://en.wikipedia.org/wiki/Elizabeth_I"
+  },
+  "William_Shakespeare": {
+   "name": "William Shakespeare",
+   "desc": "English playwright and poet",
+   "wiki": "https://en.wikipedia.org/wiki/William_Shakespeare"
+  },
+  "Miguel_de_Cervantes": {
+   "name": "Miguel de Cervantes",
+   "desc": "Spanish novelist",
+   "wiki": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+  },
+  "Akbar": {
+   "name": "Akbar",
+   "desc": "Mughal emperor 1556–1605",
+   "wiki": "https://en.wikipedia.org/wiki/Akbar"
+  },
+  "Claudio_Monteverdi": {
+   "name": "Claudio Monteverdi",
+   "desc": "Italian composer",
+   "wiki": "https://en.wikipedia.org/wiki/Claudio_Monteverdi"
+  },
+  "Johannes_Kepler": {
+   "name": "Johannes Kepler",
+   "desc": "German astronomer",
+   "wiki": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+  },
+  "Galileo_Galilei": {
+   "name": "Galileo Galilei",
+   "desc": "Italian astronomer and physicist",
+   "wiki": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+  },
+  "Pocahontas": {
+   "name": "Pocahontas",
+   "desc": "Powhatan woman, daughter of the paramount chief",
+   "wiki": "https://en.wikipedia.org/wiki/Pocahontas"
+  },
+  "Nurhaci": {
+   "name": "Nurhaci",
+   "desc": "Jurchen leader, founder of the Later Jin",
+   "wiki": "https://en.wikipedia.org/wiki/Nurhaci"
+  },
+  "Nzinga_of_Ndongo_and_Matamba": {
+   "name": "Queen Nzinga",
+   "desc": "Queen of Ndongo and Matamba",
+   "wiki": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba"
+  },
+  "Shah_Jahan": {
+   "name": "Shah Jahan",
+   "desc": "Mughal emperor, builder of the Taj Mahal",
+   "wiki": "https://en.wikipedia.org/wiki/Shah_Jahan"
+  },
+  "René_Descartes": {
+   "name": "René Descartes",
+   "desc": "French philosopher and mathematician",
+   "wiki": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes"
+  },
+  "Rembrandt": {
+   "name": "Rembrandt",
+   "desc": "Dutch painter",
+   "wiki": "https://en.wikipedia.org/wiki/Rembrandt"
+  },
+  "Jan_van_Riebeeck": {
+   "name": "Jan van Riebeeck",
+   "desc": "Dutch commander of the Cape",
+   "wiki": "https://en.wikipedia.org/wiki/Jan_van_Riebeeck"
+  },
+  "Diego_Velázquez": {
+   "name": "Diego Velázquez",
+   "desc": "Spanish painter",
+   "wiki": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+  },
+  "Aurangzeb": {
+   "name": "Aurangzeb",
+   "desc": "Mughal emperor 1658–1707",
+   "wiki": "https://en.wikipedia.org/wiki/Aurangzeb"
+  },
+  "Koxinga": {
+   "name": "Koxinga",
+   "desc": "Ming loyalist commander",
+   "wiki": "https://en.wikipedia.org/wiki/Koxinga"
+  },
+  "Molière": {
+   "name": "Molière",
+   "desc": "French playwright and actor",
+   "wiki": "https://en.wikipedia.org/wiki/Moli%C3%A8re"
+  },
+  "Johannes_Vermeer": {
+   "name": "Johannes Vermeer",
+   "desc": "Dutch painter",
+   "wiki": "https://en.wikipedia.org/wiki/Johannes_Vermeer"
+  },
+  "John_Milton": {
+   "name": "John Milton",
+   "desc": "English poet",
+   "wiki": "https://en.wikipedia.org/wiki/John_Milton"
+  },
+  "Shivaji": {
+   "name": "Shivaji",
+   "desc": "Founder of the Maratha Empire",
+   "wiki": "https://en.wikipedia.org/wiki/Shivaji"
+  },
+  "Antonie_van_Leeuwenhoek": {
+   "name": "Antonie van Leeuwenhoek",
+   "desc": "Dutch microscopist",
+   "wiki": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
+  },
+  "Louis_XIV": {
+   "name": "Louis XIV",
+   "desc": "King of France 1643–1715",
+   "wiki": "https://en.wikipedia.org/wiki/Louis_XIV"
+  },
+  "Gottfried_Wilhelm_Leibniz": {
+   "name": "Gottfried Wilhelm Leibniz",
+   "desc": "German mathematician and philosopher",
+   "wiki": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz"
+  },
+  "Isaac_Newton": {
+   "name": "Isaac Newton",
+   "desc": "English mathematician and physicist",
+   "wiki": "https://en.wikipedia.org/wiki/Isaac_Newton"
+  },
+  "Aphra_Behn": {
+   "name": "Aphra Behn",
+   "desc": "English writer",
+   "wiki": "https://en.wikipedia.org/wiki/Aphra_Behn"
+  },
+  "Matsuo_Bashō": {
+   "name": "Matsuo Bashō",
+   "desc": "Japanese poet",
+   "wiki": "https://en.wikipedia.org/wiki/Matsuo_Bash%C5%8D"
+  },
+  "Henry_Purcell": {
+   "name": "Henry Purcell",
+   "desc": "English composer",
+   "wiki": "https://en.wikipedia.org/wiki/Henry_Purcell"
+  },
+  "Zumbi": {
+   "name": "Zumbi",
+   "desc": "Leader of the quilombo of Palmares",
+   "wiki": "https://en.wikipedia.org/wiki/Zumbi"
+  },
+  "Peter_the_Great": {
+   "name": "Peter the Great",
+   "desc": "Tsar of Russia",
+   "wiki": "https://en.wikipedia.org/wiki/Peter_the_Great"
+  }
+ },
+ "places": {
+  "agra": {
+   "name": "Agra",
+   "country": "India",
+   "lat": 27.18,
+   "lon": 78.01
+  },
+  "amsterdam": {
+   "name": "Amsterdam",
+   "country": "Netherlands",
+   "lat": 52.37,
+   "lon": 4.9
+  },
+  "aotearoa_south": {
+   "name": "Golden Bay, South Island",
+   "country": "New Zealand",
+   "lat": -40.8,
+   "lon": 172.8
+  },
+  "arequipa": {
+   "name": "Arequipa",
+   "country": "Peru",
+   "lat": -16.41,
+   "lon": -71.54
+  },
+  "beijing": {
+   "name": "Beijing",
+   "country": "China",
+   "lat": 39.9,
+   "lon": 116.41
+  },
+  "boston": {
+   "name": "Boston",
+   "country": "United States",
+   "lat": 42.36,
+   "lon": -71.06
+  },
+  "capetown": {
+   "name": "Cape Town",
+   "country": "South Africa",
+   "lat": -33.92,
+   "lon": 18.42
+  },
+  "capeyork": {
+   "name": "Cape York Peninsula",
+   "country": "Australia",
+   "lat": -12.6,
+   "lon": 141.9
+  },
+  "catania": {
+   "name": "Catania",
+   "country": "Italy",
+   "lat": 37.5,
+   "lon": 15.09
+  },
+  "cremona": {
+   "name": "Cremona",
+   "country": "Italy",
+   "lat": 45.13,
+   "lon": 10.02
+  },
+  "delft": {
+   "name": "Delft",
+   "country": "Netherlands",
+   "lat": 52.01,
+   "lon": 4.36
+  },
+  "edinburgh": {
+   "name": "Edinburgh",
+   "country": "United Kingdom",
+   "lat": 55.95,
+   "lon": -3.19
+  },
+  "florence": {
+   "name": "Florence",
+   "country": "Italy",
+   "lat": 43.77,
+   "lon": 11.26
+  },
+  "franschhoek": {
+   "name": "Franschhoek",
+   "country": "South Africa",
+   "lat": -33.91,
+   "lon": 19.12
+  },
+  "gondar": {
+   "name": "Gondar",
+   "country": "Ethiopia",
+   "lat": 12.61,
+   "lon": 37.47
+  },
+  "hague": {
+   "name": "The Hague",
+   "country": "Netherlands",
+   "lat": 52.08,
+   "lon": 4.3
+  },
+  "hormuz": {
+   "name": "Strait of Hormuz",
+   "country": "—",
+   "lat": 26.67,
+   "lon": 56.0
+  },
+  "hudsonbay": {
+   "name": "Hudson Bay",
+   "country": "Canada",
+   "lat": 60.0,
+   "lon": -85.0
+  },
+  "istanbul": {
+   "name": "Istanbul",
+   "country": "Turkey",
+   "lat": 41.04,
+   "lon": 28.99
+  },
+  "jakarta": {
+   "name": "Jakarta",
+   "country": "Indonesia",
+   "lat": -6.21,
+   "lon": 106.85
+  },
+  "jamestown": {
+   "name": "Jamestown, Virginia",
+   "country": "United States",
+   "lat": 37.21,
+   "lon": -76.78
+  },
+  "karlowitz": {
+   "name": "Sremski Karlovci",
+   "country": "Serbia",
+   "lat": 45.2,
+   "lon": 19.93
+  },
+  "kyoto": {
+   "name": "Kyoto",
+   "country": "Japan",
+   "lat": 35.01,
+   "lon": 135.77
+  },
+  "leiden": {
+   "name": "Leiden",
+   "country": "Netherlands",
+   "lat": 52.16,
+   "lon": 4.49
+  },
+  "leipzig": {
+   "name": "Leipzig",
+   "country": "Germany",
+   "lat": 51.34,
+   "lon": 12.37
+  },
+  "lisbon": {
+   "name": "Lisbon",
+   "country": "Portugal",
+   "lat": 38.72,
+   "lon": -9.14
+  },
+  "london": {
+   "name": "London",
+   "country": "United Kingdom",
+   "lat": 51.51,
+   "lon": -0.13
+  },
+  "luanda": {
+   "name": "Luanda",
+   "country": "Angola",
+   "lat": -8.84,
+   "lon": 13.23
+  },
+  "madrid": {
+   "name": "Madrid",
+   "country": "Spain",
+   "lat": 40.42,
+   "lon": -3.7
+  },
+  "malacca": {
+   "name": "Malacca",
+   "country": "Malaysia",
+   "lat": 2.19,
+   "lon": 102.25
+  },
+  "mantua": {
+   "name": "Mantua",
+   "country": "Italy",
+   "lat": 45.16,
+   "lon": 10.79
+  },
+  "mauritius": {
+   "name": "Mauritius",
+   "country": "Mauritius",
+   "lat": -20.3,
+   "lon": 57.6
+  },
+  "mbwila": {
+   "name": "Mbwila",
+   "country": "Angola",
+   "lat": -7.6,
+   "lon": 15.0
+  },
+  "middelburg": {
+   "name": "Middelburg",
+   "country": "Netherlands",
+   "lat": 51.5,
+   "lon": 3.61
+  },
+  "moscow": {
+   "name": "Moscow",
+   "country": "Russia",
+   "lat": 55.76,
+   "lon": 37.62
+  },
+  "munster": {
+   "name": "Münster",
+   "country": "Germany",
+   "lat": 51.96,
+   "lon": 7.63
+  },
+  "naples": {
+   "name": "Naples",
+   "country": "Italy",
+   "lat": 40.85,
+   "lon": 14.27
+  },
+  "nerchinsk": {
+   "name": "Nerchinsk",
+   "country": "Russia",
+   "lat": 51.98,
+   "lon": 116.58
+  },
+  "nottingham": {
+   "name": "Nottingham",
+   "country": "United Kingdom",
+   "lat": 52.95,
+   "lon": -1.15
+  },
+  "nyc": {
+   "name": "New York City",
+   "country": "United States",
+   "lat": 40.71,
+   "lon": -74.01
+  },
+  "oxford": {
+   "name": "Oxford",
+   "country": "United Kingdom",
+   "lat": 51.75,
+   "lon": -1.26
+  },
+  "padua": {
+   "name": "Padua",
+   "country": "Italy",
+   "lat": 45.41,
+   "lon": 11.88
+  },
+  "palmares": {
+   "name": "Palmares, Alagoas",
+   "country": "Brazil",
+   "lat": -9.15,
+   "lon": -36.2
+  },
+  "paris": {
+   "name": "Paris",
+   "country": "France",
+   "lat": 48.86,
+   "lon": 2.35
+  },
+  "plymouth_ma": {
+   "name": "Plymouth, Massachusetts",
+   "country": "United States",
+   "lat": 41.96,
+   "lon": -70.67
+  },
+  "prague": {
+   "name": "Prague",
+   "country": "Czech Republic",
+   "lat": 50.08,
+   "lon": 14.44
+  },
+  "quebec": {
+   "name": "Quebec City",
+   "country": "Canada",
+   "lat": 46.81,
+   "lon": -71.21
+  },
+  "raigad": {
+   "name": "Raigad Fort",
+   "country": "India",
+   "lat": 18.23,
+   "lon": 73.44
+  },
+  "rome": {
+   "name": "Rome",
+   "country": "Italy",
+   "lat": 41.9,
+   "lon": 12.5
+  },
+  "salem": {
+   "name": "Salem, Massachusetts",
+   "country": "United States",
+   "lat": 42.52,
+   "lon": -70.9
+  },
+  "santafe": {
+   "name": "Santa Fe, New Mexico",
+   "country": "United States",
+   "lat": 35.69,
+   "lon": -105.94
+  },
+  "sekigahara": {
+   "name": "Sekigahara",
+   "country": "Japan",
+   "lat": 35.37,
+   "lon": 136.47
+  },
+  "shimabara": {
+   "name": "Shimabara",
+   "country": "Japan",
+   "lat": 32.79,
+   "lon": 130.37
+  },
+  "shuri": {
+   "name": "Shuri, Okinawa",
+   "country": "Japan",
+   "lat": 26.22,
+   "lon": 127.72
+  },
+  "stratford": {
+   "name": "Stratford-upon-Avon",
+   "country": "United Kingdom",
+   "lat": 52.19,
+   "lon": -1.71
+  },
+  "tainan": {
+   "name": "Tainan",
+   "country": "Taiwan",
+   "lat": 22.99,
+   "lon": 120.2
+  },
+  "tokyo": {
+   "name": "Tokyo",
+   "country": "Japan",
+   "lat": 35.68,
+   "lon": 139.69
+  },
+  "valencia": {
+   "name": "Valencia",
+   "country": "Spain",
+   "lat": 39.47,
+   "lon": -0.38
+  },
+  "vatican": {
+   "name": "Vatican City",
+   "country": "Vatican City",
+   "lat": 41.9,
+   "lon": 12.45
+  },
+  "venice": {
+   "name": "Venice",
+   "country": "Italy",
+   "lat": 45.44,
+   "lon": 12.33
+  },
+  "versailles": {
+   "name": "Versailles",
+   "country": "France",
+   "lat": 48.8,
+   "lon": 2.12
+  },
+  "vienna": {
+   "name": "Vienna",
+   "country": "Austria",
+   "lat": 48.21,
+   "lon": 16.37
+  },
+  "yorkshire": {
+   "name": "South Yorkshire coalfield",
+   "country": "United Kingdom",
+   "lat": 53.5,
+   "lon": -1.36
+  }
+ }
+}

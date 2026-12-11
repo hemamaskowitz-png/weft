@@ -2,6 +2,12 @@
  "about": "Weft data. Each century is its own file; to add one, add its file and a line under \"files\". Files listed under \"hidden\" are kept but not shown.",
  "files": [
   {
+   "name": "1600s",
+   "file": "data/1600s.json",
+   "from": 1600,
+   "to": 1699
+  },
+  {
    "name": "1700s",
    "file": "data/1700s.json",
    "from": 1700,

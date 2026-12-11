@@ -5971,6 +5971,441 @@
 "from": 7127,
 "type": "E",
 "why": "Food science moved from the kitchen into the laboratory."
+},
+"12132-12601": {
+"from": 12601,
+"type": "L",
+"why": "Halley predicted the return that came in 1758."
+},
+"12020-12606": {
+"from": 12020,
+"type": "L",
+"why": "The revolt ended the Tulip Period."
+},
+"10190-11924": {
+"from": 11924,
+"type": "L",
+"why": "Poe's Dupin was the model for Sherlock Holmes."
+},
+"10082-11932": {
+"from": 10082,
+"type": "L",
+"why": "The Atlantic cable carried the telegraph across the ocean."
+},
+"10231-11929": {
+"from": 10231,
+"type": "E",
+"why": "The Fugitive Slave Act made escape harder; Tubman went on leading people north."
+},
+"10122-11930": {
+"from": 11930,
+"type": "L",
+"why": "Dred Scott deepened the split that led to civil war."
+},
+"10122-11911": {
+"from": 11911,
+"type": "L",
+"why": "The Missouri Compromise held off the conflict that broke out in 1861."
+},
+"10101-11908": {
+"from": 11908,
+"type": "L",
+"why": "Cholera's spread led to Snow's proof that it travelled through water."
+},
+"10135-11939": {
+"from": 10135,
+"type": "A",
+"why": "Hertz proved Maxwell's prediction of radio waves."
+},
+"5006-11939": {
+"from": 11939,
+"type": "M",
+"why": "Hertz's radio waves made Marconi's transatlantic signal possible."
+},
+"5013-11940": {
+"from": 11940,
+"type": "L",
+"why": "The missing ether was explained by Einstein's relativity."
+},
+"10050-11916": {
+"from": 10050,
+"type": "E",
+"why": "Rocket followed the first public railway four years later."
+},
+"5024-7216": {
+"from": 5024,
+"type": "E",
+"why": "Amundsen reached the Pole first; Scott died on the way back."
+},
+"206-7213": {
+"from": 7213,
+"type": "E",
+"why": "Halley's Comet returned in 1910 and 1986."
+},
+"5023-7215": {
+"from": 5023,
+"type": "L",
+"why": "The Qing fell in 1911; the republic was proclaimed in January 1912."
+},
+"7230-7237": {
+"from": 7230,
+"type": "L",
+"why": "The Schuman plan became the Coal and Steel Community."
+},
+"5233-7237": {
+"from": 7237,
+"type": "L",
+"why": "Coal and steel led to the European Economic Community."
+},
+"5215-7236": {
+"from": 7236,
+"type": "L",
+"why": "Nationalising the oil led Britain and the US to overthrow Mossadegh."
+},
+"7238-20189": {
+"from": 7238,
+"type": "L",
+"why": "The Refugee Convention defines who could claim asylum in 2015."
+},
+"5125-7231": {
+"from": 5125,
+"type": "L",
+"why": "Turing's 1936 machine led to his question of whether machines can think."
+},
+"5020-7235": {
+"from": 5020,
+"type": "L",
+"why": "The Cape's non-racial vote, kept at union, was what the government set out to remove."
+},
+"5225-7233": {
+"from": 7233,
+"type": "L",
+"why": "The Group Areas Act made Sophiatown's destruction possible."
+},
+"5279-7233": {
+"from": 7233,
+"type": "L",
+"why": "District Six was cleared under the Group Areas Act."
+},
+"5241-7241": {
+"from": 7241,
+"type": "L",
+"why": "The agreement brought Tibet under Chinese rule; the Dalai Lama fled in 1959."
+},
+"7009-7223": {
+"from": 7009,
+"type": "E",
+"why": "Prohibition made Capone rich, and ended two years after his conviction."
+},
+"5113-7224": {
+"from": 5113,
+"type": "L",
+"why": "Once in power, Hitler eliminated his rivals within his own movement."
+},
+"5149-7226": {
+"from": 7226,
+"type": "L",
+"why": "Mass shootings in the east preceded the plan to murder all of Europe's Jews."
+},
+"5136-7244": {
+"from": 5136,
+"type": "L",
+"why": "Fission, discovered in 1938, became electricity in 1951."
+},
+"5174-7243": {
+"from": 5174,
+"type": "L",
+"why": "UNIVAC's makers had built ENIAC."
+},
+"5174-7227": {
+"from": 7227,
+"type": "E",
+"why": "Two early computers: Zuse's Z3 in Germany and ENIAC in America."
+},
+"5164-7225": {
+"from": 7225,
+"type": "L",
+"why": "The Atlantic Charter's aims went into the United Nations."
+},
+"5156-7228": {
+"from": 7228,
+"type": "L",
+"why": "At Tehran the Allies agreed on the invasion of France."
+},
+"5217-7212": {
+"from": 7212,
+"type": "L",
+"why": "The NAACP brought the Brown v. Board case."
+},
+"5020-7208": {
+"from": 7208,
+"type": "E",
+"why": "The rising was crushed four years before the Union was formed."
+},
+"6007-7239": {
+"from": 7239,
+"type": "L",
+"why": "Libya's monarchy was overthrown by Gaddafi in 1969."
+},
+"5183-7242": {
+"from": 5183,
+"type": "L",
+"why": "Four years after independence, India held its first election."
+},
+"5107-7232": {
+"from": 5107,
+"type": "E",
+"why": "Uruguay won the first World Cup in 1930 and again in 1950."
+},
+"11936-11953": {
+"from": 11953,
+"type": "L",
+"why": "The powers redrew San Stefano's settlement at the Congress of Berlin."
+},
+"30001-30004": {
+"from": 30001,
+"type": "L",
+"why": "Cold summers after the eruption caused the harvest failures behind the famine."
+},
+"30004-30024": {
+"from": 30004,
+"type": "L",
+"why": "The famine fed the Time of Troubles, which ended when Michael Romanov was elected."
+},
+"30002-30007": {
+"from": 30002,
+"type": "L",
+"why": "Victory at Sekigahara made Ieyasu shogun."
+},
+"30007-30050": {
+"from": 30007,
+"type": "L",
+"why": "The Tokugawa closed Japan to protect their rule."
+},
+"30049-30050": {
+"from": 30049,
+"type": "L",
+"why": "After the Christian-led rising, the shogunate expelled the Portuguese."
+},
+"30005-30030": {
+"from": 30005,
+"type": "L",
+"why": "The VOC built Batavia as its Asian headquarters."
+},
+"30005-30060": {
+"from": 30005,
+"type": "L",
+"why": "The VOC sent Van Riebeeck to supply its ships at the Cape."
+},
+"30060-30066": {
+"from": 30060,
+"type": "L",
+"why": "The new colony soon brought in enslaved people."
+},
+"30060-30068": {
+"from": 30060,
+"type": "L",
+"why": "Settlers took Khoekhoe grazing land, and war followed."
+},
+"30095-30097": {
+"from": 30095,
+"type": "L",
+"why": "Huguenots driven out of France found refuge at the Cape."
+},
+"30014-30025": {
+"from": 30014,
+"type": "L",
+"why": "Pocahontas's marriage brought a brief peace between Jamestown and the Powhatan."
+},
+"30014-30031": {
+"from": 30014,
+"type": "L",
+"why": "Africans were sold in Virginia twelve years after Jamestown was founded."
+},
+"30016-30020": {
+"from": 30016,
+"type": "L",
+"why": "Galileo built his own telescope after hearing of Lipperhey's."
+},
+"30020-30044": {
+"from": 30020,
+"type": "L",
+"why": "Galileo's support for a moving Earth brought him to trial."
+},
+"30018-30096": {
+"from": 30018,
+"type": "M",
+"why": "Newton's gravity explained why Kepler's planets move in ellipses."
+},
+"30070-30096": {
+"from": 30070,
+"type": "L",
+"why": "The Royal Society published Newton's Principia."
+},
+"30076-30087": {
+"from": 30076,
+"type": "M",
+"why": "Hooke's microscope work set the stage for Leeuwenhoek's microbes."
+},
+"30013-30048": {
+"from": 30013,
+"type": "L",
+"why": "Opera moved from the courts to paying audiences."
+},
+"30054-30059": {
+"from": 30054,
+"type": "L",
+"why": "The civil war ended with the king's execution."
+},
+"30059-30069": {
+"from": 30059,
+"type": "L",
+"why": "After eleven years without a king, the monarchy was restored."
+},
+"30069-30099": {
+"from": 30069,
+"type": "L",
+"why": "The restored Stuarts were overthrown again in 1688."
+},
+"30099-30100": {
+"from": 30099,
+"type": "L",
+"why": "The new monarchs accepted the Bill of Rights."
+},
+"30038-30090": {
+"from": 30038,
+"type": "E",
+"why": "Two steps in limiting the power to imprison without trial."
+},
+"30077-30080": {
+"from": 30077,
+"type": "E",
+"why": "Plague one year, fire the next: London's two great disasters."
+},
+"30028-30057": {
+"from": 30028,
+"type": "L",
+"why": "Nurhaci's state became the Qing, who took Beijing."
+},
+"30043-30067": {
+"from": 30043,
+"type": "L",
+"why": "Aurangzeb imprisoned his father within sight of the Taj Mahal."
+},
+"30010-30043": {
+"from": 30010,
+"type": "E",
+"why": "Akbar's grandson built the Taj Mahal."
+},
+"30067-30085": {
+"from": 30067,
+"type": "E",
+"why": "Shivaji's Marathas fought Aurangzeb's Mughals for decades."
+},
+"30093-30110": {
+"from": 30093,
+"type": "L",
+"why": "Defeat at Vienna led to the Ottomans' loss of Hungary."
+},
+"30029-30058": {
+"from": 30029,
+"type": "L",
+"why": "The quarrel in Prague became thirty years of war, ended at Westphalia."
+},
+"30009-30027": {
+"from": 30009,
+"type": "E",
+"why": "Cervantes died within days of Shakespeare."
+},
+"30027-30034": {
+"from": 30027,
+"type": "L",
+"why": "Seven years after Shakespeare died, his fellow actors published his plays."
+},
+"30005-30046": {
+"from": 30005,
+"type": "E",
+"why": "The Dutch Golden Age produced the first stock market and the first great bubble."
+},
+"30015-30084": {
+"from": 30015,
+"type": "E",
+"why": "England's fur company rivalled the French traders of Quebec."
+},
+"30036-30074": {
+"from": 30036,
+"type": "L",
+"why": "The Dutch town on Manhattan became New York."
+},
+"12113-30109": {
+"from": 30109,
+"type": "L",
+"why": "Newcomen improved on Savery's pump to make the first practical steam engine."
+},
+"12001-30066": {
+"from": 30066,
+"type": "L",
+"why": "Slavery at the Cape began in 1658; in 1717 the colony chose to rely on it."
+},
+"12005-30078": {
+"from": 30078,
+"type": "L",
+"why": "Kongo's civil wars after Mbwila gave rise to Kimpa Vita's movement to reunite it."
+},
+"12005-30035": {
+"from": 30035,
+"type": "E",
+"why": "Two women who led resistance in the Kongo and Angola region."
+},
+"12107-30108": {
+"from": 30108,
+"type": "L",
+"why": "What Peter learned abroad shaped the western-facing capital he built."
+},
+"12108-30096": {
+"from": 30096,
+"type": "E",
+"why": "Newton's two great books, on motion and on light."
+},
+"12025-30067": {
+"from": 30067,
+"type": "L",
+"why": "Aurangzeb ruled from 1658 until his death in 1707."
+},
+"12077-30040": {
+"from": 30040,
+"type": "E",
+"why": "Two Japanese stage forms of the period, kabuki and puppet theatre."
+},
+"12117-30061": {
+"from": 30061,
+"type": "E",
+"why": "Coffee spread from London's coffee houses to plantations in the Caribbean."
+},
+"10028-30001": {
+"from": 30001,
+"type": "E",
+"why": "Two volcanic eruptions that chilled the world's summers."
+},
+"12124-30023": {
+"from": 30023,
+"type": "M",
+"why": "Handel's Messiah sets words from the King James Bible."
+},
+"12115-30089": {
+"from": 30089,
+"type": "E",
+"why": "Two of the most widely read early English books."
+},
+"12099-30012": {
+"from": 30012,
+"type": "E",
+"why": "Europeans reached Australia's north in 1606, its east coast in 1770."
+},
+"12098-30055": {
+"from": 30055,
+"type": "E",
+"why": "Tasman sighted New Zealand in 1642; Cook came ashore in 1769."
 }
 }
 }

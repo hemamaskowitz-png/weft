@@ -4142,6 +4142,7 @@
    "place": "bodrum",
    "people": [],
    "threads": [
+    7238,
     20132
    ],
    "id": 20189,
@@ -8583,6 +8584,71 @@
    "name": "Hervé This",
    "desc": "French physical chemist",
    "wiki": "https://en.wikipedia.org/wiki/Herv%C3%A9_This"
+  },
+  "Edmond_Halley": {
+   "name": "Edmond Halley",
+   "desc": "English astronomer",
+   "wiki": "https://en.wikipedia.org/wiki/Edmond_Halley"
+  },
+  "Guru_Gobind_Singh": {
+   "name": "Guru Gobind Singh",
+   "desc": "Tenth Sikh Guru",
+   "wiki": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh"
+  },
+  "Louis_XIV": {
+   "name": "Louis XIV",
+   "desc": "King of France 1643–1715",
+   "wiki": "https://en.wikipedia.org/wiki/Louis_XIV"
+  },
+  "Benjamin_Franklin": {
+   "name": "Benjamin Franklin",
+   "desc": "American writer, scientist and statesman",
+   "wiki": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+  },
+  "Voltaire": {
+   "name": "Voltaire",
+   "desc": "French writer and philosopher",
+   "wiki": "https://en.wikipedia.org/wiki/Voltaire"
+  },
+  "Nader_Shah": {
+   "name": "Nader Shah",
+   "desc": "Shah of Persia",
+   "wiki": "https://en.wikipedia.org/wiki/Nader_Shah"
+  },
+  "Carl_Linnaeus": {
+   "name": "Carl Linnaeus",
+   "desc": "Swedish botanist",
+   "wiki": "https://en.wikipedia.org/wiki/Carl_Linnaeus"
+  },
+  "Napoleon": {
+   "name": "Napoleon",
+   "desc": "Emperor of the French",
+   "wiki": "https://en.wikipedia.org/wiki/Napoleon"
+  },
+  "Charles_Darwin": {
+   "name": "Charles Darwin",
+   "desc": "English naturalist",
+   "wiki": "https://en.wikipedia.org/wiki/Charles_Darwin"
+  },
+  "Abraham_Lincoln": {
+   "name": "Abraham Lincoln",
+   "desc": "President of the United States 1861–1865",
+   "wiki": "https://en.wikipedia.org/wiki/Abraham_Lincoln"
+  },
+  "Ludwig_van_Beethoven": {
+   "name": "Ludwig van Beethoven",
+   "desc": "German composer",
+   "wiki": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+  },
+  "Sigmund_Freud": {
+   "name": "Sigmund Freud",
+   "desc": "Austrian founder of psychoanalysis",
+   "wiki": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+  },
+  "Sun_Yat-sen": {
+   "name": "Sun Yat-sen",
+   "desc": "Chinese revolutionary leader",
+   "wiki": "https://en.wikipedia.org/wiki/Sun_Yat-sen"
   }
  },
  "places": {
@@ -9863,6 +9929,96 @@
    "country": "Italy",
    "lat": 45.44,
    "lon": 12.33
+  },
+  "nanded": {
+   "name": "Nanded",
+   "country": "India",
+   "lat": 19.15,
+   "lon": 77.31
+  },
+  "quito": {
+   "name": "Quito",
+   "country": "Ecuador",
+   "lat": -0.18,
+   "lon": -78.47
+  },
+  "nottingham": {
+   "name": "Nottingham",
+   "country": "United Kingdom",
+   "lat": 52.95,
+   "lon": -1.15
+  },
+  "dorchester": {
+   "name": "Dorchester, Dorset",
+   "country": "United Kingdom",
+   "lat": 50.71,
+   "lon": -2.44
+  },
+  "sanantonio": {
+   "name": "San Antonio, Texas",
+   "country": "United States",
+   "lat": 29.42,
+   "lon": -98.49
+  },
+  "leicester": {
+   "name": "Leicester",
+   "country": "United Kingdom",
+   "lat": 52.64,
+   "lon": -1.13
+  },
+  "cologne": {
+   "name": "Cologne",
+   "country": "Germany",
+   "lat": 50.94,
+   "lon": 6.96
+  },
+  "karlsruhe": {
+   "name": "Karlsruhe",
+   "country": "Germany",
+   "lat": 49.01,
+   "lon": 8.4
+  },
+  "vladivostok": {
+   "name": "Vladivostok",
+   "country": "Russia",
+   "lat": 43.12,
+   "lon": 131.89
+  },
+  "buffalo": {
+   "name": "Buffalo, New York",
+   "country": "United States",
+   "lat": 42.89,
+   "lon": -78.88
+  },
+  "dover": {
+   "name": "Dover",
+   "country": "United Kingdom",
+   "lat": 51.13,
+   "lon": 1.31
+  },
+  "idaho": {
+   "name": "Arco, Idaho",
+   "country": "United States",
+   "lat": 43.51,
+   "lon": -112.69
+  },
+  "north_pole": {
+   "name": "North Pole",
+   "country": "Arctic",
+   "lat": 90.0,
+   "lon": 0.0
+  },
+  "yonkers": {
+   "name": "Yonkers, New York",
+   "country": "United States",
+   "lat": 40.93,
+   "lon": -73.9
+  },
+  "pretoria": {
+   "name": "Pretoria",
+   "country": "South Africa",
+   "lat": -25.75,
+   "lon": 28.19
   }
  }
 }

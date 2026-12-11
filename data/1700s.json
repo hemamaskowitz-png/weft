@@ -23,6 +23,23 @@
    "imageCredit": null
   },
   {
+   "id": 12600,
+   "year": 1702,
+   "month": 3,
+   "day": 11,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The First Daily Newspaper",
+   "body": "The Daily Courant appears in London, the first daily newspaper in English.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Daily_Courant",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1703,
    "month": 1,
    "day": 30,
@@ -52,7 +69,9 @@
    "people": [
     "Peter_the_Great"
    ],
-   "threads": [],
+   "threads": [
+    30108
+   ],
    "id": 12107,
    "position": "mid",
    "image": null,
@@ -71,7 +90,9 @@
    "people": [
     "Chikamatsu_Monzaemon"
    ],
-   "threads": [],
+   "threads": [
+    30040
+   ],
    "id": 12077,
    "position": "mid",
    "image": null,
@@ -90,11 +111,32 @@
    "people": [
     "Isaac_Newton"
    ],
-   "threads": [],
+   "threads": [
+    30096
+   ],
    "id": 12108,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 12601,
+   "year": 1705,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "space",
+   "position": "mid",
+   "title": "Halley Predicts a Comet",
+   "body": "Edmond Halley calculates that the comets of 1531, 1607 and 1682 were one object, and predicts it will return in 1758.",
+   "wiki": "https://en.wikipedia.org/wiki/Halley's_Comet",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Edmond_Halley"
+   ],
+   "threads": []
   },
   {
    "year": 1706,
@@ -109,7 +151,10 @@
    "people": [
     "Dona_Beatriz_Kimpa_Vita"
    ],
-   "threads": [],
+   "threads": [
+    30035,
+    30078
+   ],
    "id": 12005,
    "position": "mid",
    "image": null,
@@ -128,7 +173,9 @@
    "people": [
     "Aurangzeb"
    ],
-   "threads": [],
+   "threads": [
+    30067
+   ],
    "id": 12025,
    "position": "mid",
    "image": null,
@@ -169,6 +216,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 12602,
+   "year": 1708,
+   "month": 10,
+   "day": 7,
+   "precision": "day",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Eternal Guru",
+   "body": "Before he dies, Guru Gobind Singh names the scripture, the Guru Granth Sahib, as the Sikhs' guru from then on, ending the line of human Gurus.",
+   "wiki": "https://en.wikipedia.org/wiki/Guru_Granth_Sahib",
+   "image": null,
+   "imageCredit": null,
+   "place": "nanded",
+   "people": [
+    "Guru_Gobind_Singh"
+   ],
+   "threads": []
   },
   {
    "year": 1709,
@@ -231,6 +297,40 @@
    "imageCredit": null
   },
   {
+   "id": 12603,
+   "year": 1710,
+   "month": 4,
+   "day": 10,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The First Copyright Law",
+   "body": "Britain's Statute of Anne gives authors, not printers, the right to copy their books, for a limited time.",
+   "wiki": "https://en.wikipedia.org/wiki/Statute_of_Anne",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 12604,
+   "year": 1710,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Meissen Porcelain",
+   "body": "In Saxony, the first European factory to make true porcelain opens at Meissen, breaking China's monopoly.",
+   "wiki": "https://en.wikipedia.org/wiki/Meissen_porcelain",
+   "image": null,
+   "imageCredit": null,
+   "place": "dresden",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1711,
    "month": 7,
    "day": 1,
@@ -281,7 +381,8 @@
    ],
    "threads": [
     306,
-    12111
+    12111,
+    30109
    ],
    "id": 12113,
    "position": "mid",
@@ -344,6 +445,25 @@
    "imageCredit": null
   },
   {
+   "id": 12605,
+   "year": 1715,
+   "month": 9,
+   "day": 1,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Louis XIV Dies",
+   "body": "The Sun King dies after 72 years on the throne, the longest reign of any European monarch.",
+   "wiki": "https://en.wikipedia.org/wiki/Louis_XIV",
+   "image": null,
+   "imageCredit": null,
+   "place": "versailles",
+   "people": [
+    "Louis_XIV"
+   ],
+   "threads": []
+  },
+  {
    "year": 1716,
    "month": 7,
    "day": 1,
@@ -374,7 +494,8 @@
    "place": "capetown",
    "people": [],
    "threads": [
-    10068
+    10068,
+    30066
    ],
    "id": 12001,
    "position": "mid",
@@ -430,7 +551,9 @@
    "people": [
     "Daniel_Defoe"
    ],
-   "threads": [],
+   "threads": [
+    30089
+   ],
    "id": 12115,
    "position": "mid",
    "image": null,
@@ -489,7 +612,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Gabriel_de_Clieu",
    "place": "martinique",
    "people": [],
-   "threads": [],
+   "threads": [
+    30061
+   ],
    "id": 12117,
    "position": "mid",
    "image": null,
@@ -751,6 +876,25 @@
    "imageCredit": null
   },
   {
+   "id": 12606,
+   "year": 1730,
+   "month": 9,
+   "day": 28,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Patrona Halil Revolt",
+   "body": "An uprising in Istanbul overthrows Sultan Ahmed III and ends the Tulip Period of pleasure gardens and reform.",
+   "wiki": "https://en.wikipedia.org/wiki/Patrona_Halil_Revolt",
+   "image": null,
+   "imageCredit": null,
+   "place": "istanbul",
+   "people": [],
+   "threads": [
+    12020
+   ]
+  },
+  {
    "year": 1731,
    "month": 10,
    "day": 10,
@@ -771,6 +915,25 @@
    "imageCredit": null
   },
   {
+   "id": 12607,
+   "year": 1732,
+   "month": 12,
+   "day": 28,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Poor Richard's Almanack",
+   "body": "Benjamin Franklin publishes the first of his almanacs, full of sayings such as 'Early to bed and early to rise'.",
+   "wiki": "https://en.wikipedia.org/wiki/Poor_Richard's_Almanack",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [
+    "Benjamin_Franklin"
+   ],
+   "threads": []
+  },
+  {
    "year": 1733,
    "month": 11,
    "day": 23,
@@ -786,6 +949,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 12608,
+   "year": 1734,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Voltaire's Letters on the English",
+   "body": "Voltaire praises English tolerance, science and government. In France the book is burned and he flees Paris.",
+   "wiki": "https://en.wikipedia.org/wiki/Letters_on_the_English",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Voltaire"
+   ],
+   "threads": []
   },
   {
    "year": 1735,
@@ -826,6 +1008,42 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 12609,
+   "year": 1736,
+   "month": 3,
+   "day": 8,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Nader Shah Crowned",
+   "body": "The general Nader takes the throne of Persia. Three years later he sacks Delhi and carries off the Peacock Throne.",
+   "wiki": "https://en.wikipedia.org/wiki/Nader_Shah",
+   "image": null,
+   "imageCredit": null,
+   "place": "tehran",
+   "people": [
+    "Nader_Shah"
+   ],
+   "threads": []
+  },
+  {
+   "id": 12610,
+   "year": 1737,
+   "month": 6,
+   "day": 21,
+   "precision": "month",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "The Licensing Act",
+   "body": "Britain makes every new play need the Lord Chamberlain's approval. Stage censorship lasts until 1968.",
+   "wiki": "https://en.wikipedia.org/wiki/Licensing_Act_1737",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1738,
@@ -994,11 +1212,30 @@
    "people": [
     "George_Frideric_Handel"
    ],
-   "threads": [],
+   "threads": [
+    30023
+   ],
    "id": 12124,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 12611,
+   "year": 1743,
+   "month": 6,
+   "day": 27,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Dettingen",
+   "body": "George II leads his troops into battle in Bavaria, the last British monarch to do so.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Dettingen",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": []
   },
   {
    "year": 1744,
@@ -1038,6 +1275,40 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 12612,
+   "year": 1745,
+   "month": 10,
+   "day": 11,
+   "precision": "month",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The Leyden Jar",
+   "body": "Experimenters in Germany and Leiden find they can store static electricity in a glass jar: the first capacitor.",
+   "wiki": "https://en.wikipedia.org/wiki/Leyden_jar",
+   "image": null,
+   "imageCredit": null,
+   "place": "leiden",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 12613,
+   "year": 1746,
+   "month": 4,
+   "day": 16,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Culloden",
+   "body": "Government troops crush the Jacobite army near Inverness in the last pitched battle on British soil. The Highland clans are broken up.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Culloden",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": []
   },
   {
    "year": 1747,
@@ -1099,6 +1370,40 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 12614,
+   "year": 1749,
+   "month": 2,
+   "day": 28,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Tom Jones",
+   "body": "Henry Fielding's comic novel of a foundling's adventures helps establish the English novel.",
+   "wiki": "https://en.wikipedia.org/wiki/The_History_of_Tom_Jones,_a_Foundling",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 12615,
+   "year": 1749,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Buffon's Natural History",
+   "body": "Buffon begins his vast natural history, suggesting the Earth is far older than the Bible implies.",
+   "wiki": "https://en.wikipedia.org/wiki/Histoire_Naturelle",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1750,
@@ -1192,6 +1497,42 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 12617,
+   "year": 1753,
+   "month": 5,
+   "day": 1,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Species Plantarum",
+   "body": "Linnaeus gives every known plant a two-part Latin name. Botanists still count plant names from this book.",
+   "wiki": "https://en.wikipedia.org/wiki/Species_Plantarum",
+   "image": null,
+   "imageCredit": null,
+   "place": "stockholm",
+   "people": [
+    "Carl_Linnaeus"
+   ],
+   "threads": []
+  },
+  {
+   "id": 12616,
+   "year": 1753,
+   "month": 6,
+   "day": 7,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The British Museum Founded",
+   "body": "Parliament founds the British Museum from Sir Hans Sloane's collection, free to 'all studious and curious persons'.",
+   "wiki": "https://en.wikipedia.org/wiki/British_Museum",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1754,
@@ -1389,7 +1730,8 @@
     "Edmond_Halley"
    ],
    "threads": [
-    12108
+    12108,
+    12601
    ],
    "id": 12132,
    "position": "mid",
@@ -1918,7 +2260,8 @@
     "Tupaia"
    ],
    "threads": [
-    10075
+    10075,
+    30055
    ],
    "id": 12098,
    "position": "mid",
@@ -1958,7 +2301,8 @@
     "James_Cook"
    ],
    "threads": [
-    12101
+    12101,
+    30012
    ],
    "id": 12099,
    "position": "mid",
@@ -2501,6 +2845,42 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 12618,
+   "year": 1778,
+   "month": 1,
+   "day": 18,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Cook Reaches Hawaii",
+   "body": "James Cook becomes the first known European to reach the Hawaiian Islands.",
+   "wiki": "https://en.wikipedia.org/wiki/James_Cook's_third_voyage",
+   "image": null,
+   "imageCredit": null,
+   "place": "kealakekua",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 12619,
+   "year": 1778,
+   "month": 5,
+   "day": 30,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Voltaire Dies",
+   "body": "Voltaire dies in Paris, weeks before his rival Rousseau.",
+   "wiki": "https://en.wikipedia.org/wiki/Voltaire",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Voltaire"
+   ],
+   "threads": []
   },
   {
    "year": 1779,
@@ -4855,6 +5235,41 @@
    "name": "Hervé This",
    "desc": "French physical chemist",
    "wiki": "https://en.wikipedia.org/wiki/Herv%C3%A9_This"
+  },
+  "Guru_Gobind_Singh": {
+   "name": "Guru Gobind Singh",
+   "desc": "Tenth Sikh Guru",
+   "wiki": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh"
+  },
+  "Louis_XIV": {
+   "name": "Louis XIV",
+   "desc": "King of France 1643–1715",
+   "wiki": "https://en.wikipedia.org/wiki/Louis_XIV"
+  },
+  "Charles_Darwin": {
+   "name": "Charles Darwin",
+   "desc": "English naturalist",
+   "wiki": "https://en.wikipedia.org/wiki/Charles_Darwin"
+  },
+  "Abraham_Lincoln": {
+   "name": "Abraham Lincoln",
+   "desc": "President of the United States 1861–1865",
+   "wiki": "https://en.wikipedia.org/wiki/Abraham_Lincoln"
+  },
+  "Ludwig_van_Beethoven": {
+   "name": "Ludwig van Beethoven",
+   "desc": "German composer",
+   "wiki": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+  },
+  "Sigmund_Freud": {
+   "name": "Sigmund Freud",
+   "desc": "Austrian founder of psychoanalysis",
+   "wiki": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+  },
+  "Sun_Yat-sen": {
+   "name": "Sun Yat-sen",
+   "desc": "Chinese revolutionary leader",
+   "wiki": "https://en.wikipedia.org/wiki/Sun_Yat-sen"
   }
  },
  "places": {
@@ -5643,6 +6058,102 @@
    "country": "Italy",
    "lat": 45.44,
    "lon": 12.33
+  },
+  "nanded": {
+   "name": "Nanded",
+   "country": "India",
+   "lat": 19.15,
+   "lon": 77.31
+  },
+  "quito": {
+   "name": "Quito",
+   "country": "Ecuador",
+   "lat": -0.18,
+   "lon": -78.47
+  },
+  "nottingham": {
+   "name": "Nottingham",
+   "country": "United Kingdom",
+   "lat": 52.95,
+   "lon": -1.15
+  },
+  "dorchester": {
+   "name": "Dorchester, Dorset",
+   "country": "United Kingdom",
+   "lat": 50.71,
+   "lon": -2.44
+  },
+  "sanantonio": {
+   "name": "San Antonio, Texas",
+   "country": "United States",
+   "lat": 29.42,
+   "lon": -98.49
+  },
+  "leicester": {
+   "name": "Leicester",
+   "country": "United Kingdom",
+   "lat": 52.64,
+   "lon": -1.13
+  },
+  "cologne": {
+   "name": "Cologne",
+   "country": "Germany",
+   "lat": 50.94,
+   "lon": 6.96
+  },
+  "karlsruhe": {
+   "name": "Karlsruhe",
+   "country": "Germany",
+   "lat": 49.01,
+   "lon": 8.4
+  },
+  "vladivostok": {
+   "name": "Vladivostok",
+   "country": "Russia",
+   "lat": 43.12,
+   "lon": 131.89
+  },
+  "buffalo": {
+   "name": "Buffalo, New York",
+   "country": "United States",
+   "lat": 42.89,
+   "lon": -78.88
+  },
+  "dover": {
+   "name": "Dover",
+   "country": "United Kingdom",
+   "lat": 51.13,
+   "lon": 1.31
+  },
+  "idaho": {
+   "name": "Arco, Idaho",
+   "country": "United States",
+   "lat": 43.51,
+   "lon": -112.69
+  },
+  "north_pole": {
+   "name": "North Pole",
+   "country": "Arctic",
+   "lat": 90.0,
+   "lon": 0.0
+  },
+  "yonkers": {
+   "name": "Yonkers, New York",
+   "country": "United States",
+   "lat": 40.93,
+   "lon": -73.9
+  },
+  "tehran": {
+   "name": "Tehran",
+   "country": "Iran",
+   "lat": 35.69,
+   "lon": 51.39
+  },
+  "stockholm": {
+   "name": "Stockholm",
+   "country": "Sweden",
+   "lat": 59.33,
+   "lon": 18.07
   }
  }
 }
