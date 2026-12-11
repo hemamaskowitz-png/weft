@@ -6120,6 +6120,80 @@
    "imageCredit": null
   },
   {
+   "id": 41602,
+   "year": 1760,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Baal Shem Tov Dies",
+   "body": "The founder of Hasidic Judaism dies in Medzhybizh.",
+   "wiki": "https://en.wikipedia.org/wiki/Baal_Shem_Tov",
+   "image": null,
+   "imageCredit": null,
+   "place": "medzhybizh",
+   "people": [],
+   "threads": [
+    12123
+   ]
+  },
+  {
+   "id": 41601,
+   "year": 1760,
+   "month": 9,
+   "day": 8,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "New France Surrenders",
+   "body": "Montreal surrenders to the British. France's rule in Canada is over.",
+   "wiki": "https://en.wikipedia.org/wiki/Montreal_campaign",
+   "image": null,
+   "imageCredit": null,
+   "place": "montreal",
+   "people": [],
+   "threads": [
+    12046
+   ]
+  },
+  {
+   "id": 41600,
+   "year": 1760,
+   "month": 10,
+   "day": 25,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "George III",
+   "body": "George III becomes king. He reigns for 60 years.",
+   "wiki": "https://en.wikipedia.org/wiki/George_III",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41603,
+   "year": 1760,
+   "month": 11,
+   "day": 3,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Torgau",
+   "body": "Frederick the Great narrowly beats the Austrians at huge cost.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Torgau",
+   "image": null,
+   "imageCredit": null,
+   "place": "torgau",
+   "people": [],
+   "threads": [
+    12131
+   ]
+  },
+  {
    "year": 1761,
    "month": 1,
    "day": 14,
@@ -6141,6 +6215,23 @@
    "imageCredit": null
   },
   {
+   "id": 41611,
+   "year": 1761,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Julie",
+   "body": "Rousseau's novel of love and virtue is the bestseller of the century in France.",
+   "wiki": "https://en.wikipedia.org/wiki/Julie,_or_the_New_Heloise",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1761,
    "month": 7,
    "day": 17,
@@ -6158,6 +6249,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41610,
+   "year": 1761,
+   "month": 10,
+   "day": 17,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "Gluck's Don Juan",
+   "body": "Gluck's ballet tells its story through dance and mime alone: one of the first story ballets.",
+   "wiki": "https://en.wikipedia.org/wiki/Don_Juan_(Gluck)",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1761,
@@ -6192,7 +6300,8 @@
     "Jean-Jacques_Rousseau"
    ],
    "threads": [
-    12155
+    12155,
+    41611
    ],
    "id": 12135,
    "position": "mid",
@@ -6278,6 +6387,42 @@
    "imageCredit": null
   },
   {
+   "id": 41630,
+   "year": 1763,
+   "month": 2,
+   "day": 10,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Paris (1763)",
+   "body": "The Seven Years' War ends. France gives up Canada and almost all its land east of the Mississippi.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    41601
+   ]
+  },
+  {
+   "id": 41632,
+   "year": 1763,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "people",
+   "position": "mid",
+   "title": "The Berbice Uprising",
+   "body": "Enslaved people in Dutch Berbice, led by Coffy, rise and hold much of the colony for nearly a year.",
+   "wiki": "https://en.wikipedia.org/wiki/Berbice_slave_uprising",
+   "image": null,
+   "imageCredit": null,
+   "place": "berbice",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1763,
    "month": 5,
    "day": 15,
@@ -6318,6 +6463,45 @@
    "imageCredit": null
   },
   {
+   "id": 41631,
+   "year": 1763,
+   "month": 10,
+   "day": 7,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Royal Proclamation",
+   "body": "Britain forbids colonists to settle west of the Appalachians, reserving the land for Native nations. Colonists resent it.",
+   "wiki": "https://en.wikipedia.org/wiki/Royal_Proclamation_of_1763",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41630
+   ]
+  },
+  {
+   "id": 41640,
+   "year": 1764,
+   "month": 4,
+   "day": 5,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Sugar Act",
+   "body": "Britain taxes sugar and molasses coming into its American colonies, to pay for the war.",
+   "wiki": "https://en.wikipedia.org/wiki/Sugar_Act",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41332,
+    41630
+   ]
+  },
+  {
    "year": 1764,
    "month": 7,
    "day": 1,
@@ -6337,6 +6521,81 @@
    "imageCredit": null
   },
   {
+   "id": 41641,
+   "year": 1764,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Spinning Jenny",
+   "body": "Around this time James Hargreaves builds a machine that spins eight threads at once.",
+   "wiki": "https://en.wikipedia.org/wiki/Spinning_jenny",
+   "image": null,
+   "imageCredit": null,
+   "place": "blackburn",
+   "people": [],
+   "threads": [
+    41330,
+    41594
+   ]
+  },
+  {
+   "id": 41643,
+   "year": 1764,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "music",
+   "position": "mid",
+   "title": "Mozart's First Symphony",
+   "body": "Eight-year-old Mozart writes his first symphony in London.",
+   "wiki": "https://en.wikipedia.org/wiki/Symphony_No._1_(Mozart)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41561
+   ]
+  },
+  {
+   "id": 41642,
+   "year": 1764,
+   "month": 10,
+   "day": 22,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Buxar",
+   "body": "The East India Company defeats the Mughal emperor and the nawabs of Bengal and Awadh.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Buxar",
+   "image": null,
+   "imageCredit": null,
+   "place": "buxar",
+   "people": [],
+   "threads": [
+    12028
+   ]
+  },
+  {
+   "id": 41644,
+   "year": 1764,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "The Castle of Otranto",
+   "body": "Horace Walpole's tale of a cursed castle is the first Gothic novel.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Castle_of_Otranto",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1765,
    "month": 3,
    "day": 22,
@@ -6348,12 +6607,49 @@
    "place": "boston",
    "people": [],
    "threads": [
-    12047
+    12047,
+    41640
    ],
    "id": 12048,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41650,
+   "year": 1765,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Watt's Separate Condenser",
+   "body": "Walking on Glasgow Green, James Watt has the idea that makes steam engines far more efficient.",
+   "wiki": "https://en.wikipedia.org/wiki/Watt_steam_engine",
+   "image": null,
+   "imageCredit": null,
+   "place": "glasgow",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41651,
+   "year": 1765,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "Blackstone's Commentaries",
+   "body": "William Blackstone's account of English law becomes the law book of Britain and America.",
+   "wiki": "https://en.wikipedia.org/wiki/Commentaries_on_the_Laws_of_England",
+   "image": null,
+   "imageCredit": null,
+   "place": "oxford",
+   "people": [],
+   "threads": [
+    41481
+   ]
   },
   {
    "year": 1765,
@@ -6369,12 +6665,70 @@
     "Robert_Clive"
    ],
    "threads": [
-    12028
+    12028,
+    41642
    ],
    "id": 12030,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41652,
+   "year": 1765,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Stamp Act Congress",
+   "body": "Nine colonies send delegates to New York to protest taxation without representation.",
+   "wiki": "https://en.wikipedia.org/wiki/Stamp_Act_Congress",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    12048
+   ]
+  },
+  {
+   "id": 41663,
+   "year": 1766,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "fashion",
+   "position": "mid",
+   "title": "The Hat and Cloak Riots",
+   "body": "Madrid riots after a minister bans long cloaks and wide-brimmed hats.",
+   "wiki": "https://en.wikipedia.org/wiki/Esquilache_Riots",
+   "image": null,
+   "imageCredit": null,
+   "place": "madrid",
+   "people": [],
+   "threads": [
+    40637
+   ]
+  },
+  {
+   "id": 41662,
+   "year": 1766,
+   "month": 3,
+   "day": 18,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Declaratory Act",
+   "body": "Britain repeals the Stamp Act but declares that Parliament can make laws for the colonies 'in all cases whatsoever'.",
+   "wiki": "https://en.wikipedia.org/wiki/Declaratory_Act",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41652
+   ]
   },
   {
    "year": 1766,
@@ -6392,6 +6746,40 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41660,
+   "year": 1766,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Hydrogen",
+   "body": "Henry Cavendish identifies 'inflammable air', later named hydrogen.",
+   "wiki": "https://en.wikipedia.org/wiki/Hydrogen",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41661,
+   "year": 1766,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Bougainville Sets Sail",
+   "body": "Louis Antoine de Bougainville leaves on the first French voyage round the world. His ship carries Jeanne Baret, the first woman known to circle the globe.",
+   "wiki": "https://en.wikipedia.org/wiki/Louis_Antoine_de_Bougainville",
+   "image": null,
+   "imageCredit": null,
+   "place": "nantes",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1767,
@@ -6427,11 +6815,32 @@
    "people": [
     "Samuel_Wallis"
    ],
-   "threads": [],
+   "threads": [
+    41661
+   ],
    "id": 12096,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41670,
+   "year": 1767,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Townshend Acts",
+   "body": "Britain taxes glass, lead, paint, paper and tea in the colonies. Boycotts follow.",
+   "wiki": "https://en.wikipedia.org/wiki/Townshend_Acts",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41662
+   ]
   },
   {
    "year": 1767,
@@ -6499,6 +6908,40 @@
    "imageCredit": null
   },
   {
+   "id": 41681,
+   "year": 1768,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "The First Circus",
+   "body": "Philip Astley rides tricks in a ring in London: the start of the modern circus.",
+   "wiki": "https://en.wikipedia.org/wiki/Astley's_Amphitheatre",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41683,
+   "year": 1768,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Russo-Turkish War",
+   "body": "Russia and the Ottoman Empire go to war. Russia's victories bring it to the Black Sea.",
+   "wiki": "https://en.wikipedia.org/wiki/Russo-Turkish_War_(1768%E2%80%931774)",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1768,
    "month": 9,
    "day": 26,
@@ -6516,6 +6959,42 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41680,
+   "year": 1768,
+   "month": 12,
+   "day": 10,
+   "precision": "day",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Royal Academy",
+   "body": "London's Royal Academy of Arts is founded, with Joshua Reynolds as president.",
+   "wiki": "https://en.wikipedia.org/wiki/Royal_Academy_of_Arts",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41682,
+   "year": 1768,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Encyclopaedia Britannica",
+   "body": "The first part of the Britannica is published in Edinburgh.",
+   "wiki": "https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica",
+   "image": null,
+   "imageCredit": null,
+   "place": "edinburgh",
+   "people": [],
+   "threads": [
+    12126
+   ]
   },
   {
    "year": 1769,
@@ -6559,6 +7038,42 @@
    "imageCredit": null
   },
   {
+   "id": 41691,
+   "year": 1769,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Water Frame",
+   "body": "Richard Arkwright patents a water-powered spinning machine, which leads to the first factories.",
+   "wiki": "https://en.wikipedia.org/wiki/Water_frame",
+   "image": null,
+   "imageCredit": null,
+   "place": "nottingham",
+   "people": [],
+   "threads": [
+    41641
+   ]
+  },
+  {
+   "id": 41692,
+   "year": 1769,
+   "month": 7,
+   "day": 16,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Mission San Diego",
+   "body": "Spain founds the first of its California missions, at San Diego.",
+   "wiki": "https://en.wikipedia.org/wiki/Mission_San_Diego_de_Alcal%C3%A1",
+   "image": null,
+   "imageCredit": null,
+   "place": "sandiego",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1769,
    "month": 10,
    "day": 15,
@@ -6593,7 +7108,8 @@
    "place": "boston",
    "people": [],
    "threads": [
-    12048
+    12048,
+    41670
    ],
    "id": 12049,
    "position": "mid",
@@ -6659,7 +7175,9 @@
    "people": [
     "Thomas_Gainsborough"
    ],
-   "threads": [],
+   "threads": [
+    41680
+   ],
    "art": true
   },
   {
@@ -6682,6 +7200,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41712,
+   "year": 1771,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Gustav III",
+   "body": "Gustav III becomes king of Sweden. The next year he takes power back from the parliament.",
+   "wiki": "https://en.wikipedia.org/wiki/Gustav_III",
+   "image": null,
+   "imageCredit": null,
+   "place": "stockholm",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1771,
@@ -6716,12 +7251,64 @@
     "Richard_Arkwright"
    ],
    "threads": [
-    12113
+    12113,
+    41691
    ],
    "id": 12140,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41711,
+   "year": 1771,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Plants Restore the Air",
+   "body": "Joseph Priestley finds that a sprig of mint can 'restore' air in which a candle has burned out.",
+   "wiki": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+   "image": null,
+   "imageCredit": null,
+   "place": "leeds",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41710,
+   "year": 1771,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Moscow's Plague Riot",
+   "body": "As plague kills tens of thousands, Moscow's people riot against quarantine.",
+   "wiki": "https://en.wikipedia.org/wiki/Plague_Riot",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41720,
+   "year": 1772,
+   "month": 4,
+   "day": 28,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Struensee Executed",
+   "body": "The German doctor who ran Denmark through its mad king, and the queen's lover, is executed.",
+   "wiki": "https://en.wikipedia.org/wiki/Johann_Friedrich_Struensee",
+   "image": null,
+   "imageCredit": null,
+   "place": "copenhagen",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1772,
@@ -6745,6 +7332,43 @@
    "imageCredit": null
   },
   {
+   "id": 41721,
+   "year": 1772,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Nitrogen",
+   "body": "Daniel Rutherford isolates nitrogen, which he calls 'noxious air'.",
+   "wiki": "https://en.wikipedia.org/wiki/Nitrogen",
+   "image": null,
+   "imageCredit": null,
+   "place": "edinburgh",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41722,
+   "year": 1772,
+   "month": 7,
+   "day": 13,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Cook's Second Voyage",
+   "body": "James Cook sets out to find the great southern continent, carrying Harrison's chronometer.",
+   "wiki": "https://en.wikipedia.org/wiki/Second_voyage_of_James_Cook",
+   "image": null,
+   "imageCredit": null,
+   "place": "plymouth",
+   "people": [],
+   "threads": [
+    12098,
+    12134
+   ]
+  },
+  {
    "year": 1772,
    "month": 8,
    "day": 5,
@@ -6763,6 +7387,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41730,
+   "year": 1773,
+   "month": 1,
+   "day": 17,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Antarctic Circle",
+   "body": "Cook's ships are the first known to cross the Antarctic Circle.",
+   "wiki": "https://en.wikipedia.org/wiki/Antarctic_Circle",
+   "image": null,
+   "imageCredit": null,
+   "place": "antarctic_coast",
+   "people": [],
+   "threads": [
+    41722
+   ]
   },
   {
    "year": 1773,
@@ -6820,7 +7463,8 @@
     "Yemelyan_Pugachev"
    ],
    "threads": [
-    10121
+    10121,
+    41710
    ],
    "id": 12144,
    "position": "mid",
@@ -6847,6 +7491,23 @@
    "imageCredit": null
   },
   {
+   "id": 41740,
+   "year": 1774,
+   "month": 5,
+   "day": 10,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Louis XVI",
+   "body": "Louis XV dies and his grandson becomes king, aged 19.",
+   "wiki": "https://en.wikipedia.org/wiki/Louis_XVI",
+   "image": null,
+   "imageCredit": null,
+   "place": "versailles",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1774,
    "month": 7,
    "day": 21,
@@ -6859,7 +7520,9 @@
    "people": [
     "Catherine_the_Great"
    ],
-   "threads": [],
+   "threads": [
+    41683
+   ],
    "regions": [
     "eastern-europe",
     "western-asia"
@@ -6868,6 +7531,27 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41742,
+   "year": 1774,
+   "month": 8,
+   "day": 1,
+   "precision": "day",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Oxygen",
+   "body": "Joseph Priestley heats mercury oxide and makes a gas in which candles burn brightly. Carl Scheele had found it first, unpublished.",
+   "wiki": "https://en.wikipedia.org/wiki/Oxygen",
+   "image": null,
+   "imageCredit": null,
+   "place": "calne",
+   "people": [],
+   "threads": [
+    41660,
+    41711,
+    41721
+   ]
   },
   {
    "year": 1774,
@@ -6891,6 +7575,59 @@
    "imageCredit": null
   },
   {
+   "id": 41741,
+   "year": 1774,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The First Continental Congress",
+   "body": "Twelve colonies meet in Philadelphia and agree to boycott British goods.",
+   "wiki": "https://en.wikipedia.org/wiki/First_Continental_Congress",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": [
+    12050
+   ]
+  },
+  {
+   "id": 41754,
+   "year": 1775,
+   "month": 2,
+   "day": 23,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "The Barber of Seville",
+   "body": "Beaumarchais's comedy of the clever servant Figaro.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Barber_of_Seville_(play)",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41752,
+   "year": 1775,
+   "month": 4,
+   "day": 14,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "The First Abolition Society",
+   "body": "Philadelphians found the first American society to oppose slavery.",
+   "wiki": "https://en.wikipedia.org/wiki/Pennsylvania_Abolition_Society",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1775,
    "month": 4,
    "day": 19,
@@ -6903,7 +7640,8 @@
    "people": [],
    "threads": [
     305,
-    12050
+    12050,
+    41741
    ],
    "id": 12052,
    "position": "mid",
@@ -6923,6 +7661,60 @@
      "url": "https://www.nam.ac.uk/explore/battle-lexington-and-concord"
     }
    ]
+  },
+  {
+   "id": 41751,
+   "year": 1775,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Continental Army",
+   "body": "Congress creates an army and names George Washington to command it.",
+   "wiki": "https://en.wikipedia.org/wiki/Continental_Army",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41750,
+   "year": 1775,
+   "month": 6,
+   "day": 17,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Bunker Hill",
+   "body": "The British take the heights above Boston but lose over a thousand men.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Bunker_Hill",
+   "image": null,
+   "imageCredit": null,
+   "place": "boston",
+   "people": [],
+   "threads": [
+    12052,
+    41751
+   ]
+  },
+  {
+   "id": 41753,
+   "year": 1775,
+   "month": 12,
+   "day": 16,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Jane Austen Born",
+   "body": "Jane Austen is born at Steventon rectory in Hampshire.",
+   "wiki": "https://en.wikipedia.org/wiki/Jane_Austen",
+   "image": null,
+   "imageCredit": null,
+   "place": "steventon",
+   "people": [],
+   "threads": []
   },
   {
    "id": 301,
@@ -7002,7 +7794,8 @@
     "William_Howe,_5th_Viscount_Howe"
    ],
    "threads": [
-    12052
+    12052,
+    41751
    ]
   },
   {
@@ -7041,7 +7834,8 @@
    ],
    "threads": [
     10006,
-    12140
+    12140,
+    41650
    ]
   },
   {
@@ -7148,6 +7942,59 @@
    ]
   },
   {
+   "id": 41773,
+   "year": 1777,
+   "month": 5,
+   "day": 8,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "The School for Scandal",
+   "body": "Sheridan's comedy of gossip and hypocrisy opens at Drury Lane.",
+   "wiki": "https://en.wikipedia.org/wiki/The_School_for_Scandal",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41754
+   ]
+  },
+  {
+   "id": 41771,
+   "year": 1777,
+   "month": 6,
+   "day": 14,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Stars and Stripes",
+   "body": "Congress adopts a flag of thirteen stripes and thirteen stars.",
+   "wiki": "https://en.wikipedia.org/wiki/Flag_Resolution_of_1777",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41772,
+   "year": 1777,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "Vermont Bans Slavery",
+   "body": "Vermont's constitution is the first in America to ban adult slavery.",
+   "wiki": "https://en.wikipedia.org/wiki/Constitution_of_Vermont",
+   "image": null,
+   "imageCredit": null,
+   "place": "windsor_vt",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1777,
    "month": 10,
    "day": 17,
@@ -7167,6 +8014,23 @@
    "imageCredit": null
   },
   {
+   "id": 41770,
+   "year": 1777,
+   "month": 11,
+   "day": 15,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Articles of Confederation",
+   "body": "Congress agrees the first constitution of the United States.",
+   "wiki": "https://en.wikipedia.org/wiki/Articles_of_Confederation",
+   "image": null,
+   "imageCredit": null,
+   "place": "york_pa",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 12618,
    "year": 1778,
    "month": 1,
@@ -7182,6 +8046,25 @@
    "place": "kealakekua",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 41780,
+   "year": 1778,
+   "month": 2,
+   "day": 6,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "France Joins America",
+   "body": "France signs an alliance with the United States.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Alliance_(1778)",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    12053
+   ]
   },
   {
    "id": 12619,
@@ -7200,6 +8083,42 @@
    "people": [
     "Voltaire"
    ],
+   "threads": []
+  },
+  {
+   "id": 41781,
+   "year": 1778,
+   "month": 8,
+   "day": 3,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "La Scala Opens",
+   "body": "Milan's new opera house opens.",
+   "wiki": "https://en.wikipedia.org/wiki/La_Scala",
+   "image": null,
+   "imageCredit": null,
+   "place": "milan",
+   "people": [],
+   "threads": [
+    41371
+   ]
+  },
+  {
+   "id": 41782,
+   "year": 1778,
+   "month": 9,
+   "day": 17,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Treaty of Fort Pitt",
+   "body": "The United States signs its first treaty with a Native nation, the Lenape.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Pitt",
+   "image": null,
+   "imageCredit": null,
+   "place": "pittsburgh",
+   "people": [],
    "threads": []
   },
   {
@@ -7228,6 +8147,23 @@
    "imageCredit": null
   },
   {
+   "id": 41792,
+   "year": 1779,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Great Siege of Gibraltar",
+   "body": "Spain and France begin a siege of Gibraltar that lasts nearly four years.",
+   "wiki": "https://en.wikipedia.org/wiki/Great_Siege_of_Gibraltar",
+   "image": null,
+   "imageCredit": null,
+   "place": "gibraltar",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1779,
    "month": 7,
    "day": 1,
@@ -7245,6 +8181,79 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41790,
+   "year": 1779,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Iron Bridge",
+   "body": "The world's first large iron bridge spans the Severn at Coalbrookdale.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Iron_Bridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "coalbrookdale",
+   "people": [],
+   "threads": [
+    12111
+   ]
+  },
+  {
+   "id": 41791,
+   "year": 1779,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Spinning Mule",
+   "body": "Samuel Crompton combines the jenny and the water frame into a machine that spins fine, strong thread.",
+   "wiki": "https://en.wikipedia.org/wiki/Spinning_mule",
+   "image": null,
+   "imageCredit": null,
+   "place": "bolton",
+   "people": [],
+   "threads": [
+    41641,
+    41691
+   ]
+  },
+  {
+   "id": 41800,
+   "year": 1780,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Gordon Riots",
+   "body": "Anti-Catholic mobs riot in London for a week. Hundreds die.",
+   "wiki": "https://en.wikipedia.org/wiki/Gordon_Riots",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41801,
+   "year": 1780,
+   "month": 9,
+   "day": 10,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Pollilur",
+   "body": "Hyder Ali and Tipu Sultan of Mysore destroy a British force.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Pollilur_(1780)",
+   "image": null,
+   "imageCredit": null,
+   "place": "pollilur",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1780,
@@ -7282,6 +8291,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41802,
+   "year": 1780,
+   "month": 11,
+   "day": 29,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Joseph II Rules Alone",
+   "body": "Maria Theresa dies. Her son Joseph II pushes reforms across the Habsburg lands.",
+   "wiki": "https://en.wikipedia.org/wiki/Joseph_II,_Holy_Roman_Emperor",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1781,
@@ -7324,6 +8350,45 @@
    "imageCredit": null
   },
   {
+   "id": 41810,
+   "year": 1781,
+   "month": 9,
+   "day": 4,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Los Angeles Founded",
+   "body": "Forty-four settlers, most of African or Native descent, found El Pueblo de la Reina de Los Ángeles.",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_Los_Angeles",
+   "image": null,
+   "imageCredit": null,
+   "place": "la",
+   "people": [],
+   "threads": [
+    41692
+   ]
+  },
+  {
+   "id": 41812,
+   "year": 1781,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Patent of Toleration",
+   "body": "Joseph II allows Protestants and Orthodox Christians to worship freely in his lands.",
+   "wiki": "https://en.wikipedia.org/wiki/Patent_of_Toleration",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": [
+    41800,
+    41802
+   ]
+  },
+  {
    "year": 1781,
    "month": 10,
    "day": 19,
@@ -7337,12 +8402,64 @@
     "George_Washington"
    ],
    "threads": [
-    12053
+    12053,
+    41780
    ],
    "id": 12054,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41811,
+   "year": 1781,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "people",
+   "position": "mid",
+   "title": "The Zong Massacre",
+   "body": "The crew of the slave ship Zong throw about 130 enslaved Africans overboard, then claim insurance. The case fuels abolition.",
+   "wiki": "https://en.wikipedia.org/wiki/Zong_massacre",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41823,
+   "year": 1782,
+   "month": 1,
+   "day": 13,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "The Robbers",
+   "body": "Schiller's first play causes a sensation in Mannheim.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Robbers",
+   "image": null,
+   "imageCredit": null,
+   "place": "mannheim",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41821,
+   "year": 1782,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Dangerous Liaisons",
+   "body": "Choderlos de Laclos's novel in letters about two schemers of seduction.",
+   "wiki": "https://en.wikipedia.org/wiki/Les_Liaisons_dangereuses",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1782,
@@ -7366,6 +8483,40 @@
    "imageCredit": null
   },
   {
+   "id": 41820,
+   "year": 1782,
+   "month": 4,
+   "day": 12,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of the Saintes",
+   "body": "Admiral Rodney defeats the French fleet in the Caribbean.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_the_Saintes",
+   "image": null,
+   "imageCredit": null,
+   "place": "dominica",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41822,
+   "year": 1782,
+   "month": 7,
+   "day": 16,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "The Abduction From the Seraglio",
+   "body": "Mozart's German comic opera is a hit in Vienna.",
+   "wiki": "https://en.wikipedia.org/wiki/Die_Entf%C3%BChrung_aus_dem_Serail",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1783,
    "month": 4,
    "day": 19,
@@ -7386,6 +8537,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41830,
+   "year": 1783,
+   "month": 6,
+   "day": 8,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Laki Erupts",
+   "body": "Iceland's Laki fissure erupts for eight months. Its poison gas and famine kill about a fifth of Iceland's people, and haze spreads over Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/Laki",
+   "image": null,
+   "imageCredit": null,
+   "place": "laki",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1783,
@@ -7422,7 +8590,9 @@
    ],
    "threads": [
     305,
-    12054
+    12054,
+    41792,
+    41820
    ],
    "id": 12055,
    "position": "mid",
@@ -7495,6 +8665,97 @@
    "imageCredit": null
   },
   {
+   "id": 41840,
+   "year": 1784,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Pitt's India Act",
+   "body": "Britain's government takes political control of the East India Company.",
+   "wiki": "https://en.wikipedia.org/wiki/Pitt's_India_Act",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41843,
+   "year": 1784,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Russian America",
+   "body": "Russian fur traders build a settlement on Kodiak Island in Alaska.",
+   "wiki": "https://en.wikipedia.org/wiki/Three_Saints_Bay",
+   "image": null,
+   "imageCredit": null,
+   "place": "kodiak",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41841,
+   "year": 1784,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Treaty of Fort Stanwix",
+   "body": "The Iroquois are forced to give up land in New York and Pennsylvania.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Stanwix_(1784)",
+   "image": null,
+   "imageCredit": null,
+   "place": "rome_ny",
+   "people": [],
+   "threads": [
+    41782
+   ]
+  },
+  {
+   "id": 41842,
+   "year": 1784,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "society",
+   "position": "mid",
+   "title": "What Is Enlightenment?",
+   "body": "Kant answers: 'Dare to know!'",
+   "wiki": "https://en.wikipedia.org/wiki/What_Is_Enlightenment%3F",
+   "image": null,
+   "imageCredit": null,
+   "place": "konigsberg",
+   "people": [],
+   "threads": [
+    12147
+   ]
+  },
+  {
+   "id": 41851,
+   "year": 1785,
+   "month": 1,
+   "day": 7,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "Over the Channel by Balloon",
+   "body": "Jean-Pierre Blanchard and John Jeffries fly a balloon from Dover to France.",
+   "wiki": "https://en.wikipedia.org/wiki/Jean-Pierre_Blanchard",
+   "image": null,
+   "imageCredit": null,
+   "place": "dover",
+   "people": [],
+   "threads": [
+    12148
+   ]
+  },
+  {
    "year": 1785,
    "month": 3,
    "day": 7,
@@ -7516,6 +8777,61 @@
    "imageCredit": null
   },
   {
+   "id": 41850,
+   "year": 1785,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Power Loom",
+   "body": "Edmund Cartwright patents a loom driven by power.",
+   "wiki": "https://en.wikipedia.org/wiki/Power_loom",
+   "image": null,
+   "imageCredit": null,
+   "place": "doncaster",
+   "people": [],
+   "threads": [
+    41791
+   ]
+  },
+  {
+   "id": 41853,
+   "year": 1785,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Foxglove",
+   "body": "William Withering publishes how foxglove (digitalis) treats heart failure.",
+   "wiki": "https://en.wikipedia.org/wiki/William_Withering",
+   "image": null,
+   "imageCredit": null,
+   "place": "birmingham",
+   "people": [],
+   "threads": [
+    41470
+   ]
+  },
+  {
+   "id": 41852,
+   "year": 1785,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Diamond Necklace Affair",
+   "body": "A swindle involving a fabulous necklace drags Marie Antoinette's name through the mud.",
+   "wiki": "https://en.wikipedia.org/wiki/Affair_of_the_Diamond_Necklace",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1786,
    "month": 5,
    "day": 1,
@@ -7529,7 +8845,9 @@
     "Wolfgang_Amadeus_Mozart"
    ],
    "threads": [
-    12150
+    12150,
+    41754,
+    41822
    ],
    "respondsTo": [
     12150
@@ -7539,6 +8857,74 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41862,
+   "year": 1786,
+   "month": 7,
+   "day": 31,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Burns's Poems",
+   "body": "Robert Burns publishes his poems in Kilmarnock.",
+   "wiki": "https://en.wikipedia.org/wiki/Poems,_Chiefly_in_the_Scottish_Dialect",
+   "image": null,
+   "imageCredit": null,
+   "place": "kilmarnock",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41860,
+   "year": 1786,
+   "month": 8,
+   "day": 8,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Mont Blanc Climbed",
+   "body": "Jacques Balmat and Michel-Gabriel Paccard reach the top of Mont Blanc.",
+   "wiki": "https://en.wikipedia.org/wiki/Mont_Blanc",
+   "image": null,
+   "imageCredit": null,
+   "place": "chamonix",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41863,
+   "year": 1786,
+   "month": 8,
+   "day": 11,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Penang",
+   "body": "Francis Light takes Penang for the East India Company.",
+   "wiki": "https://en.wikipedia.org/wiki/George_Town,_Penang",
+   "image": null,
+   "imageCredit": null,
+   "place": "penang",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41861,
+   "year": 1786,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Shays' Rebellion",
+   "body": "Indebted farmers in Massachusetts rise against tax collectors and courts.",
+   "wiki": "https://en.wikipedia.org/wiki/Shays'_Rebellion",
+   "image": null,
+   "imageCredit": null,
+   "place": "springfield",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1787,
@@ -7555,7 +8941,9 @@
     "Josiah_Wedgwood"
    ],
    "threads": [
-    10014
+    10014,
+    41752,
+    41811
    ],
    "id": 12153,
    "position": "mid",
@@ -7582,6 +8970,25 @@
    "imageCredit": null
   },
   {
+   "id": 41871,
+   "year": 1787,
+   "month": 7,
+   "day": 13,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Northwest Ordinance",
+   "body": "Congress bans slavery in the new territories north of the Ohio River.",
+   "wiki": "https://en.wikipedia.org/wiki/Northwest_Ordinance",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    41772
+   ]
+  },
+  {
    "year": 1787,
    "month": 9,
    "day": 17,
@@ -7597,12 +9004,50 @@
     "Benjamin_Franklin"
    ],
    "threads": [
-    12055
+    12055,
+    41770,
+    41861
    ],
    "id": 12056,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41870,
+   "year": 1787,
+   "month": 10,
+   "day": 29,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Don Giovanni",
+   "body": "Mozart's opera opens in Prague.",
+   "wiki": "https://en.wikipedia.org/wiki/Don_Giovanni",
+   "image": null,
+   "imageCredit": null,
+   "place": "prague",
+   "people": [],
+   "threads": [
+    12151
+   ]
+  },
+  {
+   "id": 41880,
+   "year": 1788,
+   "month": 1,
+   "day": 1,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Times",
+   "body": "The Daily Universal Register is renamed The Times.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Times",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1788,
@@ -7632,6 +9077,61 @@
      "publisher": "National Museum of Australia — Defining Moments",
      "url": "https://digital-classroom.nma.gov.au/defining-moments/first-fleet-arrives-sydney-cove"
     }
+   ]
+  },
+  {
+   "id": 41881,
+   "year": 1788,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Trial of Warren Hastings",
+   "body": "The former governor-general of India is impeached for corruption. The trial lasts seven years; he is acquitted.",
+   "wiki": "https://en.wikipedia.org/wiki/Warren_Hastings",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41840
+   ]
+  },
+  {
+   "id": 41883,
+   "year": 1788,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Russo-Swedish War",
+   "body": "Gustav III attacks Russia while it is at war with the Ottomans.",
+   "wiki": "https://en.wikipedia.org/wiki/Russo-Swedish_War_(1788%E2%80%931790)",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41882,
+   "year": 1788,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Regency Crisis",
+   "body": "George III falls ill and his mind fails for a time, setting off a fight over a regency.",
+   "wiki": "https://en.wikipedia.org/wiki/Regency_Crisis_of_1788",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41600
    ]
   },
   {
@@ -7716,7 +9216,8 @@
     "Antoine_Lavoisier"
    ],
    "threads": [
-    10017
+    10017,
+    41742
    ],
    "id": 12154,
    "position": "mid",
@@ -7737,7 +9238,9 @@
     "Louis_XVI"
    ],
    "threads": [
-    12055
+    12055,
+    41740,
+    41852
    ],
    "id": 12155,
    "position": "mid",
@@ -7824,6 +9327,62 @@
    "imageCredit": null
   },
   {
+   "id": 41900,
+   "year": 1790,
+   "month": 7,
+   "day": 16,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "A Capital on the Potomac",
+   "body": "Congress chooses a site on the Potomac for the new national capital.",
+   "wiki": "https://en.wikipedia.org/wiki/Residence_Act",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41901,
+   "year": 1790,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "society",
+   "position": "mid",
+   "title": "The First US Census",
+   "body": "The United States counts about 3.9 million people, nearly 700,000 of them enslaved.",
+   "wiki": "https://en.wikipedia.org/wiki/1790_United_States_census",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    41900
+   ]
+  },
+  {
+   "id": 41902,
+   "year": 1790,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Reflections on the Revolution in France",
+   "body": "Edmund Burke attacks the revolution and defends tradition: a founding text of conservatism.",
+   "wiki": "https://en.wikipedia.org/wiki/Reflections_on_the_Revolution_in_France",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    12155,
+    12156
+   ]
+  },
+  {
    "year": 1790,
    "month": 12,
    "day": 15,
@@ -7894,7 +9453,8 @@
     "Toussaint_Louverture"
    ],
    "threads": [
-    10005
+    10005,
+    41632
    ],
    "id": 12066,
    "position": "mid",
@@ -7921,6 +9481,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41910,
+   "year": 1791,
+   "month": 9,
+   "day": 30,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "The Magic Flute",
+   "body": "Mozart's last opera opens in Vienna. He dies ten weeks later.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Magic_Flute",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": [
+    41643,
+    41870
+   ]
   },
   {
    "year": 1791,
@@ -7985,6 +9565,23 @@
    "imageCredit": null
   },
   {
+   "id": 41920,
+   "year": 1792,
+   "month": 4,
+   "day": 20,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "France Goes to War",
+   "body": "Revolutionary France declares war on Austria, beginning 23 years of war.",
+   "wiki": "https://en.wikipedia.org/wiki/War_of_the_First_Coalition",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1792,
    "month": 4,
    "day": 21,
@@ -8006,6 +9603,25 @@
    "imageCredit": null
   },
   {
+   "id": 41921,
+   "year": 1792,
+   "month": 9,
+   "day": 20,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Valmy",
+   "body": "French troops turn back the Prussians. Next day France becomes a republic.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Valmy",
+   "image": null,
+   "imageCredit": null,
+   "place": "valmy",
+   "people": [],
+   "threads": [
+    41920
+   ]
+  },
+  {
    "year": 1793,
    "month": 1,
    "day": 21,
@@ -8019,7 +9635,8 @@
     "Louis_XVI"
    ],
    "threads": [
-    12155
+    12155,
+    41921
    ],
    "id": 12160,
    "position": "mid",
@@ -8173,6 +9790,80 @@
    "imageCredit": null
   },
   {
+   "id": 41941,
+   "year": 1794,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Kościuszko Uprising",
+   "body": "Poles rise against Russia and Prussia under Tadeusz Kościuszko.",
+   "wiki": "https://en.wikipedia.org/wiki/Ko%C5%9Bciuszko_Uprising",
+   "image": null,
+   "imageCredit": null,
+   "place": "krakow",
+   "people": [],
+   "threads": [
+    12142
+   ]
+  },
+  {
+   "id": 41942,
+   "year": 1794,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "society",
+   "position": "mid",
+   "title": "The École Polytechnique",
+   "body": "France founds a school for engineers and scientists.",
+   "wiki": "https://en.wikipedia.org/wiki/%C3%89cole_Polytechnique",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 41943,
+   "year": 1794,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Whiskey Rebellion",
+   "body": "Pennsylvania farmers revolt against a tax on whiskey; Washington leads troops to end it.",
+   "wiki": "https://en.wikipedia.org/wiki/Whiskey_Rebellion",
+   "image": null,
+   "imageCredit": null,
+   "place": "pittsburgh",
+   "people": [],
+   "threads": [
+    41861
+   ]
+  },
+  {
+   "id": 41940,
+   "year": 1794,
+   "month": 7,
+   "day": 27,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Robespierre Falls",
+   "body": "The Convention turns on Robespierre, who is guillotined the next day. The Terror ends.",
+   "wiki": "https://en.wikipedia.org/wiki/Thermidorian_Reaction",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    12161
+   ]
+  },
+  {
    "year": 1795,
    "month": 2,
    "day": 15,
@@ -8190,6 +9881,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41950,
+   "year": 1795,
+   "month": 4,
+   "day": 7,
+   "precision": "day",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The Metric System",
+   "body": "France adopts the metre and the gram by law.",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_the_metric_system",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    12155,
+    41942
+   ]
   },
   {
    "year": 1795,
@@ -8250,12 +9961,30 @@
    ],
    "threads": [
     11098,
-    12142
+    12142,
+    41941
    ],
    "id": 12143,
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41960,
+   "year": 1796,
+   "month": 5,
+   "day": 10,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Lodi",
+   "body": "Napoleon wins at Lodi in his first Italian campaign.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Lodi",
+   "image": null,
+   "imageCredit": null,
+   "place": "lodi",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1796,
@@ -8334,6 +10063,23 @@
    "imageCredit": null
   },
   {
+   "id": 41971,
+   "year": 1797,
+   "month": 2,
+   "day": 14,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Cape St Vincent",
+   "body": "The British fleet beats a larger Spanish one; Nelson makes his name.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Cape_St._Vincent_(1797)",
+   "image": null,
+   "imageCredit": null,
+   "place": "capestvincent",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1797,
    "month": 3,
    "day": 5,
@@ -8351,6 +10097,63 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 41973,
+   "year": 1797,
+   "month": 4,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Spithead and Nore Mutinies",
+   "body": "Sailors of the Royal Navy mutiny over pay and conditions.",
+   "wiki": "https://en.wikipedia.org/wiki/Spithead_and_Nore_mutinies",
+   "image": null,
+   "imageCredit": null,
+   "place": "portsmouth",
+   "people": [],
+   "threads": [
+    41971
+   ]
+  },
+  {
+   "id": 41972,
+   "year": 1797,
+   "month": 8,
+   "day": 30,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Mary Shelley Born",
+   "body": "Mary Wollstonecraft gives birth to a daughter, Mary, and dies days later.",
+   "wiki": "https://en.wikipedia.org/wiki/Mary_Shelley",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    12159
+   ]
+  },
+  {
+   "id": 41970,
+   "year": 1797,
+   "month": 10,
+   "day": 17,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Campo Formio",
+   "body": "Austria makes peace with Napoleon. The thousand-year Venetian Republic is handed to Austria.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Campo_Formio",
+   "image": null,
+   "imageCredit": null,
+   "place": "campoformido",
+   "people": [],
+   "threads": [
+    41960
+   ]
   },
   {
    "year": 1798,
@@ -8431,7 +10234,8 @@
    ],
    "threads": [
     10010,
-    11000
+    11000,
+    41970
    ],
    "id": 12018,
    "position": "mid",
@@ -8485,7 +10289,9 @@
    "people": [
     "Tipu_Sultan"
    ],
-   "threads": [],
+   "threads": [
+    41801
+   ],
    "id": 12035,
    "position": "mid",
    "image": null,
@@ -11049,6 +12855,216 @@
    "country": "United Kingdom",
    "lat": 53.04,
    "lon": -2.2
+  },
+  "montreal": {
+   "name": "Montreal",
+   "country": "Canada",
+   "lat": 45.5,
+   "lon": -73.57
+  },
+  "torgau": {
+   "name": "Torgau",
+   "country": "Germany",
+   "lat": 51.56,
+   "lon": 13.0
+  },
+  "berbice": {
+   "name": "Berbice",
+   "country": "Guyana",
+   "lat": 6.25,
+   "lon": -57.5
+  },
+  "blackburn": {
+   "name": "Blackburn",
+   "country": "United Kingdom",
+   "lat": 53.75,
+   "lon": -2.48
+  },
+  "buxar": {
+   "name": "Buxar",
+   "country": "India",
+   "lat": 25.56,
+   "lon": 83.98
+  },
+  "glasgow": {
+   "name": "Glasgow",
+   "country": "United Kingdom",
+   "lat": 55.86,
+   "lon": -4.25
+  },
+  "oxford": {
+   "name": "Oxford",
+   "country": "United Kingdom",
+   "lat": 51.75,
+   "lon": -1.26
+  },
+  "nantes": {
+   "name": "Nantes",
+   "country": "France",
+   "lat": 47.22,
+   "lon": -1.55
+  },
+  "sandiego": {
+   "name": "San Diego",
+   "country": "United States",
+   "lat": 32.72,
+   "lon": -117.16
+  },
+  "leeds": {
+   "name": "Leeds",
+   "country": "United Kingdom",
+   "lat": 53.82,
+   "lon": -1.58
+  },
+  "plymouth": {
+   "name": "Plymouth",
+   "country": "United Kingdom",
+   "lat": 50.38,
+   "lon": -4.14
+  },
+  "antarctic_coast": {
+   "name": "Antarctic coast",
+   "country": "Antarctica",
+   "lat": -69.4,
+   "lon": -2.0
+  },
+  "calne": {
+   "name": "Calne",
+   "country": "United Kingdom",
+   "lat": 51.44,
+   "lon": -2.0
+  },
+  "steventon": {
+   "name": "Steventon",
+   "country": "United Kingdom",
+   "lat": 51.23,
+   "lon": -1.22
+  },
+  "york_pa": {
+   "name": "York, Pennsylvania",
+   "country": "United States",
+   "lat": 39.96,
+   "lon": -76.73
+  },
+  "windsor_vt": {
+   "name": "Windsor, Vermont",
+   "country": "United States",
+   "lat": 43.48,
+   "lon": -72.39
+  },
+  "bolton": {
+   "name": "Bolton",
+   "country": "United Kingdom",
+   "lat": 53.58,
+   "lon": -2.43
+  },
+  "pollilur": {
+   "name": "Pollilur",
+   "country": "India",
+   "lat": 12.98,
+   "lon": 79.83
+  },
+  "la": {
+   "name": "Los Angeles",
+   "country": "United States",
+   "lat": 34.05,
+   "lon": -118.24
+  },
+  "dominica": {
+   "name": "Dominica",
+   "country": "Dominica",
+   "lat": 15.8,
+   "lon": -61.6
+  },
+  "mannheim": {
+   "name": "Mannheim",
+   "country": "Germany",
+   "lat": 49.49,
+   "lon": 8.47
+  },
+  "laki": {
+   "name": "Laki",
+   "country": "Iceland",
+   "lat": 64.07,
+   "lon": -18.23
+  },
+  "rome_ny": {
+   "name": "Rome, New York",
+   "country": "United States",
+   "lat": 43.21,
+   "lon": -75.46
+  },
+  "kodiak": {
+   "name": "Kodiak Island",
+   "country": "United States",
+   "lat": 57.5,
+   "lon": -153.5
+  },
+  "doncaster": {
+   "name": "Doncaster",
+   "country": "United Kingdom",
+   "lat": 53.52,
+   "lon": -1.13
+  },
+  "chamonix": {
+   "name": "Chamonix",
+   "country": "France",
+   "lat": 45.92,
+   "lon": 6.87
+  },
+  "springfield": {
+   "name": "Springfield, Massachusetts",
+   "country": "United States",
+   "lat": 42.1,
+   "lon": -72.59
+  },
+  "kilmarnock": {
+   "name": "Kilmarnock",
+   "country": "United Kingdom",
+   "lat": 55.61,
+   "lon": -4.5
+  },
+  "penang": {
+   "name": "George Town, Penang",
+   "country": "Malaysia",
+   "lat": 5.41,
+   "lon": 100.33
+  },
+  "prague": {
+   "name": "Prague",
+   "country": "Czech Republic",
+   "lat": 50.08,
+   "lon": 14.44
+  },
+  "valmy": {
+   "name": "Valmy",
+   "country": "France",
+   "lat": 49.08,
+   "lon": 4.77
+  },
+  "krakow": {
+   "name": "Kraków",
+   "country": "Poland",
+   "lat": 50.06,
+   "lon": 19.94
+  },
+  "lodi": {
+   "name": "Lodi",
+   "country": "Italy",
+   "lat": 45.31,
+   "lon": 9.5
+  },
+  "campoformido": {
+   "name": "Campoformido",
+   "country": "Italy",
+   "lat": 46.02,
+   "lon": 13.16
+  },
+  "capestvincent": {
+   "name": "Cape St Vincent",
+   "country": "Portugal",
+   "lat": 37.02,
+   "lon": -8.99
   }
  }
 }

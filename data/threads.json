@@ -8462,6 +8462,21 @@
 "type": "L",
 "why": "Washington's first command started a war."
 },
+"41330-41641": {
+"from": 41330,
+"type": "L",
+"why": "Faster weaving created demand for faster spinning."
+},
+"41594-41641": {
+"from": 41594,
+"type": "E",
+"why": "The early Industrial Revolution."
+},
+"41332-41640": {
+"from": 41332,
+"type": "L",
+"why": "The Sugar Act of 1764 replaced the Molasses Act."
+},
 "41243-41552": {
 "from": 41243,
 "type": "E",
@@ -8516,6 +8531,441 @@
 "from": 41460,
 "type": "E",
 "why": "Great earthquakes of the mid-1700s."
+},
+"41601-41630": {
+"from": 41601,
+"type": "L",
+"why": "France's defeat in Canada was confirmed by treaty."
+},
+"12046-41601": {
+"from": 12046,
+"type": "L",
+"why": "After Quebec fell, Montreal followed."
+},
+"41630-41631": {
+"from": 41630,
+"type": "L",
+"why": "With France gone, Britain tried to stop colonists moving west."
+},
+"41630-41640": {
+"from": 41630,
+"type": "L",
+"why": "The war's debts led Britain to tax its colonies."
+},
+"12048-41640": {
+"from": 41640,
+"type": "L",
+"why": "Taxes on the colonies grew."
+},
+"12048-41652": {
+"from": 12048,
+"type": "L",
+"why": "The Stamp Act brought the colonies together in protest."
+},
+"41652-41662": {
+"from": 41652,
+"type": "L",
+"why": "Protest forced repeal, with a warning attached."
+},
+"41662-41670": {
+"from": 41662,
+"type": "L",
+"why": "Parliament used its claimed power to tax again."
+},
+"12049-41670": {
+"from": 41670,
+"type": "L",
+"why": "Troops sent to enforce the Townshend Acts fired on a Boston crowd."
+},
+"12050-41741": {
+"from": 12050,
+"type": "L",
+"why": "Britain's punishment of Boston brought the colonies to Congress."
+},
+"12052-41741": {
+"from": 41741,
+"type": "E",
+"why": "The road to revolution."
+},
+"12052-41750": {
+"from": 12052,
+"type": "L",
+"why": "After Lexington, the colonists besieged Boston."
+},
+"41750-41751": {
+"from": 41751,
+"type": "E",
+"why": "The war's first months."
+},
+"303-41751": {
+"from": 41751,
+"type": "L",
+"why": "Washington's army drove the British from Boston."
+},
+"12053-41780": {
+"from": 12053,
+"type": "L",
+"why": "Saratoga persuaded France to join the war."
+},
+"12054-41780": {
+"from": 41780,
+"type": "L",
+"why": "French troops and ships made Yorktown possible."
+},
+"12056-41770": {
+"from": 41770,
+"type": "L",
+"why": "The weak Articles were replaced by the Constitution."
+},
+"12056-41861": {
+"from": 41861,
+"type": "L",
+"why": "Shays' Rebellion convinced many that a stronger government was needed."
+},
+"41772-41871": {
+"from": 41772,
+"type": "E",
+"why": "Early limits on slavery in the northern states and territories."
+},
+"12153-41752": {
+"from": 41752,
+"type": "E",
+"why": "Abolition societies in Philadelphia and London."
+},
+"12153-41811": {
+"from": 41811,
+"type": "L",
+"why": "The Zong massacre fed the British campaign against the slave trade."
+},
+"12066-41632": {
+"from": 41632,
+"type": "E",
+"why": "Risings of enslaved people in the Caribbean."
+},
+"41641-41691": {
+"from": 41641,
+"type": "E",
+"why": "New spinning machines."
+},
+"12140-41691": {
+"from": 41691,
+"type": "L",
+"why": "Arkwright's water frame led to his factory at Cromford."
+},
+"41691-41791": {
+"from": 41691,
+"type": "L",
+"why": "Crompton combined the jenny and the water frame."
+},
+"41641-41791": {
+"from": 41641,
+"type": "L",
+"why": "Crompton combined the jenny and the water frame."
+},
+"41791-41850": {
+"from": 41791,
+"type": "L",
+"why": "Faster spinning needed faster weaving."
+},
+"306-41650": {
+"from": 41650,
+"type": "L",
+"why": "Watt's separate condenser became his steam engine."
+},
+"12111-41790": {
+"from": 12111,
+"type": "L",
+"why": "Coke-smelted iron made the Iron Bridge possible."
+},
+"12030-41642": {
+"from": 41642,
+"type": "L",
+"why": "After Buxar, the Company took over Bengal's taxes."
+},
+"12028-41642": {
+"from": 12028,
+"type": "L",
+"why": "From Plassey to Buxar, the Company's rise in Bengal."
+},
+"41840-41881": {
+"from": 41840,
+"type": "E",
+"why": "Britain trying to control the Company's rule in India."
+},
+"12035-41801": {
+"from": 41801,
+"type": "E",
+"why": "Mysore's wars with the Company."
+},
+"41660-41742": {
+"from": 41660,
+"type": "E",
+"why": "Discovering the gases: hydrogen, nitrogen, oxygen."
+},
+"41721-41742": {
+"from": 41721,
+"type": "E",
+"why": "Discovering the gases: hydrogen, nitrogen, oxygen."
+},
+"12154-41742": {
+"from": 41742,
+"type": "L",
+"why": "Lavoisier explained oxygen and founded modern chemistry."
+},
+"41711-41742": {
+"from": 41711,
+"type": "L",
+"why": "Priestley's work with plants and air led to oxygen."
+},
+"12134-41722": {
+"from": 12134,
+"type": "L",
+"why": "Cook tested a copy of Harrison's chronometer on his second voyage."
+},
+"41722-41730": {
+"from": 41722,
+"type": "L",
+"why": "Cook's second voyage crossed the Antarctic Circle."
+},
+"12098-41722": {
+"from": 12098,
+"type": "L",
+"why": "Cook's second voyage followed his first."
+},
+"12096-41661": {
+"from": 41661,
+"type": "L",
+"why": "Bougainville reached Tahiti in 1768."
+},
+"12023-41683": {
+"from": 41683,
+"type": "L",
+"why": "The war ended with the treaty of Küçük Kaynarca."
+},
+"20167-41683": {
+"from": 41683,
+"type": "L",
+"why": "Victory over the Ottomans led to Crimea's annexation."
+},
+"12155-41740": {
+"from": 41740,
+"type": "L",
+"why": "Louis XVI's reign ended in revolution."
+},
+"12155-41852": {
+"from": 41852,
+"type": "E",
+"why": "The scandal damaged the monarchy before the revolution."
+},
+"12155-41902": {
+"from": 12155,
+"type": "A",
+"why": "Burke answered the revolution."
+},
+"12156-41902": {
+"from": 12156,
+"type": "A",
+"why": "Paine answered Burke."
+},
+"41920-41921": {
+"from": 41920,
+"type": "L",
+"why": "The war turned at Valmy."
+},
+"12160-41921": {
+"from": 41921,
+"type": "L",
+"why": "The new republic tried and executed the king."
+},
+"12161-41940": {
+"from": 12161,
+"type": "L",
+"why": "The Terror ended with Robespierre's fall."
+},
+"41960-41970": {
+"from": 41960,
+"type": "L",
+"why": "Napoleon's victories forced Austria to make peace."
+},
+"12018-41970": {
+"from": 41970,
+"type": "L",
+"why": "With Austria beaten, Napoleon went to Egypt."
+},
+"12142-41941": {
+"from": 12142,
+"type": "L",
+"why": "Polish anger at the partitions led to Kościuszko's rising."
+},
+"12143-41941": {
+"from": 41941,
+"type": "L",
+"why": "The rising's defeat led to the final partition."
+},
+"12151-41754": {
+"from": 41754,
+"type": "L",
+"why": "Mozart's opera followed the Figaro plays."
+},
+"12151-41822": {
+"from": 41822,
+"type": "E",
+"why": "Mozart's Vienna operas."
+},
+"12151-41870": {
+"from": 12151,
+"type": "L",
+"why": "Figaro's success in Prague led to Don Giovanni."
+},
+"41870-41910": {
+"from": 41870,
+"type": "E",
+"why": "Mozart's great operas."
+},
+"41643-41910": {
+"from": 41643,
+"type": "E",
+"why": "Mozart's career, from boy prodigy to his last opera."
+},
+"41561-41643": {
+"from": 41561,
+"type": "L",
+"why": "The boy Mozart toured Europe."
+},
+"12511-41680": {
+"from": 41680,
+"type": "E",
+"why": "British painting in the age of the Royal Academy."
+},
+"12126-41682": {
+"from": 12126,
+"type": "E",
+"why": "Encyclopedias of the Enlightenment."
+},
+"12147-41842": {
+"from": 12147,
+"type": "E",
+"why": "Kant's philosophy."
+},
+"12159-41972": {
+"from": 12159,
+"type": "L",
+"why": "Mary Wollstonecraft died giving birth to Mary Shelley."
+},
+"41802-41812": {
+"from": 41802,
+"type": "L",
+"why": "Ruling alone, Joseph II granted toleration."
+},
+"41800-41812": {
+"from": 41800,
+"type": "E",
+"why": "Religious tolerance and intolerance in the 1780s."
+},
+"12055-41792": {
+"from": 41792,
+"type": "L",
+"why": "The siege ended with the peace of 1783."
+},
+"12055-41820": {
+"from": 41820,
+"type": "L",
+"why": "British victory at the Saintes strengthened its hand at the peace."
+},
+"41692-41810": {
+"from": 41692,
+"type": "E",
+"why": "Spanish California."
+},
+"12148-41851": {
+"from": 12148,
+"type": "L",
+"why": "Two years after the first flight, a balloon crossed the Channel."
+},
+"10028-41830": {
+"from": 41830,
+"type": "E",
+"why": "Great eruptions that changed the weather."
+},
+"12155-41950": {
+"from": 12155,
+"type": "L",
+"why": "The revolution replaced old measures with the metric system."
+},
+"41942-41950": {
+"from": 41942,
+"type": "E",
+"why": "The revolution's science."
+},
+"41900-41901": {
+"from": 41900,
+"type": "E",
+"why": "Building the new United States."
+},
+"41861-41943": {
+"from": 41861,
+"type": "E",
+"why": "Farmers' revolts in the young United States."
+},
+"12144-41710": {
+"from": 41710,
+"type": "L",
+"why": "Unrest in Russia led on to Pugachev's rebellion."
+},
+"12123-41602": {
+"from": 12123,
+"type": "E",
+"why": "The founder and the movement."
+},
+"12131-41603": {
+"from": 12131,
+"type": "E",
+"why": "The Seven Years' War."
+},
+"41600-41882": {
+"from": 41600,
+"type": "E",
+"why": "George III's long reign."
+},
+"41971-41973": {
+"from": 41971,
+"type": "E",
+"why": "Britain's navy in 1797: victory and mutiny."
+},
+"41782-41841": {
+"from": 41782,
+"type": "E",
+"why": "Early US treaties with Native nations."
+},
+"41371-41781": {
+"from": 41371,
+"type": "E",
+"why": "Italy's great opera houses."
+},
+"41754-41773": {
+"from": 41754,
+"type": "E",
+"why": "Comedies of the 1770s."
+},
+"40637-41663": {
+"from": 40637,
+"type": "E",
+"why": "Rulers trying to change how people dress."
+},
+"41470-41853": {
+"from": 41470,
+"type": "E",
+"why": "Early evidence-based medicine."
+},
+"41481-41651": {
+"from": 41481,
+"type": "E",
+"why": "Great books on law."
+},
+"12135-41611": {
+"from": 41611,
+"type": "E",
+"why": "Rousseau's two great books of 1761–62."
 }
 }
 }
