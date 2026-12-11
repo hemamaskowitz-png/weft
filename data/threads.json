@@ -9236,6 +9236,16 @@
 "from": 10084,
 "type": "L",
 "why": "The Irish famine pushed Britain to repeal the Corn Laws."
+},
+"20285-23000": {
+"from": 20285,
+"type": "E",
+"why": "AI assistants for the public, launched months apart."
+},
+"23000-23001": {
+"from": 23000,
+"type": "M",
+"why": "Claude helped build Weft."
 }
 }
 }
