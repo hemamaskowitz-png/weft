@@ -7101,6 +7101,23 @@
    ]
   },
   {
+   "id": 40500,
+   "year": 1670,
+   "month": 4,
+   "day": 15,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Charleston Founded",
+   "body": "English settlers found Charles Town in Carolina.",
+   "wiki": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina",
+   "image": null,
+   "imageCredit": null,
+   "place": "charleston",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 30084,
    "year": 1670,
    "month": 5,
@@ -7117,6 +7134,442 @@
    "people": [],
    "threads": [
     30015
+   ]
+  },
+  {
+   "id": 40501,
+   "year": 1670,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "religion",
+   "position": "mid",
+   "title": "Pascal's Pensées",
+   "body": "Pascal's notes on faith are published after his death, including his famous wager on God.",
+   "wiki": "https://en.wikipedia.org/wiki/Pens%C3%A9es",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    30063
+   ]
+  },
+  {
+   "id": 40502,
+   "year": 1670,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Stenka Razin's Rebellion",
+   "body": "The Cossack Stepan Razin leads a great rising of peasants along the Volga. He is executed in Moscow the next year.",
+   "wiki": "https://en.wikipedia.org/wiki/Stepan_Razin",
+   "image": null,
+   "imageCredit": null,
+   "place": "astrakhan",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40503,
+   "year": 1670,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "religion",
+   "position": "mid",
+   "title": "Freedom to Think",
+   "body": "Spinoza's Theological-Political Treatise argues for freedom of thought and reading the Bible as history.",
+   "wiki": "https://en.wikipedia.org/wiki/Tractatus_Theologico-Politicus",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40504,
+   "year": 1670,
+   "month": 10,
+   "day": 14,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "Le Bourgeois Gentilhomme",
+   "body": "Molière and the composer Lully stage their comedy-ballet about a social climber for Louis XIV.",
+   "wiki": "https://en.wikipedia.org/wiki/Le_Bourgeois_gentilhomme",
+   "image": null,
+   "imageCredit": null,
+   "place": "chambord",
+   "people": [
+    "Molière"
+   ],
+   "threads": []
+  },
+  {
+   "id": 40505,
+   "year": 1671,
+   "month": 1,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Morgan Sacks Panama",
+   "body": "The privateer Henry Morgan crosses the isthmus and sacks Panama City.",
+   "wiki": "https://en.wikipedia.org/wiki/Henry_Morgan",
+   "image": null,
+   "imageCredit": null,
+   "place": "panamacity",
+   "people": [],
+   "threads": [
+    40426
+   ]
+  },
+  {
+   "id": 40507,
+   "year": 1671,
+   "month": 3,
+   "day": 3,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "The Paris Opera's First Show",
+   "body": "The new Académie d'Opéra opens with Pomone, the first French opera.",
+   "wiki": "https://en.wikipedia.org/wiki/Pomone_(opera)",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    40504
+   ]
+  },
+  {
+   "id": 40509,
+   "year": 1671,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Saraighat",
+   "body": "The Ahom kingdom of Assam defeats a Mughal fleet on the Brahmaputra.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Saraighat",
+   "image": null,
+   "imageCredit": null,
+   "place": "guwahati",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40506,
+   "year": 1671,
+   "month": 5,
+   "day": 9,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Crown Jewels Stolen",
+   "body": "Colonel Thomas Blood steals the Crown Jewels from the Tower of London. He is caught, then pardoned by Charles II.",
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Blood",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40510,
+   "year": 1671,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Paradise Regained",
+   "body": "Milton publishes the sequel to Paradise Lost.",
+   "wiki": "https://en.wikipedia.org/wiki/Paradise_Regained",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "John_Milton"
+   ],
+   "threads": [
+    30083
+   ]
+  },
+  {
+   "id": 40508,
+   "year": 1671,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "space",
+   "position": "mid",
+   "title": "Iapetus Found",
+   "body": "Giovanni Cassini discovers Saturn's moon Iapetus.",
+   "wiki": "https://en.wikipedia.org/wiki/Iapetus_(moon)",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40514,
+   "year": 1672,
+   "month": 6,
+   "day": 9,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Peter the Great Born",
+   "body": "The future tsar Peter is born in Moscow.",
+   "wiki": "https://en.wikipedia.org/wiki/Peter_the_Great",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [
+    "Peter_the_Great"
+   ],
+   "threads": []
+  },
+  {
+   "id": 40511,
+   "year": 1672,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Disaster Year",
+   "body": "France, England and two German bishops attack the Dutch Republic at once. The Dutch flood their own land to stop the French.",
+   "wiki": "https://en.wikipedia.org/wiki/Rampjaar",
+   "image": null,
+   "imageCredit": null,
+   "place": "utrecht",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40516,
+   "year": 1672,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "space",
+   "position": "mid",
+   "title": "Measuring the Solar System",
+   "body": "Jean Richer in Cayenne and Cassini in Paris observe Mars at once, giving the first fair estimate of the distance to the Sun.",
+   "wiki": "https://en.wikipedia.org/wiki/Jean_Richer",
+   "image": null,
+   "imageCredit": null,
+   "place": "cayenne",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40515,
+   "year": 1672,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Ottomans Take Kamianets",
+   "body": "An Ottoman army takes the Polish fortress of Kamianets.",
+   "wiki": "https://en.wikipedia.org/wiki/Polish%E2%80%93Ottoman_War_(1672%E2%80%931676)",
+   "image": null,
+   "imageCredit": null,
+   "place": "kamianets",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40512,
+   "year": 1672,
+   "month": 8,
+   "day": 20,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The De Witt Brothers Lynched",
+   "body": "A mob in The Hague murders the Dutch leader Johan de Witt and his brother.",
+   "wiki": "https://en.wikipedia.org/wiki/Johan_de_Witt",
+   "image": null,
+   "imageCredit": null,
+   "place": "hague",
+   "people": [],
+   "threads": [
+    40511
+   ]
+  },
+  {
+   "id": 40513,
+   "year": 1672,
+   "month": 9,
+   "day": 27,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Royal African Company",
+   "body": "England charters a company that will ship more enslaved Africans to the Americas than any other English company.",
+   "wiki": "https://en.wikipedia.org/wiki/Royal_African_Company",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40520,
+   "year": 1673,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Leibniz's Calculator",
+   "body": "Leibniz shows the Royal Society a machine that can multiply and divide.",
+   "wiki": "https://en.wikipedia.org/wiki/Stepped_reckoner",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Gottfried_Wilhelm_Leibniz"
+   ],
+   "threads": [
+    40311
+   ]
+  },
+  {
+   "id": 40519,
+   "year": 1673,
+   "month": 2,
+   "day": 17,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "Molière Dies",
+   "body": "Molière collapses while playing the hypochondriac in his own Imaginary Invalid, and dies hours later.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Imaginary_Invalid",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Molière"
+   ],
+   "threads": []
+  },
+  {
+   "id": 40517,
+   "year": 1673,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Down the Mississippi",
+   "body": "Jacques Marquette and Louis Jolliet canoe down the Mississippi as far as the Arkansas River.",
+   "wiki": "https://en.wikipedia.org/wiki/Jacques_Marquette",
+   "image": null,
+   "imageCredit": null,
+   "place": "mississippi",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40518,
+   "year": 1673,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Test Act",
+   "body": "England bars Catholics from public office.",
+   "wiki": "https://en.wikipedia.org/wiki/Test_Act",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40522,
+   "year": 1673,
+   "month": 11,
+   "day": 11,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Khotyn",
+   "body": "Jan Sobieski defeats an Ottoman army.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Khotyn_(1673)",
+   "image": null,
+   "imageCredit": null,
+   "place": "khotyn",
+   "people": [],
+   "threads": [
+    40515
+   ]
+  },
+  {
+   "id": 40521,
+   "year": 1673,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Revolt of the Three Feudatories",
+   "body": "Three powerful lords in southern China, led by Wu Sangui, rise against the Kangxi Emperor.",
+   "wiki": "https://en.wikipedia.org/wiki/Revolt_of_the_Three_Feudatories",
+   "image": null,
+   "imageCredit": null,
+   "place": "kunming",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40524,
+   "year": 1674,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Westminster",
+   "body": "The third Anglo-Dutch war ends. New Netherland, briefly retaken, goes back to England for good.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Westminster_(1674)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30074
+   ]
+  },
+  {
+   "id": 40523,
+   "year": 1674,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Sobieski Elected King",
+   "body": "Poland's nobles elect the victor of Khotyn as King John III.",
+   "wiki": "https://en.wikipedia.org/wiki/John_III_Sobieski",
+   "image": null,
+   "imageCredit": null,
+   "place": "warsaw",
+   "people": [],
+   "threads": [
+    40522
    ]
   },
   {
@@ -7142,6 +7595,97 @@
    ]
   },
   {
+   "id": 40525,
+   "year": 1674,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Boileau's Art of Poetry",
+   "body": "Nicolas Boileau sets out the rules of good French writing.",
+   "wiki": "https://en.wikipedia.org/wiki/L'Art_po%C3%A9tique",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40526,
+   "year": 1674,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Pondicherry",
+   "body": "The French East India Company founds Pondicherry on India's east coast.",
+   "wiki": "https://en.wikipedia.org/wiki/Puducherry",
+   "image": null,
+   "imageCredit": null,
+   "place": "pondicherry",
+   "people": [],
+   "threads": [
+    40471
+   ]
+  },
+  {
+   "id": 40527,
+   "year": 1674,
+   "month": 8,
+   "day": 11,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Seneffe",
+   "body": "A bloody, undecided battle between France and the Dutch and their allies.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Seneffe",
+   "image": null,
+   "imageCredit": null,
+   "place": "seneffe",
+   "people": [],
+   "threads": [
+    40511
+   ]
+  },
+  {
+   "id": 40531,
+   "year": 1675,
+   "month": 1,
+   "day": 15,
+   "precision": "month",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Balance Spring",
+   "body": "Huygens fits a coiled spring to a watch, making pocket watches accurate.",
+   "wiki": "https://en.wikipedia.org/wiki/Balance_spring",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    30065
+   ]
+  },
+  {
+   "id": 40528,
+   "year": 1675,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "King Philip's War",
+   "body": "The Wampanoag leader Metacom, called King Philip, goes to war against the New England colonies. Thousands die on both sides.",
+   "wiki": "https://en.wikipedia.org/wiki/King_Philip's_War",
+   "image": null,
+   "imageCredit": null,
+   "place": "mounthope",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 30086,
    "year": 1675,
    "month": 6,
@@ -7152,6 +7696,61 @@
    "title": "The Royal Observatory",
    "body": "Charles II founds an observatory at Greenwich to solve the problem of finding longitude at sea.",
    "wiki": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40532,
+   "year": 1675,
+   "month": 6,
+   "day": 28,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Fehrbellin",
+   "body": "Brandenburg beats the Swedes, the start of Prussia's rise.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Fehrbellin",
+   "image": null,
+   "imageCredit": null,
+   "place": "fehrbellin",
+   "people": [],
+   "threads": [
+    40444
+   ]
+  },
+  {
+   "id": 40530,
+   "year": 1675,
+   "month": 11,
+   "day": 11,
+   "precision": "day",
+   "domain": "religion",
+   "position": "mid",
+   "title": "Guru Tegh Bahadur Executed",
+   "body": "The ninth Sikh Guru is executed in Delhi on Aurangzeb's orders.",
+   "wiki": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur",
+   "image": null,
+   "imageCredit": null,
+   "place": "newdelhi",
+   "people": [],
+   "threads": [
+    30067
+   ]
+  },
+  {
+   "id": 40534,
+   "year": 1676,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "The Man of Mode",
+   "body": "George Etherege's comedy of fashionable London manners.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Man_of_Mode",
    "image": null,
    "imageCredit": null,
    "place": "london",
@@ -7175,7 +7774,46 @@
    "people": [],
    "threads": [
     40476,
-    40493
+    40493,
+    40516
+   ]
+  },
+  {
+   "id": 40535,
+   "year": 1676,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Hooke's Law",
+   "body": "Robert Hooke publishes, as an anagram, his law that a spring stretches in proportion to the force on it.",
+   "wiki": "https://en.wikipedia.org/wiki/Hooke's_law",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30076
+   ]
+  },
+  {
+   "id": 40533,
+   "year": 1676,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Bacon's Rebellion",
+   "body": "Colonists led by Nathaniel Bacon rise against Virginia's governor and burn Jamestown.",
+   "wiki": "https://en.wikipedia.org/wiki/Bacon's_Rebellion",
+   "image": null,
+   "imageCredit": null,
+   "place": "jamestown",
+   "people": [],
+   "threads": [
+    40528
    ]
   },
   {
@@ -7201,6 +7839,118 @@
    ]
   },
   {
+   "id": 40538,
+   "year": 1677,
+   "month": 1,
+   "day": 1,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "Phèdre",
+   "body": "Jean Racine's tragedy of a queen's forbidden love opens in Paris.",
+   "wiki": "https://en.wikipedia.org/wiki/Ph%C3%A8dre",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40541,
+   "year": 1677,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Treaty of Middle Plantation",
+   "body": "Virginia and several Native nations sign a peace after Bacon's Rebellion.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_1677",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [
+    40533
+   ]
+  },
+  {
+   "id": 40536,
+   "year": 1677,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "space",
+   "position": "mid",
+   "title": "Southern Stars",
+   "body": "The young Edmond Halley maps the stars of the southern sky from St Helena.",
+   "wiki": "https://en.wikipedia.org/wiki/Edmond_Halley",
+   "image": null,
+   "imageCredit": null,
+   "place": "sthelena",
+   "people": [],
+   "threads": [
+    30086
+   ]
+  },
+  {
+   "id": 40537,
+   "year": 1677,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "religion",
+   "position": "mid",
+   "title": "Spinoza's Ethics",
+   "body": "Months after his death, Spinoza's Ethics argues that God and nature are one.",
+   "wiki": "https://en.wikipedia.org/wiki/Ethics_(Spinoza_book)",
+   "image": null,
+   "imageCredit": null,
+   "place": "hague",
+   "people": [],
+   "threads": [
+    40503
+   ]
+  },
+  {
+   "id": 40540,
+   "year": 1677,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "The Rover",
+   "body": "Aphra Behn's comedy is one of the most popular plays of the period.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Rover_(Aphra_Behn)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Aphra_Behn"
+   ],
+   "threads": []
+  },
+  {
+   "id": 40539,
+   "year": 1677,
+   "month": 11,
+   "day": 4,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "William and Mary Marry",
+   "body": "William of Orange marries his cousin Mary, daughter of the future James II.",
+   "wiki": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    40511
+   ]
+  },
+  {
    "id": 30089,
    "year": 1678,
    "month": 2,
@@ -7214,6 +7964,74 @@
    "image": null,
    "imageCredit": null,
    "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40545,
+   "year": 1678,
+   "month": 6,
+   "day": 25,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The First Woman Doctor of Philosophy",
+   "body": "Elena Cornaro Piscopia is awarded a doctorate in Padua, the first known for a woman.",
+   "wiki": "https://en.wikipedia.org/wiki/Elena_Cornaro_Piscopia",
+   "image": null,
+   "imageCredit": null,
+   "place": "padua",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40544,
+   "year": 1678,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Light as a Wave",
+   "body": "Huygens presents his theory that light travels as a wave.",
+   "wiki": "https://en.wikipedia.org/wiki/Huygens%E2%80%93Fresnel_principle",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40542,
+   "year": 1678,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Popish Plot",
+   "body": "Titus Oates invents a Catholic plot to kill Charles II. About 22 innocent men are executed in the panic.",
+   "wiki": "https://en.wikipedia.org/wiki/Popish_Plot",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40543,
+   "year": 1678,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaties of Nijmegen",
+   "body": "France makes peace with the Dutch and Spain, gaining Franche-Comté.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaties_of_Nijmegen",
+   "image": null,
+   "imageCredit": null,
+   "place": "nijmegen",
    "people": [],
    "threads": []
   },
@@ -7237,6 +8055,115 @@
    ]
   },
   {
+   "id": 40546,
+   "year": 1679,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Whigs and Tories",
+   "body": "The fight over whether the Catholic James can inherit the throne gives England its first parties.",
+   "wiki": "https://en.wikipedia.org/wiki/Exclusion_Crisis",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    40518,
+    40542
+   ]
+  },
+  {
+   "id": 40547,
+   "year": 1679,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Plague in Vienna",
+   "body": "Plague kills tens of thousands in Vienna.",
+   "wiki": "https://en.wikipedia.org/wiki/Great_Plague_of_Vienna",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": [
+    30077
+   ]
+  },
+  {
+   "id": 40548,
+   "year": 1679,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "food",
+   "position": "mid",
+   "title": "The Pressure Cooker",
+   "body": "Denis Papin shows a 'steam digester' that cooks bones soft under pressure, with a safety valve.",
+   "wiki": "https://en.wikipedia.org/wiki/Denis_Papin",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40549,
+   "year": 1679,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "transport",
+   "position": "mid",
+   "title": "Le Griffon",
+   "body": "La Salle's Le Griffon becomes the first sailing ship on the upper Great Lakes. It vanishes the same year.",
+   "wiki": "https://en.wikipedia.org/wiki/Le_Griffon",
+   "image": null,
+   "imageCredit": null,
+   "place": "buffalo",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40553,
+   "year": 1680,
+   "month": 4,
+   "day": 1,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Penny Post",
+   "body": "William Dockwra starts a post in London: a penny a letter, delivered several times a day.",
+   "wiki": "https://en.wikipedia.org/wiki/London_Penny_Post",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    40229
+   ]
+  },
+  {
+   "id": 40551,
+   "year": 1680,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Tsunayoshi Becomes Shogun",
+   "body": "Tokugawa Tsunayoshi becomes shogun. He is remembered for laws protecting dogs.",
+   "wiki": "https://en.wikipedia.org/wiki/Tokugawa_Tsunayoshi",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 30091,
    "year": 1680,
    "month": 8,
@@ -7252,6 +8179,169 @@
    "place": "santafe",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 40552,
+   "year": 1680,
+   "month": 10,
+   "day": 21,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "The Comédie-Française",
+   "body": "Louis XIV merges two Paris companies into the Comédie-Française, the world's oldest active theatre company.",
+   "wiki": "https://en.wikipedia.org/wiki/Com%C3%A9die-Fran%C3%A7aise",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    30075,
+    40519
+   ]
+  },
+  {
+   "id": 40550,
+   "year": 1680,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "space",
+   "position": "mid",
+   "title": "The Great Comet of 1680",
+   "body": "Gottfried Kirch finds a comet with a telescope, the first found that way. Newton uses its path in the Principia.",
+   "wiki": "https://en.wikipedia.org/wiki/Great_Comet_of_1680",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40557,
+   "year": 1681,
+   "month": 1,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Bakhchisaray",
+   "body": "Russia and the Ottomans agree a border on the Dnieper.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Bakhchisarai",
+   "image": null,
+   "imageCredit": null,
+   "place": "bakhchysarai",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40554,
+   "year": 1681,
+   "month": 3,
+   "day": 4,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Pennsylvania",
+   "body": "Charles II grants William Penn a huge colony, to pay a debt owed to Penn's father.",
+   "wiki": "https://en.wikipedia.org/wiki/Province_of_Pennsylvania",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40556,
+   "year": 1681,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "transport",
+   "position": "mid",
+   "title": "The Canal du Midi",
+   "body": "A canal links the Atlantic to the Mediterranean across southern France.",
+   "wiki": "https://en.wikipedia.org/wiki/Canal_du_Midi",
+   "image": null,
+   "imageCredit": null,
+   "place": "toulouse",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40558,
+   "year": 1681,
+   "month": 5,
+   "day": 25,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "Calderón Dies",
+   "body": "Pedro Calderón de la Barca, author of Life Is a Dream, dies in Madrid.",
+   "wiki": "https://en.wikipedia.org/wiki/Pedro_Calder%C3%B3n_de_la_Barca",
+   "image": null,
+   "imageCredit": null,
+   "place": "madrid",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40555,
+   "year": 1681,
+   "month": 9,
+   "day": 30,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "France Takes Strasbourg",
+   "body": "French troops take over the free city of Strasbourg.",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_Strasbourg",
+   "image": null,
+   "imageCredit": null,
+   "place": "strasbourg",
+   "people": [],
+   "threads": [
+    40543
+   ]
+  },
+  {
+   "id": 40563,
+   "year": 1682,
+   "month": 4,
+   "day": 3,
+   "precision": "day",
+   "domain": "visualart",
+   "position": "mid",
+   "title": "Murillo Dies",
+   "body": "Bartolomé Esteban Murillo, Seville's great painter, dies after a fall from scaffolding.",
+   "wiki": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Esteban_Murillo",
+   "image": null,
+   "imageCredit": null,
+   "place": "seville",
+   "people": [],
+   "threads": [
+    30064
+   ]
+  },
+  {
+   "id": 40559,
+   "year": 1682,
+   "month": 4,
+   "day": 9,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Louisiana Claimed",
+   "body": "La Salle reaches the mouth of the Mississippi and claims the whole basin for France, naming it after Louis XIV.",
+   "wiki": "https://en.wikipedia.org/wiki/Ren%C3%A9-Robert_Cavelier,_Sieur_de_La_Salle",
+   "image": null,
+   "imageCredit": null,
+   "place": "neworleans",
+   "people": [],
+   "threads": [
+    40517,
+    40549
+   ]
   },
   {
    "id": 30092,
@@ -7278,6 +8368,117 @@
    ]
   },
   {
+   "id": 40561,
+   "year": 1682,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Two Tsars",
+   "body": "After a rising of the Moscow musketeers, ten-year-old Peter is made joint tsar with his half-brother Ivan.",
+   "wiki": "https://en.wikipedia.org/wiki/Moscow_uprising_of_1682",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [
+    "Peter_the_Great"
+   ],
+   "threads": []
+  },
+  {
+   "id": 40560,
+   "year": 1682,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "Penn's Treaty",
+   "body": "William Penn makes a treaty of friendship with the Lenape, remembered at Shackamaxon.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Shackamaxon",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": [
+    40554
+   ]
+  },
+  {
+   "id": 40562,
+   "year": 1682,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Dutch Take Banten",
+   "body": "The VOC takes control of Banten, a great pepper port on Java.",
+   "wiki": "https://en.wikipedia.org/wiki/Banten_Sultanate",
+   "image": null,
+   "imageCredit": null,
+   "place": "banten",
+   "people": [],
+   "threads": [
+    30005
+   ]
+  },
+  {
+   "id": 40566,
+   "year": 1683,
+   "month": 5,
+   "day": 24,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Ashmolean Opens",
+   "body": "Oxford opens the Ashmolean, one of the first public museums.",
+   "wiki": "https://en.wikipedia.org/wiki/Ashmolean_Museum",
+   "image": null,
+   "imageCredit": null,
+   "place": "oxford",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40567,
+   "year": 1683,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "food",
+   "position": "mid",
+   "title": "Vienna's Coffee Houses",
+   "body": "Coffee left behind by the retreating Ottomans helps start Vienna's coffee-house culture, or so the story goes.",
+   "wiki": "https://en.wikipedia.org/wiki/Viennese_coffee_house_culture",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40564,
+   "year": 1683,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Qing Take Taiwan",
+   "body": "A Qing fleet defeats the Zheng family at Penghu. Taiwan comes under Chinese rule.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Penghu",
+   "image": null,
+   "imageCredit": null,
+   "place": "penghu",
+   "people": [],
+   "threads": [
+    30071,
+    40521
+   ]
+  },
+  {
    "id": 30093,
    "year": 1683,
    "month": 9,
@@ -7294,8 +8495,103 @@
    "people": [],
    "threads": [
     40434,
-    40470
+    40470,
+    40523,
+    40567
    ]
+  },
+  {
+   "id": 40565,
+   "year": 1683,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "religion",
+   "position": "mid",
+   "title": "Germantown",
+   "body": "German Mennonite and Quaker families found Germantown near Philadelphia.",
+   "wiki": "https://en.wikipedia.org/wiki/Germantown,_Philadelphia",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": [
+    40554
+   ]
+  },
+  {
+   "id": 40569,
+   "year": 1684,
+   "month": 3,
+   "day": 5,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Holy League",
+   "body": "The Pope, the emperor, Poland and Venice ally to push the Ottomans back.",
+   "wiki": "https://en.wikipedia.org/wiki/Holy_League_(1684)",
+   "image": null,
+   "imageCredit": null,
+   "place": "linz",
+   "people": [],
+   "threads": [
+    30093
+   ]
+  },
+  {
+   "id": 40571,
+   "year": 1684,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "space",
+   "position": "mid",
+   "title": "Tethys and Dione",
+   "body": "Cassini discovers two more moons of Saturn.",
+   "wiki": "https://en.wikipedia.org/wiki/Tethys_(moon)",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    40508
+   ]
+  },
+  {
+   "id": 40573,
+   "year": 1684,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "The Takemoto Puppet Theatre",
+   "body": "The chanter Takemoto Gidayū opens a puppet theatre in Osaka. With Chikamatsu as writer, bunraku is born.",
+   "wiki": "https://en.wikipedia.org/wiki/Takemoto_Giday%C5%AB",
+   "image": null,
+   "imageCredit": null,
+   "place": "osaka",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40570,
+   "year": 1684,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Halley Visits Newton",
+   "body": "Halley asks Newton what path a planet would take under gravity. Newton has worked it out, and Halley persuades him to write the Principia.",
+   "wiki": "https://en.wikipedia.org/wiki/De_motu_corporum_in_gyrum",
+   "image": null,
+   "imageCredit": null,
+   "place": "cambridge",
+   "people": [
+    "Isaac_Newton"
+   ],
+   "threads": []
   },
   {
    "id": 30094,
@@ -7315,7 +8611,120 @@
     "Gottfried_Wilhelm_Leibniz"
    ],
    "threads": [
-    40330
+    40330,
+    40520
+   ]
+  },
+  {
+   "id": 40572,
+   "year": 1684,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Massachusetts Loses Its Charter",
+   "body": "England cancels the charter of the Massachusetts Bay Colony.",
+   "wiki": "https://en.wikipedia.org/wiki/Massachusetts_Bay_Colony",
+   "image": null,
+   "imageCredit": null,
+   "place": "boston",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40578,
+   "year": 1685,
+   "month": 2,
+   "day": 6,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "James II Becomes King",
+   "body": "Charles II dies and his Catholic brother James takes the throne.",
+   "wiki": "https://en.wikipedia.org/wiki/James_II_of_England",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    40546
+   ]
+  },
+  {
+   "id": 40575,
+   "year": 1685,
+   "month": 2,
+   "day": 23,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Handel Born",
+   "body": "George Frideric Handel is born in Halle, a month before Bach.",
+   "wiki": "https://en.wikipedia.org/wiki/George_Frideric_Handel",
+   "image": null,
+   "imageCredit": null,
+   "place": "halle",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40576,
+   "year": 1685,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Code Noir",
+   "body": "Louis XIV issues rules for slavery in the French colonies, treating enslaved people as property.",
+   "wiki": "https://en.wikipedia.org/wiki/Code_Noir",
+   "image": null,
+   "imageCredit": null,
+   "place": "versailles",
+   "people": [
+    "Louis_XIV"
+   ],
+   "threads": [
+    40513
+   ]
+  },
+  {
+   "id": 40574,
+   "year": 1685,
+   "month": 3,
+   "day": 21,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Bach Born",
+   "body": "Johann Sebastian Bach is born in Eisenach, into a family of musicians.",
+   "wiki": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+   "image": null,
+   "imageCredit": null,
+   "place": "eisenach",
+   "people": [],
+   "threads": [
+    40575
+   ]
+  },
+  {
+   "id": 40577,
+   "year": 1685,
+   "month": 7,
+   "day": 6,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Sedgemoor",
+   "body": "The Duke of Monmouth's rising against James II is crushed. Hundreds are hanged after the 'Bloody Assizes'.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Sedgemoor",
+   "image": null,
+   "imageCredit": null,
+   "place": "sedgemoor",
+   "people": [],
+   "threads": [
+    40578
    ]
   },
   {
@@ -7337,7 +8746,137 @@
    ],
    "threads": [
     40114,
-    40430
+    40430,
+    40576
+   ]
+  },
+  {
+   "id": 40581,
+   "year": 1686,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "food",
+   "position": "mid",
+   "title": "Café Procope",
+   "body": "A Sicilian opens Café Procope in Paris. Voltaire and Diderot later write there.",
+   "wiki": "https://en.wikipedia.org/wiki/Caf%C3%A9_Procope",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    30061
+   ]
+  },
+  {
+   "id": 40582,
+   "year": 1686,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "space",
+   "position": "mid",
+   "title": "Conversations on the Plurality of Worlds",
+   "body": "Fontenelle explains the new astronomy to a marquise in the evening air: popular science for a wide audience.",
+   "wiki": "https://en.wikipedia.org/wiki/Conversations_on_the_Plurality_of_Worlds",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40583,
+   "year": 1686,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Five Women Who Loved Love",
+   "body": "Ihara Saikaku publishes stories of townswomen in love, drawn from real scandals.",
+   "wiki": "https://en.wikipedia.org/wiki/Five_Women_Who_Loved_Love",
+   "image": null,
+   "imageCredit": null,
+   "place": "osaka",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40584,
+   "year": 1686,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Dominion of New England",
+   "body": "James II merges the New England colonies under one royal governor.",
+   "wiki": "https://en.wikipedia.org/wiki/Dominion_of_New_England",
+   "image": null,
+   "imageCredit": null,
+   "place": "boston",
+   "people": [],
+   "threads": [
+    40572
+   ]
+  },
+  {
+   "id": 40580,
+   "year": 1686,
+   "month": 7,
+   "day": 9,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The League of Augsburg",
+   "body": "European states ally against Louis XIV's expansion.",
+   "wiki": "https://en.wikipedia.org/wiki/League_of_Augsburg",
+   "image": null,
+   "imageCredit": null,
+   "place": "augsburg",
+   "people": [],
+   "threads": [
+    30095
+   ]
+  },
+  {
+   "id": 40579,
+   "year": 1686,
+   "month": 9,
+   "day": 2,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Buda Retaken",
+   "body": "Christian armies take Buda after nearly 150 years of Ottoman rule.",
+   "wiki": "https://en.wikipedia.org/wiki/Siege_of_Buda_(1686)",
+   "image": null,
+   "imageCredit": null,
+   "place": "budapest",
+   "people": [],
+   "threads": [
+    40569
+   ]
+  },
+  {
+   "id": 40587,
+   "year": 1687,
+   "month": 4,
+   "day": 4,
+   "precision": "day",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Declaration of Indulgence",
+   "body": "James II suspends the laws against Catholics and dissenters, alarming the Church of England.",
+   "wiki": "https://en.wikipedia.org/wiki/Declaration_of_Indulgence_(1687)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    40578
    ]
   },
   {
@@ -7364,7 +8903,68 @@
     40237,
     40316,
     40474,
-    40482
+    40482,
+    40550,
+    40570
+   ]
+  },
+  {
+   "id": 40586,
+   "year": 1687,
+   "month": 8,
+   "day": 12,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Mohács",
+   "body": "Imperial forces defeat the Ottomans at Mohács, where Hungary had been lost in 1526.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs_(1687)",
+   "image": null,
+   "imageCredit": null,
+   "place": "mohacs",
+   "people": [],
+   "threads": [
+    40579
+   ]
+  },
+  {
+   "id": 40588,
+   "year": 1687,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Golconda Falls",
+   "body": "Aurangzeb takes the Deccan kingdom of Golconda, famed for its diamonds.",
+   "wiki": "https://en.wikipedia.org/wiki/Siege_of_Golconda",
+   "image": null,
+   "imageCredit": null,
+   "place": "hyderabad",
+   "people": [
+    "Aurangzeb"
+   ],
+   "threads": [
+    30067
+   ]
+  },
+  {
+   "id": 40585,
+   "year": 1687,
+   "month": 9,
+   "day": 26,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Parthenon Blown Up",
+   "body": "A Venetian shell hits Ottoman gunpowder stored in the Parthenon, blowing out its centre.",
+   "wiki": "https://en.wikipedia.org/wiki/Parthenon",
+   "image": null,
+   "imageCredit": null,
+   "place": "athens",
+   "people": [],
+   "threads": [
+    40569
    ]
   },
   {
@@ -7387,6 +8987,26 @@
    ]
   },
   {
+   "id": 40590,
+   "year": 1688,
+   "month": 4,
+   "day": 18,
+   "precision": "day",
+   "domain": "people",
+   "position": "mid",
+   "title": "The First Protest Against Slavery",
+   "body": "Quakers in Germantown write the first known protest against slavery in English America.",
+   "wiki": "https://en.wikipedia.org/wiki/1688_Germantown_Quaker_Petition_Against_Slavery",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": [
+    40513,
+    40565
+   ]
+  },
+  {
    "id": 30098,
    "year": 1688,
    "month": 7,
@@ -7403,6 +9023,44 @@
    "people": [
     "Aphra_Behn"
    ],
+   "threads": [
+    40540
+   ]
+  },
+  {
+   "id": 40591,
+   "year": 1688,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Lloyd's Coffee House",
+   "body": "Edward Lloyd's coffee house in London is first recorded. Ship owners and insurers meet there: the start of Lloyd's of London.",
+   "wiki": "https://en.wikipedia.org/wiki/Lloyd's_of_London",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30061
+   ]
+  },
+  {
+   "id": 40592,
+   "year": 1688,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Siam's Revolution",
+   "body": "Siam's court overthrows a pro-French faction and expels French troops.",
+   "wiki": "https://en.wikipedia.org/wiki/Siamese_revolution_of_1688",
+   "image": null,
+   "imageCredit": null,
+   "place": "lopburi",
+   "people": [],
    "threads": []
   },
   {
@@ -7421,7 +9079,29 @@
    "place": "london",
    "people": [],
    "threads": [
-    30069
+    30069,
+    40539,
+    40584,
+    40587
+   ]
+  },
+  {
+   "id": 40593,
+   "year": 1689,
+   "month": 4,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Siege of Derry",
+   "body": "Protestant Derry holds out against James II's army for 105 days.",
+   "wiki": "https://en.wikipedia.org/wiki/Siege_of_Derry",
+   "image": null,
+   "imageCredit": null,
+   "place": "derry",
+   "people": [],
+   "threads": [
+    30099
    ]
   },
   {
@@ -7441,7 +9121,9 @@
    "people": [
     "Matsuo_Bashō"
    ],
-   "threads": []
+   "threads": [
+    40583
+   ]
   },
   {
    "id": 30103,
@@ -7483,6 +9165,23 @@
    ]
   },
   {
+   "id": 40594,
+   "year": 1689,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "Two Treatises of Government",
+   "body": "John Locke argues that government rests on the consent of the governed, who may overthrow a ruler who breaks that trust.",
+   "wiki": "https://en.wikipedia.org/wiki/Two_Treatises_of_Government",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 30100,
    "year": 1689,
    "month": 12,
@@ -7502,8 +9201,231 @@
     40212,
     40320,
     40336,
-    40406
+    40406,
+    40594
    ]
+  },
+  {
+   "id": 40598,
+   "year": 1690,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "society",
+   "position": "mid",
+   "title": "An Essay Concerning Human Understanding",
+   "body": "Locke argues the mind starts as a blank slate, filled by experience.",
+   "wiki": "https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    40594
+   ]
+  },
+  {
+   "id": 40599,
+   "year": 1690,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Treatise on Light",
+   "body": "Huygens publishes his wave theory of light.",
+   "wiki": "https://en.wikipedia.org/wiki/Treatise_on_Light",
+   "image": null,
+   "imageCredit": null,
+   "place": "leiden",
+   "people": [],
+   "threads": [
+    40544
+   ]
+  },
+  {
+   "id": 40600,
+   "year": 1690,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "people",
+   "position": "mid",
+   "title": "The Great Migration of the Serbs",
+   "body": "Tens of thousands of Serbs flee Ottoman lands for Habsburg Hungary.",
+   "wiki": "https://en.wikipedia.org/wiki/Great_Migrations_of_the_Serbs",
+   "image": null,
+   "imageCredit": null,
+   "place": "belgrade",
+   "people": [],
+   "threads": [
+    40579
+   ]
+  },
+  {
+   "id": 40595,
+   "year": 1690,
+   "month": 7,
+   "day": 11,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of the Boyne",
+   "body": "William III defeats James II in Ireland.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_the_Boyne",
+   "image": null,
+   "imageCredit": null,
+   "place": "boyne",
+   "people": [],
+   "threads": [
+    40593
+   ]
+  },
+  {
+   "id": 40596,
+   "year": 1690,
+   "month": 8,
+   "day": 24,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Calcutta",
+   "body": "Job Charnock sets up an East India Company post on the Hooghly. It becomes Calcutta.",
+   "wiki": "https://en.wikipedia.org/wiki/Job_Charnock",
+   "image": null,
+   "imageCredit": null,
+   "place": "kolkata",
+   "people": [],
+   "threads": [
+    30003
+   ]
+  },
+  {
+   "id": 40597,
+   "year": 1690,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Paper Money in Massachusetts",
+   "body": "Massachusetts prints paper money to pay soldiers, the first government paper money in the Western world.",
+   "wiki": "https://en.wikipedia.org/wiki/Colonial_scrip",
+   "image": null,
+   "imageCredit": null,
+   "place": "boston",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40604,
+   "year": 1691,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Dolon Nor",
+   "body": "The Khalkha Mongols submit to the Kangxi Emperor at Dolon Nor.",
+   "wiki": "https://en.wikipedia.org/wiki/Dolon_Nor",
+   "image": null,
+   "imageCredit": null,
+   "place": "dolonnor",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40605,
+   "year": 1691,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "music",
+   "position": "mid",
+   "title": "King Arthur",
+   "body": "Purcell and Dryden's semi-opera, with its 'Frost Scene', is staged in London.",
+   "wiki": "https://en.wikipedia.org/wiki/King_Arthur_(opera)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Henry_Purcell"
+   ],
+   "threads": [
+    30103
+   ]
+  },
+  {
+   "id": 40602,
+   "year": 1691,
+   "month": 7,
+   "day": 12,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Aughrim",
+   "body": "The bloodiest battle ever fought in Ireland.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Aughrim",
+   "image": null,
+   "imageCredit": null,
+   "place": "aughrim",
+   "people": [],
+   "threads": [
+    40595
+   ]
+  },
+  {
+   "id": 40603,
+   "year": 1691,
+   "month": 8,
+   "day": 19,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Slankamen",
+   "body": "Imperial forces beat the Ottomans on the Danube.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Slankamen",
+   "image": null,
+   "imageCredit": null,
+   "place": "slankamen",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40601,
+   "year": 1691,
+   "month": 10,
+   "day": 3,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Treaty of Limerick",
+   "body": "The Jacobite war in Ireland ends. Many Irish soldiers leave for France.",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Limerick",
+   "image": null,
+   "imageCredit": null,
+   "place": "limerick",
+   "people": [],
+   "threads": [
+    40602
+   ]
+  },
+  {
+   "id": 40608,
+   "year": 1692,
+   "month": 2,
+   "day": 13,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Massacre of Glencoe",
+   "body": "Soldiers kill members of the MacDonald clan who had given them shelter.",
+   "wiki": "https://en.wikipedia.org/wiki/Massacre_of_Glencoe",
+   "image": null,
+   "imageCredit": null,
+   "place": "glencoe",
+   "people": [],
+   "threads": []
   },
   {
    "id": 30104,
@@ -7523,6 +9445,82 @@
    "threads": []
   },
   {
+   "id": 40611,
+   "year": 1692,
+   "month": 5,
+   "day": 2,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "The Fairy-Queen",
+   "body": "Purcell's semi-opera on A Midsummer Night's Dream.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Fairy-Queen",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Henry_Purcell"
+   ],
+   "threads": [
+    40605
+   ]
+  },
+  {
+   "id": 40610,
+   "year": 1692,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Barfleur and La Hogue",
+   "body": "An Anglo-Dutch fleet defeats the French, ending a planned invasion of England.",
+   "wiki": "https://en.wikipedia.org/wiki/Battles_of_Barfleur_and_La_Hougue",
+   "image": null,
+   "imageCredit": null,
+   "place": "lahougue",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40607,
+   "year": 1692,
+   "month": 6,
+   "day": 7,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Port Royal Earthquake",
+   "body": "An earthquake sinks much of Port Royal, Jamaica's pirate capital, into the sea.",
+   "wiki": "https://en.wikipedia.org/wiki/1692_Jamaica_earthquake",
+   "image": null,
+   "imageCredit": null,
+   "place": "portroyal_jm",
+   "people": [],
+   "threads": [
+    40426
+   ]
+  },
+  {
+   "id": 40609,
+   "year": 1692,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "religion",
+   "position": "mid",
+   "title": "Kangxi's Edict of Toleration",
+   "body": "The Kangxi Emperor allows Christianity to be practised in China.",
+   "wiki": "https://en.wikipedia.org/wiki/Edict_of_Toleration_(1692)",
+   "image": null,
+   "imageCredit": null,
+   "place": "beijing",
+   "people": [],
+   "threads": [
+    40003
+   ]
+  },
+  {
    "id": 30105,
    "year": 1693,
    "month": 1,
@@ -7540,6 +9538,114 @@
    "threads": []
   },
   {
+   "id": 40612,
+   "year": 1693,
+   "month": 2,
+   "day": 8,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "William & Mary College",
+   "body": "Virginia's college is chartered: the second oldest in what becomes the United States.",
+   "wiki": "https://en.wikipedia.org/wiki/College_of_William_%26_Mary",
+   "image": null,
+   "imageCredit": null,
+   "place": "williamsburg",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40613,
+   "year": 1693,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "society",
+   "position": "mid",
+   "title": "Thoughts on Education",
+   "body": "Locke argues children learn best through play and example, not beatings.",
+   "wiki": "https://en.wikipedia.org/wiki/Some_Thoughts_Concerning_Education",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    40598
+   ]
+  },
+  {
+   "id": 40614,
+   "year": 1693,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Halley's Life Table",
+   "body": "Edmond Halley works out life expectancy from Breslau's records, a basis for life insurance.",
+   "wiki": "https://en.wikipedia.org/wiki/Life_table",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    40591
+   ]
+  },
+  {
+   "id": 40615,
+   "year": 1693,
+   "month": 7,
+   "day": 29,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Landen",
+   "body": "The French beat William III in one of the bloodiest battles of the war.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Landen",
+   "image": null,
+   "imageCredit": null,
+   "place": "landen",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40619,
+   "year": 1694,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Plants Have Sexes",
+   "body": "Rudolf Camerarius shows that plants need pollen to make seeds.",
+   "wiki": "https://en.wikipedia.org/wiki/Rudolf_Jakob_Camerarius",
+   "image": null,
+   "imageCredit": null,
+   "place": "tubingen",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40620,
+   "year": 1694,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Sultan Husayn of Persia",
+   "body": "The pious, weak Sultan Husayn becomes shah. Persia's Safavid state slides towards collapse.",
+   "wiki": "https://en.wikipedia.org/wiki/Soltan_Hoseyn",
+   "image": null,
+   "imageCredit": null,
+   "place": "isfahan",
+   "people": [],
+   "threads": [
+    40124
+   ]
+  },
+  {
    "id": 30106,
    "year": 1694,
    "month": 7,
@@ -7555,7 +9661,105 @@
    "place": "london",
    "people": [],
    "threads": [
-    40484
+    40484,
+    40597
+   ]
+  },
+  {
+   "id": 40618,
+   "year": 1694,
+   "month": 8,
+   "day": 24,
+   "precision": "day",
+   "domain": "language",
+   "position": "mid",
+   "title": "The French Academy's Dictionary",
+   "body": "After 60 years' work, the Académie française publishes its dictionary.",
+   "wiki": "https://en.wikipedia.org/wiki/Dictionnaire_de_l'Acad%C3%A9mie_fran%C3%A7aise",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    40224
+   ]
+  },
+  {
+   "id": 40617,
+   "year": 1694,
+   "month": 11,
+   "day": 28,
+   "precision": "day",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Bashō Dies",
+   "body": "Matsuo Bashō dies in Osaka. His last poem: 'Sick on a journey, my dreams wander the withered fields.'",
+   "wiki": "https://en.wikipedia.org/wiki/Matsuo_Bash%C5%8D",
+   "image": null,
+   "imageCredit": null,
+   "place": "osaka",
+   "people": [
+    "Matsuo_Bashō"
+   ],
+   "threads": [
+    30102
+   ]
+  },
+  {
+   "id": 40621,
+   "year": 1695,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "England's Press Freed",
+   "body": "Parliament lets the Licensing Act lapse, ending censorship before printing.",
+   "wiki": "https://en.wikipedia.org/wiki/Licensing_of_the_Press_Act_1662",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    40320
+   ]
+  },
+  {
+   "id": 40624,
+   "year": 1695,
+   "month": 7,
+   "day": 17,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Bank of Scotland",
+   "body": "Scotland's Parliament founds the Bank of Scotland.",
+   "wiki": "https://en.wikipedia.org/wiki/Bank_of_Scotland",
+   "image": null,
+   "imageCredit": null,
+   "place": "edinburgh",
+   "people": [],
+   "threads": [
+    30106
+   ]
+  },
+  {
+   "id": 40623,
+   "year": 1695,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Every Takes the Ganj-i-Sawai",
+   "body": "The pirate Henry Every seizes a Mughal treasure ship. Aurangzeb holds the East India Company responsible.",
+   "wiki": "https://en.wikipedia.org/wiki/Ganj-i-Sawai",
+   "image": null,
+   "imageCredit": null,
+   "place": "surat",
+   "people": [],
+   "threads": [
+    30067
    ]
   },
   {
@@ -7580,6 +9784,159 @@
    ]
   },
   {
+   "id": 40625,
+   "year": 1695,
+   "month": 11,
+   "day": 21,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "Purcell Dies",
+   "body": "Henry Purcell dies at about 36.",
+   "wiki": "https://en.wikipedia.org/wiki/Henry_Purcell",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Henry_Purcell"
+   ],
+   "threads": [
+    30103
+   ]
+  },
+  {
+   "id": 40629,
+   "year": 1696,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Jao Modo",
+   "body": "The Kangxi Emperor defeats the Dzungar leader Galdan.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Jao_Modo",
+   "image": null,
+   "imageCredit": null,
+   "place": "ulaanbaatar",
+   "people": [],
+   "threads": [
+    30101,
+    40604
+   ]
+  },
+  {
+   "id": 40627,
+   "year": 1696,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Window Tax",
+   "body": "England taxes houses by their number of windows. People brick them up.",
+   "wiki": "https://en.wikipedia.org/wiki/Window_tax",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40628,
+   "year": 1696,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Famine in Finland",
+   "body": "Crop failures in the cold years of 1695–1697 kill perhaps a quarter to a third of Finland's people.",
+   "wiki": "https://en.wikipedia.org/wiki/Great_Famine_of_1695%E2%80%931697",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [
+    30004
+   ]
+  },
+  {
+   "id": 40630,
+   "year": 1696,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "The First Calculus Textbook",
+   "body": "The Marquis de l'Hôpital publishes the first textbook of calculus.",
+   "wiki": "https://en.wikipedia.org/wiki/L'H%C3%B4pital's_rule",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    30094
+   ]
+  },
+  {
+   "id": 40626,
+   "year": 1696,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Peter Takes Azov",
+   "body": "With a new navy, Peter the Great captures Azov from the Ottomans.",
+   "wiki": "https://en.wikipedia.org/wiki/Azov_campaigns",
+   "image": null,
+   "imageCredit": null,
+   "place": "azov",
+   "people": [
+    "Peter_the_Great"
+   ],
+   "threads": [
+    40561
+   ]
+  },
+  {
+   "id": 40633,
+   "year": 1697,
+   "month": 1,
+   "day": 15,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Mother Goose",
+   "body": "Charles Perrault publishes Cinderella, Sleeping Beauty and Little Red Riding Hood.",
+   "wiki": "https://en.wikipedia.org/wiki/Histoires_ou_contes_du_temps_pass%C3%A9",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40634,
+   "year": 1697,
+   "month": 3,
+   "day": 13,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Last Maya Kingdom Falls",
+   "body": "The Spanish take Nojpetén, island capital of the Itza: the last independent Maya kingdom.",
+   "wiki": "https://en.wikipedia.org/wiki/Spanish_conquest_of_Pet%C3%A9n",
+   "image": null,
+   "imageCredit": null,
+   "place": "flores_gt",
+   "people": [],
+   "threads": [
+    30091
+   ]
+  },
+  {
    "id": 30108,
    "year": 1697,
    "month": 3,
@@ -7596,7 +9953,70 @@
    "people": [
     "Peter_the_Great"
    ],
-   "threads": []
+   "threads": [
+    40514,
+    40626
+   ]
+  },
+  {
+   "id": 40632,
+   "year": 1697,
+   "month": 9,
+   "day": 11,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Zenta",
+   "body": "Prince Eugene of Savoy crushes an Ottoman army.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Zenta",
+   "image": null,
+   "imageCredit": null,
+   "place": "senta",
+   "people": [],
+   "threads": [
+    40586,
+    40603
+   ]
+  },
+  {
+   "id": 40631,
+   "year": 1697,
+   "month": 9,
+   "day": 20,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Peace of Ryswick",
+   "body": "The Nine Years' War ends. Louis XIV recognises William III as king of England.",
+   "wiki": "https://en.wikipedia.org/wiki/Peace_of_Ryswick",
+   "image": null,
+   "imageCredit": null,
+   "place": "hague",
+   "people": [],
+   "threads": [
+    40580,
+    40610,
+    40615
+   ]
+  },
+  {
+   "id": 40639,
+   "year": 1698,
+   "month": 1,
+   "day": 4,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Whitehall Burns",
+   "body": "The vast Palace of Whitehall, home of England's monarchs, burns down.",
+   "wiki": "https://en.wikipedia.org/wiki/Palace_of_Whitehall",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30059
+   ]
   },
   {
    "id": 30109,
@@ -7612,6 +10032,63 @@
    "image": null,
    "imageCredit": null,
    "place": "london",
+   "people": [],
+   "threads": [
+    40548
+   ]
+  },
+  {
+   "id": 40638,
+   "year": 1698,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Darien Scheme",
+   "body": "Scottish ships sail to found a colony in Panama. It fails, and Scotland's losses push it towards union with England.",
+   "wiki": "https://en.wikipedia.org/wiki/Darien_scheme",
+   "image": null,
+   "imageCredit": null,
+   "place": "darien",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40637,
+   "year": 1698,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "fashion",
+   "position": "mid",
+   "title": "The Beard Tax",
+   "body": "Back from Europe, Peter the Great cuts off his nobles' beards and taxes those who keep them.",
+   "wiki": "https://en.wikipedia.org/wiki/Beard_tax",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [
+    "Peter_the_Great"
+   ],
+   "threads": [
+    30108
+   ]
+  },
+  {
+   "id": 40636,
+   "year": 1698,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Fort Jesus Falls",
+   "body": "Omani forces take Mombasa's Fort Jesus after a long siege, ending Portuguese power on the Swahili coast.",
+   "wiki": "https://en.wikipedia.org/wiki/Siege_of_Fort_Jesus",
+   "image": null,
+   "imageCredit": null,
+   "place": "mombasa",
    "people": [],
    "threads": []
   },
@@ -7631,7 +10108,101 @@
    "place": "karlowitz",
    "people": [],
    "threads": [
-    30093
+    30093,
+    40632
+   ]
+  },
+  {
+   "id": 40640,
+   "year": 1699,
+   "month": 4,
+   "day": 13,
+   "precision": "day",
+   "domain": "religion",
+   "position": "mid",
+   "title": "The Khalsa",
+   "body": "At Anandpur, Guru Gobind Singh founds the Khalsa, the community of initiated Sikhs.",
+   "wiki": "https://en.wikipedia.org/wiki/Khalsa",
+   "image": null,
+   "imageCredit": null,
+   "place": "anandpur",
+   "people": [],
+   "threads": [
+    40530
+   ]
+  },
+  {
+   "id": 40641,
+   "year": 1699,
+   "month": 4,
+   "day": 15,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "French Louisiana",
+   "body": "The French build Fort Maurepas near Biloxi, their first settlement on the Gulf coast.",
+   "wiki": "https://en.wikipedia.org/wiki/Fort_Maurepas",
+   "image": null,
+   "imageCredit": null,
+   "place": "biloxi",
+   "people": [],
+   "threads": [
+    40559
+   ]
+  },
+  {
+   "id": 40644,
+   "year": 1699,
+   "month": 4,
+   "day": 21,
+   "precision": "day",
+   "domain": "theatre",
+   "position": "mid",
+   "title": "Racine Dies",
+   "body": "Jean Racine dies in Paris.",
+   "wiki": "https://en.wikipedia.org/wiki/Jean_Racine",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    40538
+   ]
+  },
+  {
+   "id": 40642,
+   "year": 1699,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Telemachus",
+   "body": "Fénelon's novel for a young prince criticises war and luxury. Louis XIV is not pleased.",
+   "wiki": "https://en.wikipedia.org/wiki/Les_Aventures_de_T%C3%A9l%C3%A9maque",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 40643,
+   "year": 1699,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Dampier in Western Australia",
+   "body": "William Dampier explores the coast of Western Australia and names Shark Bay.",
+   "wiki": "https://en.wikipedia.org/wiki/William_Dampier",
+   "image": null,
+   "imageCredit": null,
+   "place": "sharkbay",
+   "people": [],
+   "threads": [
+    40121
    ]
   }
  ],
@@ -8925,6 +11496,342 @@
    "country": "India",
    "lat": 25.32,
    "lon": 83.0
+  },
+  "charleston": {
+   "name": "Charleston, South Carolina",
+   "country": "United States",
+   "lat": 32.78,
+   "lon": -79.93
+  },
+  "astrakhan": {
+   "name": "Astrakhan",
+   "country": "Russia",
+   "lat": 46.35,
+   "lon": 48.04
+  },
+  "chambord": {
+   "name": "Château de Chambord",
+   "country": "France",
+   "lat": 47.62,
+   "lon": 1.52
+  },
+  "panamacity": {
+   "name": "Panama City",
+   "country": "Panama",
+   "lat": 8.98,
+   "lon": -79.52
+  },
+  "guwahati": {
+   "name": "Guwahati",
+   "country": "India",
+   "lat": 26.14,
+   "lon": 91.74
+  },
+  "utrecht": {
+   "name": "Utrecht",
+   "country": "Netherlands",
+   "lat": 52.09,
+   "lon": 5.12
+  },
+  "kamianets": {
+   "name": "Kamianets-Podilskyi",
+   "country": "Ukraine",
+   "lat": 48.68,
+   "lon": 26.58
+  },
+  "cayenne": {
+   "name": "Cayenne",
+   "country": "French Guiana",
+   "lat": 4.92,
+   "lon": -52.31
+  },
+  "mississippi": {
+   "name": "Mississippi River",
+   "country": "United States",
+   "lat": 41.6,
+   "lon": -91.0
+  },
+  "kunming": {
+   "name": "Kunming",
+   "country": "China",
+   "lat": 25.04,
+   "lon": 102.71
+  },
+  "khotyn": {
+   "name": "Khotyn",
+   "country": "Ukraine",
+   "lat": 48.51,
+   "lon": 26.49
+  },
+  "pondicherry": {
+   "name": "Puducherry",
+   "country": "India",
+   "lat": 11.94,
+   "lon": 79.81
+  },
+  "seneffe": {
+   "name": "Seneffe",
+   "country": "Belgium",
+   "lat": 50.53,
+   "lon": 4.26
+  },
+  "mounthope": {
+   "name": "Mount Hope, Rhode Island",
+   "country": "United States",
+   "lat": 41.68,
+   "lon": -71.26
+  },
+  "fehrbellin": {
+   "name": "Fehrbellin",
+   "country": "Germany",
+   "lat": 52.81,
+   "lon": 12.77
+  },
+  "nijmegen": {
+   "name": "Nijmegen",
+   "country": "Netherlands",
+   "lat": 51.84,
+   "lon": 5.85
+  },
+  "buffalo": {
+   "name": "Buffalo, New York",
+   "country": "United States",
+   "lat": 42.89,
+   "lon": -78.88
+  },
+  "philadelphia": {
+   "name": "Philadelphia",
+   "country": "United States",
+   "lat": 39.95,
+   "lon": -75.17
+  },
+  "strasbourg": {
+   "name": "Strasbourg",
+   "country": "France",
+   "lat": 48.57,
+   "lon": 7.75
+  },
+  "toulouse": {
+   "name": "Toulouse",
+   "country": "France",
+   "lat": 43.6,
+   "lon": 1.44
+  },
+  "bakhchysarai": {
+   "name": "Bakhchysarai",
+   "country": "Ukraine",
+   "lat": 44.75,
+   "lon": 33.86
+  },
+  "neworleans": {
+   "name": "New Orleans",
+   "country": "United States",
+   "lat": 29.95,
+   "lon": -90.07
+  },
+  "banten": {
+   "name": "Banten",
+   "country": "Indonesia",
+   "lat": -6.05,
+   "lon": 106.15
+  },
+  "seville": {
+   "name": "Seville",
+   "country": "Spain",
+   "lat": 37.39,
+   "lon": -5.98
+  },
+  "penghu": {
+   "name": "Penghu",
+   "country": "Taiwan",
+   "lat": 23.57,
+   "lon": 119.58
+  },
+  "eisenach": {
+   "name": "Eisenach",
+   "country": "Germany",
+   "lat": 50.98,
+   "lon": 10.32
+  },
+  "halle": {
+   "name": "Halle",
+   "country": "Germany",
+   "lat": 51.48,
+   "lon": 11.97
+  },
+  "sedgemoor": {
+   "name": "Sedgemoor",
+   "country": "United Kingdom",
+   "lat": 51.12,
+   "lon": -2.92
+  },
+  "budapest": {
+   "name": "Budapest",
+   "country": "Hungary",
+   "lat": 47.5,
+   "lon": 19.04
+  },
+  "augsburg": {
+   "name": "Augsburg",
+   "country": "Germany",
+   "lat": 48.37,
+   "lon": 10.9
+  },
+  "athens": {
+   "name": "Athens",
+   "country": "Greece",
+   "lat": 37.98,
+   "lon": 23.73
+  },
+  "mohacs": {
+   "name": "Mohács",
+   "country": "Hungary",
+   "lat": 45.99,
+   "lon": 18.68
+  },
+  "hyderabad": {
+   "name": "Hyderabad",
+   "country": "India",
+   "lat": 17.38,
+   "lon": 78.4
+  },
+  "lopburi": {
+   "name": "Lopburi",
+   "country": "Thailand",
+   "lat": 14.8,
+   "lon": 100.62
+  },
+  "derry": {
+   "name": "Derry",
+   "country": "United Kingdom",
+   "lat": 55.0,
+   "lon": -7.31
+  },
+  "boyne": {
+   "name": "River Boyne",
+   "country": "Ireland",
+   "lat": 53.72,
+   "lon": -6.42
+  },
+  "kolkata": {
+   "name": "Kolkata",
+   "country": "India",
+   "lat": 22.57,
+   "lon": 88.36
+  },
+  "belgrade": {
+   "name": "Belgrade",
+   "country": "Serbia",
+   "lat": 44.79,
+   "lon": 20.45
+  },
+  "limerick": {
+   "name": "Limerick",
+   "country": "Ireland",
+   "lat": 52.66,
+   "lon": -8.63
+  },
+  "aughrim": {
+   "name": "Aughrim",
+   "country": "Ireland",
+   "lat": 53.3,
+   "lon": -8.32
+  },
+  "slankamen": {
+   "name": "Slankamen",
+   "country": "Serbia",
+   "lat": 45.13,
+   "lon": 20.25
+  },
+  "dolonnor": {
+   "name": "Dolon Nor",
+   "country": "China",
+   "lat": 42.2,
+   "lon": 116.5
+  },
+  "portroyal_jm": {
+   "name": "Port Royal",
+   "country": "Jamaica",
+   "lat": 17.94,
+   "lon": -76.84
+  },
+  "glencoe": {
+   "name": "Glencoe",
+   "country": "United Kingdom",
+   "lat": 56.68,
+   "lon": -5.1
+  },
+  "lahougue": {
+   "name": "La Hougue",
+   "country": "France",
+   "lat": 49.58,
+   "lon": -1.27
+  },
+  "williamsburg": {
+   "name": "Williamsburg, Virginia",
+   "country": "United States",
+   "lat": 37.27,
+   "lon": -76.71
+  },
+  "landen": {
+   "name": "Landen",
+   "country": "Belgium",
+   "lat": 50.75,
+   "lon": 5.08
+  },
+  "azov": {
+   "name": "Azov",
+   "country": "Russia",
+   "lat": 47.11,
+   "lon": 39.42
+  },
+  "ulaanbaatar": {
+   "name": "Near Ulaanbaatar",
+   "country": "Mongolia",
+   "lat": 47.9,
+   "lon": 106.9
+  },
+  "senta": {
+   "name": "Senta (Zenta)",
+   "country": "Serbia",
+   "lat": 45.93,
+   "lon": 20.09
+  },
+  "flores_gt": {
+   "name": "Flores (Nojpetén)",
+   "country": "Guatemala",
+   "lat": 16.93,
+   "lon": -89.89
+  },
+  "mombasa": {
+   "name": "Mombasa",
+   "country": "Kenya",
+   "lat": -4.04,
+   "lon": 39.67
+  },
+  "darien": {
+   "name": "Darién",
+   "country": "Panama",
+   "lat": 8.9,
+   "lon": -77.7
+  },
+  "anandpur": {
+   "name": "Anandpur Sahib",
+   "country": "India",
+   "lat": 31.24,
+   "lon": 76.5
+  },
+  "biloxi": {
+   "name": "Biloxi",
+   "country": "United States",
+   "lat": 30.4,
+   "lon": -88.89
+  },
+  "sharkbay": {
+   "name": "Shark Bay",
+   "country": "Australia",
+   "lat": -25.9,
+   "lon": 113.6
   }
  }
 }

@@ -7336,6 +7336,546 @@
 "from": 30007,
 "type": "E",
 "why": "Plots against the Tokugawa."
+},
+"40426-40505": {
+"from": 40426,
+"type": "E",
+"why": "England's Caribbean, from Jamaica to piracy."
+},
+"40511-40512": {
+"from": 40511,
+"type": "L",
+"why": "In the disaster year a mob blamed and murdered the De Witts."
+},
+"40511-40539": {
+"from": 40511,
+"type": "E",
+"why": "William of Orange rose in 1672 and married Mary in 1677."
+},
+"30099-40539": {
+"from": 40539,
+"type": "L",
+"why": "Mary's marriage to William put them on the throne in 1688."
+},
+"30108-40514": {
+"from": 40514,
+"type": "L",
+"why": "Peter grew up to travel Europe."
+},
+"40561-40626": {
+"from": 40561,
+"type": "L",
+"why": "The boy tsar's first great victory."
+},
+"30108-40626": {
+"from": 40626,
+"type": "L",
+"why": "After Azov, Peter went to learn shipbuilding in Europe."
+},
+"30108-40637": {
+"from": 30108,
+"type": "L",
+"why": "Back from Europe, Peter forced Western dress on his nobles."
+},
+"40522-40523": {
+"from": 40522,
+"type": "L",
+"why": "The victory at Khotyn made Sobieski king."
+},
+"30093-40523": {
+"from": 40523,
+"type": "L",
+"why": "Sobieski led the relief of Vienna."
+},
+"30093-40569": {
+"from": 30093,
+"type": "L",
+"why": "After Vienna, Christian powers allied against the Ottomans."
+},
+"40569-40579": {
+"from": 40569,
+"type": "L",
+"why": "The Holy League took back Buda."
+},
+"40579-40586": {
+"from": 40579,
+"type": "L",
+"why": "After Buda, victory at Mohács."
+},
+"40586-40632": {
+"from": 40586,
+"type": "L",
+"why": "The war ended with Zenta."
+},
+"30110-40632": {
+"from": 40632,
+"type": "L",
+"why": "Zenta forced the Ottomans to make peace at Karlowitz."
+},
+"40603-40632": {
+"from": 40603,
+"type": "E",
+"why": "Habsburg victories over the Ottomans."
+},
+"40569-40585": {
+"from": 40569,
+"type": "L",
+"why": "Venice, a Holy League member, besieged Athens."
+},
+"40515-40522": {
+"from": 40515,
+"type": "L",
+"why": "Poland struck back after losing Kamianets."
+},
+"40521-40564": {
+"from": 40521,
+"type": "L",
+"why": "With the revolt crushed, Kangxi turned on Taiwan."
+},
+"30071-40564": {
+"from": 30071,
+"type": "L",
+"why": "The Zheng state Koxinga founded on Taiwan fell to the Qing."
+},
+"40604-40629": {
+"from": 40604,
+"type": "E",
+"why": "Kangxi's campaigns in Mongolia."
+},
+"30101-40629": {
+"from": 30101,
+"type": "E",
+"why": "Qing China's northern frontier."
+},
+"40003-40609": {
+"from": 40003,
+"type": "E",
+"why": "Christian missions in China."
+},
+"40517-40559": {
+"from": 40517,
+"type": "L",
+"why": "La Salle finished the journey down the Mississippi."
+},
+"40559-40641": {
+"from": 40559,
+"type": "L",
+"why": "France settled the Gulf coast of Louisiana."
+},
+"40549-40559": {
+"from": 40549,
+"type": "E",
+"why": "La Salle's voyages."
+},
+"40554-40560": {
+"from": 40554,
+"type": "L",
+"why": "Penn made peace with the Lenape in his new colony."
+},
+"40554-40565": {
+"from": 40554,
+"type": "L",
+"why": "Penn's colony drew German dissenters."
+},
+"40565-40590": {
+"from": 40565,
+"type": "L",
+"why": "Germantown's Quakers wrote the first protest against slavery."
+},
+"40513-40590": {
+"from": 40513,
+"type": "A",
+"why": "A protest against the trade the company carried on."
+},
+"40513-40576": {
+"from": 40513,
+"type": "E",
+"why": "England and France built laws and companies around slavery."
+},
+"40528-40533": {
+"from": 40528,
+"type": "E",
+"why": "Colonial wars in New England and Virginia."
+},
+"40533-40541": {
+"from": 40533,
+"type": "L",
+"why": "After the rebellion, Virginia made peace with Native nations."
+},
+"40572-40584": {
+"from": 40572,
+"type": "L",
+"why": "After losing its charter, Massachusetts was merged into the Dominion."
+},
+"30099-40584": {
+"from": 40584,
+"type": "L",
+"why": "The Dominion collapsed when James II fell."
+},
+"30106-40597": {
+"from": 40597,
+"type": "E",
+"why": "New ways of paying for war in the 1690s."
+},
+"40518-40546": {
+"from": 40518,
+"type": "L",
+"why": "Fear of Catholics in power led to the Exclusion Crisis."
+},
+"40542-40546": {
+"from": 40542,
+"type": "L",
+"why": "The Popish Plot panic fed the Exclusion Crisis."
+},
+"40546-40578": {
+"from": 40546,
+"type": "L",
+"why": "The Catholic James inherited the throne after all."
+},
+"40577-40578": {
+"from": 40578,
+"type": "L",
+"why": "Monmouth rebelled against the new king."
+},
+"40578-40587": {
+"from": 40578,
+"type": "L",
+"why": "James II tried to lift the laws against Catholics."
+},
+"30099-40587": {
+"from": 40587,
+"type": "L",
+"why": "Fear of a Catholic dynasty brought William over."
+},
+"30099-40593": {
+"from": 30099,
+"type": "L",
+"why": "James II fought for his throne in Ireland."
+},
+"40593-40595": {
+"from": 40593,
+"type": "L",
+"why": "The war in Ireland was settled at the Boyne."
+},
+"40595-40602": {
+"from": 40595,
+"type": "L",
+"why": "After the Boyne, Aughrim."
+},
+"40601-40602": {
+"from": 40602,
+"type": "L",
+"why": "Aughrim led to the Treaty of Limerick."
+},
+"30100-40594": {
+"from": 40594,
+"type": "E",
+"why": "Locke's argument for the 1689 settlement."
+},
+"40594-40598": {
+"from": 40594,
+"type": "E",
+"why": "Locke's two great works of 1689–90."
+},
+"40598-40613": {
+"from": 40598,
+"type": "E",
+"why": "Locke on the mind, and on teaching children."
+},
+"40320-40621": {
+"from": 40320,
+"type": "L",
+"why": "What Milton argued for in 1644 came about in 1695."
+},
+"40580-40631": {
+"from": 40580,
+"type": "L",
+"why": "The alliance against Louis XIV fought the Nine Years' War."
+},
+"40610-40631": {
+"from": 40610,
+"type": "E",
+"why": "The Nine Years' War."
+},
+"40615-40631": {
+"from": 40615,
+"type": "E",
+"why": "The Nine Years' War."
+},
+"40543-40555": {
+"from": 40543,
+"type": "E",
+"why": "Louis XIV's border gains."
+},
+"30095-40580": {
+"from": 30095,
+"type": "L",
+"why": "The persecution of Huguenots helped unite Protestant Europe against Louis XIV."
+},
+"30095-40576": {
+"from": 40576,
+"type": "E",
+"why": "Louis XIV's laws of 1685."
+},
+"30075-40552": {
+"from": 30075,
+"type": "E",
+"why": "France's national theatre company, home of Molière's plays."
+},
+"40519-40552": {
+"from": 40519,
+"type": "L",
+"why": "Molière's company was merged into the Comédie-Française."
+},
+"40504-40507": {
+"from": 40504,
+"type": "E",
+"why": "Lully's music for the court and the opera."
+},
+"40538-40644": {
+"from": 40538,
+"type": "E",
+"why": "Racine's work and death."
+},
+"30098-40540": {
+"from": 40540,
+"type": "E",
+"why": "Aphra Behn's plays and novel."
+},
+"30102-40583": {
+"from": 40583,
+"type": "E",
+"why": "Japan's Genroku era of writers."
+},
+"30102-40617": {
+"from": 30102,
+"type": "L",
+"why": "Bashō's last journey after The Narrow Road."
+},
+"40574-40575": {
+"from": 40575,
+"type": "E",
+"why": "Bach and Handel were born weeks apart in 1685."
+},
+"30103-40605": {
+"from": 30103,
+"type": "E",
+"why": "Purcell's stage music."
+},
+"40605-40611": {
+"from": 40605,
+"type": "E",
+"why": "Purcell's semi-operas."
+},
+"30103-40625": {
+"from": 30103,
+"type": "E",
+"why": "Purcell's death and his Dido."
+},
+"40530-40640": {
+"from": 40530,
+"type": "L",
+"why": "Guru Tegh Bahadur's son founded the Khalsa."
+},
+"30067-40530": {
+"from": 30067,
+"type": "E",
+"why": "Aurangzeb's religious policy."
+},
+"30067-40588": {
+"from": 30067,
+"type": "E",
+"why": "Aurangzeb's Deccan wars."
+},
+"30067-40623": {
+"from": 30067,
+"type": "E",
+"why": "Aurangzeb's anger at piracy fell on the English."
+},
+"30003-40596": {
+"from": 30003,
+"type": "E",
+"why": "The East India Company's Indian cities."
+},
+"30005-40562": {
+"from": 30005,
+"type": "E",
+"why": "The VOC's grip on Java."
+},
+"30109-40548": {
+"from": 40548,
+"type": "L",
+"why": "Papin's steam digester led towards Savery's steam pump."
+},
+"30096-40550": {
+"from": 40550,
+"type": "L",
+"why": "Newton used the comet of 1680 in the Principia."
+},
+"30096-40570": {
+"from": 40570,
+"type": "L",
+"why": "Halley persuaded Newton to write the Principia."
+},
+"30086-40536": {
+"from": 30086,
+"type": "E",
+"why": "Mapping the stars for navigation."
+},
+"40508-40571": {
+"from": 40508,
+"type": "E",
+"why": "Cassini's moons of Saturn."
+},
+"30088-40516": {
+"from": 40516,
+"type": "E",
+"why": "Paris astronomers measuring the solar system."
+},
+"40544-40599": {
+"from": 40544,
+"type": "L",
+"why": "Huygens published his wave theory in 1690."
+},
+"30065-40531": {
+"from": 30065,
+"type": "L",
+"why": "After the pendulum clock, the balance-spring watch."
+},
+"40311-40520": {
+"from": 40311,
+"type": "E",
+"why": "Leibniz improved on Pascal's adding machine."
+},
+"30094-40520": {
+"from": 40520,
+"type": "E",
+"why": "Leibniz's mathematics."
+},
+"30094-40630": {
+"from": 30094,
+"type": "L",
+"why": "The first textbook taught Leibniz's calculus."
+},
+"40503-40537": {
+"from": 40503,
+"type": "E",
+"why": "Spinoza's two great books."
+},
+"30063-40501": {
+"from": 30063,
+"type": "E",
+"why": "Pascal on chance: probability, and the wager on God."
+},
+"30061-40581": {
+"from": 30061,
+"type": "E",
+"why": "Coffee houses in London and Paris."
+},
+"30093-40567": {
+"from": 40567,
+"type": "L",
+"why": "Coffee came to Vienna after the Ottoman siege, so the story goes."
+},
+"30061-40591": {
+"from": 30061,
+"type": "L",
+"why": "Lloyd's grew out of a London coffee house."
+},
+"40591-40614": {
+"from": 40591,
+"type": "E",
+"why": "Insurance grows from coffee house and mathematics."
+},
+"40229-40553": {
+"from": 40229,
+"type": "E",
+"why": "Post for the public."
+},
+"40224-40618": {
+"from": 40224,
+"type": "L",
+"why": "The Academy finished its dictionary 60 years after its founding."
+},
+"30059-40639": {
+"from": 30059,
+"type": "E",
+"why": "Whitehall, where Charles I was beheaded, burned down."
+},
+"40426-40607": {
+"from": 40426,
+"type": "E",
+"why": "Port Royal, capital of English Jamaica."
+},
+"40124-40620": {
+"from": 40124,
+"type": "E",
+"why": "Persia's Safavid shahs."
+},
+"40579-40600": {
+"from": 40579,
+"type": "L",
+"why": "As the Habsburgs advanced and then fell back, Serbs fled with them."
+},
+"30091-40634": {
+"from": 30091,
+"type": "E",
+"why": "Spain's long conquests in the Americas."
+},
+"40121-40643": {
+"from": 40121,
+"type": "E",
+"why": "European ships on Australia's west coast."
+},
+"30083-40510": {
+"from": 30083,
+"type": "L",
+"why": "Milton followed Paradise Lost with its sequel."
+},
+"30074-40524": {
+"from": 30074,
+"type": "L",
+"why": "New York went back to England for good."
+},
+"40471-40526": {
+"from": 40471,
+"type": "L",
+"why": "The French company's first Indian base."
+},
+"40511-40527": {
+"from": 40511,
+"type": "E",
+"why": "The Dutch war of the 1670s."
+},
+"40444-40532": {
+"from": 40444,
+"type": "E",
+"why": "Sweden losing its grip on northern Europe."
+},
+"30076-40535": {
+"from": 30076,
+"type": "E",
+"why": "Hooke's science."
+},
+"30077-40547": {
+"from": 30077,
+"type": "E",
+"why": "Plague in Europe's capitals."
+},
+"30064-40563": {
+"from": 30064,
+"type": "E",
+"why": "Spain's great Golden Age painters."
+},
+"30106-40624": {
+"from": 30106,
+"type": "E",
+"why": "Banks founded in the 1690s."
+},
+"30004-40628": {
+"from": 30004,
+"type": "E",
+"why": "Famines in the cold years of the 1600s."
 }
 }
 }
