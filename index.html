@@ -95,7 +95,7 @@
     .hud-search { min-width: 0; }
     .era-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem; margin-left: 0; }
     .era-bar > *, #eraBtns > * { width: 100%; text-align: center; margin-right: 0 !important; box-sizing: border-box; }
-    #modeBtn, #thrBtn, #lensSel { grid-column: span 2; }
+    #modeBtn, #thrBtn, #lensSel, #centSel { grid-column: span 2; }
     .era-btn, .hud-link { padding: 0.32rem 0.4rem; font-size: 0.58rem; }
     #nav { left: 190px; right: 0.5rem; bottom: 0.4rem; justify-content: flex-end; }
     .nav-time { flex: 1; max-width: none; width: auto; padding: 0.45rem 0.8rem 0.55rem; }
@@ -227,7 +227,7 @@
     <div class="intro-step">
       <div class="intro-kicker">Find your way</div>
       <h2>Wander, then follow a thread</h2>
-      <p>Drag to turn, scroll or pinch to zoom. The buttons at the top jump between centuries and back to today; the Globe shows where things happened.</p>
+      <p>Drag to turn, scroll or pinch to zoom. The century menu at the top jumps between centuries, and Today brings you back; the Globe shows where things happened.</p>
       <p>Click anything to read its story. Weft is a map of how things connect, not the last word — every card links out so you can read further.</p>
       <p class="soft intro-phone">Tip: turn your phone sideways for the widest view.</p>
     </div>
@@ -1819,10 +1819,19 @@ function goCentury(c) {
 }
 function makeEraButtons() {
   const box = document.getElementById('eraBtns'); box.innerHTML = '';
+  // centuries sit in one dropdown, grouped by millennium, so the bar doesn't grow as centuries are added
+  const sel = document.createElement('select'); sel.className = 'lens-select'; sel.id = 'centSel'; sel.title = 'Jump to a century';
+  sel.innerHTML = '<option value="" disabled>Century</option>';
+  const ord = n => n + (n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th');
+  const groups = {};
   CENTURIES.forEach(c => {
-    const b = document.createElement('button'); b.className = 'era-btn'; b.dataset.era = c.name; b.textContent = c.name;
-    b.addEventListener('click', () => goCentury(c)); box.appendChild(b);
+    const m = Math.floor(c.from / 1000) + 1;
+    if (!groups[m]) { groups[m] = document.createElement('optgroup'); groups[m].label = ord(m) + ' millennium'; sel.appendChild(groups[m]); }
+    const o = document.createElement('option'); o.value = c.name; o.textContent = c.name; groups[m].appendChild(o);
   });
+  sel.value = '';
+  sel.addEventListener('change', () => { const c = CENTURIES.find(c => c.name === sel.value); if (c) goCentury(c); });
+  box.appendChild(sel);
   const n = document.createElement('button'); n.className = 'era-btn'; n.dataset.era = 'now'; n.textContent = 'Today';
   n.addEventListener('click', goNow); box.appendChild(n);
   if (WeftWho.futureEvents().length) {
@@ -1835,6 +1844,7 @@ function syncEraButtons() {
   const c = CENTURIES.find(c => t >= c.from && t < c.to + 1);
   const active = mode !== 'globe' && controls.target.x > FUT_X0 - 60 ? 'ahead' : t > TNOW - 1 ? 'now' : c ? c.name : '';
   document.querySelectorAll('.era-btn[data-era]').forEach(b => b.classList.toggle('active', b.dataset.era === active));
+  const cs = document.getElementById('centSel'); if (cs && document.activeElement !== cs) { const v = CENTURIES.some(c => c.name === active) ? active : ''; if (cs.value !== v) cs.value = v; cs.classList.toggle('on', !!v); }
   document.getElementById('to2d').href = WeftWho.withLens('timeline.html' + (t > TNOW - 1 ? '' : '?year=' + Math.floor(t)));
 }
 
