@@ -5,74 +5,143 @@ Checked 3978 links on 2026-12-11.
 ## Page does not exist (54)
 
 - `1713 smallpox epidemic`: event 12000 (1713) Smallpox at the Cape
+  - try: History of smallpox | List of epidemics and pandemics | Great Northern War plague outbreak | Cotton Mather
 - `1789 smallpox epidemic in New South Wales`: event 12102 (1789) Smallpox in Sydney
+  - try: Smallpox in Australia | History of smallpox | List of epidemics and pandemics | Sydney
 - `1872 Scotland versus England football match`: event 10155 (1872) The First Football International
+  - try: 1871 Scotland versus England rugby union match | England national football team | England–Scotland football rivalry | England national rugby union team
 - `1876–77 English cricket team in Australia`: event 10165 (1877) The First Test Match
+  - try: English cricket team in Australia and New Zealand in 1876–77 | History of Australian cricket from 1876–77 to 1890 | History of Australian cricket to 1876 | England cricket team
 - `1918 flu pandemic in Samoa`: event 6072 (1918) Influenza in Samoa
+  - try: Spanish flu | 2009 swine flu pandemic | Hong Kong flu | 1977 Russian flu
 - `1938 labour rebellion in Jamaica`: event 6034 (1938) The Jamaica Labour Rebellion
+  - try: Colony of Jamaica | History of Jamaica | British West Indian labour unrest of 1934–1939 | Alexander Bustamante
 - `1946 African Mine Workers' Strike`: event 5176 (1946) The African Mine Workers' Strike
+  - try: 1946 African Mine Workers' Union strike | Marikana massacre | Rand Rebellion | Mponeng Gold Mine
 - `1947–48 Dakar–Niger railway strike`: event 6019 (1947) The Dakar–Niger Railway Strike
+  - try: Niamey | Trade unions in Senegal | Burkina Faso | 2026
 - `1985 eruption of nevado del ruiz`: event 24 (1985) Nevado del Ruiz Eruption
+  - try: Armero tragedy | Nevado del Ruiz | Lahar | Nevado del Huila
 - `1986–87 Chinese student protests`: event 218 (1986) Chinese Student Democracy Protests
+  - try: Gaza war protests at universities | New Enlightenment (China) | History of Beijing | Fang Lizhi
 - `1990 Haitian general election`: event 6036 (1990) Haiti's First Free Election
+  - try: 1990–91 Haitian general election | 1987 Haitian general election | 1995 Haitian general election | 1988 Haitian general election
 - `2024 Kenya Finance Bill protests`: event 20306 (2024) Kenya's Gen Z Protests
+  - try: Kenya Finance Bill protests | Kenya Finance Bill 2024 | 2025 Kenyan protests | 2024 storming of the Kenyan Parliament
 - `A Bigger Splash (painting)`: event 7114 (1967) A Bigger Splash
+  - try: A Bigger Splash | A Bigger Splash (2015 film) | A Bigger Splash (1973 film) | A Bigger Splash (disambiguation)
 - `Almira (opera)`: event 41053 (1705) Handel's First Opera
+  - try: Almira | Almira (disambiguation) | Bellante | Almira Sessions
 - `Amalgamation of Northern and Southern Nigeria`: event 6018 (1914) Nigeria Amalgamated
+  - try: Southern Nigeria Protectorate | Colonial Nigeria | Flag of Nigeria (1914–1960) | History of Northern Nigeria
 - `An Essay on the Shaking Palsy`: event 42171 (1817) The Shaking Palsy
+  - try: James Parkinson | History of Parkinson's disease | Parkinson's disease | Dopamine dysregulation syndrome
 - `Anson's voyage around the world`: event 41440 (1744) Anson Returns
+  - try: George Anson's voyage around the world | John Byron | Justinian Nutt | The Golden Ocean
 - `Battle of Delhi (1737)`: event 41372 (1737) The Marathas Reach Delhi
+  - try: Battle of Bhopal | Bajirao I | Malhar Rao Holkar | History of Delhi
 - `Battle of Geok Tepe (1881)`: event 11055 (1881) Geok Tepe
+  - try: Battle of Geok Tepe | Gökdepe | Russian conquest of Central Asia | Mikhail Skobelev
 - `Capture of Malacca (1641)`: event 30052 (1641) Malacca Falls to the Dutch
+  - try: Battle of Malacca | Portuguese Malacca | Capture of Malacca (1511) | Siege of Malacca (1640–1641)
 - `Don Juan (Gluck)`: event 41610 (1761) Gluck's Don Juan
+  - try: Don Juan (ballet) | Don Juan (disambiguation) | Christoph Willibald Gluck | Juan Diego Flórez
 - `Edict of Toleration (1692)`: event 40609 (1692) Kangxi's Edict of Toleration
+  - try: Edict of toleration | Maryland Toleration Act | Toleration Act 1688 | 1692
 - `Exhibit B`: event 20343 (2014) Exhibit B Cancelled
+  - try: Exhibit B: The Human Condition | Exhibit A | Exhibit (legal) | Cindy Vela
 - `Fall of Ayutthaya (1767)`: event 12090 (1767) Ayutthaya Falls
+  - try: Siege of Ayutthaya | Burmese–Siamese War (1765–1767) | Phra Nakhon Si Ayutthaya (city) | Taksin's reunification of Siam
 - `Five Women Who Loved Love`: event 40583 (1686) Five Women Who Loved Love
+  - try: The Spy Who Loved Me (film) | Judi Love | The Man Who Loved Women (1983 film) | Ihara Saikaku
 - `Flag Resolution of 1777`: event 41771 (1777) The Stars and Stripes
+  - try: Flag of the United States | Flag Acts | Cowpens flag | Brandywine flag
 - `Francisco de Melo Palheta`: event 41273 (1727) Coffee Comes to Brazil
+  - try: History of coffee | Coffeehouse | Rondônia | Coffee production in Brazil
 - `French canal construction in Panama`: event 11035 (1881) France Digs at Panama
+  - try: History of the Panama Canal | Panama Canal | Panama Canal Zone | Panama scandals
 - `Haitian Constitution of 1801`: event 42010 (1801) Toussaint's Constitution
+  - try: Constitution of Haiti | Independence of Haiti | Toussaint Louverture | The Oath of the Ancestors
 - `Hand of God (goal)`: event 210 (1986) Maradona: Hand of God & Goal of the Century
+  - try: The hand of God | Argentina v England (1986 FIFA World Cup) | God Hand | Ali Ben Nasser
 - `History of insulin`: event 5064 (1921) Insulin Discovered
+  - try: Insulin | Insulin resistance | Insulin analogue | NPH insulin
 - `Ibrahim Müteferrika`: event 12021 (1729) The First Ottoman Press; person Ibrahim_Müteferrika
+  - try: Ibrahim Muteferrika | Printing press | Ibrahim (name) | Ahmed III
 - `Infinity Mirror Rooms`: event 7113 (1965) Kusama's Infinity Mirror Room
+  - try: Infinity mirror | Yayoi Kusama | The Void (philosophy) | One-way mirror
 - `James Cook's third voyage`: event 12618 (1778) Cook Reaches Hawaii
+  - try: Third voyage of James Cook | First voyage of James Cook | Death of James Cook | Voyage of James Cook
 - `L'Art poétique`: event 40525 (1674) Boileau's Art of Poetry
+  - try: Nicolas Boileau-Despréaux | Paul Verlaine | Pierre Grimal | Quarrel of the Ancients and the Moderns
 - `La Belle discotheque bombing`: event 207 (1986) La Belle Discotheque Bombing, Berlin
+  - try: West Berlin discotheque bombing | Labelle (disambiguation) | Markus Wolf | William Flynn Martin
 - `Macaulay's Minute`: event 11079 (1835) Macaulay's Minute
+  - try: English Education Act, 1835 | Thomas Babington Macaulay | Macaulayism | Macaulay Culkin filmography
 - `Marie Antoinette in a Chemise Dress`: event 12149 (1783) The Queen in a Chemise
+  - try: Marie Antoinette with a Rose | Chemise | Élisabeth Vigée Le Brun | Marie Antoinette
 - `Naples plague`: event 40435 (1656) Plague in Naples
+  - try: Naples Plague (1656) | First plague pandemic | Second plague pandemic | Plague of Justinian
 - `New Look (fashion)`: event 5178 (1947) Dior's New Look
+  - try: The New Look (TV series) | New Look (company) | Dior | Fashion
 - `Patrona Halil Revolt`: event 12606 (1730) The Patrona Halil Revolt
+  - try: Patrona Halil | Janissary revolts | Tulip Period | Orlov revolt
 - `Penydarren locomotive`: event 10006 (1804) The First Railway Locomotive
+  - try: Richard Trevithick | Penydarren | Penydarren Ironworks | Merthyr Tramroad
 - `Percy Mtwa`: person Percy_Mtwa
+  - try: Woza Albert! | Daveyton | Mbongeni Ngema | Bopha!
 - `Quito Revolution of 1809`: event 11905 (1809) Quito's Cry of Independence
+  - try: Quito Revolution (1809–1812) | Real Audiencia of Quito | Quito Rebellion | Quito
 - `Siege of Nanjing (1659)`: event 40447 (1659) Koxinga Fails at Nanjing
+  - try: Nanjing | Southern Ming | Bolo, Prince Duanzhong | Ming Zheng
 - `South African State of Emergency (1985–86)`: event 26 (1985) South Africa Declares State of Emergency; event 220 (1986) South Africa: Nationwide State of Emergency
+  - try: History of South Africa (1948–1994) | 1994 South African general election | South African Airways | Internal resistance to apartheid in South Africa
 - `Systema Saturnium`: event 40448 (1659) Saturn's Ring
+  - try: Christiaan Huygens | Rings of Saturn | Neo-Latin | Eustachio Divini
 - `Tacky (Ghanaian leader)`: person Tacky_(Ghanaian_leader)
+  - try: Coromantee | Nanny of the Maroons | Adinkra symbols | Otumfuo Nana Osei Tutu II
 - `Thanksgiving Proclamation`: event 13000 (1789) Washington's Thanksgiving Proclamation
+  - try: National Thanksgiving Proclamation | Thanksgiving | Thanksgiving (United States) | Myth of the First Thanksgiving
 - `The Rover (Aphra Behn)`: event 40540 (1677) The Rover
+  - try: The Rover (play) | Aphra Behn | Oroonoko | The Rover
 - `The Siege of Rhodes (opera)`: event 40433 (1656) The Siege of Rhodes
+  - try: The Siege of Rhodes | Siege of Rhodes | Siege of Rhodes (1522) | George Hudson (composer)
 - `The Struggling Girl`: event 3050 (1993) The Struggling Girl
+  - try: The Vulture and the Little Girl | Struggling Souls | Struggler | The Goodbye Girl
 - `United Kingdom in the European Communities`: event 2045 (1973) Britain Joins Europe
+  - try: Accession of the United Kingdom to the European Communities | 1975 United Kingdom European Communities membership referendum | Potential re-accession of the United Kingdom to the European Union | 1973 enlargement of the European Communities
 - `Wamsutta (Frank B. James)`: person Wamsutta_(Frank_B._James)
+  - try: Wamsutta | Frank P. Sheldon | Thanksgiving (United States) | Paleontology in Massachusetts
 
 ## Disambiguation page (15)
 
 - `Barney Clark`: person Barney_Clark
+  - try: Barney Clark | Barney Clark (patient) | Barney Clark (actor) | Jarvik-7
 - `Ben Johnson (sprinter)`: event 1121 (1988) Ben Johnson Stripped of Gold; person Ben_Johnson_(sprinter)
+  - try: Ben Johnson (Canadian sprinter) | Ben Johnson | Ben Johnson (American sprinter) | Hate the Player: The Ben Johnson Story
 - `Bussa`: person Bussa
+  - try: Bussa | New Bussa | Bussa, Nigeria | Bussa rebellion
 - `Clarissa`: event 41472 (1747) Clarissa
+  - try: Clarissa | Clarissa Explains It All | Clarissa (2026 film) | Mrs Dalloway
 - `Dunedin (ship)`: event 10175 (1882) Frozen Meat Crosses the World
+  - try: Dunedin (1874 ship) | Dunedin (disambiguation) | City of Dunedin (ship) | MV Dunedin Star
 - `French East India Company`: event 40471 (1664) The French East India Company
+  - try: East India Company | French India | Louis XIV's East India Company | Danish East India Company
 - `Jane Wenham`: event 41120 (1712) The Last Witch Trial in England
+  - try: Jane Wenham (actress) | Jane Wenham | Jane Wenham (alleged witch) | David Wenham
 - `Minin and Pozharsky`: event 40040 (1612) Moscow Freed
+  - try: Monument to Minin and Pozharsky | Dmitry Pozharsky | Minin and Pozharsky (film) | Minin and Pozharsky
 - `Mungo Park`: person Mungo_Park
+  - try: Mungo Park (explorer) | Mungo Park | Mungo National Park | John Mungo-Park
 - `Nighthawks`: event 7109 (1942) Nighthawks
+  - try: Nighthawks (Hopper) | Nighthawks (1981 film) | Nighthawk (disambiguation) | Nighthawk
 - `Puducherry`: event 40526 (1674) Pondicherry
+  - try: Puducherry (union territory) | Pondicherry | Puducherry | Puducherry Legislative Assembly
 - `Treaty of Madrid (1750)`: event 41502 (1750) The Treaty of Madrid
+  - try: Treaty of Madrid (13 January 1750) | Treaty of Madrid | Treaty of Madrid (5 October 1750) | Misiones Orientales
 - `Treaty of Saigon`: event 11070 (1862) France Takes Cochinchina
+  - try: Treaty of Saigon | Treaty of Saigon (1862) | Treaty of Saigon (1874) | Siege of Saigon
 - `Tupaia`: person Tupaia
+  - try: Tupaia (navigator) | Tupaia | Tupaia (mammal) | Northern treeshrew
 - `Untitled (1982 Basquiat painting)`: event 7115 (1982) Basquiat's Skull
+  - try: Untitled (1982 Basquiat skull painting) | Untitled (1982 Basquiat devil painting) | Untitled (Skull) | Untitled
