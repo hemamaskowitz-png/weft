@@ -6971,6 +6971,371 @@
 "from": 40214,
 "type": "E",
 "why": "The Zheng family's battles with the Dutch."
+},
+"30047-40401": {
+"from": 30047,
+"type": "E",
+"why": "Descartes's method and his death in Stockholm."
+},
+"30059-40402": {
+"from": 30059,
+"type": "L",
+"why": "The Scots backed the executed king's son and were beaten."
+},
+"40402-40407": {
+"from": 40402,
+"type": "L",
+"why": "Charles II's last attempt ended at Worcester."
+},
+"30069-40407": {
+"from": 40407,
+"type": "L",
+"why": "Charles II fled after Worcester and returned as king in 1660."
+},
+"40408-40412": {
+"from": 40408,
+"type": "L",
+"why": "The Navigation Act helped start war with the Dutch."
+},
+"30074-40412": {
+"from": 40412,
+"type": "E",
+"why": "Anglo-Dutch rivalry over trade and colonies."
+},
+"40477-40478": {
+"from": 40477,
+"type": "L",
+"why": "The raid pushed England to make peace at Breda."
+},
+"30074-40478": {
+"from": 30074,
+"type": "L",
+"why": "At Breda England kept the former New Amsterdam."
+},
+"30059-40414": {
+"from": 30059,
+"type": "L",
+"why": "With the king dead, Cromwell became head of state."
+},
+"40414-40442": {
+"from": 40414,
+"type": "L",
+"why": "The Protectorate collapsed after Cromwell died."
+},
+"30069-40442": {
+"from": 40442,
+"type": "L",
+"why": "Cromwell's death led to the king's return."
+},
+"30069-40462": {
+"from": 30069,
+"type": "L",
+"why": "The restored Church expelled ministers who would not conform."
+},
+"30069-40464": {
+"from": 30069,
+"type": "L",
+"why": "With the king back, theatres reopened."
+},
+"40312-40453": {
+"from": 40312,
+"type": "E",
+"why": "Theatres closed in 1642 reopened with women on stage."
+},
+"40433-40453": {
+"from": 40433,
+"type": "E",
+"why": "Ways back to the stage after the Puritan ban."
+},
+"30100-40406": {
+"from": 40406,
+"type": "E",
+"why": "Hobbes and the Bill of Rights: two answers to who holds power."
+},
+"40342-40410": {
+"from": 40342,
+"type": "L",
+"why": "The uprising's great defeat."
+},
+"40410-40420": {
+"from": 40410,
+"type": "L",
+"why": "Beaten, the Cossacks turned to Russia."
+},
+"40420-40480": {
+"from": 40420,
+"type": "L",
+"why": "Russia's alliance with the Cossacks led to Ukraine's division."
+},
+"40429-40444": {
+"from": 40429,
+"type": "E",
+"why": "Sweden's wars on its neighbours."
+},
+"40202-40421": {
+"from": 40202,
+"type": "L",
+"why": "When Portugal retook Recife, its Jewish community left for New Amsterdam."
+},
+"40338-40418": {
+"from": 40338,
+"type": "E",
+"why": "Stuyvesant's New Amsterdam."
+},
+"30062-40437": {
+"from": 30062,
+"type": "L",
+"why": "The protest defended the right of Quakers to worship."
+},
+"40428-40432": {
+"from": 40428,
+"type": "E",
+"why": "Jewish life in England and Amsterdam in the 1650s."
+},
+"30079-40423": {
+"from": 40423,
+"type": "E",
+"why": "Delft's painters: Fabritius and Vermeer."
+},
+"30079-40424": {
+"from": 40424,
+"type": "E",
+"why": "Delft's painters: Fabritius and Vermeer."
+},
+"30073-40425": {
+"from": 40425,
+"type": "L",
+"why": "Guericke's air pump inspired Boyle's experiments on air."
+},
+"40427-40448": {
+"from": 40427,
+"type": "L",
+"why": "Huygens's telescope found Titan, then explained the ring."
+},
+"30065-40448": {
+"from": 30065,
+"type": "E",
+"why": "Huygens's work on Saturn and on clocks."
+},
+"30071-40447": {
+"from": 40447,
+"type": "L",
+"why": "Defeated at Nanjing, Koxinga took Taiwan."
+},
+"30092-40417": {
+"from": 40417,
+"type": "L",
+"why": "The young Sun King built Versailles."
+},
+"30092-40459": {
+"from": 40459,
+"type": "L",
+"why": "Fouquet's château inspired Versailles, built by the same team."
+},
+"40446-40452": {
+"from": 40446,
+"type": "L",
+"why": "The peace treaty arranged Louis XIV's marriage."
+},
+"30092-40455": {
+"from": 40455,
+"type": "E",
+"why": "Louis XIV's personal rule."
+},
+"30075-40449": {
+"from": 40449,
+"type": "L",
+"why": "Molière's first success led to his greatest plays."
+},
+"30075-40475": {
+"from": 30075,
+"type": "E",
+"why": "Molière's great comedies of the 1660s."
+},
+"40457-40461": {
+"from": 40457,
+"type": "E",
+"why": "Catherine of Braganza's marriage brought Bombay, and tea."
+},
+"30021-40461": {
+"from": 30021,
+"type": "L",
+"why": "Tea, brought by the Dutch, became English fashion."
+},
+"30061-40438": {
+"from": 30061,
+"type": "E",
+"why": "New drinks for London: coffee and chocolate."
+},
+"30096-40474": {
+"from": 40474,
+"type": "E",
+"why": "The Royal Society published the journal and the Principia."
+},
+"30070-40474": {
+"from": 30070,
+"type": "L",
+"why": "The Royal Society launched the first science journal."
+},
+"30088-40476": {
+"from": 40476,
+"type": "L",
+"why": "Rømer measured the speed of light at the Paris academy's observatory."
+},
+"40439-40476": {
+"from": 40439,
+"type": "E",
+"why": "Academies of experiment in Florence and Paris."
+},
+"30073-40458": {
+"from": 40458,
+"type": "E",
+"why": "Boyle's chemistry and his law of gases."
+},
+"30096-40482": {
+"from": 40482,
+"type": "E",
+"why": "Newton's telescope and his Principia."
+},
+"30087-40485": {
+"from": 40485,
+"type": "E",
+"why": "Redi and Leeuwenhoek on where small life comes from."
+},
+"40460-40484": {
+"from": 40460,
+"type": "L",
+"why": "After Stockholms Banco failed, Sweden founded the Riksbank."
+},
+"30106-40484": {
+"from": 40484,
+"type": "E",
+"why": "Two early national banks."
+},
+"30051-40483": {
+"from": 30051,
+"type": "L",
+"why": "Portugal's revolt ended in recognition."
+},
+"40467-40470": {
+"from": 40467,
+"type": "L",
+"why": "The Ottoman invasion was stopped at Saint Gotthard."
+},
+"30093-40470": {
+"from": 40470,
+"type": "E",
+"why": "Two Ottoman defeats on the way to Vienna."
+},
+"40327-40488": {
+"from": 40327,
+"type": "L",
+"why": "The Cretan War ended with Candia's fall."
+},
+"30085-40472": {
+"from": 40472,
+"type": "L",
+"why": "Shivaji's raids built the power he was crowned with."
+},
+"30067-40492": {
+"from": 30067,
+"type": "E",
+"why": "Aurangzeb's religious policy."
+},
+"30039-40479": {
+"from": 30039,
+"type": "L",
+"why": "Knowing that blood circulates made transfusion thinkable."
+},
+"30080-40451": {
+"from": 40451,
+"type": "E",
+"why": "Pepys's diary describes the Great Fire."
+},
+"30077-40451": {
+"from": 40451,
+"type": "E",
+"why": "Pepys's diary describes the Plague."
+},
+"30101-40456": {
+"from": 40456,
+"type": "L",
+"why": "Kangxi's China signed the Treaty of Nerchinsk."
+},
+"40404-40456": {
+"from": 40404,
+"type": "E",
+"why": "The early Qing emperors."
+},
+"30060-40450": {
+"from": 30060,
+"type": "E",
+"why": "Company way stations on the route to Asia."
+},
+"40113-40426": {
+"from": 40113,
+"type": "E",
+"why": "English sugar islands in the Caribbean."
+},
+"30095-40430": {
+"from": 40430,
+"type": "E",
+"why": "Persecution of Protestants in Catholic Europe."
+},
+"40036-40422": {
+"from": 40036,
+"type": "E",
+"why": "Gustavus Adolphus's daughter gave up his throne."
+},
+"40411-40434": {
+"from": 40411,
+"type": "L",
+"why": "After Kösem's death, the Köprülü viziers took over."
+},
+"30093-40434": {
+"from": 40434,
+"type": "L",
+"why": "The Köprülü viziers led the Ottomans to Vienna."
+},
+"30077-40435": {
+"from": 40435,
+"type": "E",
+"why": "Plague in Europe's great cities."
+},
+"30080-40436": {
+"from": 40436,
+"type": "E",
+"why": "Great fires in Edo and London."
+},
+"30042-40489": {
+"from": 30042,
+"type": "E",
+"why": "Southern Italy's volcanoes."
+},
+"40458-40490": {
+"from": 40458,
+"type": "E",
+"why": "Early chemistry."
+},
+"30088-40493": {
+"from": 40493,
+"type": "E",
+"why": "Discoveries about light in the 1660s and 70s."
+},
+"30015-40466": {
+"from": 30015,
+"type": "E",
+"why": "Quebec, capital of New France."
+},
+"30005-40471": {
+"from": 30005,
+"type": "E",
+"why": "Rival East India companies."
+},
+"30007-40409": {
+"from": 30007,
+"type": "E",
+"why": "Plots against the Tokugawa."
 }
 }
 }
