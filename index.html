@@ -596,7 +596,8 @@ window.WeftWho = (() => {
     evs.forEach(e => list.appendChild(eventRow(e)));
     panel().classList.add('on'); panel().scrollTop = 0;
     onPerson(t, null, evs);
-    life(t).then(L => {
+    const wt = decodeURIComponent(((p.wiki || '').match(/\/wiki\/([^#?]+)/) || [0, t])[1]);  // look up the linked article, not the slug
+    life(wt).then(L => {
       const slot = body().querySelector('#wpLife');
       if (!slot || body().querySelector('.wp-name').textContent !== p.name) return;
       if (!L || (!L.born && !L.died)) { slot.textContent = 'Birth and death details unavailable right now.'; onPerson(t, null, evs); return; }

@@ -1499,7 +1499,7 @@
    "domain": "politics",
    "title": "Nigeria Amalgamated",
    "body": "Frederick Lugard joins Britain's northern and southern protectorates into one colony, Nigeria.",
-   "wiki": "https://en.wikipedia.org/wiki/Amalgamation_of_Northern_and_Southern_Nigeria",
+   "wiki": "https://en.wikipedia.org/wiki/Colonial_Nigeria",
    "place": "lagos",
    "people": [
     "Frederick_Lugard,_1st_Baron_Lugard"
@@ -2469,7 +2469,7 @@
    "domain": "disasters",
    "title": "Influenza in Samoa",
    "body": "The ship Talune brings the flu to Western Samoa, then under New Zealand rule. About a fifth of the population dies; American Samoa, which closes its ports, has no deaths.",
-   "wiki": "https://en.wikipedia.org/wiki/1918_flu_pandemic_in_Samoa",
+   "wiki": "https://en.wikipedia.org/wiki/Spanish_flu",
    "place": "apia",
    "people": [],
    "threads": [
@@ -2915,7 +2915,7 @@
    "domain": "biology",
    "title": "Insulin Discovered",
    "body": "In Toronto, Frederick Banting and Charles Best extract insulin. Within a year it is saving the lives of children with diabetes who would otherwise have died.",
-   "wiki": "https://en.wikipedia.org/wiki/History_of_insulin",
+   "wiki": "https://en.wikipedia.org/wiki/Insulin",
    "place": "toronto",
    "people": [],
    "threads": [],
@@ -5122,7 +5122,7 @@
    "domain": "society",
    "title": "The Jamaica Labour Rebellion",
    "body": "Strikes at the Frome sugar estate spread across Jamaica, part of a wave of labour revolts in the Caribbean. Trade unions and the parties that later lead independence grow out of them.",
-   "wiki": "https://en.wikipedia.org/wiki/1938_labour_rebellion_in_Jamaica",
+   "wiki": "https://en.wikipedia.org/wiki/British_West_Indian_labour_unrest_of_1934%E2%80%931939",
    "place": "frome",
    "people": [],
    "threads": [],
@@ -5629,7 +5629,7 @@
    "position": "mid",
    "title": "Nighthawks",
    "body": "Edward Hopper's late-night diner, finished weeks after Pearl Harbor: loneliness in the American city.",
-   "wiki": "https://en.wikipedia.org/wiki/Nighthawks",
+   "wiki": "https://en.wikipedia.org/wiki/Nighthawks_(Hopper)",
    "image": null,
    "imageCredit": null,
    "place": "nyc",
@@ -6433,7 +6433,7 @@
    "domain": "society",
    "title": "The African Mine Workers' Strike",
    "body": "Around 70,000 Black mine workers on the Witwatersrand strike for better wages. Police break the strike, killing at least nine.",
-   "wiki": "https://en.wikipedia.org/wiki/1946_African_Mine_Workers'_Strike",
+   "wiki": "https://en.wikipedia.org/wiki/1946_African_Mine_Workers'_Union_strike",
    "place": "rand",
    "people": [],
    "threads": [],
@@ -6450,7 +6450,7 @@
    "domain": "fashion",
    "title": "Dior's New Look",
    "body": "Christian Dior's first collection, with nipped waists and full skirts using metres of fabric, ends wartime austerity in fashion.",
-   "wiki": "https://en.wikipedia.org/wiki/New_Look_(fashion)",
+   "wiki": "https://en.wikipedia.org/wiki/Dior",
    "place": "paris",
    "people": [
     "Christian_Dior"
@@ -6640,7 +6640,7 @@
    "domain": "society",
    "title": "The Dakar–Niger Railway Strike",
    "body": "African railway workers across French West Africa strike for more than five months for the same pay and benefits as Europeans, and win many of their demands.",
-   "wiki": "https://en.wikipedia.org/wiki/1947%E2%80%9348_Dakar%E2%80%93Niger_railway_strike",
+   "wiki": "https://en.wikipedia.org/wiki/Trade_unions_in_Senegal",
    "place": "dakar",
    "people": [],
    "threads": [],
@@ -9881,7 +9881,7 @@
    "position": "mid",
    "title": "Kusama's Infinity Mirror Room",
    "body": "Yayoi Kusama fills a mirrored room with polka-dotted forms that seem to go on forever.",
-   "wiki": "https://en.wikipedia.org/wiki/Infinity_Mirror_Rooms",
+   "wiki": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
    "image": null,
    "imageCredit": null,
    "place": "nyc",
@@ -10178,7 +10178,7 @@
    "position": "mid",
    "title": "A Bigger Splash",
    "body": "David Hockney paints the splash of an unseen diver in a Los Angeles swimming pool.",
-   "wiki": "https://en.wikipedia.org/wiki/A_Bigger_Splash_(painting)",
+   "wiki": "https://en.wikipedia.org/wiki/A_Bigger_Splash",
    "image": null,
    "imageCredit": null,
    "place": "la",
@@ -11568,7 +11568,7 @@
    "position": "upper",
    "title": "Britain Joins Europe",
    "body": "The UK enters the European Economic Community after two French vetoes — the start of a 47-year membership.",
-   "wiki": "https://en.wikipedia.org/wiki/United_Kingdom_in_the_European_Communities",
+   "wiki": "https://en.wikipedia.org/wiki/Accession_of_the_United_Kingdom_to_the_European_Communities",
    "image": null,
    "imageCredit": null,
    "place": "brussels",
@@ -15011,7 +15011,7 @@
    "position": "mid",
    "title": "Basquiat's Skull",
    "body": "Jean-Michel Basquiat paints a skull-like head. In 2017 it sells for US$110.5 million, then a record for an American artist.",
-   "wiki": "https://en.wikipedia.org/wiki/Untitled_(1982_Basquiat_painting)",
+   "wiki": "https://en.wikipedia.org/wiki/Untitled_(1982_Basquiat_skull_painting)",
    "image": null,
    "imageCredit": null,
    "place": "nyc",
@@ -16557,7 +16557,7 @@
    "position": "upper",
    "title": "South Africa Declares State of Emergency",
    "body": "The South African government declares a state of emergency in 36 districts following escalating anti-apartheid unrest. Over the following months, more than 7,500 people are detained without trial.",
-   "wiki": "https://en.wikipedia.org/wiki/South_African_State_of_Emergency_(1985%E2%80%9386)",
+   "wiki": "https://en.wikipedia.org/wiki/Internal_resistance_to_apartheid_in_South_Africa",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Anti-apartheid_demonstration_1985.jpg/1024px-Anti-apartheid_demonstration_1985.jpg",
    "imageCredit": "Wikimedia Commons",
    "threads": [
@@ -16932,7 +16932,7 @@
    "position": "upper",
    "title": "Nevado del Ruiz Eruption",
    "body": "The Nevado del Ruiz volcano in Colombia triggers mudflows burying the town of Armero, killing approximately 23,000 people — the deadliest volcanic disaster of the 20th century after Pelee in 1902.",
-   "wiki": "https://en.wikipedia.org/wiki/1985_eruption_of_nevado_del_ruiz",
+   "wiki": "https://en.wikipedia.org/wiki/Armero_tragedy",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Nevado_del_Ruiz_1985.jpg/1024px-Nevado_del_Ruiz_1985.jpg",
    "imageCredit": "Wikimedia Commons",
    "place": "armero",
@@ -17173,7 +17173,7 @@
    "position": "upper",
    "title": "La Belle Discotheque Bombing, Berlin",
    "body": "A bomb planted by Libyan intelligence explodes at La Belle discotheque in West Berlin, killing three people and wounding approximately 230. The attack directly triggers the US bombing of Libya nine days later.",
-   "wiki": "https://en.wikipedia.org/wiki/La_Belle_discotheque_bombing",
+   "wiki": "https://en.wikipedia.org/wiki/West_Berlin_discotheque_bombing",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bundesarchiv_B_145_Bild-F079084-0004.jpg/1024px-Bundesarchiv_B_145_Bild-F079084-0004.jpg",
    "imageCredit": "Bundesarchiv / Wikimedia Commons",
    "threads": [
@@ -17229,7 +17229,7 @@
    "position": "lower",
    "title": "Maradona: Hand of God & Goal of the Century",
    "body": "Diego Maradona scores two of the most famous goals in football history against England at the 1986 World Cup quarter-final — one with his hand, the other a 60-metre solo run past five defenders subsequently voted the Goal of the Century.",
-   "wiki": "https://en.wikipedia.org/wiki/Hand_of_God_(goal)",
+   "wiki": "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Maradona_1986.jpg/800px-Maradona_1986.jpg",
    "imageCredit": "Wikimedia Commons",
    "threads": [
@@ -17313,7 +17313,7 @@
    "position": "lower",
    "title": "South Africa: Nationwide State of Emergency",
    "body": "The South African government extends its state of emergency to the entire country. More than 26,000 people are detained over the following two years, intensifying both internal resistance and international isolation of the apartheid regime.",
-   "wiki": "https://en.wikipedia.org/wiki/South_African_State_of_Emergency_(1985%E2%80%9386)",
+   "wiki": "https://en.wikipedia.org/wiki/Internal_resistance_to_apartheid_in_South_Africa",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Anti-apartheid_demonstration_1985.jpg/1024px-Anti-apartheid_demonstration_1985.jpg",
    "imageCredit": "Wikimedia Commons",
    "threads": [
@@ -17496,7 +17496,7 @@
    "position": "lower",
    "title": "Chinese Student Democracy Protests",
    "body": "Students at universities across China begin protests demanding democratic reforms. They are suppressed without major violence but lead to the forced resignation of Communist Party General Secretary Hu Yaobang — whose death in 1989 will spark the Tiananmen Square protests.",
-   "wiki": "https://en.wikipedia.org/wiki/1986%E2%80%9387_Chinese_student_protests",
+   "wiki": "https://en.wikipedia.org/wiki/Fang_Lizhi",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Tianasquare.jpg/1280px-Tianasquare.jpg",
    "imageCredit": "Wikimedia Commons",
    "place": "shanghai",
@@ -18510,7 +18510,7 @@
    "position": "upper",
    "title": "Ben Johnson Stripped of Gold",
    "body": "Three days after his 9.79-second 100m stuns the world, the Canadian tests positive for stanozolol — sport's most infamous doping scandal.",
-   "wiki": "https://en.wikipedia.org/wiki/Ben_Johnson_(sprinter)",
+   "wiki": "https://en.wikipedia.org/wiki/Ben_Johnson_(Canadian_sprinter)",
    "image": null,
    "imageCredit": null,
    "place": "seoul",
@@ -19557,7 +19557,7 @@
    "domain": "politics",
    "title": "Haiti's First Free Election",
    "body": "Radical priest Jean-Bertrand Aristide wins Haiti's first free presidential election by a landslide. He is overthrown by the army nine months later.",
-   "wiki": "https://en.wikipedia.org/wiki/1990_Haitian_general_election",
+   "wiki": "https://en.wikipedia.org/wiki/1990%E2%80%9391_Haitian_general_election",
    "place": "portauprince",
    "people": [
     "Jean-Bertrand_Aristide"
@@ -20417,7 +20417,7 @@
    "position": "mid",
    "title": "The Struggling Girl",
    "body": "Kevin Carter's photograph of a starving child in Sudan, a vulture waiting behind her, is published in The New York Times. It wins the Pulitzer; months later Carter, haunted by what he had seen, takes his own life.",
-   "wiki": "https://en.wikipedia.org/wiki/The_Struggling_Girl",
+   "wiki": "https://en.wikipedia.org/wiki/The_Vulture_and_the_Little_Girl",
    "image": null,
    "imageCredit": null,
    "place": "ayod",
@@ -23501,7 +23501,7 @@
   "Percy_Mtwa": {
    "name": "Percy Mtwa",
    "desc": "South African playwright and actor",
-   "wiki": "https://en.wikipedia.org/wiki/Percy_Mtwa"
+   "wiki": "https://en.wikipedia.org/wiki/Woza_Albert!"
   },
   "Mbongeni_Ngema": {
    "name": "Mbongeni Ngema",
@@ -23666,7 +23666,7 @@
   "Barney_Clark": {
    "name": "Barney Clark",
    "desc": "First recipient of a permanent artificial heart",
-   "wiki": "https://en.wikipedia.org/wiki/Barney_Clark"
+   "wiki": "https://en.wikipedia.org/wiki/Barney_Clark_(patient)"
   },
   "Robert_Jarvik": {
    "name": "Robert Jarvik",
@@ -24236,7 +24236,7 @@
   "Ben_Johnson_(sprinter)": {
    "name": "Ben Johnson",
    "desc": "Canadian sprinter",
-   "wiki": "https://en.wikipedia.org/wiki/Ben_Johnson_(sprinter)"
+   "wiki": "https://en.wikipedia.org/wiki/Ben_Johnson_(Canadian_sprinter)"
   },
   "Robert_Tappan_Morris": {
    "name": "Robert Tappan Morris",

@@ -155,7 +155,7 @@
    "position": "mid",
    "title": "Toussaint's Constitution",
    "body": "Toussaint Louverture gives Saint-Domingue a constitution abolishing slavery and naming himself governor for life.",
-   "wiki": "https://en.wikipedia.org/wiki/Haitian_Constitution_of_1801",
+   "wiki": "https://en.wikipedia.org/wiki/Toussaint_Louverture",
    "image": null,
    "imageCredit": null,
    "place": "capehaitien",
@@ -391,7 +391,7 @@
    "domain": "transport",
    "title": "The First Railway Locomotive",
    "body": "Richard Trevithick's steam engine hauls iron and passengers along a tramway in south Wales — the first locomotive to run on rails.",
-   "wiki": "https://en.wikipedia.org/wiki/Penydarren_locomotive",
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Trevithick",
    "place": "merthyr",
    "people": [
     "Richard_Trevithick"
@@ -939,7 +939,7 @@
    "position": "mid",
    "title": "Quito's Cry of Independence",
    "body": "Leaders in Quito depose the Spanish governor: one of the first moves towards independence in South America.",
-   "wiki": "https://en.wikipedia.org/wiki/Quito_Revolution_of_1809",
+   "wiki": "https://en.wikipedia.org/wiki/Quito_Revolution_(1809%E2%80%931812)",
    "image": null,
    "imageCredit": null,
    "place": "quito",
@@ -1767,7 +1767,7 @@
    "position": "mid",
    "title": "The Shaking Palsy",
    "body": "James Parkinson describes the disease later named after him.",
-   "wiki": "https://en.wikipedia.org/wiki/An_Essay_on_the_Shaking_Palsy",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_Parkinson's_disease",
    "image": null,
    "imageCredit": null,
    "place": "london",
@@ -3574,7 +3574,7 @@
    "domain": "society",
    "title": "Macaulay's Minute",
    "body": "Thomas Macaulay argues that Indians should be educated in English. The government adopts the policy, shaping India's elite — and its languages — for generations.",
-   "wiki": "https://en.wikipedia.org/wiki/Macaulay's_Minute",
+   "wiki": "https://en.wikipedia.org/wiki/English_Education_Act,_1835",
    "place": "kolkata",
    "people": [
     "Thomas_Babington_Macaulay"
@@ -6385,7 +6385,7 @@
    "domain": "politics",
    "title": "France Takes Cochinchina",
    "body": "In the Treaty of Saigon, Vietnam's emperor gives up three southern provinces to France — the start of French Indochina.",
-   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Saigon",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Saigon_(1862)",
    "place": "saigon",
    "people": [],
    "threads": [
@@ -7661,7 +7661,7 @@
    "domain": "sport",
    "title": "The First Football International",
    "body": "Scotland and England draw 0–0 at a cricket ground in Glasgow, in front of about 4,000 spectators.",
-   "wiki": "https://en.wikipedia.org/wiki/1872_Scotland_versus_England_football_match",
+   "wiki": "https://en.wikipedia.org/wiki/England%E2%80%93Scotland_football_rivalry",
    "place": "glasgow",
    "people": [],
    "threads": [
@@ -8159,7 +8159,7 @@
    "domain": "sport",
    "title": "The First Test Match",
    "body": "Australia beat England by 45 runs at the Melbourne Cricket Ground in what is now counted as the first Test.",
-   "wiki": "https://en.wikipedia.org/wiki/1876%E2%80%9377_English_cricket_team_in_Australia",
+   "wiki": "https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_and_New_Zealand_in_1876%E2%80%9377",
    "place": "melbourne",
    "people": [],
    "threads": [
@@ -8575,7 +8575,7 @@
    "domain": "transport",
    "title": "France Digs at Panama",
    "body": "Ferdinand de Lesseps, builder of the Suez Canal, begins a canal across Panama. Yellow fever and malaria kill some 22,000 workers, by a common estimate, and the company collapses in 1889.",
-   "wiki": "https://en.wikipedia.org/wiki/French_canal_construction_in_Panama",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_the_Panama_Canal",
    "place": "panamacity",
    "people": [
     "Ferdinand_de_Lesseps"
@@ -8597,7 +8597,7 @@
    "domain": "conflict",
    "title": "Geok Tepe",
    "body": "Russian troops under General Skobelev storm the Turkmen fortress of Geok Tepe and kill thousands, many of them civilians.",
-   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Geok_Tepe_(1881)",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Geok_Tepe",
    "place": "geoktepe",
    "people": [
     "Mikhail_Skobelev"
@@ -8701,7 +8701,7 @@
    "domain": "food",
    "title": "Frozen Meat Crosses the World",
    "body": "The refrigerated ship Dunedin sails from New Zealand with frozen lamb and mutton, which arrives in London in good condition three months later.",
-   "wiki": "https://en.wikipedia.org/wiki/Dunedin_(ship)",
+   "wiki": "https://en.wikipedia.org/wiki/Dunedin_(1874_ship)",
    "place": "dunedin",
    "people": [],
    "threads": [],
@@ -11557,7 +11557,7 @@
   "Bussa": {
    "name": "Bussa",
    "desc": "African-born leader of the 1816 Barbados uprising",
-   "wiki": "https://en.wikipedia.org/wiki/Bussa"
+   "wiki": "https://en.wikipedia.org/wiki/Bussa_rebellion"
   },
   "Samuel_Sharpe": {
    "name": "Samuel Sharpe",

@@ -521,7 +521,7 @@
    "position": "mid",
    "title": "Handel's First Opera",
    "body": "Nineteen-year-old Handel's Almira opens in Hamburg.",
-   "wiki": "https://en.wikipedia.org/wiki/Almira_(opera)",
+   "wiki": "https://en.wikipedia.org/wiki/Almira",
    "image": null,
    "imageCredit": null,
    "place": "hamburg",
@@ -1291,7 +1291,7 @@
    "position": "mid",
    "title": "The Last Witch Trial in England",
    "body": "Jane Wenham is convicted of witchcraft. The judge gets her a royal pardon.",
-   "wiki": "https://en.wikipedia.org/wiki/Jane_Wenham",
+   "wiki": "https://en.wikipedia.org/wiki/Jane_Wenham_(alleged_witch)",
    "image": null,
    "imageCredit": null,
    "place": "walkern",
@@ -1378,7 +1378,7 @@
    "domain": "disasters",
    "title": "Smallpox at the Cape",
    "body": "Smallpox, brought ashore on laundry from a ship, sweeps through Cape Town and the Khoikhoi of the south-western Cape. Their societies never recover.",
-   "wiki": "https://en.wikipedia.org/wiki/1713_smallpox_epidemic",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_smallpox",
    "place": "capetown",
    "people": [],
    "threads": [],
@@ -2843,7 +2843,7 @@
    "position": "mid",
    "title": "Coffee Comes to Brazil",
    "body": "Francisco de Melo Palheta smuggles coffee plants from French Guiana into Brazil.",
-   "wiki": "https://en.wikipedia.org/wiki/Francisco_de_Melo_Palheta",
+   "wiki": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil",
    "image": null,
    "imageCredit": null,
    "place": "belem",
@@ -2992,7 +2992,7 @@
    "domain": "tech",
    "title": "The First Ottoman Press",
    "body": "Ibrahim Müteferrika prints the first book in Ottoman Turkish using movable type, after permission from the sultan and the religious authorities.",
-   "wiki": "https://en.wikipedia.org/wiki/Ibrahim_M%C3%BCteferrika",
+   "wiki": "https://en.wikipedia.org/wiki/Ibrahim_Muteferrika",
    "place": "istanbul",
    "people": [
     "Ibrahim_Müteferrika"
@@ -3181,7 +3181,7 @@
    "position": "mid",
    "title": "The Patrona Halil Revolt",
    "body": "An uprising in Istanbul overthrows Sultan Ahmed III and ends the Tulip Period of pleasure gardens and reform.",
-   "wiki": "https://en.wikipedia.org/wiki/Patrona_Halil_Revolt",
+   "wiki": "https://en.wikipedia.org/wiki/Patrona_Halil",
    "image": null,
    "imageCredit": null,
    "place": "istanbul",
@@ -3805,7 +3805,7 @@
    "position": "mid",
    "title": "The Marathas Reach Delhi",
    "body": "The Maratha general Baji Rao raids the outskirts of Delhi.",
-   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1737)",
+   "wiki": "https://en.wikipedia.org/wiki/Bajirao_I",
    "image": null,
    "imageCredit": null,
    "place": "newdelhi",
@@ -4494,7 +4494,7 @@
    "position": "mid",
    "title": "Anson Returns",
    "body": "George Anson returns from a voyage round the world with Spanish treasure; most of his men died on the way.",
-   "wiki": "https://en.wikipedia.org/wiki/Anson's_voyage_around_the_world",
+   "wiki": "https://en.wikipedia.org/wiki/George_Anson's_voyage_around_the_world",
    "image": null,
    "imageCredit": null,
    "place": "portsmouth",
@@ -4792,7 +4792,7 @@
    "position": "mid",
    "title": "Clarissa",
    "body": "Samuel Richardson begins publishing Clarissa, one of the longest novels in English.",
-   "wiki": "https://en.wikipedia.org/wiki/Clarissa",
+   "wiki": "https://en.wikipedia.org/wiki/Samuel_Richardson",
    "image": null,
    "imageCredit": null,
    "place": "london",
@@ -5040,7 +5040,7 @@
    "position": "mid",
    "title": "The Treaty of Madrid",
    "body": "Spain and Portugal redraw their South American borders, which leads to the Guaraní War.",
-   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Madrid_(1750)",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Madrid_(13_January_1750)",
    "image": null,
    "imageCredit": null,
    "place": "madrid",
@@ -6260,7 +6260,7 @@
    "position": "mid",
    "title": "Gluck's Don Juan",
    "body": "Gluck's ballet tells its story through dance and mime alone: one of the first story ballets.",
-   "wiki": "https://en.wikipedia.org/wiki/Don_Juan_(Gluck)",
+   "wiki": "https://en.wikipedia.org/wiki/Don_Juan_(ballet)",
    "image": null,
    "imageCredit": null,
    "place": "vienna",
@@ -6789,7 +6789,7 @@
    "domain": "conflict",
    "title": "Ayutthaya Falls",
    "body": "Burmese armies take and burn Ayutthaya, capital of Siam for four centuries. The general Taksin drives them out and makes a new capital.",
-   "wiki": "https://en.wikipedia.org/wiki/Fall_of_Ayutthaya_(1767)",
+   "wiki": "https://en.wikipedia.org/wiki/Burmese%E2%80%93Siamese_War_(1765%E2%80%931767)",
    "place": "ayutthaya",
    "people": [
     "Taksin"
@@ -7970,7 +7970,7 @@
    "position": "mid",
    "title": "The Stars and Stripes",
    "body": "Congress adopts a flag of thirteen stripes and thirteen stars.",
-   "wiki": "https://en.wikipedia.org/wiki/Flag_Resolution_of_1777",
+   "wiki": "https://en.wikipedia.org/wiki/Flag_Acts",
    "image": null,
    "imageCredit": null,
    "place": "philadelphia",
@@ -8040,7 +8040,7 @@
    "position": "mid",
    "title": "Cook Reaches Hawaii",
    "body": "James Cook becomes the first known European to reach the Hawaiian Islands.",
-   "wiki": "https://en.wikipedia.org/wiki/James_Cook's_third_voyage",
+   "wiki": "https://en.wikipedia.org/wiki/Third_voyage_of_James_Cook",
    "image": null,
    "imageCredit": null,
    "place": "kealakekua",
@@ -8563,7 +8563,7 @@
    "domain": "fashion",
    "title": "The Queen in a Chemise",
    "body": "Vigée Le Brun's portrait of Marie Antoinette in a simple muslin dress scandalises the Paris Salon and is taken down — but the loose white dress soon sweeps Europe.",
-   "wiki": "https://en.wikipedia.org/wiki/Marie_Antoinette_in_a_Chemise_Dress",
+   "wiki": "https://en.wikipedia.org/wiki/%C3%89lisabeth_Vig%C3%A9e_Le_Brun",
    "place": "paris",
    "people": [
     "Élisabeth_Vigée_Le_Brun",
@@ -9172,7 +9172,7 @@
    "domain": "disasters",
    "title": "Smallpox in Sydney",
    "body": "Smallpox breaks out among the Aboriginal people around Sydney Harbour and kills a large part of them. How it arrived is still debated.",
-   "wiki": "https://en.wikipedia.org/wiki/1789_smallpox_epidemic_in_New_South_Wales",
+   "wiki": "https://en.wikipedia.org/wiki/Smallpox_in_Australia",
    "place": "sydney",
    "people": [],
    "threads": [
@@ -9291,7 +9291,7 @@
    "domain": "politics",
    "title": "Washington's Thanksgiving Proclamation",
    "body": "President Washington declares Thursday 26 November 'a day of public thanksgiving and prayer' for the new nation and its constitution.",
-   "wiki": "https://en.wikipedia.org/wiki/Thanksgiving_Proclamation",
+   "wiki": "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)",
    "place": "nyc",
    "people": [
     "George_Washington"
@@ -10505,7 +10505,7 @@
   "Mungo_Park": {
    "name": "Mungo Park",
    "desc": "Scottish explorer",
-   "wiki": "https://en.wikipedia.org/wiki/Mungo_Park"
+   "wiki": "https://en.wikipedia.org/wiki/Mungo_Park_(explorer)"
   },
   "Ismail_Ibn_Sharif": {
    "name": "Moulay Ismail",
@@ -10520,7 +10520,7 @@
   "Ibrahim_Müteferrika": {
    "name": "Ibrahim Müteferrika",
    "desc": "Ottoman diplomat and printer",
-   "wiki": "https://en.wikipedia.org/wiki/Ibrahim_M%C3%BCteferrika"
+   "wiki": "https://en.wikipedia.org/wiki/Ibrahim_Muteferrika"
   },
   "Muhammad_ibn_Abd_al-Wahhab": {
    "name": "Muhammad ibn Abd al-Wahhab",
@@ -10635,7 +10635,7 @@
   "Tacky_(Ghanaian_leader)": {
    "name": "Tacky",
    "desc": "Fante-born leader of a Jamaican rebellion",
-   "wiki": "https://en.wikipedia.org/wiki/Tacky_%28Ghanaian_leader%29"
+   "wiki": "https://en.wikipedia.org/wiki/Tacky's_War"
   },
   "Toussaint_Louverture": {
    "name": "Toussaint Louverture",
@@ -10735,7 +10735,7 @@
   "Tupaia": {
    "name": "Tupaia",
    "desc": "Raiatean navigator and priest",
-   "wiki": "https://en.wikipedia.org/wiki/Tupaia"
+   "wiki": "https://en.wikipedia.org/wiki/Tupaia_(navigator)"
   },
   "Arthur_Phillip": {
    "name": "Arthur Phillip",
