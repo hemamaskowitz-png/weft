@@ -30,12 +30,12 @@
   #playBtn:hover { border-color: rgba(122,92,224,0.6); }
   .nav-row { display: flex; align-items: center; gap: 0.6rem; }
   .nav-row input { flex: 1; }
-  #help { position: fixed; bottom: 0.8rem; left: 1.2rem; font-family: 'Space Mono', monospace; font-size: 0.55rem; color: var(--dim); z-index: 5; pointer-events: none; }
+  #help { position: fixed; bottom: 5.6rem; left: 1.3rem; font-family: 'Space Mono', monospace; font-size: 0.55rem; color: var(--dim); z-index: 5; pointer-events: none; }
   #tip { position: fixed; z-index: 10; background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0.7rem; pointer-events: none; opacity: 0; transition: opacity 0.1s; max-width: 260px; box-shadow: 0 6px 24px rgba(0,0,0,0.5); }
   #tip.on { opacity: 1; }
   .tip-t { font-size: 0.75rem; font-weight: 600; color: var(--bright); }
   .tip-d { font-family: 'Space Mono', monospace; font-size: 0.55rem; color: var(--dim); margin-top: 0.2rem; }
-  #card { position: fixed; top: 70px; right: 1rem; width: 340px; max-width: calc(100vw - 2rem); max-height: calc(100vh - 120px); overflow-y: auto; background: rgba(19,29,46,0.96); border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem 1.2rem; z-index: 8; display: none; backdrop-filter: blur(6px); }
+  #card { position: fixed; top: 70px; right: 1rem; width: 340px; max-width: calc(100vw - 2rem); max-height: calc(100vh - 260px); overflow-y: auto; background: rgba(19,29,46,0.96); border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem 1.2rem; z-index: 8; display: none; backdrop-filter: blur(6px); }
   #card.on { display: block; }
   .card-img { margin: -1.1rem -1.2rem 0.9rem; border-radius: 14px 14px 0 0; overflow: hidden; position: relative; display: none; background: #0b111d; }
   .card-img img { display: block; width: 100%; max-height: 220px; object-fit: cover; }
@@ -55,9 +55,10 @@
   .ct-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
   .ct-year { font-family: 'Space Mono', monospace; font-size: 0.55rem; color: var(--dim); }
   /* NAV SLIDERS — bottom right */
-  #nav { position: fixed; right: 1.2rem; bottom: 1rem; z-index: 9; display: flex; align-items: flex-end; gap: 0.5rem; }
+  #nav { position: fixed; left: 1.2rem; right: 1.2rem; bottom: 1rem; z-index: 9; display: flex; align-items: flex-end; gap: 0.5rem; pointer-events: none; }
+  #nav > * { pointer-events: auto; }
   .nav-time, .nav-zoom { background: rgba(19,29,46,0.78); border: 1px solid var(--border); border-radius: 14px; backdrop-filter: blur(6px); }
-  .nav-time { display: flex; flex-direction: column; gap: 0.45rem; width: 320px; max-width: 60vw; padding: 0.7rem 1rem 0.85rem; }
+  .nav-time { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; min-width: 0; padding: 0.7rem 1rem 0.85rem; }  /* stretches across the screen */
   .nav-zoom { padding: 0.6rem 0.5rem; }
   .nav-label { display: flex; justify-content: space-between; font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); }
   .nav-label b { color: var(--bright); font-weight: 700; letter-spacing: 0.05em; }
@@ -114,7 +115,7 @@
   .mine-pick button, #mine button { background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: var(--text); font-family: inherit; font-size: 0.72rem; padding: 0.35rem 0.6rem; border-radius: 7px; cursor: pointer; margin: 0.15rem 0.2rem 0.15rem 0; }
   .mine-pick button.in { border-color: #e8c878; color: #e8c878; }
   .mine-pick input, .mine-form input { width: 100%; background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 7px; color: var(--bright); font: inherit; font-size: 16px; padding: 0.4rem 0.55rem; margin-top: 0.3rem; }
-  #mine { position: fixed; top: 70px; left: 1rem; width: 320px; max-width: calc(100vw - 2rem); max-height: calc(100vh - 120px); overflow-y: auto; background: rgba(19,29,46,0.96); border: 1px solid rgba(232,200,120,0.3); border-radius: 14px; padding: 1rem 1.1rem; z-index: 8; display: none; }
+  #mine { position: fixed; top: 70px; left: 1rem; width: 320px; max-width: calc(100vw - 2rem); max-height: calc(100vh - 260px); overflow-y: auto; background: rgba(19,29,46,0.96); border: 1px solid rgba(232,200,120,0.3); border-radius: 14px; padding: 1rem 1.1rem; z-index: 8; display: none; }
   #mine.on { display: block; }
   #mine h3 { font-size: 0.95rem; color: var(--bright); margin: 0.9rem 0 0.3rem; font-weight: 600; }
   .mine-k { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.12em; text-transform: uppercase; color: #e8c878; }
