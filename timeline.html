@@ -186,6 +186,7 @@
   .tip-date { font-family: 'Space Mono', monospace; font-size: 0.55rem; color: var(--text-dim); margin-top: 0.2rem; }
 
   /* DESKTOP LAYOUT */
+  @media (max-width: 899px) { html { font-size: 92%; } }  /* phones: text a touch smaller */
   @media (min-width: 900px) {
     :root { --node-size: 24px; }
     header { padding: 1.1rem 2rem 0.9rem; }
@@ -1521,7 +1522,7 @@ function renderModal() {
     w = c.width = window.innerWidth; h = c.height = window.innerHeight;
     p = Array.from({ length: 120 }, () => ({
       x: Math.random() * w, y: Math.random() * h,
-      r: Math.random() * 1.1 + 0.2, a: Math.random() * 0.5 + 0.1,
+      r: Math.random() * 1.1 + 0.2, a: (Math.random() * 0.5 + 0.1) * (matchMedia('(pointer: coarse)').matches ? 0.5 : 1),   // fainter on phones
       sp: Math.random() * 0.3 + 0.05, ph: Math.random() * Math.PI * 2
     }));
   }

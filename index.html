@@ -228,7 +228,7 @@
     <div class="intro-step">
       <div class="intro-kicker">Find your way</div>
       <h2>Wander, then follow a thread</h2>
-      <p>Drag to turn, scroll or pinch to zoom. The century menu at the top jumps between centuries, and Today brings you back; the Globe shows where things happened.</p>
+      <p>On a computer, drag to turn, scroll to zoom and right-drag to move. On a phone, drag one finger to move along the loom, pinch to zoom and drag or twist two fingers to turn it. The century menu at the top jumps between centuries, and Today brings you back; the Globe shows where things happened.</p>
       <p>Click anything to read its story. Weft is a map of how things connect, not the last word — every card links out so you can read further.</p>
       <p class="soft intro-phone">Tip: turn your phone sideways for the widest view.</p>
     </div>
@@ -1030,6 +1030,15 @@ controls.enableDamping = true;
 controls.dampingFactor = 0.08;
 controls.maxDistance = 14000;
 controls.minDistance = 25;
+// Touch: on the loom, one finger moves along it, two fingers pinch to zoom and twist/drag to turn it.
+// On the globe, one finger spins it as before.
+const COARSE = matchMedia('(pointer: coarse)').matches;
+if (COARSE) controls.zoomSpeed = 1.6;
+function setTouch() {
+  controls.touches = mode === 'globe'
+    ? { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN }
+    : { ONE: THREE.TOUCH.PAN, TWO: THREE.TOUCH.DOLLY_ROTATE };
+}
 
 // Stars: a sky that travels with the camera, so it's there however far back in time you go
 let skyStars;
@@ -1042,7 +1051,8 @@ let skyStars;
     pos[i*3+2] = (Math.random()-0.5) * 60000;
   }
   g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-  skyStars = new THREE.Points(g, new THREE.PointsMaterial({ color: 0xb4d2ff, size: 1.5, transparent: true, opacity: 0.6, sizeAttenuation: false, fog: false }));
+  skyStars = new THREE.Points(g, new THREE.PointsMaterial({ color: 0xb4d2ff, size: COARSE ? 1 : 1.5, transparent: true, opacity: COARSE ? 0.28 : 0.6, sizeAttenuation: false, fog: false }));
+  if (COARSE) g.setDrawRange(0, n / 3);   // phones: fewer, fainter stars so the loom stays readable
   scene.add(skyStars);
 }
 
@@ -2017,6 +2027,8 @@ function loop(t = 0) {
 // ── GLOBE ──────────────────────────────────────────────────────────────────────
 // Earth drawn as glowing coastlines; events as pins; threads as arcs over the planet.
 let mode = 'loom';
+setTouch();
+if (COARSE) document.querySelector('.hud-sub').innerHTML = 'The loom &middot; drag to move &middot; pinch to zoom &middot; two fingers to turn';
 const GR = 200;
 const globeGroup = new THREE.Group(); globeGroup.visible = false; scene.add(globeGroup);
 const globeBase = new THREE.Group(); globeGroup.add(globeBase);
@@ -2157,7 +2169,7 @@ async function setMode(m) {
   document.getElementById('modeBtn').innerHTML = mode === 'globe' ? '&#8801; Loom' : '&#9711; Globe';
   if (hovered) { hovered = null; tip.classList.remove('on'); }
   setThreadHover(null); clearThreadSelection(); hoverDirty = true;
-  drawLife();
+  setTouch(); drawLife();
 }
 controls.addEventListener('start', () => { controls.autoRotate = false; });
 
