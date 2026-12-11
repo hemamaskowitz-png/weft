@@ -6406,6 +6406,571 @@
 "from": 30055,
 "type": "E",
 "why": "Tasman sighted New Zealand in 1642; Cook came ashore in 1769."
+},
+"30040-40010": {
+"from": 40010,
+"type": "L",
+"why": "Women founded kabuki; 26 years later they were banned from it."
+},
+"30023-40014": {
+"from": 40014,
+"type": "L",
+"why": "The conference led to the King James Bible."
+},
+"30010-40018": {
+"from": 30010,
+"type": "E",
+"why": "Jahangir followed his father Akbar."
+},
+"30024-40040": {
+"from": 40040,
+"type": "L",
+"why": "With Moscow freed, an assembly elected Michael Romanov tsar."
+},
+"40034-40040": {
+"from": 40034,
+"type": "L",
+"why": "Klushino opened Moscow to the Poles, until they were driven out."
+},
+"40052-40055": {
+"from": 40052,
+"type": "L",
+"why": "The siege ended with the fall of Osaka Castle."
+},
+"30049-40051": {
+"from": 40051,
+"type": "L",
+"why": "Christians driven underground rose at Shimabara."
+},
+"30029-40068": {
+"from": 40068,
+"type": "L",
+"why": "Bohemian Protestants rebelled against their new Catholic king."
+},
+"30029-40076": {
+"from": 30029,
+"type": "L",
+"why": "The rebels chose a Protestant king of their own."
+},
+"40076-40078": {
+"from": 40076,
+"type": "L",
+"why": "Frederick's reign ended at White Mountain."
+},
+"40048-40076": {
+"from": 40048,
+"type": "L",
+"why": "Elizabeth's marriage made her Bohemia's Winter Queen."
+},
+"40029-40082": {
+"from": 40029,
+"type": "L",
+"why": "The truce ended and war resumed."
+},
+"40017-40079": {
+"from": 40017,
+"type": "E",
+"why": "Bacon's two books on how to gain knowledge."
+},
+"30070-40079": {
+"from": 40079,
+"type": "M",
+"why": "The Royal Society took Bacon's method as its model."
+},
+"30096-40074": {
+"from": 40074,
+"type": "M",
+"why": "Newton explained Kepler's laws with gravity."
+},
+"40011-40074": {
+"from": 40011,
+"type": "E",
+"why": "Kepler studied the new star before finding his third law."
+},
+"40001-40111": {
+"from": 40001,
+"type": "L",
+"why": "Kepler built his tables from Tycho's observations."
+},
+"30026-40066": {
+"from": 30026,
+"type": "E",
+"why": "Napier's two aids to calculation."
+},
+"30044-40061": {
+"from": 40061,
+"type": "L",
+"why": "The 1616 decree was used against Galileo in 1633."
+},
+"40057-40061": {
+"from": 40057,
+"type": "L",
+"why": "Galileo's defence of Copernicus drew the Church's ruling."
+},
+"30036-40083": {
+"from": 40083,
+"type": "L",
+"why": "The Dutch West India Company bought Manhattan."
+},
+"30036-40106": {
+"from": 40106,
+"type": "E",
+"why": "The fort and the purchase that made New Amsterdam."
+},
+"40053-40106": {
+"from": 40053,
+"type": "E",
+"why": "Two Dutch forts on the Hudson."
+},
+"30032-40084": {
+"from": 30032,
+"type": "L",
+"why": "The Mayflower settlers held the harvest feast a year after landing."
+},
+"30005-40085": {
+"from": 30005,
+"type": "E",
+"why": "The VOC's violence for the spice trade."
+},
+"40085-40093": {
+"from": 40085,
+"type": "E",
+"why": "The VOC's grip on the Spice Islands."
+},
+"30025-40088": {
+"from": 30025,
+"type": "E",
+"why": "Peace after Pocahontas's marriage ended in the 1622 attack."
+},
+"30031-40044": {
+"from": 40044,
+"type": "E",
+"why": "Tobacco and slavery grew together in Virginia."
+},
+"30075-40089": {
+"from": 40089,
+"type": "L",
+"why": "Molière grew up to write Tartuffe."
+},
+"40103-40122": {
+"from": 40103,
+"type": "L",
+"why": "Charles I ruled without Parliament from 1629."
+},
+"30054-40122": {
+"from": 40122,
+"type": "L",
+"why": "Eleven years without Parliament ended in civil war."
+},
+"30038-40100": {
+"from": 40100,
+"type": "E",
+"why": "Parliament limiting the Crown in the 1620s."
+},
+"30043-40117": {
+"from": 40117,
+"type": "L",
+"why": "Shah Jahan began the Taj Mahal four years after his crowning."
+},
+"30057-40119": {
+"from": 40119,
+"type": "L",
+"why": "Li Zicheng's rebels took Beijing in 1644."
+},
+"30028-40109": {
+"from": 30028,
+"type": "E",
+"why": "Nurhaci's first defeat, ten years after founding his state."
+},
+"30028-40071": {
+"from": 30028,
+"type": "L",
+"why": "Nurhaci's new state went to war with the Ming."
+},
+"30071-40098": {
+"from": 40098,
+"type": "L",
+"why": "Koxinga besieged Fort Zeelandia in 1661–62."
+},
+"30050-40096": {
+"from": 40096,
+"type": "L",
+"why": "Iemitsu closed Japan in 1639."
+},
+"40036-40116": {
+"from": 40036,
+"type": "E",
+"why": "Gustavus Adolphus's ambitious new warship."
+},
+"30095-40114": {
+"from": 40114,
+"type": "E",
+"why": "The crown against French Protestants: La Rochelle, then the Edict's repeal."
+},
+"40009-40124": {
+"from": 40009,
+"type": "E",
+"why": "Shah Abbas's wars and his death."
+},
+"30065-40123": {
+"from": 40123,
+"type": "L",
+"why": "Huygens grew up to build the pendulum clock."
+},
+"30063-40095": {
+"from": 40095,
+"type": "L",
+"why": "Pascal grew up to found probability theory with Fermat."
+},
+"40002-40023": {
+"from": 40002,
+"type": "L",
+"why": "After Kinsale, the Gaelic earls fled Ireland."
+},
+"30034-40046": {
+"from": 40046,
+"type": "E",
+"why": "The Globe burned; ten years later the First Folio saved the plays."
+},
+"30083-40027": {
+"from": 40027,
+"type": "L",
+"why": "Milton grew up to write Paradise Lost."
+},
+"30053-40022": {
+"from": 40022,
+"type": "L",
+"why": "Rembrandt grew up to paint The Night Watch."
+},
+"30055-40060": {
+"from": 40060,
+"type": "E",
+"why": "Dutch voyages charting the southern oceans."
+},
+"30012-40121": {
+"from": 30012,
+"type": "E",
+"why": "Dutch ships on Australia's west and north coasts."
+},
+"30072-40112": {
+"from": 40112,
+"type": "E",
+"why": "Two early extinctions recorded by Europeans."
+},
+"40200-40205": {
+"from": 40200,
+"type": "L",
+"why": "Sweden's landing led to its first great victory."
+},
+"40205-40209": {
+"from": 40205,
+"type": "L",
+"why": "Gustavus's campaign ended with his death at Lützen."
+},
+"40209-40220": {
+"from": 40209,
+"type": "L",
+"why": "Without Gustavus, the Swedes were beaten at Nördlingen."
+},
+"40220-40225": {
+"from": 40220,
+"type": "L",
+"why": "After Nördlingen, most Protestant states made peace."
+},
+"40225-40226": {
+"from": 40226,
+"type": "L",
+"why": "France entered the war to stop a Habsburg victory."
+},
+"30029-40204": {
+"from": 30029,
+"type": "L",
+"why": "The war begun in Prague reached Magdeburg."
+},
+"30058-40204": {
+"from": 40204,
+"type": "E",
+"why": "The war's worst massacre, and the peace that ended it."
+},
+"30043-40206": {
+"from": 40206,
+"type": "L",
+"why": "Shah Jahan built the Taj Mahal for Mumtaz Mahal."
+},
+"40207-40246": {
+"from": 40207,
+"type": "E",
+"why": "The first two planetary transits ever observed."
+},
+"30044-40210": {
+"from": 40210,
+"type": "L",
+"why": "The Dialogue led to Galileo's trial."
+},
+"30096-40237": {
+"from": 40237,
+"type": "M",
+"why": "Galileo's work on motion fed Newton's laws."
+},
+"40310-40316": {
+"from": 40310,
+"type": "E",
+"why": "Galileo died the year Newton was born (by the old calendar)."
+},
+"30100-40212": {
+"from": 40212,
+"type": "M",
+"why": "Locke's ideas on consent shaped the settlement of 1689."
+},
+"30045-40217": {
+"from": 40217,
+"type": "E",
+"why": "Fasilides expelled the Jesuits and built Gondar."
+},
+"40224-40334": {
+"from": 40224,
+"type": "E",
+"why": "Two ways a language grows: rules from an academy, and new words from writers."
+},
+"30050-40227": {
+"from": 40227,
+"type": "E",
+"why": "Tokugawa controls: hostages in Edo, and a closed country."
+},
+"30028-40231": {
+"from": 30028,
+"type": "L",
+"why": "Nurhaci's Later Jin became the Qing."
+},
+"40231-40233": {
+"from": 40231,
+"type": "L",
+"why": "The new Qing state forced Korea to submit."
+},
+"30057-40231": {
+"from": 40231,
+"type": "L",
+"why": "The Qing took Beijing eight years later."
+},
+"30057-40321": {
+"from": 40321,
+"type": "L",
+"why": "Opening the pass let the Qing into Beijing."
+},
+"30057-40325": {
+"from": 30057,
+"type": "L",
+"why": "The Qing conquest pressed south."
+},
+"30057-40326": {
+"from": 30057,
+"type": "L",
+"why": "The new rulers ordered Han men to wear the queue."
+},
+"40325-40331": {
+"from": 40325,
+"type": "E",
+"why": "The Qing conquest of southern China."
+},
+"30062-40232": {
+"from": 40232,
+"type": "E",
+"why": "Dissenters seeking freedom of worship."
+},
+"40232-40349": {
+"from": 40232,
+"type": "E",
+"why": "Early American laws on religious freedom."
+},
+"30049-40236": {
+"from": 30049,
+"type": "L",
+"why": "The rebellion ended at Hara Castle."
+},
+"30050-40236": {
+"from": 40236,
+"type": "L",
+"why": "After Shimabara, Japan expelled the Portuguese."
+},
+"30050-40308": {
+"from": 30050,
+"type": "L",
+"why": "Only the Dutch were left, confined to Dejima."
+},
+"40241-40244": {
+"from": 40241,
+"type": "L",
+"why": "The Covenant led to war with the king."
+},
+"40244-40300": {
+"from": 40244,
+"type": "L",
+"why": "Paying for the Scottish war forced Charles I to call Parliament."
+},
+"40300-40306": {
+"from": 40300,
+"type": "L",
+"why": "Parliament destroyed the king's chief minister."
+},
+"30054-40300": {
+"from": 40300,
+"type": "L",
+"why": "The quarrel between king and Parliament became war."
+},
+"30054-40319": {
+"from": 30054,
+"type": "L",
+"why": "The first great battle of the civil war."
+},
+"40319-40324": {
+"from": 40319,
+"type": "L",
+"why": "After Marston Moor, Naseby finished the king's army."
+},
+"40324-40344": {
+"from": 40324,
+"type": "L",
+"why": "The army that won at Naseby purged Parliament."
+},
+"30059-40344": {
+"from": 40344,
+"type": "L",
+"why": "The purged Parliament tried and executed the king."
+},
+"30100-40336": {
+"from": 40336,
+"type": "E",
+"why": "Arguments over who should rule England, forty years apart."
+},
+"30069-40312": {
+"from": 40312,
+"type": "E",
+"why": "Theatres closed in 1642 reopened with the Restoration."
+},
+"40304-40347": {
+"from": 40304,
+"type": "L",
+"why": "Cromwell came to Ireland to crush the rising that began in 1641."
+},
+"40318-40319": {
+"from": 40318,
+"type": "L",
+"why": "The Scots fought for Parliament at Marston Moor."
+},
+"30100-40320": {
+"from": 40320,
+"type": "E",
+"why": "Milton's free press and the Bill of Rights' free speech in Parliament."
+},
+"40314-40341": {
+"from": 40314,
+"type": "L",
+"why": "The regency faced the Fronde."
+},
+"30092-40341": {
+"from": 40341,
+"type": "L",
+"why": "Louis XIV moved his court to Versailles to keep the nobles close, remembering the Fronde."
+},
+"40226-40315": {
+"from": 40226,
+"type": "L",
+"why": "The war with Spain brought victory at Rocroi."
+},
+"30096-40316": {
+"from": 40316,
+"type": "L",
+"why": "Newton grew up to write the Principia."
+},
+"30094-40330": {
+"from": 40330,
+"type": "L",
+"why": "Leibniz grew up to publish calculus."
+},
+"40097-40311": {
+"from": 40097,
+"type": "E",
+"why": "Two early calculating machines."
+},
+"40082-40340": {
+"from": 40082,
+"type": "E",
+"why": "The war resumed in 1621 ended with Dutch independence."
+},
+"30058-40340": {
+"from": 40340,
+"type": "E",
+"why": "Part of the peace settlement of 1648."
+},
+"30035-40307": {
+"from": 30035,
+"type": "E",
+"why": "Nzinga allied with the Dutch against Portugal."
+},
+"30107-40202": {
+"from": 40202,
+"type": "E",
+"why": "Wars over Brazil's sugar colony, and Palmares, a refuge from its slavery."
+},
+"40083-40223": {
+"from": 40083,
+"type": "E",
+"why": "The West India Company's Caribbean base."
+},
+"40238-40242": {
+"from": 40238,
+"type": "L",
+"why": "After retaking Baghdad, the Ottomans made peace with Persia."
+},
+"40091-40350": {
+"from": 40091,
+"type": "E",
+"why": "Kandahar changed hands between Mughals and Persians."
+},
+"40053-40239": {
+"from": 40053,
+"type": "E",
+"why": "Rival European colonies along the American coast."
+},
+"30074-40338": {
+"from": 40338,
+"type": "L",
+"why": "Stuyvesant surrendered New Amsterdam to the English."
+},
+"30101-40343": {
+"from": 40343,
+"type": "E",
+"why": "Russia's push into the far east of Asia."
+},
+"30043-40345": {
+"from": 30043,
+"type": "E",
+"why": "Shah Jahan's great buildings."
+},
+"40301-40335": {
+"from": 40301,
+"type": "E",
+"why": "Revolts against Spanish rule in the 1640s."
+},
+"30051-40301": {
+"from": 40301,
+"type": "E",
+"why": "Catalonia and Portugal both rose against Spain in 1640."
+},
+"30047-40322": {
+"from": 30047,
+"type": "E",
+"why": "Descartes's books on method and on nature."
+},
+"30047-40305": {
+"from": 30047,
+"type": "E",
+"why": "Descartes's philosophy of doubt."
+},
+"30071-40214": {
+"from": 40214,
+"type": "E",
+"why": "The Zheng family's battles with the Dutch."
 }
 }
 }
