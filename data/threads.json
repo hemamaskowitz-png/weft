@@ -7876,6 +7876,326 @@
 "from": 30004,
 "type": "E",
 "why": "Famines in the cold years of the 1600s."
+},
+"41001-41010": {
+"from": 41001,
+"type": "L",
+"why": "The king's will sparked the war."
+},
+"41010-41040": {
+"from": 41010,
+"type": "E",
+"why": "The War of the Spanish Succession."
+},
+"41040-41060": {
+"from": 41040,
+"type": "L",
+"why": "Blenheim, then Ramillies: Marlborough's run of victories."
+},
+"41060-41081": {
+"from": 41060,
+"type": "L",
+"why": "Marlborough's campaigns in Flanders."
+},
+"41081-41083": {
+"from": 41081,
+"type": "L",
+"why": "After Oudenarde, the allies besieged Lille."
+},
+"41083-41091": {
+"from": 41083,
+"type": "L",
+"why": "The war ground on to Malplaquet."
+},
+"41091-41143": {
+"from": 41091,
+"type": "L",
+"why": "Exhausted, France and the emperor made peace."
+},
+"41000-41023": {
+"from": 41000,
+"type": "L",
+"why": "After Narva, Charles XII turned on Saxony and Poland."
+},
+"41000-41080": {
+"from": 41000,
+"type": "L",
+"why": "The war Charles XII began at Narva took him into Russia."
+},
+"41080-41082": {
+"from": 41080,
+"type": "E",
+"why": "Charles XII's march into Ukraine."
+},
+"41144-41210": {
+"from": 41144,
+"type": "L",
+"why": "Russia's navy helped win the Baltic."
+},
+"41183-41210": {
+"from": 41183,
+"type": "L",
+"why": "With Charles XII dead, Sweden made peace."
+},
+"41012-41140": {
+"from": 41012,
+"type": "L",
+"why": "The Act of Settlement brought George of Hanover to the throne."
+},
+"41140-41150": {
+"from": 41140,
+"type": "L",
+"why": "Jacobites rose against the new Hanoverian king."
+},
+"41020-41140": {
+"from": 41020,
+"type": "L",
+"why": "Anne was the last Stuart monarch."
+},
+"30095-41022": {
+"from": 30095,
+"type": "L",
+"why": "The persecution after 1685 drove the Camisards to revolt."
+},
+"41042-41111": {
+"from": 41042,
+"type": "E",
+"why": "Early newspapers in Boston and London."
+},
+"40590-41004": {
+"from": 40590,
+"type": "E",
+"why": "Early colonial protests against slavery."
+},
+"41004-41121": {
+"from": 41004,
+"type": "E",
+"why": "Slavery in the northern colonies."
+},
+"41044-41211": {
+"from": 41044,
+"type": "E",
+"why": "Europeans imagining the East."
+},
+"41050-41294": {
+"from": 41050,
+"type": "E",
+"why": "Early experiments with electricity."
+},
+"41053-41192": {
+"from": 41053,
+"type": "L",
+"why": "Handel's opera career led to the London company."
+},
+"41054-41222": {
+"from": 41054,
+"type": "E",
+"why": "Bach's training and mastery at the keyboard."
+},
+"41222-41230": {
+"from": 41222,
+"type": "E",
+"why": "Bach's move from Köthen to Leipzig."
+},
+"41230-41241": {
+"from": 41230,
+"type": "L",
+"why": "Bach's first great Leipzig Passion."
+},
+"41241-41291": {
+"from": 41241,
+"type": "E",
+"why": "Bach's two great Passions."
+},
+"41070-41191": {
+"from": 41070,
+"type": "E",
+"why": "Mughal wars of succession."
+},
+"41092-41220": {
+"from": 41092,
+"type": "L",
+"why": "The Afghan revolt that began in Kandahar took Isfahan."
+},
+"40620-41220": {
+"from": 40620,
+"type": "L",
+"why": "Under a weak shah, Isfahan fell."
+},
+"41220-41233": {
+"from": 41220,
+"type": "L",
+"why": "Russia used Persia's collapse to seize the Caspian coast."
+},
+"41162-41193": {
+"from": 41162,
+"type": "L",
+"why": "Law's bank grew into the Mississippi Company."
+},
+"41173-41182": {
+"from": 41173,
+"type": "L",
+"why": "The capture of Belgrade was confirmed by treaty."
+},
+"41161-41173": {
+"from": 41161,
+"type": "L",
+"why": "After Petrovaradin, Eugene took Belgrade."
+},
+"41123-41132": {
+"from": 41123,
+"type": "E",
+"why": "The Soldier King and his son, Frederick the Great."
+},
+"41011-41123": {
+"from": 41011,
+"type": "E",
+"why": "Prussia's kings."
+},
+"40092-41153": {
+"from": 40092,
+"type": "E",
+"why": "Spanish treasure ships wrecked off Florida."
+},
+"40641-41180": {
+"from": 40641,
+"type": "L",
+"why": "French Louisiana moved from Biloxi to New Orleans."
+},
+"41163-41181": {
+"from": 41163,
+"type": "L",
+"why": "Spanish missions spread across Texas."
+},
+"41251-41280": {
+"from": 41251,
+"type": "L",
+"why": "Bering's expedition reached the strait."
+},
+"40343-41280": {
+"from": 40343,
+"type": "E",
+"why": "Dezhnev and Bering at the edge of Asia."
+},
+"30101-41270": {
+"from": 30101,
+"type": "L",
+"why": "Kyakhta extended the border fixed at Nerchinsk."
+},
+"41221-41263": {
+"from": 41221,
+"type": "L",
+"why": "Yongzheng completed his father's encyclopedia."
+},
+"41263-41281": {
+"from": 41263,
+"type": "E",
+"why": "Encyclopedias in England and China."
+},
+"41122-41240": {
+"from": 41122,
+"type": "E",
+"why": "Philosophers of the Enlightenment."
+},
+"41002-41243": {
+"from": 41002,
+"type": "E",
+"why": "Academies founded by rulers."
+},
+"30088-41282": {
+"from": 30088,
+"type": "E",
+"why": "Discoveries about light from the stars."
+},
+"41180-41293": {
+"from": 41180,
+"type": "E",
+"why": "French Louisiana's wars with the Natchez."
+},
+"41213-41224": {
+"from": 41213,
+"type": "E",
+"why": "Protestant missions spreading in the 1720s."
+},
+"40461-41064": {
+"from": 40461,
+"type": "E",
+"why": "Tea in London."
+},
+"41090-41200": {
+"from": 41090,
+"type": "E",
+"why": "Disasters of early-1700s France."
+},
+"40547-41200": {
+"from": 40547,
+"type": "E",
+"why": "Europe's last great plagues."
+},
+"41030-41174": {
+"from": 41030,
+"type": "E",
+"why": "Great storms on the North Sea."
+},
+"41003-41031": {
+"from": 41003,
+"type": "E",
+"why": "Earthquakes on both sides of the Pacific."
+},
+"41152-41293": {
+"from": 41152,
+"type": "E",
+"why": "Native nations at war with the colonies of the South."
+},
+"41131-41152": {
+"from": 41131,
+"type": "E",
+"why": "Wars between Native nations and Carolina."
+},
+"40528-41043": {
+"from": 40528,
+"type": "E",
+"why": "Raids and wars along New England's frontier."
+},
+"40598-41102": {
+"from": 40598,
+"type": "E",
+"why": "Berkeley answered Locke on how we know the world."
+},
+"30063-41133": {
+"from": 30063,
+"type": "L",
+"why": "Bernoulli built on Pascal and Fermat's probability."
+},
+"41222-41250": {
+"from": 41222,
+"type": "E",
+"why": "Baroque masterpieces of the 1720s."
+},
+"41250-41254": {
+"from": 41254,
+"type": "E",
+"why": "Venice in the 1720s."
+},
+"41140-41271": {
+"from": 41140,
+"type": "L",
+"why": "George II followed his father."
+},
+"30080-41284": {
+"from": 30080,
+"type": "E",
+"why": "Great fires in northern Europe's capitals."
+},
+"41124-41292": {
+"from": 41124,
+"type": "E",
+"why": "Satire in the age of Swift and Pope."
+},
+"40532-41011": {
+"from": 40532,
+"type": "L",
+"why": "Brandenburg's rise from Fehrbellin led to a crown."
 }
 }
 }
