@@ -127,7 +127,9 @@
   .mine-item .n { flex: 1; cursor: pointer; } .mine-item .n.on { color: #e8c878; } .mine-item small { color: #5a6a80; font-family: 'Space Mono', monospace; font-size: 0.55rem; }
   #mine .mine-item button { padding: 0.15rem 0.4rem; font-size: 0.65rem; margin: 0; }
   .mine-row { display: flex; gap: 0.4rem; align-items: center; } .mine-row input { flex: 1; }
-  .mine-io { margin-top: 0.8rem; } .mine-imp { background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: var(--text); font-size: 0.72rem; padding: 0.35rem 0.6rem; border-radius: 7px; cursor: pointer; }
+  #mine button.mine-add { border-color: #e8c878; color: #e8c878; white-space: nowrap; }
+  .mine-msg { font-size: 0.72rem; color: #e8c878; min-height: 1em; margin: 0.35rem 0 0; } .mine-msg.warn { color: #f08a3c; }
+  .mine-io { margin-top: 0.4rem; } .mine-imp { background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: var(--text); font-size: 0.72rem; padding: 0.35rem 0.6rem; border-radius: 7px; cursor: pointer; }
   @media (max-width: 600px) { #mine { top: auto; bottom: 150px; left: 0.6rem; right: 0.6rem; width: auto; max-height: 55vh; } }
   @media (orientation: landscape) and (max-height: 500px) { #mine { top: 0.5rem; left: 190px; max-height: calc(100vh - 1rem); } }
 
@@ -207,10 +209,12 @@
   <div id="mineEvents"></div>
   <form id="mineForm" class="mine-form">
     <input id="mfTitle" placeholder="What happened" maxlength="80" required>
-    <div class="mine-row"><input id="mfDate" type="date" min="1600-01-01" required><button type="submit">Add</button></div>
+    <div class="mine-row"><input id="mfDate" type="date" min="1500-01-01" required><button type="submit" class="mine-add">Add moment</button></div>
+    <p class="mine-msg" id="mineMsg" aria-live="polite"></p>
   </form>
-  <div class="mine-row mine-io"><button id="mineExport">Save to a file</button><label class="mine-imp">Load a file<input type="file" id="mineImport" accept="application/json" hidden></label></div>
-  <p class="mine-soft">Nothing here leaves your device. Save a file to keep a copy or move it to another device.</p>
+  <h3>Back up</h3>
+  <p class="mine-soft">Your subjects and moments are kept in this browser only. A backup file lets you keep a copy or move them to another device. It isn&rsquo;t needed to add a moment.</p>
+  <div class="mine-row mine-io"><button id="mineExport">Download a backup</button><label class="mine-imp">Load a backup<input type="file" id="mineImport" accept="application/json,.json" hidden></label></div>
 </div>
 <div id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
   <div class="intro-card">
@@ -1455,20 +1459,27 @@ function renderMine() {
     evs.appendChild(r);
   });
 }
+function mineMsg(t, warn) { const el = document.getElementById('mineMsg'); el.textContent = t; el.classList.toggle('warn', !!warn); }
 function mountMine() {
   const panel = document.getElementById('mine');
-  document.getElementById('mineBtn').addEventListener('click', () => { panel.classList.toggle('on'); renderMine(); });
+  document.getElementById('mineBtn').addEventListener('click', () => { panel.classList.toggle('on'); document.getElementById('mfDate').min = `${T0}-01-01`; mineMsg(''); renderMine(); });
   document.getElementById('mineClose').addEventListener('click', () => panel.classList.remove('on'));
   document.getElementById('mineForm').addEventListener('submit', e => {
     e.preventDefault();
     const t = document.getElementById('mfTitle').value.trim(), d = document.getElementById('mfDate').value;
-    if (!t || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+    if (!t) return mineMsg('Say what happened first.', true);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return mineMsg('Pick a date first.', true);
     const [y, m, dd] = d.split('-').map(Number);
-    if (y < T0) return;
+    if (y < T0) return mineMsg(`The loom starts in ${T0}. Pick a later date.`, true);
     MINE.events.push({ title: t, year: y, month: m, day: dd }); MINE.events.sort((a, b) => a.year - b.year || a.month - b.month || a.day - b.day);
     saveMine(); e.target.reset(); build(); renderMine();
+    mineMsg(`Added. It's on the gold \u201cYou\u201d lane above the loom at ${dd} ${MONTH_NAMES[m - 1].slice(0, 3)} ${y}.`);
+    goTo(fracYear(y, m, dd));
   });
+  const dt = document.getElementById('mfDate'); dt.max = new Date().toISOString().slice(0, 10);
   document.getElementById('mineExport').addEventListener('click', () => {
+    if (document.getElementById('mfTitle').value.trim() || dt.value) return mineMsg('You have a moment that isn\u2019t added yet. Press Add moment first, then download the backup.', true);
+    if (!MINE.events.length && !MINE.subjects.length) return mineMsg('Nothing to back up yet. Add a moment first.', true);
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(MINE, null, 1)], { type: 'application/json' }));
     a.download = 'my-weft.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   });
