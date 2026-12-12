@@ -143,7 +143,9 @@
   .modal-domain-icon { font-size: 0.9rem; }
   .modal-domain-label { font-family: 'Space Mono', monospace; font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; }
   .modal-title { font-size: 1.1rem; font-weight: 600; color: var(--text-bright); line-height: 1.3; margin-bottom: 0.3rem; }
-  .modal-gen { font-size: 0.78rem; color: #e8c878; margin: -0.4rem 0 0.8rem; }
+  .gen-note { display: none; padding: 0.45rem 1rem; border-bottom: 1px solid var(--border); background: rgba(232,200,120,0.05); font-family: 'Space Mono', monospace; font-size: 0.62rem; letter-spacing: 0.04em; line-height: 1.6; }
+  .gen-note.on { display: block; }
+  .modal-gen { font-size: 0.78rem; line-height: 1.45; margin: -0.4rem 0 0.8rem; }
   .modal-date { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: var(--text-dim); margin-bottom: 0.8rem; }
   .modal-text { font-size: 0.82rem; line-height: 1.65; color: var(--text); }
   .modal-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
@@ -256,7 +258,7 @@
     </div>
     <select class="jump-select" id="jumpYear"></select>
     <select class="lens-select" id="lensSel"></select>
-    <select class="lens-select gen-select" id="genSel"></select>
+    <button type="button" class="lens-select gen-select" id="genSel">Generations</button>
     <button class="ahead-btn" id="aheadBtn" style="display:none" title="Looking ahead: scheduled, projected, promised">Ahead &#8594;</button>
     <div class="view-toggle">
       <button class="toggle-btn active" id="btnSingleView">&#8212; Single</button>
@@ -428,6 +430,17 @@
   .src-item .st { display: block; font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 0.72rem; color: #c8d4e8; line-height: 1.35; }
   .src-item .sp { display: block; font-family: 'Space Mono', monospace; font-size: 0.55rem; color: #8a9ab8; margin-top: 0.15rem; }
   .src-item .sk { color: #e8c878; }
+  .gen-pop { position: fixed; z-index: 60; display: none; background: rgba(15,22,36,0.98); border: 1px solid rgba(232,200,120,0.3); border-radius: 12px; padding: 0.45rem; box-shadow: 0 12px 40px rgba(0,0,0,0.6); max-height: calc(100vh - 24px); overflow-y: auto; font-family: 'Space Grotesk', system-ui, sans-serif; }
+  .gen-pop.on { display: block; }
+  .gp-h { font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: #e8c878; padding: 0.3rem 0.4rem 0.45rem; }
+  .gp-h span { color: #5a6a80; letter-spacing: 0.04em; text-transform: none; margin-left: 0.3rem; }
+  .gp-row { display: flex; align-items: center; gap: 0.55rem; padding: 0.42rem 0.45rem; border-radius: 8px; cursor: pointer; color: #c8d4e8; font-size: 0.8rem; }
+  .gp-row:hover { background: rgba(255,255,255,0.05); }
+  .gp-row input { accent-color: #e8c878; width: 16px; height: 16px; margin: 0; }
+  .gp-sw { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .gp-n { flex: 1; } .gp-y { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: #5a6a80; }
+  .gp-f { display: flex; justify-content: space-between; padding: 0.4rem 0.3rem 0.15rem; }
+  .gp-f button { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); color: #c8d4e8; font-family: 'Space Mono', monospace; font-size: 0.6rem; padding: 0.35rem 0.7rem; border-radius: 7px; cursor: pointer; }
 </style>
 <div id="whoPanel" role="dialog" aria-label="Person or place"><button class="wp-close" aria-label="Close">&#10005;</button><div id="whoBody"></div></div>
 <script>
@@ -1006,38 +1019,63 @@ window.WeftWho = (() => {
     return null;
   }
   function lensLabel(key) { for (const r of D.regions || []) { if (r.key === key) return r.label; const s = r.subs.find(s => s.key === key); if (s) return s.label; } return ''; }
-  // ── Generations: pick one and its lifetime lights up; events outside it dim like a region lens ──
-  let genKey = ''; const genFns = [];
+  // ── Generations: tick one or more and their lifetimes light up; events outside them dim like a region lens ──
+  let genKeys = []; const genFns = [];
   function gens() { return ((D && D.generations) || {}).global || []; }
-  function getGen() { return gens().find(g => g.key === genKey) || null; }
-  // born from..to; most have died somewhere between 75 and 105 years after the last birth year (approximate)
+  function getGens() { return gens().filter(g => genKeys.includes(g.key)); }
+  function getGen() { return getGens()[0] || null; }
+  // born from..to; the band fills in as they're born and empties as they die (roughly 75-105 years after the last birth year)
   function genSpan(g) { return { from: g.from, birthEnd: g.to + 1, fadeStart: g.to + 75, fadeEnd: g.to + 105 }; }
   function evYear(e) { return e.year + ((e.month || 7) - 1) / 12; }
-  function inGen(e) { const g = getGen(); if (!g) return true; const y = evYear(e), sp = genSpan(g); return y >= sp.from && y <= sp.fadeEnd; }
-  function genNote(e) {
-    const g = getGen(); if (!g || !e || e.year == null) return '';
-    const y = e.year, sp = genSpan(g), who = g.short, Who = who.charAt(0).toUpperCase() + who.slice(1);
+  function inGen(e) { const gs = getGens(); if (!gs.length) return true; const y = evYear(e); return gs.some(g => { const sp = genSpan(g); return y >= sp.from && y <= sp.fadeEnd; }); }
+  function noteFor(g, y) {
+    const sp = genSpan(g), who = g.short, Who = who.charAt(0).toUpperCase() + who.slice(1);
     if (y < g.from || y > sp.fadeEnd) return '';
     const fut = y > new Date().getFullYear();
     if (y <= g.to) return y === g.from ? `The first ${who} were being born.` : `The oldest ${who} ${fut ? 'will be' : 'were'} about ${y - g.from}; the youngest ${fut ? 'won’t be born yet' : 'weren’t born yet'}.`;
     return `${Who} ${fut ? 'will be' : 'were'} about ${y - g.to} to ${y - g.from}.`;
   }
-  function setGen(key) {
-    genKey = gens().some(g => g.key === key) ? key : '';
-    try { sessionStorage.setItem('weft-gen', genKey); } catch (x) {}
-    document.querySelectorAll('.gen-select').forEach(s => { s.value = genKey; s.classList.toggle('on', !!genKey); });
-    genFns.forEach(f => f(genKey));
+  function genNote(e) { if (!e || e.year == null) return ''; return getGens().map(g => noteFor(g, e.year)).filter(Boolean).join(' '); }
+  function genNotes(e) { if (!e || e.year == null) return []; return getGens().map(g => ({ g, text: noteFor(g, e.year) })).filter(x => x.text); }
+  function setGens(keys) {
+    const ok = new Set(gens().map(g => g.key));
+    genKeys = [...new Set(keys)].filter(k => ok.has(k));
+    try { sessionStorage.setItem('weft-gen', genKeys.join(',')); } catch (x) {}
+    document.querySelectorAll('.gen-select').forEach(b => {
+      b.textContent = !genKeys.length ? 'Generations' : genKeys.length === 1 ? getGens()[0].name : `Generations (${genKeys.length})`;
+      b.classList.toggle('on', genKeys.length > 0);
+    });
+    document.querySelectorAll('.gen-pop input[data-k]').forEach(i => { i.checked = genKeys.includes(i.dataset.k); });
+    genFns.forEach(f => f(genKeys));
   }
-  function mountGen(sel, onChange) {
+  function setGen(key) { setGens(key ? [key] : []); }
+  function mountGen(btn, onChange) {
     if (onChange) genFns.push(onChange);
-    if (!gens().length) { sel.style.display = 'none'; return; }
-    const opt = (v, t) => { const o = document.createElement('option'); o.value = v; o.textContent = t; return o; };
-    sel.innerHTML = ''; sel.appendChild(opt('', 'Generations'));
-    gens().forEach(g => sel.appendChild(opt(g.key, `${g.name} (${g.from}–${String(g.to).slice(2)})`)));
-    sel.setAttribute('aria-label', 'Show one generation’s lifetime');
-    sel.addEventListener('change', () => setGen(sel.value));
+    if (!gens().length) { btn.style.display = 'none'; return; }
+    btn.setAttribute('aria-label', 'Show generations’ lifetimes'); btn.setAttribute('aria-haspopup', 'true');
+    let pop = document.querySelector('.gen-pop');
+    if (!pop) {
+      pop = document.createElement('div'); pop.className = 'gen-pop';
+      pop.innerHTML = '<div class="gp-h">Generations <span>tick one or more</span></div>' + gens().map(g =>
+        `<label class="gp-row"><input type="checkbox" data-k="${g.key}"><span class="gp-sw" style="background:${g.color || '#e8c878'}"></span><span class="gp-n">${esc(g.name)}</span><span class="gp-y">${g.from}–${String(g.to).slice(2)}</span></label>`).join('') +
+        '<div class="gp-f"><button type="button" class="gp-clear">Clear</button><button type="button" class="gp-done">Done</button></div>';
+      document.body.appendChild(pop);
+      pop.addEventListener('change', () => setGens([...pop.querySelectorAll('input[data-k]:checked')].map(i => i.dataset.k)));
+      pop.querySelector('.gp-clear').addEventListener('click', () => setGens([]));
+      pop.querySelector('.gp-done').addEventListener('click', () => pop.classList.remove('on'));
+      document.addEventListener('pointerdown', e => { if (pop.classList.contains('on') && !pop.contains(e.target) && !e.target.closest('.gen-select')) pop.classList.remove('on'); });
+    }
+    btn.addEventListener('click', () => {
+      if (pop.classList.toggle('on')) {
+        const r = btn.getBoundingClientRect(), w = Math.min(260, innerWidth - 16);
+        pop.style.width = w + 'px';
+        pop.style.left = Math.max(8, Math.min(r.left, innerWidth - w - 8)) + 'px';
+        const below = innerHeight - r.bottom - 12, h = Math.min(pop.scrollHeight, innerHeight - 24);
+        pop.style.top = (below >= h ? r.bottom + 6 : Math.max(12, innerHeight - h - 12)) + 'px';
+      }
+    });
     let start = ''; try { start = sessionStorage.getItem('weft-gen') || ''; } catch (x) {}
-    setGen(start);
+    setGens(start ? start.split(',') : []);
   }
   function inLens(e) { return (!lensSubs || regionsOf(e).some(s => lensSubs.has(s))) && inGen(e); }
   function setLens(key) {
@@ -1072,7 +1110,7 @@ window.WeftWho = (() => {
   }
   function getLens() { return lensKey; }
 
-  return { getGen, genSpan, genNote, setGen, mountGen, inGen, spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
+  return { gensAll: gens, getGen, getGens, genSpan, genNote, genNotes, setGen, setGens, mountGen, inGen, spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
 })();
 </script>
 <!--/WEFT-WHO-->
@@ -1311,9 +1349,9 @@ function attachTooltip(node, ev) {
 
 function updateGenNote() {
   const el = document.getElementById('genNote'); if (!el || !window.WeftWho) return;
-  const g = WeftWho.getGen(), n = g ? WeftWho.genNote({ year: currentYear }) : '';
-  el.textContent = g ? (n ? currentYear + ': ' + n : `${g.name}: not alive in ${currentYear}`) : '';
-  el.classList.toggle('on', !!g);
+  const gs = WeftWho.getGens(); el.innerHTML = '';
+  gs.forEach(g => { const n = WeftWho.genNotes({ year: currentYear }).find(x => x.g === g); const d = document.createElement('div'); d.style.color = g.color; d.textContent = n ? currentYear + ': ' + n.text : `${g.name}: not alive in ${currentYear}`; el.appendChild(d); });
+  el.classList.toggle('on', gs.length > 0);
 }
 
 // ── YEAR NAV ───────────────────────────────────────────────────────────────────
@@ -1524,7 +1562,7 @@ function renderModal() {
   document.getElementById('modalDomainLabel').style.color = d.color;
   document.getElementById('modalTitle').textContent = ev.title;
   document.getElementById('modalDate').textContent = WeftWho.fmtEvDate(ev);
-  { const gn = WeftWho.genNote(ev), el = document.getElementById('modalGen'); el.textContent = gn; el.style.display = gn ? '' : 'none'; }
+  { const el = document.getElementById('modalGen'), ns = WeftWho.genNotes(ev); el.innerHTML = ''; ns.forEach(({ g, text }) => { const d = document.createElement('div'); d.textContent = text; d.style.color = g.color; el.appendChild(d); }); el.style.display = ns.length ? '' : 'none'; }
   document.getElementById('modalText').textContent = ev.body;
   const linksEl = document.getElementById('modalLinks'); linksEl.innerHTML = '';
   if (ev.wiki) {
