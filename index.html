@@ -2461,8 +2461,7 @@ setShowAll(showAllThreads);
     WeftWho.mountSearch(document.getElementById('wsInput'), document.getElementById('wsList'), { onFuture: id => goAhead(id) });
     WeftWho.mountLens(document.getElementById('lensSel'), () => { applyLens(); if (mode === 'globe') updateGlobeTime(true); });
     // On this day: opens once a day for returning visitors (first-timers see the intro instead)
-    let introSeen = false; try { introSeen = !!localStorage.getItem(INTRO_KEY); } catch (x) {}
-    WeftWho.mountOnThisDay(document.getElementById('otdBtn'), introSeen);
+    WeftWho.mountOnThisDay(document.getElementById('otdBtn'), introSeen());
     WeftWho.mountGen(document.getElementById('genSel'), () => { buildGenBand(); applyLens(); if (mode === 'globe') updateGlobeTime(true); if (currentFocusId != null) { const e = ALL_EVENTS.find(x => x.id === currentFocusId); if (e) setCardGen(e); } });
     build();
     makeEraButtons();

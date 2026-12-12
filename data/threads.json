@@ -10132,13 +10132,13 @@
 "type": "L",
 "why": "Potosí's silver paid for Manila's silk."
 },
-"50600-50683": {
+"50600-50682": {
 "from": 50600,
 "type": "E",
 "why": "Japan's warring states."
 },
-"50683-50731": {
-"from": 50683,
+"50682-50731": {
+"from": 50682,
 "type": "L",
 "why": "Nobunaga ended the Ashikaga shogunate."
 },
@@ -10172,6 +10172,11 @@
 "type": "L",
 "why": "The Livonian War went on."
 },
+"50554-50655": {
+"from": 50554,
+"type": "E",
+"why": "The French in Brazil were driven out and Rio founded."
+},
 "30013-50674": {
 "from": 50674,
 "type": "L",
@@ -10186,6 +10191,371 @@
 "from": 50611,
 "type": "E",
 "why": "Philip II's Madrid and Escorial."
+},
+"50600-50750": {
+"from": 50600,
+"type": "L",
+"why": "Nobunaga's rise led to victory at Nagashino."
+},
+"50750-50821": {
+"from": 50750,
+"type": "E",
+"why": "Oda Nobunaga's campaign to unite Japan."
+},
+"50821-50854": {
+"from": 50821,
+"type": "L",
+"why": "Hideyoshi took over Nobunaga's work."
+},
+"50854-50900": {
+"from": 50854,
+"type": "L",
+"why": "Hideyoshi unified Japan."
+},
+"50900-50920": {
+"from": 50900,
+"type": "L",
+"why": "With Japan united, Hideyoshi invaded Korea."
+},
+"50920-50921": {
+"from": 50920,
+"type": "L",
+"why": "Admiral Yi answered the invasion at sea."
+},
+"50921-50973": {
+"from": 50921,
+"type": "E",
+"why": "Admiral Yi's victories."
+},
+"50973-50983": {
+"from": 50973,
+"type": "E",
+"why": "Admiral Yi's last battle."
+},
+"50981-50983": {
+"from": 50981,
+"type": "E",
+"why": "Hideyoshi's death ended the war."
+},
+"30002-50981": {
+"from": 50981,
+"type": "L",
+"why": "Hideyoshi's death opened the way to Sekigahara."
+},
+"30007-50884": {
+"from": 50884,
+"type": "E",
+"why": "From the sword hunt to Tokugawa order."
+},
+"50713-50874": {
+"from": 50713,
+"type": "L",
+"why": "Christianity spread from Nagasaki until Hideyoshi turned on it."
+},
+"50874-50970": {
+"from": 50874,
+"type": "L",
+"why": "Expulsion led to the 26 martyrs."
+},
+"50640-50751": {
+"from": 50640,
+"type": "L",
+"why": "Akbar's tolerance led to his house of debate."
+},
+"50751-50814": {
+"from": 50751,
+"type": "L",
+"why": "Akbar's debates led to his own faith."
+},
+"30010-50814": {
+"from": 50814,
+"type": "E",
+"why": "Akbar's reign."
+},
+"50740-50752": {
+"from": 50740,
+"type": "L",
+"why": "Leiden's university was a reward for the siege."
+},
+"50754-50760": {
+"from": 50754,
+"type": "L",
+"why": "Unpaid Spanish troops sacked Antwerp."
+},
+"50760-50765": {
+"from": 50760,
+"type": "L",
+"why": "The Spanish Fury united the provinces."
+},
+"50765-50790": {
+"from": 50765,
+"type": "E",
+"why": "The Dutch provinces uniting against Spain."
+},
+"50790-50810": {
+"from": 50790,
+"type": "L",
+"why": "Union led to the rejection of Philip II."
+},
+"50810-50840": {
+"from": 50810,
+"type": "L",
+"why": "The rebel leader was assassinated."
+},
+"50840-50850": {
+"from": 50840,
+"type": "E",
+"why": "The Dutch Revolt's darkest years."
+},
+"50850-50951": {
+"from": 50850,
+"type": "L",
+"why": "Antwerp's fall sent merchants north to Amsterdam."
+},
+"30005-50951": {
+"from": 50951,
+"type": "L",
+"why": "The first Dutch voyages led to the VOC."
+},
+"50851-50873": {
+"from": 50851,
+"type": "L",
+"why": "Roanoke's colonists included the first English child born in America."
+},
+"50873-50903": {
+"from": 50873,
+"type": "L",
+"why": "The colony vanished."
+},
+"30014-50903": {
+"from": 50903,
+"type": "L",
+"why": "After Roanoke's failure, Jamestown."
+},
+"50770-50800": {
+"from": 50770,
+"type": "L",
+"why": "Drake returned after sailing around the world."
+},
+"50770-50791": {
+"from": 50770,
+"type": "L",
+"why": "Drake claimed Nova Albion on the way."
+},
+"50800-50871": {
+"from": 50800,
+"type": "E",
+"why": "Drake against Spain."
+},
+"50852-50871": {
+"from": 50852,
+"type": "L",
+"why": "War led to Drake's raid on Cádiz."
+},
+"50871-50880": {
+"from": 50871,
+"type": "L",
+"why": "Drake's raid delayed the Armada."
+},
+"50880-50963": {
+"from": 50880,
+"type": "E",
+"why": "The war with Spain at sea."
+},
+"50880-50883": {
+"from": 50883,
+"type": "E",
+"why": "Born in the year of the Armada."
+},
+"50861-50870": {
+"from": 50861,
+"type": "L",
+"why": "The Babington letters led to Mary's execution."
+},
+"50683-50833": {
+"from": 50683,
+"type": "E",
+"why": "Plots to put Mary on the throne."
+},
+"50833-50861": {
+"from": 50833,
+"type": "E",
+"why": "Plots to put Mary on the throne."
+},
+"50870-50880": {
+"from": 50870,
+"type": "L",
+"why": "Mary's execution helped push Philip to send the Armada."
+},
+"50780-50801": {
+"from": 50780,
+"type": "L",
+"why": "With Sebastian dead, Philip II took Portugal."
+},
+"50762-50771": {
+"from": 50762,
+"type": "E",
+"why": "Tycho at Hven."
+},
+"40001-50762": {
+"from": 50762,
+"type": "L",
+"why": "Tycho's lifetime of observation."
+},
+"50721-50762": {
+"from": 50721,
+"type": "L",
+"why": "The new star won Tycho his island observatory."
+},
+"50430-50964": {
+"from": 50430,
+"type": "L",
+"why": "Kepler defended Copernicus's system."
+},
+"30018-50964": {
+"from": 50964,
+"type": "L",
+"why": "Kepler's search for the planets' order led to his laws."
+},
+"30000-50843": {
+"from": 50843,
+"type": "L",
+"why": "Bruno was burned for his ideas."
+},
+"50631-50982": {
+"from": 50631,
+"type": "E",
+"why": "Philip II's Escorial."
+},
+"50275-50982": {
+"from": 50275,
+"type": "E",
+"why": "Philip II's life."
+},
+"50720-50881": {
+"from": 50720,
+"type": "E",
+"why": "France's Wars of Religion."
+},
+"50881-50890": {
+"from": 50881,
+"type": "L",
+"why": "Henry III was assassinated after fleeing Paris."
+},
+"50890-50930": {
+"from": 50890,
+"type": "L",
+"why": "The Protestant heir became Catholic to win Paris."
+},
+"50930-50941": {
+"from": 50930,
+"type": "L",
+"why": "Henry IV entered Paris."
+},
+"50941-50980": {
+"from": 50941,
+"type": "L",
+"why": "Henry IV ended the wars with the Edict of Nantes."
+},
+"40032-50980": {
+"from": 50980,
+"type": "E",
+"why": "Henry IV's reign."
+},
+"50761-50940": {
+"from": 50761,
+"type": "E",
+"why": "London's theatres."
+},
+"50940-50990": {
+"from": 50940,
+"type": "L",
+"why": "Shakespeare's company built the Globe."
+},
+"50990-50992": {
+"from": 50990,
+"type": "L",
+"why": "Julius Caesar opened at the Globe."
+},
+"50644-50823": {
+"from": 50644,
+"type": "E",
+"why": "Shakespeare's life."
+},
+"50872-50931": {
+"from": 50872,
+"type": "E",
+"why": "Marlowe's life."
+},
+"50922-50933": {
+"from": 50922,
+"type": "L",
+"why": "With the theatres shut by plague, Shakespeare published poems."
+},
+"30008-50990": {
+"from": 50990,
+"type": "L",
+"why": "The Globe staged Hamlet."
+},
+"50934-50985": {
+"from": 50934,
+"type": "E",
+"why": "The Nine Years' War in Ireland."
+},
+"50985-50995": {
+"from": 50985,
+"type": "L",
+"why": "After the Yellow Ford, Essex was sent to Ireland."
+},
+"40002-50995": {
+"from": 50995,
+"type": "L",
+"why": "The Irish war ended at Kinsale."
+},
+"50841-50984": {
+"from": 50841,
+"type": "L",
+"why": "Ivan's frail son was the last of the Rurik tsars."
+},
+"50813-50841": {
+"from": 50813,
+"type": "L",
+"why": "Ivan's killing of his heir left frail Fyodor to rule."
+},
+"30004-50984": {
+"from": 50984,
+"type": "E",
+"why": "Russia's Time of Troubles."
+},
+"50690-50953": {
+"from": 50690,
+"type": "L",
+"why": "Mercator's work gave us the word atlas."
+},
+"30016-50902": {
+"from": 50902,
+"type": "L",
+"why": "Dutch lens makers went on to the telescope."
+},
+"30020-50832": {
+"from": 50832,
+"type": "E",
+"why": "Galileo's life."
+},
+"40003-50822": {
+"from": 50822,
+"type": "L",
+"why": "Ricci reached Beijing."
+},
+"30013-50971": {
+"from": 50971,
+"type": "L",
+"why": "Opera was born in Florence and grew into Orfeo."
+},
+"50904-50972": {
+"from": 50904,
+"type": "E",
+"why": "Witch trials and King James."
 }
 }
 }

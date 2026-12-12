@@ -18,7 +18,9 @@
    "people": [
     "Giordano_Bruno"
    ],
-   "threads": []
+   "threads": [
+    50843
+   ]
   },
   {
    "id": 30001,
@@ -73,7 +75,9 @@
    "people": [
     "Tokugawa_Ieyasu"
    ],
-   "threads": []
+   "threads": [
+    50981
+   ]
   },
   {
    "id": 30003,
@@ -111,7 +115,9 @@
    "people": [
     "Matteo_Ricci"
    ],
-   "threads": []
+   "threads": [
+    50822
+   ]
   },
   {
    "id": 30004,
@@ -129,7 +135,8 @@
    "place": "moscow",
    "people": [],
    "threads": [
-    30001
+    30001,
+    50984
    ]
   },
   {
@@ -166,7 +173,9 @@
    "people": [
     "Tycho_Brahe"
    ],
-   "threads": []
+   "threads": [
+    50762
+   ]
   },
   {
    "id": 40002,
@@ -183,7 +192,9 @@
    "imageCredit": null,
    "place": "kinsale",
    "people": [],
-   "threads": []
+   "threads": [
+    50995
+   ]
   },
   {
    "id": 40006,
@@ -219,7 +230,9 @@
    "imageCredit": null,
    "place": "amsterdam",
    "people": [],
-   "threads": []
+   "threads": [
+    50951
+   ]
   },
   {
    "id": 40007,
@@ -309,7 +322,8 @@
     "Tokugawa_Ieyasu"
    ],
    "threads": [
-    30002
+    30002,
+    50884
    ]
   },
   {
@@ -329,7 +343,9 @@
    "people": [
     "William_Shakespeare"
    ],
-   "threads": []
+   "threads": [
+    50990
+   ]
   },
   {
    "id": 40010,
@@ -528,7 +544,9 @@
    "people": [
     "Akbar"
    ],
-   "threads": []
+   "threads": [
+    50814
+   ]
   },
   {
    "id": 30011,
@@ -675,7 +693,8 @@
     "Claudio_Monteverdi"
    ],
    "threads": [
-    50674
+    50674,
+    50971
    ]
   },
   {
@@ -710,7 +729,9 @@
    "imageCredit": null,
    "place": "jamestown",
    "people": [],
-   "threads": []
+   "threads": [
+    50903
+   ]
   },
   {
    "id": 40023,
@@ -814,7 +835,9 @@
    "imageCredit": null,
    "place": "middelburg",
    "people": [],
-   "threads": []
+   "threads": [
+    50902
+   ]
   },
   {
    "id": 40027,
@@ -922,7 +945,9 @@
    "people": [
     "Johannes_Kepler"
    ],
-   "threads": []
+   "threads": [
+    50964
+   ]
   },
   {
    "id": 30017,
@@ -959,7 +984,8 @@
     "Galileo_Galilei"
    ],
    "threads": [
-    30016
+    30016,
+    50832
    ]
   },
   {
@@ -977,7 +1003,9 @@
    "imageCredit": null,
    "place": "paris",
    "people": [],
-   "threads": []
+   "threads": [
+    50980
+   ]
   },
   {
    "id": 30021,
