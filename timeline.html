@@ -29,6 +29,11 @@
   /* HEADER */
   header { padding: 0.9rem 1rem 0.7rem; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); gap: 0.5rem; }
   .year-display { display: flex; align-items: center; gap: 0.5rem; }
+  .side-nav { position: fixed; top: 50%; transform: translateY(-50%); z-index: 30; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem; width: 44px; height: 64px; border-radius: 22px; background: rgba(19,29,46,0.82); border: 1px solid var(--border); color: var(--text); font-size: 1.5rem; line-height: 1; cursor: pointer; backdrop-filter: blur(6px); touch-action: manipulation; }
+  .side-nav small { font-family: 'Space Mono', monospace; font-size: 0.5rem; color: var(--text-dim); }
+  .side-nav.prev { left: 0.4rem; } .side-nav.next { right: 0.4rem; }
+  .side-nav:disabled { opacity: 0.25; }
+  body.side-nav-on .side-nav { display: flex; }
   .year-nav-btn { background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: var(--text-dim); width: var(--tap); height: var(--tap); border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; transition: all 0.15s; touch-action: manipulation; }
   .year-nav-btn:active { background: rgba(122,92,224,0.2); }
   .year-nav-btn:disabled { opacity: 0.2; cursor: default; }
@@ -249,6 +254,8 @@
     </div>
   </header>
   <div class="gen-note" id="genNote"></div>
+  <button class="side-nav prev" id="sidePrev" aria-label="Previous year">&#8249;<small></small></button>
+  <button class="side-nav next" id="sideNext" aria-label="Next year">&#8250;<small></small></button>
 
   <div class="controls">
     <div class="slider-wrap">
@@ -1217,6 +1224,10 @@ function init() {
     if (jumpYear.value) goToYear(parseInt(jumpYear.value));
   });
 
+  document.getElementById('sidePrev').addEventListener('click', () => document.getElementById('btnPrevYear').click());
+  document.getElementById('sideNext').addEventListener('click', () => document.getElementById('btnNextYear').click());
+  // they appear once the year arrows at the top have scrolled out of sight
+  new IntersectionObserver(([en]) => document.body.classList.toggle('side-nav-on', !en.isIntersecting)).observe(document.querySelector('.year-display'));
   document.getElementById('btnPrevYear').addEventListener('click', () => {
     const i = AVAILABLE_YEARS.indexOf(currentYear);
     if (i > 0) goToYear(AVAILABLE_YEARS[i - 1]);
@@ -1377,6 +1388,10 @@ function updateYearNavBtns() {
   const i = AVAILABLE_YEARS.indexOf(currentYear);
   document.getElementById('btnPrevYear').disabled = i <= 0;
   document.getElementById('btnNextYear').disabled = i >= AVAILABLE_YEARS.length - 1;
+  // the side buttons carry the neighbouring years, so you can step through time from anywhere on the page
+  const sp = document.getElementById('sidePrev'), sn = document.getElementById('sideNext');
+  if (sp) { sp.disabled = i <= 0; sp.querySelector('small').textContent = i > 0 ? AVAILABLE_YEARS[i - 1] : ''; }
+  if (sn) { sn.disabled = i >= AVAILABLE_YEARS.length - 1; sn.querySelector('small').textContent = i < AVAILABLE_YEARS.length - 1 ? AVAILABLE_YEARS[i + 1] : ''; }
 }
 
 // ── VIEW ───────────────────────────────────────────────────────────────────────
