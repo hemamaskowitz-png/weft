@@ -266,6 +266,7 @@
     <select class="jump-select" id="jumpYear"></select>
     <select class="lens-select" id="lensSel"></select>
     <button type="button" class="lens-select gen-select" id="genSel">Generations</button>
+    <button type="button" class="ahead-btn otd-btn" id="otdBtn" title="What happened on this day in history">On this day</button>
     <button class="ahead-btn" id="aheadBtn" style="display:none" title="Looking ahead: scheduled, projected, promised">Ahead &#8594;</button>
     <div class="view-toggle">
       <button class="toggle-btn active" id="btnSingleView">&#8212; Single</button>
@@ -448,6 +449,19 @@
   .gp-n { flex: 1; } .gp-y { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: #5a6a80; }
   .gp-f { display: flex; justify-content: space-between; padding: 0.4rem 0.3rem 0.15rem; }
   .gp-f button { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); color: #c8d4e8; font-family: 'Space Mono', monospace; font-size: 0.6rem; padding: 0.35rem 0.7rem; border-radius: 7px; cursor: pointer; }
+  .otd-pop { position: fixed; inset: 0; z-index: 70; display: none; align-items: center; justify-content: center; background: rgba(4,7,14,0.55); padding: 1rem; }
+  .otd-pop.on { display: flex; }
+  .otd-card { position: relative; width: min(420px, 100%); max-height: calc(100vh - 2rem); overflow-y: auto; background: rgba(15,22,36,0.98); border: 1px solid rgba(232,200,120,0.3); border-radius: 16px; padding: 1.1rem 1.1rem 0.8rem; box-shadow: 0 20px 60px rgba(0,0,0,0.6); font-family: 'Space Grotesk', system-ui, sans-serif; color: #c8d4e8; }
+  .otd-x { position: absolute; top: 0.6rem; right: 0.7rem; background: none; border: none; color: #8a9ab0; font-size: 1.4rem; cursor: pointer; }
+  .otd-k { font-family: 'Space Mono', monospace; font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: #e8c878; }
+  .otd-h { font-size: 1.5rem; font-weight: 700; color: #fff; margin: 0.1rem 0 0.4rem; }
+  .otd-s { font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: #5a6a80; margin: 0.8rem 0 0.25rem; }
+  .otd-row { display: flex; align-items: baseline; gap: 0.6rem; width: 100%; text-align: left; background: none; border: none; border-radius: 8px; padding: 0.42rem 0.4rem; color: #dbe4f2; cursor: pointer; font: inherit; font-size: 0.9rem; }
+  .otd-row:hover { background: rgba(255,255,255,0.05); }
+  .otd-y { font-family: 'Space Mono', monospace; font-size: 0.72rem; color: #e8c878; min-width: 2.6rem; }
+  .otd-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; transform: translateY(-1px); }
+  .otd-t small { display: block; font-size: 0.72rem; color: #7f8fa8; margin-top: 0.1rem; }
+  .otd-none { color: #7f8fa8; font-size: 0.85rem; }
 </style>
 <div id="whoPanel" role="dialog" aria-label="Person or place"><button class="wp-close" aria-label="Close">&#10005;</button><div id="whoBody"></div></div>
 <script>
@@ -946,6 +960,7 @@ window.WeftWho = (() => {
     parts.forEach(p => { if (!p) return; out.events.push(...p.events); Object.assign(out.people, p.people); Object.assign(out.places, p.places); });
     out.holidays = m.holidays ? ((await get(m.holidays).catch(() => null)) || {}).holidays || [] : [];
     out.spans = m.spans ? ((await get(m.spans).catch(() => null)) || {}).spans || [] : [];
+    out.peopleDates = m.peopleDates ? (await get(m.peopleDates).catch(() => null)) || {} : {};
     out.generations = m.generations ? ((await get(m.generations).catch(() => null)) || {}).sets || {} : {};
     out.future = { events: [], kinds: {} };
     if (m.future) { const fu = await get(m.future).catch(() => null); if (fu) { out.future = fu; Object.entries(fu.places || {}).forEach(([k, v]) => { if (!out.places[k]) out.places[k] = v; }); } }
@@ -1084,6 +1099,62 @@ window.WeftWho = (() => {
     let start = ''; try { start = sessionStorage.getItem('weft-gen') || ''; } catch (x) {}
     setGens(start ? start.split(',') : []);
   }
+  // ── On this day: events, births and deaths that share today's date ──
+  const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function seeded(seed) { let x = seed; return () => { x = (x * 1103515245 + 12345) % 2147483648; return x / 2147483648; }; }
+  function pickVaried(list, n, seed, key) {
+    const r = seeded(seed), arr = list.slice().sort(() => r() - 0.5), out = [], used = new Set();
+    arr.forEach(x => { if (out.length < n && !used.has(key(x))) { out.push(x); used.add(key(x)); } });
+    arr.forEach(x => { if (out.length < n && !out.includes(x)) out.push(x); });
+    return out;
+  }
+  function onThisDay(date) {
+    const m = date.getMonth() + 1, d = date.getDate(), seed = date.getFullYear() * 400 + m * 32 + d;
+    const ev = D.events.filter(e => e.precision === 'day' && e.month === m && e.day === d && inLens(e));
+    let near = [];
+    if (ev.length < 3) {   // thin day: widen to the days either side
+      const doy = (mm, dd) => new Date(2001, mm - 1, dd).getTime() / 864e5, t = doy(m, d);
+      near = D.events.filter(e => e.precision === 'day' && !ev.includes(e) && inLens(e) && Math.abs(doy(e.month, e.day) - t) <= 3);
+    }
+    const events = pickVaried(ev, 5, seed, e => Math.floor(e.year / 100) + e.domain).sort((a, b) => a.year - b.year);
+    const nearby = pickVaried(near, Math.max(0, 3 - events.length), seed + 1, e => e.domain).sort((a, b) => a.year - b.year);
+    const pd = D.peopleDates || {}, md = `-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    const born = [], died = [];
+    Object.entries(pd).forEach(([k, v]) => {
+      if (!D.people[k]) return;
+      if (v.bornPrec === 11 && v.born && v.born.endsWith(md)) born.push({ k, y: +v.born.slice(0, 4) });
+      if (v.diedPrec === 11 && v.died && v.died.endsWith(md)) died.push({ k, y: +v.died.slice(0, 4) });
+    });
+    return { m, d, events, nearby, born: pickVaried(born, 5, seed + 2, x => Math.floor(x.y / 50)).sort((a, b) => a.y - b.y), died: pickVaried(died, 3, seed + 3, x => Math.floor(x.y / 50)).sort((a, b) => a.y - b.y) };
+  }
+  function openOnThisDay(date = new Date()) {
+    if (!D) return;
+    let pop = document.querySelector('.otd-pop');
+    if (!pop) { pop = document.createElement('div'); pop.className = 'otd-pop'; document.body.appendChild(pop);
+      pop.addEventListener('click', e => { if (e.target === pop) pop.classList.remove('on'); }); }
+    const r = onThisDay(date), now = new Date().getFullYear();
+    const evRow = e => `<button class="otd-row" data-ev="${e.id}"><span class="otd-y">${e.year}</span><span class="otd-dot" style="background:${(D.domains[e.domain] || {}).color || '#888'}"></span><span class="otd-t">${esc(e.title)}</span></button>`;
+    const pRow = (x, verb) => { const p = D.people[x.k]; return `<button class="otd-row" data-p="${esc(x.k)}"><span class="otd-y">${x.y}</span><span class="otd-t">${esc(p.name)}<small>${esc(p.desc || '')}${verb === 'born' ? ` · ${now - x.y} years ago` : ''}</small></span></button>`; };
+    let h = `<div class="otd-card" role="dialog" aria-label="On this day"><button class="otd-x" aria-label="Close">×</button><div class="otd-k">On this day</div><div class="otd-h">${r.d} ${MONTHS[r.m - 1]}</div>`;
+    if (r.events.length) h += `<div class="otd-s">Happened</div>` + r.events.map(evRow).join('');
+    if (r.nearby.length) h += `<div class="otd-s">The same week</div>` + r.nearby.map(evRow).join('');
+    if (r.born.length) h += `<div class="otd-s">Born today</div>` + r.born.map(x => pRow(x, 'born')).join('');
+    if (r.died.length) h += `<div class="otd-s">Died today</div>` + r.died.map(x => pRow(x, 'died')).join('');
+    if (!r.events.length && !r.nearby.length && !r.born.length) h += `<p class="otd-none">Nothing on the loom for today yet.</p>`;
+    h += `</div>`;
+    pop.innerHTML = h; pop.classList.add('on');
+    pop.querySelector('.otd-x').addEventListener('click', () => pop.classList.remove('on'));
+    pop.querySelectorAll('[data-ev]').forEach(b => b.addEventListener('click', () => { pop.classList.remove('on'); onJump(+b.dataset.ev); }));
+    pop.querySelectorAll('[data-p]').forEach(b => b.addEventListener('click', () => { pop.classList.remove('on'); openPerson(b.dataset.p); }));
+  }
+  // shows itself once a day; a button brings it back
+  function mountOnThisDay(btn, auto) {
+    if (btn) btn.addEventListener('click', () => openOnThisDay());
+    if (!auto) return;
+    const key = new Date().toDateString();
+    let seen = ''; try { seen = localStorage.getItem('weft-otd') || ''; } catch (x) {}
+    if (seen !== key) { try { localStorage.setItem('weft-otd', key); } catch (x) {} setTimeout(() => openOnThisDay(), 1200); }
+  }
   function inLens(e) { return (!lensSubs || regionsOf(e).some(s => lensSubs.has(s))) && inGen(e); }
   function setLens(key) {
     lensSubs = lensSet(key); lensKey = lensSubs ? key : '';
@@ -1117,7 +1188,7 @@ window.WeftWho = (() => {
   }
   function getLens() { return lensKey; }
 
-  return { gensAll: gens, getGen, getGens, genSpan, genNote, genNotes, setGen, setGens, mountGen, inGen, spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
+  return { onThisDay, openOnThisDay, mountOnThisDay, gensAll: gens, getGen, getGens, genSpan, genNote, genNotes, setGen, setGens, mountGen, inGen, spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
 })();
 </script>
 <!--/WEFT-WHO-->
@@ -1161,6 +1232,7 @@ async function loadData() {
   buildLaneView = function () { _buildLaneView(); markLens(); };
   WeftWho.mountLens(document.getElementById('lensSel'), markLens);
   // Generations: pick one and see how old they were in this year; years outside their lifetime fade back
+  WeftWho.mountOnThisDay(document.getElementById('otdBtn'), false);
   WeftWho.mountGen(document.getElementById('genSel'), () => { markLens(); updateGenNote(); });
   if (WeftWho.futureEvents().length) { const ab = document.getElementById('aheadBtn'); ab.style.display = ''; ab.addEventListener('click', () => WeftWho.openFutureList()); }
   WeftWho.mountSearch(document.getElementById('wsInput'), document.getElementById('wsList'));
