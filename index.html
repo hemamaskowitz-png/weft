@@ -127,7 +127,8 @@
   .mine-item .n { flex: 1; cursor: pointer; } .mine-item .n.on { color: #e8c878; } .mine-item small { color: #5a6a80; font-family: 'Space Mono', monospace; font-size: 0.55rem; }
   #mine .mine-item button { padding: 0.15rem 0.4rem; font-size: 0.65rem; margin: 0; }
   .mine-row { display: flex; gap: 0.4rem; align-items: center; } .mine-row input { flex: 1; }
-  #mine button.mine-add { border-color: #e8c878; color: #e8c878; white-space: nowrap; }
+  #mine button.mine-add { align-self: stretch; margin: 0.3rem 0 0; padding: 0 0.8rem; background: #e8c878; border-color: #e8c878; color: #0b1220; font-weight: 600; white-space: nowrap; }
+  #mine button.mine-add:hover { background: #f2d690; }
   .mine-msg { font-size: 0.72rem; color: #e8c878; min-height: 1em; margin: 0.35rem 0 0; } .mine-msg.warn { color: #f08a3c; }
   .mine-io { margin-top: 0.4rem; } .mine-imp { background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: var(--text); font-size: 0.72rem; padding: 0.35rem 0.6rem; border-radius: 7px; cursor: pointer; }
   @media (max-width: 600px) { #mine { top: auto; bottom: 150px; left: 0.6rem; right: 0.6rem; width: auto; max-height: 55vh; } }
