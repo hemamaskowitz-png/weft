@@ -12,7 +12,7 @@
 
 const DAILY_LIMIT = 3;          // submissions per email, and per network, per day
 const TRUSTED_AFTER = 3;        // a member's first 3 accepted additions are reviewed; after that they go straight in
-const LANES = ['politics','conflict','economics','law','space','physics','biology','earth','disasters','tech','transport','exploration','games','fineart','visualart','theatre','musicals','music','film','literature','architecture','fashion','food','religion','sport','people','society','language'];
+const LANES = ['politics','conflict','economics','law','space','physics','biology','earth','disasters','tech','transport','exploration','fineart','visualart','theatre','musicals','music','film','literature','architecture','fashion','food','religion','sport','people','society','language'];
 
 export default {
   async fetch(req, env) {
