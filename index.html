@@ -30,6 +30,7 @@
   #playBtn:hover { border-color: rgba(122,92,224,0.6); }
   .nav-row { display: flex; align-items: center; gap: 0.6rem; }
   .nav-row input { flex: 1; }
+  .nav-cap { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.12em; text-transform: uppercase; color: #7f8fa8; flex-shrink: 0; }  /* names the sliders, a backup for touch gestures */
   #help { position: fixed; bottom: 5.6rem; left: 1.3rem; font-family: 'Space Mono', monospace; font-size: 0.55rem; color: var(--dim); z-index: 5; pointer-events: none; }
   #tip { position: fixed; z-index: 10; background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0.7rem; pointer-events: none; opacity: 0; transition: opacity 0.1s; max-width: 260px; box-shadow: 0 6px 24px rgba(0,0,0,0.5); }
   #tip.on { opacity: 1; }
@@ -247,9 +248,10 @@
 <div id="nav">
   <div class="nav-time">
     <div class="nav-label"><span id="timeStart">—</span><b id="timeNow">—</b><span id="timeEnd">—</span></div>
-    <div class="nav-row"><button id="playBtn" aria-label="Play through time">&#9654;</button><input type="range" id="timeSlider" min="0" max="1000" value="500" aria-label="Move through time"></div>
+    <div class="nav-row"><span class="nav-cap">Time</span><button id="playBtn" aria-label="Play through time">&#9654;</button><input type="range" id="timeSlider" min="0" max="1000" value="500" aria-label="Move through time"></div>
   </div>
   <div class="nav-zoom">
+    <span class="nav-cap">Zoom</span>
     <span class="zoom-ico">+</span>
     <div class="zoom-track"><input type="range" id="zoomSlider" min="0" max="1000" value="400" aria-label="Zoom"></div>
     <span class="zoom-ico">&minus;</span>
