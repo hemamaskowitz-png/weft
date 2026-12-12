@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="theme-color" content="#080c14">
 <title>Weft 3D</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   :root { --bg:#080c14; --card:#131d2e; --border:rgba(255,255,255,0.08); --text:#c8d4e8; --dim:#5a6a80; --bright:#e8f0ff; }
-  html, body { height: 100%; background: var(--bg); color: var(--text); font-family: 'Space Grotesk', system-ui, sans-serif; overflow: hidden; }
+  html, body { height: 100%; background: var(--bg); color: var(--text); font-family: 'Space Grotesk', system-ui, sans-serif; overflow: hidden; touch-action: pan-x pan-y; }  /* pinching zooms the loom, never the page */
   @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap');
   #scene { position: fixed; inset: 0; }
   #hud { position: fixed; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; row-gap: 0.5rem; align-items: center; justify-content: space-between; padding: 0.8rem 1.2rem; pointer-events: none; z-index: 5; }
@@ -79,13 +79,13 @@
     #help { display: none; }
     #hud { flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0.7rem 0.6rem; }
     .hud-sub { display: none; }
-    .hud-search { padding: 0; order: 3; }
+    .hud-search { padding: 0; order: 3; flex: none; }  /* in a column, flex-basis would make the search box 240px tall */
     .era-bar { margin-left: 0; }
     .hud-search { min-width: 0; }
     .hud-search .ws-wrap { max-width: none; }
-    .era-bar { overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
-    .era-bar::-webkit-scrollbar { display: none; }
-    .era-btn, .hud-link { flex-shrink: 0; padding: 0.45rem 0.7rem; }
+    .era-bar { flex-wrap: wrap; gap: 0.3rem; }  /* every menu stays on screen: wrap rather than scroll sideways */
+    .era-btn, .hud-link { flex-shrink: 0; padding: 0.38rem 0.55rem; font-size: 0.6rem; }
+    .era-bar .lens-select { padding: 0.38rem 1.5rem 0.38rem 0.6rem; font-size: 0.6rem; max-width: 8.5rem; }
     #card { top: auto; bottom: 150px; right: 0.6rem; left: 0.6rem; width: auto; max-height: 50vh; }
   }
 
@@ -1073,6 +1073,7 @@ controls.minDistance = 25;
 // Touch: on the loom, one finger moves along it, two fingers pinch to zoom and twist/drag to turn it.
 // On the globe, one finger spins it as before.
 const COARSE = matchMedia('(pointer: coarse)').matches;
+if (COARSE) ['gesturestart', 'gesturechange'].forEach(t => document.addEventListener(t, e => e.preventDefault(), { passive: false }));
 if (COARSE) controls.zoomSpeed = 1.6;
 function setTouch() {
   controls.touches = mode === 'globe'
