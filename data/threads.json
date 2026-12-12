@@ -9246,6 +9246,311 @@
 "from": 23000,
 "type": "M",
 "why": "Claude helped build Weft."
+},
+"50011-50040": {
+"from": 50011,
+"type": "L",
+"why": "Michelangelo's block of marble became David."
+},
+"50080-50120": {
+"from": 50080,
+"type": "L",
+"why": "Michelangelo spent four years painting the ceiling."
+},
+"50032-50061": {
+"from": 50032,
+"type": "L",
+"why": "Pope Julius II rebuilt St Peter's with Bramante."
+},
+"50032-50080": {
+"from": 50032,
+"type": "L",
+"why": "Julius II commissioned the Sistine ceiling."
+},
+"50061-50073": {
+"from": 50061,
+"type": "L",
+"why": "Indulgences were sold to pay for the new St Peter's."
+},
+"50073-50135": {
+"from": 50073,
+"type": "L",
+"why": "Leo X carried on selling indulgences for St Peter's."
+},
+"50135-50170": {
+"from": 50135,
+"type": "L",
+"why": "Leo X's indulgence campaign provoked the Ninety-five Theses."
+},
+"50051-50170": {
+"from": 50051,
+"type": "L",
+"why": "The monk Luther became the reformer."
+},
+"50170-50211": {
+"from": 50170,
+"type": "L",
+"why": "Luther's theses led to his trial at Worms."
+},
+"50211-50222": {
+"from": 50211,
+"type": "L",
+"why": "In hiding after Worms, Luther translated the New Testament."
+},
+"50163-50170": {
+"from": 50163,
+"type": "E",
+"why": "Erasmus's Greek text and Luther's challenge."
+},
+"50170-50240": {
+"from": 50170,
+"type": "L",
+"why": "Luther's ideas fed the peasants' demands."
+},
+"50170-50194": {
+"from": 50170,
+"type": "E",
+"why": "Reform spread from Wittenberg to Zürich."
+},
+"50163-50242": {
+"from": 50163,
+"type": "E",
+"why": "Erasmus, from ally of reform to Luther's critic."
+},
+"50000-50002": {
+"from": 50000,
+"type": "E",
+"why": "The Portuguese pushed round Africa: Dias first, Cabral after."
+},
+"50002-50022": {
+"from": 50002,
+"type": "L",
+"why": "Dias's route round the Cape opened the way to India."
+},
+"50022-50050": {
+"from": 50022,
+"type": "L",
+"why": "Portugal's raids led to a viceroy and forts along the coasts."
+},
+"50082-50091": {
+"from": 50082,
+"type": "L",
+"why": "Portugal answered defeat at Chaul by winning at Diu."
+},
+"50091-50100": {
+"from": 50091,
+"type": "L",
+"why": "Control of the sea let Portugal take Goa."
+},
+"50100-50110": {
+"from": 50100,
+"type": "L",
+"why": "From Goa, Albuquerque took Malacca."
+},
+"50110-50125": {
+"from": 50110,
+"type": "L",
+"why": "From Malacca the Portuguese reached the Spice Islands."
+},
+"50110-50172": {
+"from": 50110,
+"type": "L",
+"why": "From Malacca the Portuguese sailed on to China."
+},
+"50020-50060": {
+"from": 50020,
+"type": "E",
+"why": "Columbus's last voyage and his death."
+},
+"50014-50070": {
+"from": 50014,
+"type": "L",
+"why": "Vespucci's voyages gave the continent its name."
+},
+"50130-50190": {
+"from": 50130,
+"type": "L",
+"why": "Balboa's sight of the Pacific led to Magellan's voyage."
+},
+"50190-50203": {
+"from": 50190,
+"type": "L",
+"why": "Magellan found the passage into the Pacific."
+},
+"50203-50212": {
+"from": 50203,
+"type": "L",
+"why": "Magellan crossed the Pacific and died in the Philippines."
+},
+"50212-50220": {
+"from": 50212,
+"type": "L",
+"why": "Elcano brought the survivors home."
+},
+"50125-50190": {
+"from": 50125,
+"type": "L",
+"why": "The Spice Islands were Magellan's goal."
+},
+"50021-50191": {
+"from": 50021,
+"type": "L",
+"why": "Cortés reached Moctezuma's capital."
+},
+"50173-50183": {
+"from": 50173,
+"type": "L",
+"why": "Each voyage along Mexico's coast brought news of the Aztec Empire."
+},
+"50183-50191": {
+"from": 50183,
+"type": "L",
+"why": "Grijalva's reports sent Cortés to Mexico."
+},
+"50191-50202": {
+"from": 50191,
+"type": "L",
+"why": "The Spanish were driven out after Moctezuma's death."
+},
+"50202-50210": {
+"from": 50202,
+"type": "L",
+"why": "The Spanish returned to besiege the city."
+},
+"50210-50243": {
+"from": 50210,
+"type": "L",
+"why": "After the conquest, friars came to convert."
+},
+"50210-50232": {
+"from": 50210,
+"type": "L",
+"why": "From Mexico, the conquest moved south to Guatemala."
+},
+"50013-50112": {
+"from": 50013,
+"type": "E",
+"why": "Spanish rule over the Taíno, and the first protest against it."
+},
+"50112-50122": {
+"from": 50112,
+"type": "L",
+"why": "Montesinos's sermon led to the Laws of Burgos."
+},
+"50013-50113": {
+"from": 50013,
+"type": "E",
+"why": "The Spanish conquest of the Caribbean."
+},
+"50010-50140": {
+"from": 50010,
+"type": "L",
+"why": "Shah Ismail's Shia state fought the Ottomans."
+},
+"50121-50140": {
+"from": 50121,
+"type": "L",
+"why": "Selim defeated Ismail at Chaldiran."
+},
+"50121-50162": {
+"from": 50121,
+"type": "L",
+"why": "Selim turned on the Mamluks."
+},
+"50162-50171": {
+"from": 50162,
+"type": "L",
+"why": "After Syria, Egypt fell."
+},
+"50200-50213": {
+"from": 50200,
+"type": "L",
+"why": "Suleiman's first campaign took Belgrade."
+},
+"50200-50221": {
+"from": 50200,
+"type": "L",
+"why": "Suleiman took Rhodes."
+},
+"50001-50193": {
+"from": 50001,
+"type": "L",
+"why": "The boy born in Ghent became emperor."
+},
+"50164-50193": {
+"from": 50164,
+"type": "L",
+"why": "Charles inherited Spain, then bought the imperial crown."
+},
+"50072-50131": {
+"from": 50072,
+"type": "E",
+"why": "Machiavelli's model prince."
+},
+"50030-50192": {
+"from": 50030,
+"type": "L",
+"why": "Leonardo began the Mona Lisa and died in France."
+},
+"50103-50205": {
+"from": 50103,
+"type": "E",
+"why": "Raphael's career and his early death."
+},
+"50031-50123": {
+"from": 50031,
+"type": "E",
+"why": "Gunpowder changing warfare in the Italian Wars."
+},
+"50123-50150": {
+"from": 50123,
+"type": "E",
+"why": "Battles of the Italian Wars."
+},
+"50150-50223": {
+"from": 50150,
+"type": "E",
+"why": "Battles of the Italian Wars."
+},
+"50223-50244": {
+"from": 50223,
+"type": "E",
+"why": "Battles of the Italian Wars."
+},
+"50044-50114": {
+"from": 50044,
+"type": "E",
+"why": "Italy's wars over Naples and Milan."
+},
+"50204-50230": {
+"from": 50204,
+"type": "L",
+"why": "Sweden's rising against Christian II led to Gustav Vasa."
+},
+"50021-50210": {
+"from": 50021,
+"type": "E",
+"why": "Moctezuma's empire, from its height to its fall."
+},
+"50041-50164": {
+"from": 50041,
+"type": "E",
+"why": "The Catholic Monarchs' deaths."
+},
+"50190-50220": {
+"from": 50190,
+"type": "E",
+"why": "Magellan's voyage."
+},
+"50130-50195": {
+"from": 50130,
+"type": "L",
+"why": "Balboa's crossing led to Panama City."
+},
+"50195-50224": {
+"from": 50195,
+"type": "L",
+"why": "From Panama, ships sailed south towards Peru."
 }
 }
 }
