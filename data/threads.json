@@ -9551,6 +9551,356 @@
 "from": 50195,
 "type": "L",
 "why": "From Panama, ships sailed south towards Peru."
+},
+"50170-50254": {
+"from": 50170,
+"type": "L",
+"why": "Luther's challenge opened the door to more radical reformers."
+},
+"50240-50251": {
+"from": 50240,
+"type": "L",
+"why": "The Peasants' War ended in slaughter at Frankenhausen."
+},
+"50150-50250": {
+"from": 50150,
+"type": "E",
+"why": "France and the empire fighting over Italy."
+},
+"50250-50270": {
+"from": 50250,
+"type": "L",
+"why": "Charles V's unpaid armies, victorious at Pavia, sacked Rome."
+},
+"50042-50260": {
+"from": 50042,
+"type": "L",
+"why": "Babur, master of Kabul, invaded India."
+},
+"50260-50272": {
+"from": 50260,
+"type": "L",
+"why": "After Panipat, Babur secured north India at Khanwa."
+},
+"50272-50301": {
+"from": 50272,
+"type": "L",
+"why": "Babur's son inherited his new empire."
+},
+"50301-50390": {
+"from": 50301,
+"type": "L",
+"why": "Humayun lost to Sher Shah."
+},
+"50390-50402": {
+"from": 50390,
+"type": "L",
+"why": "Sher Shah drove Humayun out of India."
+},
+"50402-50454": {
+"from": 50402,
+"type": "E",
+"why": "Sher Shah's short reign."
+},
+"50213-50261": {
+"from": 50213,
+"type": "L",
+"why": "From Belgrade, Suleiman marched into Hungary."
+},
+"50261-50290": {
+"from": 50261,
+"type": "L",
+"why": "After Mohács, Suleiman reached Vienna."
+},
+"50290-50324": {
+"from": 50290,
+"type": "E",
+"why": "Suleiman's campaigns towards Vienna."
+},
+"50261-50411": {
+"from": 50261,
+"type": "L",
+"why": "Hungary's defeat led to Ottoman rule in Buda."
+},
+"50221-50302": {
+"from": 50221,
+"type": "L",
+"why": "Driven from Rhodes, the Knights were given Malta."
+},
+"50222-50262": {
+"from": 50222,
+"type": "E",
+"why": "Bibles in the language of the people."
+},
+"50262-50354": {
+"from": 50262,
+"type": "L",
+"why": "Tyndale's work fed the first complete English Bible."
+},
+"50262-50365": {
+"from": 50262,
+"type": "L",
+"why": "Tyndale was executed for his translation."
+},
+"50354-50394": {
+"from": 50354,
+"type": "L",
+"why": "English Bibles led to the Great Bible in every church."
+},
+"50211-50292": {
+"from": 50211,
+"type": "L",
+"why": "Lutheran princes protested at Speyer."
+},
+"50292-50300": {
+"from": 50292,
+"type": "L",
+"why": "The Protestants set out their faith at Augsburg."
+},
+"50300-50313": {
+"from": 50300,
+"type": "L",
+"why": "Protestant princes allied for defence."
+},
+"50313-50460": {
+"from": 50313,
+"type": "L",
+"why": "The emperor went to war with the League."
+},
+"50460-50472": {
+"from": 50460,
+"type": "L",
+"why": "The war ended at Mühlberg."
+},
+"50472-50483": {
+"from": 50472,
+"type": "L",
+"why": "Victory let Charles V impose the Interim."
+},
+"50194-50291": {
+"from": 50194,
+"type": "L",
+"why": "Zwingli and Luther failed to agree at Marburg."
+},
+"50194-50314": {
+"from": 50194,
+"type": "L",
+"why": "Zwingli died fighting at Kappel."
+},
+"50093-50361": {
+"from": 50093,
+"type": "L",
+"why": "Calvin set out Protestant belief."
+},
+"50361-50410": {
+"from": 50361,
+"type": "L",
+"why": "Calvin built his church in Geneva."
+},
+"50271-50320": {
+"from": 50271,
+"type": "L",
+"why": "The Inca civil war left the empire open to Pizarro."
+},
+"50224-50320": {
+"from": 50224,
+"type": "L",
+"why": "Rumours of Peru sent Pizarro south."
+},
+"50320-50330": {
+"from": 50320,
+"type": "L",
+"why": "Atahualpa was executed despite his ransom."
+},
+"50330-50335": {
+"from": 50330,
+"type": "L",
+"why": "With the emperor dead, Pizarro took Cusco."
+},
+"50335-50364": {
+"from": 50335,
+"type": "L",
+"why": "Manco Inca rose against the Spanish."
+},
+"50335-50352": {
+"from": 50335,
+"type": "L",
+"why": "Pizarro founded a new capital on the coast."
+},
+"50364-50383": {
+"from": 50364,
+"type": "L",
+"why": "The conquerors turned on each other."
+},
+"50383-50413": {
+"from": 50383,
+"type": "L",
+"why": "Almagro's supporters killed Pizarro."
+},
+"50420-50481": {
+"from": 50420,
+"type": "L",
+"why": "The New Laws sparked Gonzalo Pizarro's revolt."
+},
+"50122-50370": {
+"from": 50122,
+"type": "L",
+"why": "Laws and papal teaching against Native slavery."
+},
+"50370-50420": {
+"from": 50370,
+"type": "L",
+"why": "Papal teaching led to Spain's New Laws."
+},
+"50210-50310": {
+"from": 50210,
+"type": "E",
+"why": "Mexico after the conquest."
+},
+"50210-50455": {
+"from": 50210,
+"type": "L",
+"why": "Conquest and disease devastated Mexico."
+},
+"50331-50340": {
+"from": 50331,
+"type": "L",
+"why": "Henry VIII's marriage led to the break with Rome."
+},
+"50331-50332": {
+"from": 50331,
+"type": "L",
+"why": "Henry and Anne's daughter Elizabeth."
+},
+"50340-50360": {
+"from": 50340,
+"type": "L",
+"why": "As head of the Church, Henry closed the monasteries."
+},
+"50340-50350": {
+"from": 50340,
+"type": "L",
+"why": "More refused to accept Henry as head of the Church."
+},
+"50131-50273": {
+"from": 50131,
+"type": "E",
+"why": "Machiavelli's book and his death."
+},
+"50360-50403": {
+"from": 50360,
+"type": "E",
+"why": "Thomas Cromwell's rise and fall."
+},
+"50371-50470": {
+"from": 50371,
+"type": "L",
+"why": "Jane Seymour's son became king."
+},
+"50470-50490": {
+"from": 50470,
+"type": "L",
+"why": "Edward VI's government brought in the Prayer Book."
+},
+"50490-50493": {
+"from": 50490,
+"type": "L",
+"why": "The new services sparked a rebellion in the west."
+},
+"50341-50401": {
+"from": 50341,
+"type": "L",
+"why": "The vows at Montmartre led to papal approval."
+},
+"50401-50480": {
+"from": 50401,
+"type": "E",
+"why": "Ignatius's Jesuits."
+},
+"50450-50483": {
+"from": 50450,
+"type": "E",
+"why": "Catholic and imperial answers to the Reformation."
+},
+"50384-50422": {
+"from": 50384,
+"type": "E",
+"why": "Popes fighting heresy."
+},
+"50125-50293": {
+"from": 50125,
+"type": "L",
+"why": "Both crowns claimed the Spice Islands."
+},
+"50140-50344": {
+"from": 50140,
+"type": "L",
+"why": "The Ottomans kept fighting Persia, taking Baghdad."
+},
+"50200-50380": {
+"from": 50200,
+"type": "E",
+"why": "Suleiman's navy under Barbarossa."
+},
+"50351-50380": {
+"from": 50351,
+"type": "E",
+"why": "War with Barbarossa's fleets."
+},
+"50294-50433": {
+"from": 50294,
+"type": "L",
+"why": "Ethiopia was saved at Wayna Daga."
+},
+"50014-50304": {
+"from": 50014,
+"type": "E",
+"why": "Portugal and Brazil."
+},
+"50304-50323": {
+"from": 50304,
+"type": "L",
+"why": "The expedition founded São Vicente."
+},
+"50323-50491": {
+"from": 50323,
+"type": "L",
+"why": "Brazil got a capital."
+},
+"50000-50304": {
+"from": 50000,
+"type": "E",
+"why": "Portugal's claim to Brazil."
+},
+"50451-50462": {
+"from": 50451,
+"type": "E",
+"why": "Silver mines of the Spanish Americas."
+},
+"50303-50471": {
+"from": 50303,
+"type": "L",
+"why": "Ivan was crowned the first tsar."
+},
+"50303-50334": {
+"from": 50303,
+"type": "L",
+"why": "Ivan IV inherited at three."
+},
+"50431-50444": {
+"from": 50431,
+"type": "E",
+"why": "Basel's printers published the new science."
+},
+"50144-50430": {
+"from": 50144,
+"type": "L",
+"why": "Copernicus's outline became his book."
+},
+"50192-50281": {
+"from": 50192,
+"type": "E",
+"why": "Dürer and Leonardo."
 }
 }
 }
