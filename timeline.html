@@ -1472,8 +1472,9 @@ function buildLaneView() {
     const active = activeFilters.has(key);
     const evs = active ? eventsForYear(currentYear).filter(e =>
       e.domain === key && (zoomedMonth === null || e.month === zoomedMonth + 1)) : [];
+    if (!evs.length) return;   // lanes that are switched off or empty this year fall away, so the rest fit
     const lane = document.createElement('div');
-    lane.className = 'lane' + (evs.length ? '' : ' lane-empty');
+    lane.className = 'lane';
     const lc = document.createElement('div'); lc.className = 'lane-label-col';
     lc.innerHTML = `<span class="lane-icon" title="${d.label}">${d.icon}</span><span class="lane-name" style="color:${d.color}">${d.label}</span>`;
     lane.appendChild(lc);
