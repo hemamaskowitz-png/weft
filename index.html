@@ -45,6 +45,8 @@
   .card-dom { display: flex; align-items: center; gap: 0.4rem; font-family: 'Space Mono', monospace; font-size: 0.58rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.4rem; }
   .card-title { font-size: 1.05rem; font-weight: 600; color: var(--bright); line-height: 1.3; }
   .card-date { font-family: 'Space Mono', monospace; font-size: 0.58rem; color: var(--dim); margin: 0.25rem 0 0.7rem; }
+  .card-gen { font-size: 0.78rem; color: #e8c878; margin: -0.2rem 0 0.6rem; }
+  .card-gen:empty { display: none; }
   .card-body { font-size: 0.78rem; line-height: 1.6; }
   .report-link { display: inline-block; margin: 0.8rem 0 0 0.8rem; font-family: 'Space Mono', monospace; font-size: 0.58rem; color: var(--dim); text-decoration: none; }
   .report-link:hover { text-decoration: underline; }
@@ -97,7 +99,7 @@
     .hud-search { min-width: 0; }
     .era-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem; margin-left: 0; }
     .era-bar > *, #eraBtns > * { width: 100%; text-align: center; margin-right: 0 !important; box-sizing: border-box; }
-    #modeBtn, #thrBtn, #lensSel, #centSel { grid-column: span 2; }
+    #modeBtn, #thrBtn, #lensSel, #centSel, #genSel { grid-column: span 2; }
     .era-btn, .hud-link { padding: 0.32rem 0.4rem; font-size: 0.58rem; }
     #nav { left: 190px; right: 0.5rem; bottom: 0.4rem; justify-content: flex-end; }
     .nav-time { flex: 1; max-width: none; width: auto; padding: 0.45rem 0.8rem 0.55rem; }
@@ -185,6 +187,7 @@
     <button class="era-btn mode" id="modeBtn">&#9711; Globe</button>
     <button class="era-btn thr" id="thrBtn" title="Key threads: direct links within 50 years. All threads: every link, including echoes and long ones.">&#12336; Key threads</button>
     <select class="lens-select" id="lensSel"></select>
+    <select class="lens-select gen-select" id="genSel"></select>
     <span id="eraBtns" style="display:contents"></span>
     <a class="hud-link" id="to2d" href="timeline.html">2D &rarr;</a>
     <button class="era-btn" id="helpBtn" aria-label="How Weft works" title="How Weft works">?</button>
@@ -229,7 +232,7 @@
     <div class="intro-step">
       <div class="intro-kicker">Find your way</div>
       <h2>Wander, then follow a thread</h2>
-      <p>On a computer, drag to turn, scroll to zoom and right-drag to move. On a phone, drag one finger to move along the loom, pinch to zoom and drag or twist two fingers to turn it. The century menu at the top jumps between centuries, and Today brings you back; the Globe shows where things happened.</p>
+      <p>On a computer, drag to turn, scroll to zoom and right-drag to move. On a phone, drag one finger to move along the loom, pinch to zoom and drag or twist two fingers to turn it. The century menu at the top jumps between centuries, and Today brings you back; the Globe shows where things happened. Pick a generation from the Generations menu to see its lifetime under the loom, and how old they were for each event.</p>
       <p>Click anything to read its story. Weft is a map of how things connect, not the last word — every card links out so you can read further.</p>
       <p class="soft intro-phone">Tip: turn your phone sideways for the widest view.</p>
     </div>
@@ -263,6 +266,7 @@
   <div class="card-dom"><span id="cDomIcon"></span><span id="cDomLabel"></span></div>
   <div class="card-title" id="cTitle"></div>
   <div class="card-date" id="cDate"></div>
+  <div class="card-gen" id="cGen"></div>
   <div class="card-body" id="cBody"></div>
   <a class="card-link" id="cWiki" target="_blank" rel="noopener">&rarr; Wikipedia</a>
   <a class="report-link" id="cReport" target="_blank" rel="noopener">Report an error</a>
@@ -870,6 +874,7 @@ window.WeftWho = (() => {
     parts.forEach(p => { if (!p) return; out.events.push(...p.events); Object.assign(out.people, p.people); Object.assign(out.places, p.places); });
     out.holidays = m.holidays ? ((await get(m.holidays).catch(() => null)) || {}).holidays || [] : [];
     out.spans = m.spans ? ((await get(m.spans).catch(() => null)) || {}).spans || [] : [];
+    out.generations = m.generations ? ((await get(m.generations).catch(() => null)) || {}).sets || {} : {};
     out.future = { events: [], kinds: {} };
     if (m.future) { const fu = await get(m.future).catch(() => null); if (fu) { out.future = fu; Object.entries(fu.places || {}).forEach(([k, v]) => { if (!out.places[k]) out.places[k] = v; }); } }
     out.threadWhy = m.threads ? ((await get(m.threads).catch(() => null)) || {}).threads || {} : {};
@@ -949,7 +954,40 @@ window.WeftWho = (() => {
     return null;
   }
   function lensLabel(key) { for (const r of D.regions || []) { if (r.key === key) return r.label; const s = r.subs.find(s => s.key === key); if (s) return s.label; } return ''; }
-  function inLens(e) { return !lensSubs || regionsOf(e).some(s => lensSubs.has(s)); }
+  // ── Generations: pick one and its lifetime lights up; events outside it dim like a region lens ──
+  let genKey = ''; const genFns = [];
+  function gens() { return ((D && D.generations) || {}).global || []; }
+  function getGen() { return gens().find(g => g.key === genKey) || null; }
+  // born from..to; most have died somewhere between 75 and 105 years after the last birth year (approximate)
+  function genSpan(g) { return { from: g.from, birthEnd: g.to + 1, fadeStart: g.to + 75, fadeEnd: g.to + 105 }; }
+  function evYear(e) { return e.year + ((e.month || 7) - 1) / 12; }
+  function inGen(e) { const g = getGen(); if (!g) return true; const y = evYear(e), sp = genSpan(g); return y >= sp.from && y <= sp.fadeEnd; }
+  function genNote(e) {
+    const g = getGen(); if (!g || !e || e.year == null) return '';
+    const y = e.year, sp = genSpan(g), who = g.short, Who = who.charAt(0).toUpperCase() + who.slice(1);
+    if (y < g.from || y > sp.fadeEnd) return '';
+    const fut = y > new Date().getFullYear();
+    if (y <= g.to) return y === g.from ? `The first ${who} were being born.` : `The oldest ${who} ${fut ? 'will be' : 'were'} about ${y - g.from}; the youngest ${fut ? 'won’t be born yet' : 'weren’t born yet'}.`;
+    return `${Who} ${fut ? 'will be' : 'were'} about ${y - g.to} to ${y - g.from}.`;
+  }
+  function setGen(key) {
+    genKey = gens().some(g => g.key === key) ? key : '';
+    try { sessionStorage.setItem('weft-gen', genKey); } catch (x) {}
+    document.querySelectorAll('.gen-select').forEach(s => { s.value = genKey; s.classList.toggle('on', !!genKey); });
+    genFns.forEach(f => f(genKey));
+  }
+  function mountGen(sel, onChange) {
+    if (onChange) genFns.push(onChange);
+    if (!gens().length) { sel.style.display = 'none'; return; }
+    const opt = (v, t) => { const o = document.createElement('option'); o.value = v; o.textContent = t; return o; };
+    sel.innerHTML = ''; sel.appendChild(opt('', 'Generations'));
+    gens().forEach(g => sel.appendChild(opt(g.key, `${g.name} (${g.from}–${String(g.to).slice(2)})`)));
+    sel.setAttribute('aria-label', 'Show one generation’s lifetime');
+    sel.addEventListener('change', () => setGen(sel.value));
+    let start = ''; try { start = sessionStorage.getItem('weft-gen') || ''; } catch (x) {}
+    setGen(start);
+  }
+  function inLens(e) { return (!lensSubs || regionsOf(e).some(s => lensSubs.has(s))) && inGen(e); }
   function setLens(key) {
     lensSubs = lensSet(key); lensKey = lensSubs ? key : '';
     try { sessionStorage.setItem('weft-lens', lensKey); } catch (x) {}
@@ -982,7 +1020,7 @@ window.WeftWho = (() => {
   }
   function getLens() { return lensKey; }
 
-  return { spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
+  return { getGen, genSpan, genNote, setGen, mountGen, inGen, spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
 })();
 </script>
 <!--/WEFT-WHO-->
@@ -1213,8 +1251,48 @@ function build() {
   buildSpans(laneYZ);
   buildMine(posById);
   buildFuture(posById, laneYZ);
+  buildGenBand();
   applyLens();
   if (typeof drawLife === 'function') drawLife();
+}
+
+// ── GENERATIONS ────────────────────────────────────────────────────────────────
+// A chosen generation's lifetime lies under the loom as a soft gold floor: strongest over the years they
+// were born, lighter while they live, fading out over the decades when most of them have died.
+let genBand = null;
+function buildGenBand() {
+  if (genBand) { genBand.parent && genBand.parent.remove(genBand); genBand.traverse(o => { if (o.material) { o.material.map && o.material.map.dispose(); o.material.dispose(); } if (o.geometry) o.geometry.dispose(); }); genBand = null; }
+  const g = WeftWho.getGen(); if (!g) return;
+  const sp = WeftWho.genSpan(g);
+  const t0 = Math.max(sp.from, T0), t1 = Math.min(sp.fadeEnd, TNOW);
+  if (t1 <= t0) return;
+  const x0 = xOfT(t0), x1 = xOfT(t1), w = Math.max(2, x1 - x0);
+  const c = document.createElement('canvas'); c.width = 1024; c.height = 1;
+  const cx = c.getContext('2d'), img = cx.createImageData(1024, 1);
+  for (let i = 0; i < 1024; i++) {
+    const t = tOfX(x0 + w * (i + 0.5) / 1024);
+    let a = t < sp.birthEnd ? 0.26 : 0.11;
+    if (t < sp.from + 1.5) a *= Math.max(0, (t - sp.from) / 1.5);                 // soft start
+    if (t > sp.fadeStart) a *= Math.max(0, 1 - (t - sp.fadeStart) / (sp.fadeEnd - sp.fadeStart));
+    img.data[i * 4] = img.data[i * 4 + 1] = img.data[i * 4 + 2] = 255; img.data[i * 4 + 3] = Math.round(a * 255);
+  }
+  cx.putImageData(img, 0, 0);
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+  const depth = DEPTH + 60, y = -STAGGER * 1.35 - 26;
+  const geo = new THREE.PlaneGeometry(w, depth); geo.rotateX(-Math.PI / 2);
+  const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tex, color: 0xe8c878, transparent: true, depthWrite: false, side: THREE.DoubleSide }));
+  mesh.position.set(x0 + w / 2, y, -DEPTH / 2);
+  genBand = new THREE.Group(); genBand.add(mesh);
+  // a fine line where the last of them is born: from here on, the whole generation is alive
+  const xb = xOfT(Math.min(sp.birthEnd, TNOW));
+  if (sp.birthEnd < TNOW) {
+    const lg = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(xb, y + 0.5, 30), new THREE.Vector3(xb, y + 0.5, -DEPTH - 30)]);
+    genBand.add(new THREE.Line(lg, new THREE.LineBasicMaterial({ color: 0xe8c878, transparent: true, opacity: 0.45 })));
+  }
+  const lab = textSprite(`${g.name} \u00b7 born ${g.from}\u2013${g.to}`, { size: 26, color: '#e8c878' });
+  lab.position.set(x0 + lab.scale.x / 2 + 6, y + 10, 40); genBand.add(lab);
+  genBand.visible = mode !== 'globe';
+  world.add(genBand);
 }
 
 // ── MY WEFT ────────────────────────────────────────────────────────────────────
@@ -1423,7 +1501,7 @@ try { showAllThreads = localStorage.getItem('weft-threads') === 'all'; } catch (
 const QUIET = 0.035;
 let litMeshes = [];
 function refreshThreads() {
-  const on = !!WeftWho.getLens(), lit = currentFocusId || previewId;
+  const lensOn = !!WeftWho.getLens(), on = lensOn || !!WeftWho.getGen(), lit = currentFocusId || previewId;
   threadLines.forEach(l => {
     if (l === selectedThread || l === hoveredThread) return;
     const [a, b] = l.userData.thread, ia = WeftWho.inLens(a), ib = WeftWho.inLens(b);
@@ -1431,7 +1509,8 @@ function refreshThreads() {
     let op;
     if (lit != null) op = (a.id === lit || b.id === lit) ? (currentFocusId ? 0.95 : 0.7) : (shown ? Math.min(0.08, l.userData.baseOp) : 0);
     else if (!shown) op = 0;
-    else op = !on ? l.userData.baseOp : (ia && ib) ? Math.max(0.55, l.userData.baseOp) : (ia || ib) ? Math.max(0.3, l.userData.baseOp) : 0.015;
+    // a region lens brightens its own threads; a generation only dims what lies outside its lifetime
+    else op = !on ? l.userData.baseOp : (ia && ib) ? (lensOn ? Math.max(0.55, l.userData.baseOp) : l.userData.baseOp) : (ia || ib) ? (lensOn ? Math.max(0.3, l.userData.baseOp) : l.userData.baseOp * 0.5) : 0.015;
     l.material.opacity = op;
   });
   spanGroups.forEach(g => { g.visible = lit != null && g.userData.events.has(lit); });
@@ -1668,6 +1747,7 @@ function openCard(ev) {
   const dl = document.getElementById('cDomLabel'); dl.textContent = d.label; dl.style.color = d.color;
   document.getElementById('cTitle').textContent = ev.title;
   document.getElementById('cDate').textContent = WeftWho.fmtEvDate(ev);
+  document.getElementById('cGen').textContent = WeftWho.genNote(ev);
   document.getElementById('cBody').textContent = ev.body;
   const im = document.getElementById('cImg'); im.innerHTML = ''; im.style.display = 'none';
   WeftWho.image(ev).then(pic => {
@@ -2264,6 +2344,7 @@ setShowAll(showAllThreads);
     });
     WeftWho.mountSearch(document.getElementById('wsInput'), document.getElementById('wsList'), { onFuture: id => goAhead(id) });
     WeftWho.mountLens(document.getElementById('lensSel'), () => { applyLens(); if (mode === 'globe') updateGlobeTime(true); });
+    WeftWho.mountGen(document.getElementById('genSel'), () => { buildGenBand(); applyLens(); if (mode === 'globe') updateGlobeTime(true); if (currentFocusId != null) { const e = ALL_EVENTS.find(x => x.id === currentFocusId); if (e) document.getElementById('cGen').textContent = WeftWho.genNote(e); } });
     build();
     makeEraButtons();
     // a link can ask for a moment: ?year=1985

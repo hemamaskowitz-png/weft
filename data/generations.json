@@ -1,0 +1,16 @@
+{
+ "note": "Birth years for the commonly used generation names. They are labels from (mostly American) researchers, not hard facts: sources disagree by a few years. Lifetimes are approximate.",
+ "sets": {
+  "global": [
+   {"key": "lost", "name": "Lost Generation", "short": "the Lost Generation", "from": 1883, "to": 1900, "source": "Strauss and Howe", "wiki": "https://en.wikipedia.org/wiki/Lost_Generation"},
+   {"key": "greatest", "name": "Greatest Generation", "short": "the Greatest Generation", "from": 1901, "to": 1927, "source": "Pew Research Center", "wiki": "https://en.wikipedia.org/wiki/Greatest_Generation"},
+   {"key": "silent", "name": "Silent Generation", "short": "the Silent Generation", "from": 1928, "to": 1945, "source": "Pew Research Center", "wiki": "https://en.wikipedia.org/wiki/Silent_Generation"},
+   {"key": "boomers", "name": "Baby Boomers", "short": "Boomers", "from": 1946, "to": 1964, "source": "Pew Research Center", "wiki": "https://en.wikipedia.org/wiki/Baby_boomers"},
+   {"key": "genx", "name": "Gen X", "short": "Gen X", "from": 1965, "to": 1980, "source": "Pew Research Center", "wiki": "https://en.wikipedia.org/wiki/Generation_X"},
+   {"key": "millennials", "name": "Millennials", "short": "Millennials", "from": 1981, "to": 1996, "source": "Pew Research Center", "wiki": "https://en.wikipedia.org/wiki/Millennials"},
+   {"key": "genz", "name": "Gen Z", "short": "Gen Z", "from": 1997, "to": 2012, "source": "Pew Research Center", "wiki": "https://en.wikipedia.org/wiki/Generation_Z"},
+   {"key": "alpha", "name": "Gen Alpha", "short": "Gen Alpha", "from": 2013, "to": 2024, "source": "Follows Pew's end of Gen Z; McCrindle, who named them, starts them in 2010", "wiki": "https://en.wikipedia.org/wiki/Generation_Alpha"},
+   {"key": "beta", "name": "Gen Beta", "short": "Gen Beta", "from": 2025, "to": 2039, "source": "McCrindle", "wiki": "https://en.wikipedia.org/wiki/Generation_Beta"}
+  ]
+ }
+}

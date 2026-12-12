@@ -143,6 +143,7 @@
   .modal-domain-icon { font-size: 0.9rem; }
   .modal-domain-label { font-family: 'Space Mono', monospace; font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; }
   .modal-title { font-size: 1.1rem; font-weight: 600; color: var(--text-bright); line-height: 1.3; margin-bottom: 0.3rem; }
+  .modal-gen { font-size: 0.78rem; color: #e8c878; margin: -0.4rem 0 0.8rem; }
   .modal-date { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: var(--text-dim); margin-bottom: 0.8rem; }
   .modal-text { font-size: 0.82rem; line-height: 1.65; color: var(--text); }
   .modal-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
@@ -245,6 +246,7 @@
       <p>Tap any event &middot; Filter by domain</p>
     </div>
   </header>
+  <div class="gen-note" id="genNote"></div>
 
   <div class="controls">
     <div class="slider-wrap">
@@ -254,6 +256,7 @@
     </div>
     <select class="jump-select" id="jumpYear"></select>
     <select class="lens-select" id="lensSel"></select>
+    <select class="lens-select gen-select" id="genSel"></select>
     <button class="ahead-btn" id="aheadBtn" style="display:none" title="Looking ahead: scheduled, projected, promised">Ahead &#8594;</button>
     <div class="view-toggle">
       <button class="toggle-btn active" id="btnSingleView">&#8212; Single</button>
@@ -314,6 +317,7 @@
       </div>
       <div class="modal-title" id="modalTitle"></div>
       <div class="modal-date" id="modalDate"></div>
+      <div class="modal-gen" id="modalGen" style="display:none"></div>
       <div class="modal-text" id="modalText"></div>
       <div class="modal-links" id="modalLinks"></div>
       <div class="src-row" id="modalSources"></div>
@@ -922,6 +926,7 @@ window.WeftWho = (() => {
     parts.forEach(p => { if (!p) return; out.events.push(...p.events); Object.assign(out.people, p.people); Object.assign(out.places, p.places); });
     out.holidays = m.holidays ? ((await get(m.holidays).catch(() => null)) || {}).holidays || [] : [];
     out.spans = m.spans ? ((await get(m.spans).catch(() => null)) || {}).spans || [] : [];
+    out.generations = m.generations ? ((await get(m.generations).catch(() => null)) || {}).sets || {} : {};
     out.future = { events: [], kinds: {} };
     if (m.future) { const fu = await get(m.future).catch(() => null); if (fu) { out.future = fu; Object.entries(fu.places || {}).forEach(([k, v]) => { if (!out.places[k]) out.places[k] = v; }); } }
     out.threadWhy = m.threads ? ((await get(m.threads).catch(() => null)) || {}).threads || {} : {};
@@ -1001,7 +1006,40 @@ window.WeftWho = (() => {
     return null;
   }
   function lensLabel(key) { for (const r of D.regions || []) { if (r.key === key) return r.label; const s = r.subs.find(s => s.key === key); if (s) return s.label; } return ''; }
-  function inLens(e) { return !lensSubs || regionsOf(e).some(s => lensSubs.has(s)); }
+  // ── Generations: pick one and its lifetime lights up; events outside it dim like a region lens ──
+  let genKey = ''; const genFns = [];
+  function gens() { return ((D && D.generations) || {}).global || []; }
+  function getGen() { return gens().find(g => g.key === genKey) || null; }
+  // born from..to; most have died somewhere between 75 and 105 years after the last birth year (approximate)
+  function genSpan(g) { return { from: g.from, birthEnd: g.to + 1, fadeStart: g.to + 75, fadeEnd: g.to + 105 }; }
+  function evYear(e) { return e.year + ((e.month || 7) - 1) / 12; }
+  function inGen(e) { const g = getGen(); if (!g) return true; const y = evYear(e), sp = genSpan(g); return y >= sp.from && y <= sp.fadeEnd; }
+  function genNote(e) {
+    const g = getGen(); if (!g || !e || e.year == null) return '';
+    const y = e.year, sp = genSpan(g), who = g.short, Who = who.charAt(0).toUpperCase() + who.slice(1);
+    if (y < g.from || y > sp.fadeEnd) return '';
+    const fut = y > new Date().getFullYear();
+    if (y <= g.to) return y === g.from ? `The first ${who} were being born.` : `The oldest ${who} ${fut ? 'will be' : 'were'} about ${y - g.from}; the youngest ${fut ? 'won’t be born yet' : 'weren’t born yet'}.`;
+    return `${Who} ${fut ? 'will be' : 'were'} about ${y - g.to} to ${y - g.from}.`;
+  }
+  function setGen(key) {
+    genKey = gens().some(g => g.key === key) ? key : '';
+    try { sessionStorage.setItem('weft-gen', genKey); } catch (x) {}
+    document.querySelectorAll('.gen-select').forEach(s => { s.value = genKey; s.classList.toggle('on', !!genKey); });
+    genFns.forEach(f => f(genKey));
+  }
+  function mountGen(sel, onChange) {
+    if (onChange) genFns.push(onChange);
+    if (!gens().length) { sel.style.display = 'none'; return; }
+    const opt = (v, t) => { const o = document.createElement('option'); o.value = v; o.textContent = t; return o; };
+    sel.innerHTML = ''; sel.appendChild(opt('', 'Generations'));
+    gens().forEach(g => sel.appendChild(opt(g.key, `${g.name} (${g.from}–${String(g.to).slice(2)})`)));
+    sel.setAttribute('aria-label', 'Show one generation’s lifetime');
+    sel.addEventListener('change', () => setGen(sel.value));
+    let start = ''; try { start = sessionStorage.getItem('weft-gen') || ''; } catch (x) {}
+    setGen(start);
+  }
+  function inLens(e) { return (!lensSubs || regionsOf(e).some(s => lensSubs.has(s))) && inGen(e); }
   function setLens(key) {
     lensSubs = lensSet(key); lensKey = lensSubs ? key : '';
     try { sessionStorage.setItem('weft-lens', lensKey); } catch (x) {}
@@ -1034,7 +1072,7 @@ window.WeftWho = (() => {
   }
   function getLens() { return lensKey; }
 
-  return { spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
+  return { getGen, genSpan, genNote, setGen, mountGen, inGen, spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
 })();
 </script>
 <!--/WEFT-WHO-->
@@ -1077,6 +1115,8 @@ async function loadData() {
   renderNodes = function () { _renderNodes(); markLens(); };
   buildLaneView = function () { _buildLaneView(); markLens(); };
   WeftWho.mountLens(document.getElementById('lensSel'), markLens);
+  // Generations: pick one and see how old they were in this year; years outside their lifetime fade back
+  WeftWho.mountGen(document.getElementById('genSel'), () => { markLens(); updateGenNote(); });
   if (WeftWho.futureEvents().length) { const ab = document.getElementById('aheadBtn'); ab.style.display = ''; ab.addEventListener('click', () => WeftWho.openFutureList()); }
   WeftWho.mountSearch(document.getElementById('wsInput'), document.getElementById('wsList'));
 
@@ -1269,6 +1309,13 @@ function attachTooltip(node, ev) {
   node.addEventListener('mouseleave', () => document.getElementById('tooltip').classList.remove('visible'));
 }
 
+function updateGenNote() {
+  const el = document.getElementById('genNote'); if (!el || !window.WeftWho) return;
+  const g = WeftWho.getGen(), n = g ? WeftWho.genNote({ year: currentYear }) : '';
+  el.textContent = g ? (n ? currentYear + ': ' + n : `${g.name}: not alive in ${currentYear}`) : '';
+  el.classList.toggle('on', !!g);
+}
+
 // ── YEAR NAV ───────────────────────────────────────────────────────────────────
 function goToYear(y) {
   currentYear = y;
@@ -1277,6 +1324,7 @@ function goToYear(y) {
   document.getElementById('yearSlider').value = idx;
   document.getElementById('jumpYear').value = y;
   document.getElementById('yearLabel').textContent = y;
+  updateGenNote();
   document.getElementById('footerYear').textContent = y;
   document.getElementById('to3d').href = WeftWho.withLens('index.html?year=' + y);
   updateYearNavBtns();
@@ -1476,6 +1524,7 @@ function renderModal() {
   document.getElementById('modalDomainLabel').style.color = d.color;
   document.getElementById('modalTitle').textContent = ev.title;
   document.getElementById('modalDate').textContent = WeftWho.fmtEvDate(ev);
+  { const gn = WeftWho.genNote(ev), el = document.getElementById('modalGen'); el.textContent = gn; el.style.display = gn ? '' : 'none'; }
   document.getElementById('modalText').textContent = ev.body;
   const linksEl = document.getElementById('modalLinks'); linksEl.innerHTML = '';
   if (ev.wiki) {
