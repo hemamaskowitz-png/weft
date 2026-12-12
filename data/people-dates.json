@@ -1,1 +1,7417 @@
-{}
+{
+"Abbas_the_Great": {
+"born": "1571-01-27",
+"bornPrec": 11,
+"died": "1629-01-19",
+"diedPrec": 11,
+"julian": true
+},
+"Abbie_Hoffman": {
+"born": "1936-11-30",
+"bornPrec": 11,
+"died": "1989-04-12",
+"diedPrec": 11,
+"julian": false
+},
+"Abd_el-Krim": {
+"born": "1882-01-12",
+"bornPrec": 11,
+"died": "1963-02-06",
+"diedPrec": 11,
+"julian": false
+},
+"Abdul_Hamid_II": {
+"born": "1842-09-21",
+"bornPrec": 11,
+"died": "1918-02-10",
+"diedPrec": 11,
+"julian": false
+},
+"Abdulrazak_Gurnah": {
+"born": "1948-01-01",
+"bornPrec": 9,
+"julian": false
+},
+"Abiy_Ahmed": {
+"born": "1976-08-15",
+"bornPrec": 11,
+"julian": false
+},
+"Abraham_Darby_I": {
+"born": "1678-04-14",
+"bornPrec": 11,
+"died": "1717-03-08",
+"diedPrec": 11,
+"julian": false
+},
+"Abraham_Lincoln": {
+"born": "1809-02-12",
+"bornPrec": 11,
+"died": "1865-04-15",
+"diedPrec": 11,
+"julian": false
+},
+"Ada_Lovelace": {
+"born": "1815-12-10",
+"bornPrec": 11,
+"died": "1852-11-27",
+"diedPrec": 11,
+"julian": false
+},
+"Adam_Smith": {
+"born": "1723-06-05",
+"bornPrec": 11,
+"died": "1790-07-17",
+"diedPrec": 11,
+"julian": true
+},
+"Adam_Weishaupt": {
+"born": "1748-02-06",
+"bornPrec": 11,
+"died": "1830-11-18",
+"diedPrec": 11,
+"julian": false
+},
+"Adolf_Hitler": {
+"born": "1889-04-20",
+"bornPrec": 11,
+"died": "1945-04-30",
+"diedPrec": 11,
+"julian": false
+},
+"Agaja": {
+"born": "1700-01-01",
+"bornPrec": 7,
+"died": "1740-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Agatha_Christie": {
+"born": "1890-09-15",
+"bornPrec": 11,
+"died": "1976-01-12",
+"diedPrec": 11,
+"julian": false
+},
+"Agostinho_Neto": {
+"born": "1922-09-17",
+"bornPrec": 11,
+"died": "1979-09-10",
+"diedPrec": 11,
+"julian": false
+},
+"Agustín_de_Iturbide": {
+"born": "1783-09-27",
+"bornPrec": 11,
+"died": "1824-07-19",
+"diedPrec": 11,
+"julian": false
+},
+"Ahmad_Shah_Durrani": {
+"born": "1722-00-00",
+"bornPrec": 9,
+"died": "1772-10-00",
+"diedPrec": 10,
+"julian": false
+},
+"Ahmed_Sékou_Touré": {
+"born": "1922-01-09",
+"bornPrec": 11,
+"died": "1984-03-26",
+"diedPrec": 11,
+"julian": false
+},
+"Ahmed_Urabi": {
+"born": "1841-03-31",
+"bornPrec": 11,
+"died": "1911-09-21",
+"diedPrec": 11,
+"julian": false
+},
+"Ai_Weiwei": {
+"born": "1957-08-28",
+"bornPrec": 11,
+"julian": false
+},
+"Aimé_Césaire": {
+"born": "1913-06-26",
+"bornPrec": 11,
+"died": "2008-04-17",
+"diedPrec": 11,
+"julian": false
+},
+"Akbar": {
+"born": "1542-10-15",
+"bornPrec": 11,
+"died": "1605-10-15",
+"diedPrec": 11,
+"julian": true
+},
+"Akio_Morita": {
+"born": "1921-01-26",
+"bornPrec": 11,
+"died": "1999-10-03",
+"diedPrec": 11,
+"julian": false
+},
+"Akira_Kurosawa": {
+"born": "1910-03-23",
+"bornPrec": 11,
+"died": "1998-09-06",
+"diedPrec": 11,
+"julian": false
+},
+"Al_Capone": {
+"born": "1899-01-17",
+"bornPrec": 11,
+"died": "1947-01-25",
+"diedPrec": 11,
+"julian": false
+},
+"Al_Gore": {
+"born": "1948-03-31",
+"bornPrec": 11,
+"julian": false
+},
+"Al_Pacino": {
+"born": "1940-04-25",
+"bornPrec": 11,
+"julian": false
+},
+"Alan_Alda": {
+"born": "1936-01-28",
+"bornPrec": 11,
+"julian": false
+},
+"Alan_Moore": {
+"born": "1953-11-18",
+"bornPrec": 11,
+"julian": false
+},
+"Alan_Rickman": {
+"born": "1946-02-21",
+"bornPrec": 11,
+"died": "2016-01-14",
+"diedPrec": 11,
+"julian": false
+},
+"Alan_Turing": {
+"born": "1912-06-23",
+"bornPrec": 11,
+"died": "1954-06-07",
+"diedPrec": 11,
+"julian": false
+},
+"Alaungpaya": {
+"born": "1714-09-24",
+"bornPrec": 11,
+"died": "1760-05-11",
+"diedPrec": 11,
+"julian": false
+},
+"Albert_Einstein": {
+"born": "1879-03-14",
+"bornPrec": 11,
+"died": "1955-04-18",
+"diedPrec": 11,
+"julian": false
+},
+"Albert_Luthuli": {
+"born": "1898-01-01",
+"bornPrec": 9,
+"died": "1967-07-21",
+"diedPrec": 11,
+"julian": false
+},
+"Aldo_Moro": {
+"born": "1916-09-23",
+"bornPrec": 11,
+"died": "1978-05-09",
+"diedPrec": 11,
+"julian": false
+},
+"Aleksandr_Solzhenitsyn": {
+"born": "1918-12-11",
+"bornPrec": 11,
+"died": "2008-08-03",
+"diedPrec": 11,
+"julian": false
+},
+"Alessandro_Volta": {
+"born": "1745-02-18",
+"bornPrec": 11,
+"died": "1827-03-05",
+"diedPrec": 11,
+"julian": false
+},
+"Alex_Ferguson": {
+"born": "1941-12-31",
+"bornPrec": 11,
+"julian": false
+},
+"Alexander_Dubček": {
+"born": "1921-11-27",
+"bornPrec": 11,
+"died": "1992-11-07",
+"diedPrec": 11,
+"julian": false
+},
+"Alexander_Fleming": {
+"born": "1881-08-06",
+"bornPrec": 11,
+"died": "1955-03-11",
+"diedPrec": 11,
+"julian": false
+},
+"Alexander_Graham_Bell": {
+"born": "1847-03-03",
+"bornPrec": 11,
+"died": "1922-08-02",
+"diedPrec": 11,
+"julian": false
+},
+"Alexander_II_of_Russia": {
+"born": "1818-04-17",
+"bornPrec": 11,
+"died": "1881-03-01",
+"diedPrec": 11,
+"julian": true
+},
+"Alexander_McQueen": {
+"born": "1969-03-17",
+"bornPrec": 11,
+"died": "2010-02-11",
+"diedPrec": 11,
+"julian": false
+},
+"Alexander_von_Humboldt": {
+"born": "1769-09-14",
+"bornPrec": 11,
+"died": "1859-05-06",
+"diedPrec": 11,
+"julian": false
+},
+"Alexei_Leonov": {
+"born": "1934-05-30",
+"bornPrec": 11,
+"died": "2019-10-11",
+"diedPrec": 11,
+"julian": false
+},
+"Alexey_Pajitnov": {
+"born": "1955-04-16",
+"bornPrec": 11,
+"julian": false
+},
+"Alexis_Tsipras": {
+"born": "1974-07-28",
+"bornPrec": 11,
+"julian": false
+},
+"Alfred,_Lord_Tennyson": {
+"born": "1809-08-06",
+"bornPrec": 11,
+"died": "1892-10-06",
+"diedPrec": 11,
+"julian": false
+},
+"Alfred_Dreyfus": {
+"born": "1859-10-09",
+"bornPrec": 11,
+"died": "1935-07-12",
+"diedPrec": 11,
+"julian": false
+},
+"Alfred_Hitchcock": {
+"born": "1899-08-13",
+"bornPrec": 11,
+"died": "1980-04-29",
+"diedPrec": 11,
+"julian": false
+},
+"Alfred_Nobel": {
+"born": "1833-10-21",
+"bornPrec": 11,
+"died": "1896-12-10",
+"diedPrec": 11,
+"julian": false
+},
+"Alfred_Wegener": {
+"born": "1880-11-01",
+"bornPrec": 11,
+"died": "1930-11-00",
+"diedPrec": 10,
+"julian": false
+},
+"Alfredo_Jaar": {
+"born": "1956-02-05",
+"bornPrec": 11,
+"julian": false
+},
+"Ali_Bey_al-Kabir": {
+"born": "1728-00-00",
+"bornPrec": 9,
+"died": "1773-04-22",
+"diedPrec": 11,
+"julian": false
+},
+"Ali_Maow_Maalin": {
+"born": "1954-01-01",
+"bornPrec": 9,
+"died": "2013-07-22",
+"diedPrec": 11,
+"julian": false
+},
+"Alice_Walker": {
+"born": "1944-02-09",
+"bornPrec": 11,
+"julian": false
+},
+"Alicia_Garza": {
+"born": "1981-01-04",
+"bornPrec": 11,
+"julian": false
+},
+"Alija_Izetbegović": {
+"born": "1925-08-08",
+"bornPrec": 11,
+"died": "2003-10-19",
+"diedPrec": 11,
+"julian": false
+},
+"Allan_Alcorn": {
+"born": "1948-01-01",
+"bornPrec": 11,
+"julian": false
+},
+"Amelia_Earhart": {
+"born": "1897-07-24",
+"bornPrec": 11,
+"died": "1937-07-02",
+"diedPrec": 11,
+"julian": false
+},
+"Amrita_Sher-Gil": {
+"born": "1913-01-30",
+"bornPrec": 11,
+"died": "1941-12-05",
+"diedPrec": 11,
+"julian": false
+},
+"Amy_Winehouse": {
+"born": "1983-09-14",
+"bornPrec": 11,
+"died": "2011-07-23",
+"diedPrec": 11,
+"julian": false
+},
+"Anastasio_Somoza_Debayle": {
+"born": "1925-12-05",
+"bornPrec": 11,
+"died": "1980-09-17",
+"diedPrec": 11,
+"julian": false
+},
+"Andre_Geim": {
+"born": "1958-10-21",
+"bornPrec": 11,
+"julian": false
+},
+"Andrei_Sakharov": {
+"born": "1921-05-21",
+"bornPrec": 11,
+"died": "1989-12-14",
+"diedPrec": 11,
+"julian": false
+},
+"Andrew_Cunanan": {
+"born": "1969-08-31",
+"bornPrec": 11,
+"died": "1997-07-23",
+"diedPrec": 11,
+"julian": false
+},
+"Andrew_Lloyd_Webber": {
+"born": "1948-03-22",
+"bornPrec": 11,
+"julian": false
+},
+"Andrianampoinimerina": {
+"born": "1745-01-01",
+"bornPrec": 9,
+"died": "1810-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Andries_Pretorius": {
+"born": "1798-11-27",
+"bornPrec": 11,
+"died": "1853-07-23",
+"diedPrec": 11,
+"julian": false
+},
+"Andy_Warhol": {
+"born": "1928-08-06",
+"bornPrec": 11,
+"died": "1987-02-22",
+"diedPrec": 11,
+"julian": false
+},
+"Angela_Merkel": {
+"born": "1954-07-17",
+"bornPrec": 11,
+"julian": false
+},
+"Angus_Young": {
+"born": "1955-03-31",
+"bornPrec": 11,
+"julian": false
+},
+"Anne_Frank": {
+"born": "1929-06-12",
+"bornPrec": 11,
+"died": "1945-02-01",
+"diedPrec": 10,
+"julian": false
+},
+"Antjie_Krog": {
+"born": "1952-10-23",
+"bornPrec": 11,
+"julian": false
+},
+"Antoine_Lavoisier": {
+"born": "1743-08-26",
+"bornPrec": 11,
+"died": "1794-05-08",
+"diedPrec": 11,
+"julian": false
+},
+"Anton_Chekhov": {
+"born": "1860-01-17",
+"bornPrec": 11,
+"died": "1904-07-02",
+"diedPrec": 11,
+"julian": true
+},
+"Antonie_van_Leeuwenhoek": {
+"born": "1632-10-24",
+"bornPrec": 11,
+"died": "1723-08-26",
+"diedPrec": 11,
+"julian": false
+},
+"Antonio_José_de_Sucre": {
+"born": "1795-02-03",
+"bornPrec": 11,
+"died": "1830-06-04",
+"diedPrec": 11,
+"julian": false
+},
+"Antony_Gormley": {
+"born": "1950-08-30",
+"bornPrec": 11,
+"julian": false
+},
+"Anwar_Sadat": {
+"born": "1918-12-25",
+"bornPrec": 11,
+"died": "1981-10-06",
+"diedPrec": 11,
+"julian": false
+},
+"Aphra_Behn": {
+"born": "1640-07-10",
+"bornPrec": 11,
+"died": "1689-04-16",
+"diedPrec": 11,
+"julian": false
+},
+"Archduke_Franz_Ferdinand_of_Austria": {
+"born": "1863-12-18",
+"bornPrec": 11,
+"died": "1914-06-28",
+"diedPrec": 11,
+"julian": false
+},
+"Ari_Folman": {
+"born": "1962-12-17",
+"bornPrec": 11,
+"julian": false
+},
+"Ariel_Sharon": {
+"born": "1928-02-26",
+"bornPrec": 11,
+"died": "2014-01-11",
+"diedPrec": 11,
+"julian": false
+},
+"Arnold_Schwarzenegger": {
+"born": "1947-07-30",
+"bornPrec": 11,
+"julian": false
+},
+"Art_Spiegelman": {
+"born": "1948-02-15",
+"bornPrec": 11,
+"julian": false
+},
+"Arthur_Ashe": {
+"born": "1943-07-10",
+"bornPrec": 11,
+"died": "1993-02-06",
+"diedPrec": 11,
+"julian": false
+},
+"Arthur_Balfour": {
+"born": "1848-07-25",
+"bornPrec": 11,
+"died": "1930-03-19",
+"diedPrec": 11,
+"julian": false
+},
+"Arthur_Conan_Doyle": {
+"born": "1859-05-22",
+"bornPrec": 11,
+"died": "1930-07-07",
+"diedPrec": 11,
+"julian": false
+},
+"Arthur_Phillip": {
+"born": "1738-10-11",
+"bornPrec": 11,
+"died": "1814-08-31",
+"diedPrec": 11,
+"julian": false
+},
+"Arthur_Scargill": {
+"born": "1938-01-11",
+"bornPrec": 11,
+"julian": false
+},
+"Arthur_Wellesley,_1st_Duke_of_Wellington": {
+"born": "1769-05-01",
+"bornPrec": 11,
+"died": "1852-09-14",
+"diedPrec": 11,
+"julian": false
+},
+"Arundhati_Roy": {
+"born": "1961-11-24",
+"bornPrec": 11,
+"julian": false
+},
+"Auguste_Rodin": {
+"born": "1840-11-12",
+"bornPrec": 11,
+"died": "1917-11-17",
+"diedPrec": 11,
+"julian": false
+},
+"Augusto_César_Sandino": {
+"born": "1895-05-18",
+"bornPrec": 11,
+"died": "1934-02-21",
+"diedPrec": 11,
+"julian": false
+},
+"Augusto_Pinochet": {
+"born": "1915-11-25",
+"bornPrec": 11,
+"died": "2006-12-10",
+"diedPrec": 11,
+"julian": false
+},
+"Aung_San_Suu_Kyi": {
+"born": "1945-06-19",
+"bornPrec": 11,
+"julian": false
+},
+"Aurangzeb": {
+"born": "1618-11-03",
+"bornPrec": 11,
+"died": "1707-03-03",
+"diedPrec": 11,
+"julian": false
+},
+"Axl_Rose": {
+"born": "1962-02-06",
+"bornPrec": 11,
+"julian": false
+},
+"Ayrton_Senna": {
+"born": "1960-03-21",
+"bornPrec": 11,
+"died": "1994-05-01",
+"diedPrec": 11,
+"julian": false
+},
+"Baal_Shem_Tov": {
+"born": "1698-08-27",
+"bornPrec": 11,
+"died": "1760-05-21",
+"diedPrec": 11,
+"julian": false
+},
+"Banksy": {
+"born": "1973-00-00",
+"bornPrec": 9,
+"julian": false
+},
+"Barack_Obama": {
+"born": "1961-08-04",
+"bornPrec": 11,
+"julian": false
+},
+"Barbara_Kruger": {
+"born": "1945-01-26",
+"bornPrec": 11,
+"julian": false
+},
+"Barney_Clark": {
+"born": "1921-01-21",
+"bornPrec": 11,
+"died": "1983-03-23",
+"diedPrec": 11,
+"julian": false
+},
+"Bashar_al-Assad": {
+"born": "1965-09-11",
+"bornPrec": 11,
+"julian": false
+},
+"Basil_D'Oliveira": {
+"born": "1931-10-04",
+"bornPrec": 11,
+"died": "2011-11-19",
+"diedPrec": 11,
+"julian": false
+},
+"Beau_Brummell": {
+"born": "1778-07-07",
+"bornPrec": 11,
+"died": "1840-03-30",
+"diedPrec": 11,
+"julian": false
+},
+"Ben_Johnson_(sprinter)": {
+"born": "1961-12-30",
+"bornPrec": 11,
+"julian": false
+},
+"Benazir_Bhutto": {
+"born": "1953-06-21",
+"bornPrec": 11,
+"died": "2007-12-27",
+"diedPrec": 11,
+"julian": false
+},
+"Benito_Juárez": {
+"born": "1806-03-21",
+"bornPrec": 11,
+"died": "1872-07-18",
+"diedPrec": 11,
+"julian": false
+},
+"Benito_Mussolini": {
+"born": "1883-07-29",
+"bornPrec": 11,
+"died": "1945-04-28",
+"diedPrec": 11,
+"julian": false
+},
+"Benjamin_Disraeli": {
+"born": "1804-12-21",
+"bornPrec": 11,
+"died": "1881-04-19",
+"diedPrec": 11,
+"julian": false
+},
+"Benjamin_Franklin": {
+"born": "1706-01-17",
+"bornPrec": 11,
+"died": "1790-04-17",
+"diedPrec": 11,
+"julian": false
+},
+"Benjamin_Netanyahu": {
+"born": "1949-10-21",
+"bornPrec": 11,
+"julian": false
+},
+"Bertie_Ahern": {
+"born": "1951-09-12",
+"bornPrec": 11,
+"julian": false
+},
+"Betty_Friedan": {
+"born": "1921-02-04",
+"bornPrec": 11,
+"died": "2006-02-04",
+"diedPrec": 11,
+"julian": false
+},
+"Bill_Clinton": {
+"born": "1946-08-19",
+"bornPrec": 11,
+"julian": false
+},
+"Bill_Gates": {
+"born": "1955-10-28",
+"bornPrec": 11,
+"julian": false
+},
+"Bill_Murray": {
+"born": "1950-09-21",
+"bornPrec": 11,
+"julian": false
+},
+"Billie_Holiday": {
+"born": "1915-04-07",
+"bornPrec": 11,
+"died": "1959-07-17",
+"diedPrec": 11,
+"julian": false
+},
+"Billy_Bragg": {
+"born": "1957-12-20",
+"bornPrec": 11,
+"julian": false
+},
+"Billy_the_Kid": {
+"born": "1859-11-23",
+"bornPrec": 11,
+"died": "1881-07-14",
+"diedPrec": 11,
+"julian": false
+},
+"Björn_Borg": {
+"born": "1956-06-06",
+"bornPrec": 11,
+"julian": false
+},
+"Blackbeard": {
+"born": "1680-01-01",
+"bornPrec": 9,
+"died": "1718-11-22",
+"diedPrec": 11,
+"julian": false
+},
+"Bob_Dylan": {
+"born": "1941-05-24",
+"bornPrec": 11,
+"julian": false
+},
+"Bob_Geldof": {
+"born": "1951-10-05",
+"bornPrec": 11,
+"julian": false
+},
+"Bob_Hawke": {
+"born": "1929-12-09",
+"bornPrec": 11,
+"died": "2019-05-16",
+"diedPrec": 11,
+"julian": false
+},
+"Bob_Marley": {
+"born": "1945-02-06",
+"bornPrec": 11,
+"died": "1981-05-11",
+"diedPrec": 11,
+"julian": false
+},
+"Bob_Willis": {
+"born": "1949-05-30",
+"bornPrec": 11,
+"died": "2019-12-04",
+"diedPrec": 11,
+"julian": false
+},
+"Bob_Woodward": {
+"born": "1943-03-26",
+"bornPrec": 11,
+"julian": false
+},
+"Bobby_Fischer": {
+"born": "1943-03-09",
+"bornPrec": 11,
+"died": "2008-01-17",
+"diedPrec": 11,
+"julian": false
+},
+"Bon_Scott": {
+"born": "1946-07-09",
+"bornPrec": 11,
+"died": "1980-02-19",
+"diedPrec": 11,
+"julian": false
+},
+"Bono": {
+"born": "1960-05-10",
+"bornPrec": 11,
+"julian": false
+},
+"Boris_Becker": {
+"born": "1967-11-22",
+"bornPrec": 11,
+"julian": false
+},
+"Boris_Gromov": {
+"born": "1943-11-07",
+"bornPrec": 11,
+"julian": false
+},
+"Boris_Spassky": {
+"born": "1937-01-30",
+"bornPrec": 11,
+"died": "2025-02-27",
+"diedPrec": 11,
+"julian": false
+},
+"Boris_Yeltsin": {
+"born": "1931-02-01",
+"bornPrec": 11,
+"died": "2007-04-23",
+"diedPrec": 11,
+"julian": false
+},
+"Bram_Stoker": {
+"born": "1847-11-08",
+"bornPrec": 11,
+"died": "1912-04-20",
+"diedPrec": 11,
+"julian": false
+},
+"Brenda_Fassie": {
+"born": "1964-11-03",
+"bornPrec": 11,
+"died": "2004-05-09",
+"diedPrec": 11,
+"julian": false
+},
+"Brett_Bailey": {
+"born": "1967-01-01",
+"bornPrec": 9,
+"julian": false
+},
+"Brian_Faulkner": {
+"born": "1921-02-18",
+"bornPrec": 11,
+"died": "1977-03-03",
+"diedPrec": 11,
+"julian": false
+},
+"Brian_Johnson": {
+"born": "1947-10-05",
+"bornPrec": 11,
+"julian": false
+},
+"Brothers_Grimm": {
+"born": "1785-00-00",
+"bornPrec": 9,
+"died": "1863-00-00",
+"diedPrec": 9,
+"julian": false
+},
+"Bruce_Lee": {
+"born": "1940-11-27",
+"bornPrec": 11,
+"died": "1973-07-20",
+"diedPrec": 11,
+"julian": false
+},
+"Bruce_McCandless_II": {
+"born": "1937-06-08",
+"bornPrec": 11,
+"died": "2017-12-21",
+"diedPrec": 11,
+"julian": false
+},
+"Bruce_Springsteen": {
+"born": "1949-09-23",
+"bornPrec": 11,
+"julian": false
+},
+"Bruce_Willis": {
+"born": "1955-03-19",
+"bornPrec": 11,
+"julian": false
+},
+"Buchi_Emecheta": {
+"born": "1944-07-21",
+"bornPrec": 11,
+"died": "2017-01-25",
+"diedPrec": 11,
+"julian": false
+},
+"Buzz_Aldrin": {
+"born": "1930-01-20",
+"bornPrec": 11,
+"julian": false
+},
+"Cameron_Mackintosh": {
+"born": "1946-10-17",
+"bornPrec": 11,
+"julian": false
+},
+"Cao_Xueqin": {
+"born": "1724-07-12",
+"bornPrec": 11,
+"died": "1763-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Carl_Benz": {
+"born": "1844-11-25",
+"bornPrec": 11,
+"died": "1929-04-04",
+"diedPrec": 11,
+"julian": false
+},
+"Carl_Bernstein": {
+"born": "1944-02-14",
+"bornPrec": 11,
+"julian": false
+},
+"Carl_Lewis": {
+"born": "1961-07-01",
+"bornPrec": 11,
+"julian": false
+},
+"Carl_Linnaeus": {
+"born": "1707-05-23",
+"bornPrec": 11,
+"died": "1778-01-10",
+"diedPrec": 11,
+"julian": false
+},
+"Carl_Sagan": {
+"born": "1934-11-09",
+"bornPrec": 11,
+"died": "1996-12-20",
+"diedPrec": 11,
+"julian": false
+},
+"Carlos_Manuel_de_Céspedes": {
+"born": "1819-04-18",
+"bornPrec": 11,
+"died": "1874-02-27",
+"diedPrec": 11,
+"julian": false
+},
+"Carolyn_S._Shoemaker": {
+"born": "1929-06-24",
+"bornPrec": 11,
+"died": "2021-08-13",
+"diedPrec": 11,
+"julian": false
+},
+"Carrie_Fisher": {
+"born": "1956-10-21",
+"bornPrec": 11,
+"died": "2016-12-27",
+"diedPrec": 11,
+"julian": false
+},
+"Caspar_David_Friedrich": {
+"born": "1774-09-05",
+"bornPrec": 11,
+"died": "1840-05-07",
+"diedPrec": 11,
+"julian": false
+},
+"Caster_Semenya": {
+"born": "1991-01-07",
+"bornPrec": 11,
+"julian": false
+},
+"Catherine_the_Great": {
+"born": "1729-04-21",
+"bornPrec": 11,
+"died": "1796-11-17",
+"diedPrec": 11,
+"julian": true
+},
+"Cathy_Freeman": {
+"born": "1973-02-16",
+"bornPrec": 11,
+"julian": false
+},
+"Cecil_Rhodes": {
+"born": "1853-07-05",
+"bornPrec": 11,
+"died": "1902-03-26",
+"diedPrec": 11,
+"julian": false
+},
+"Cesare_Beccaria": {
+"born": "1738-03-15",
+"bornPrec": 11,
+"died": "1794-11-20",
+"diedPrec": 11,
+"julian": false
+},
+"Cetshwayo": {
+"born": "1826-01-01",
+"bornPrec": 9,
+"died": "1884-02-08",
+"diedPrec": 11,
+"julian": false
+},
+"Charles_Darwin": {
+"born": "1809-02-12",
+"bornPrec": 11,
+"died": "1882-04-19",
+"diedPrec": 11,
+"julian": false
+},
+"Charles_David_Keeling": {
+"born": "1928-04-20",
+"bornPrec": 11,
+"died": "2005-06-20",
+"diedPrec": 11,
+"julian": false
+},
+"Charles_Dickens": {
+"born": "1812-02-07",
+"bornPrec": 11,
+"died": "1870-06-09",
+"diedPrec": 11,
+"julian": false
+},
+"Charles_Frederick_Worth": {
+"born": "1825-10-13",
+"bornPrec": 11,
+"died": "1895-03-10",
+"diedPrec": 11,
+"julian": false
+},
+"Charles_George_Gordon": {
+"born": "1833-01-28",
+"bornPrec": 11,
+"died": "1885-01-26",
+"diedPrec": 11,
+"julian": false
+},
+"Charles_III": {
+"born": "1948-11-14",
+"bornPrec": 11,
+"julian": false
+},
+"Charles_Lindbergh": {
+"born": "1902-02-04",
+"bornPrec": 11,
+"died": "1974-08-26",
+"diedPrec": 11,
+"julian": false
+},
+"Charles_Taylor_(Liberian_politician)": {
+"born": "1948-01-28",
+"bornPrec": 11,
+"julian": false
+},
+"Charles_XII_of_Sweden": {
+"born": "1682-06-27",
+"bornPrec": 11,
+"died": "1718-12-11",
+"diedPrec": 11,
+"julian": false
+},
+"Charles_de_Gaulle": {
+"born": "1890-11-22",
+"bornPrec": 11,
+"died": "1970-11-09",
+"diedPrec": 11,
+"julian": false
+},
+"Charlie_Chaplin": {
+"born": "1889-04-16",
+"bornPrec": 11,
+"died": "1977-12-25",
+"diedPrec": 11,
+"julian": false
+},
+"Charlotte_Brontë": {
+"born": "1816-04-21",
+"bornPrec": 11,
+"died": "1855-03-31",
+"diedPrec": 11,
+"julian": false
+},
+"Che_Guevara": {
+"born": "1928-06-14",
+"bornPrec": 11,
+"died": "1967-10-09",
+"diedPrec": 11,
+"julian": false
+},
+"Chiang_Kai-shek": {
+"born": "1887-10-31",
+"bornPrec": 11,
+"died": "1975-04-05",
+"diedPrec": 11,
+"julian": false
+},
+"Chikamatsu_Monzaemon": {
+"born": "1653-01-01",
+"bornPrec": 9,
+"died": "1725-01-06",
+"diedPrec": 11,
+"julian": false
+},
+"Chimamanda_Ngozi_Adichie": {
+"born": "1977-09-15",
+"bornPrec": 11,
+"julian": false
+},
+"Chinua_Achebe": {
+"born": "1930-11-16",
+"bornPrec": 11,
+"died": "2013-03-21",
+"diedPrec": 11,
+"julian": false
+},
+"Chris_Brasher": {
+"born": "1928-08-21",
+"bornPrec": 11,
+"died": "2003-02-28",
+"diedPrec": 11,
+"julian": false
+},
+"Chris_Burden": {
+"born": "1946-04-11",
+"bornPrec": 11,
+"died": "2015-05-10",
+"diedPrec": 11,
+"julian": false
+},
+"Chris_Hani": {
+"born": "1942-06-28",
+"bornPrec": 11,
+"died": "1993-04-10",
+"diedPrec": 11,
+"julian": false
+},
+"Chris_Patten": {
+"born": "1944-05-12",
+"bornPrec": 11,
+"julian": false
+},
+"Christa_McAuliffe": {
+"born": "1948-09-02",
+"bornPrec": 11,
+"died": "1986-01-28",
+"diedPrec": 11,
+"julian": false
+},
+"Christiaan_Barnard": {
+"born": "1922-11-08",
+"bornPrec": 11,
+"died": "2001-09-02",
+"diedPrec": 11,
+"julian": false
+},
+"Christiaan_de_Wet": {
+"born": "1854-10-07",
+"bornPrec": 11,
+"died": "1922-02-03",
+"diedPrec": 11,
+"julian": false
+},
+"Christian_Dior": {
+"born": "1905-01-21",
+"bornPrec": 11,
+"died": "1957-10-24",
+"diedPrec": 11,
+"julian": false
+},
+"Christina_Koch": {
+"born": "1979-01-29",
+"bornPrec": 11,
+"julian": false
+},
+"Christopher_Columbus": {
+"born": "1450-00-00",
+"bornPrec": 9,
+"died": "1506-05-19",
+"diedPrec": 11,
+"julian": true
+},
+"Christopher_Dean": {
+"born": "1958-07-27",
+"bornPrec": 11,
+"julian": false
+},
+"Christopher_Wren": {
+"born": "1632-10-20",
+"bornPrec": 11,
+"died": "1723-03-08",
+"diedPrec": 11,
+"julian": true
+},
+"Clara_Peller": {
+"born": "1902-08-04",
+"bornPrec": 11,
+"died": "1987-08-11",
+"diedPrec": 11,
+"julian": false
+},
+"Claude-Michel_Schönberg": {
+"born": "1944-07-06",
+"bornPrec": 11,
+"julian": false
+},
+"Claude_Monet": {
+"born": "1840-11-14",
+"bornPrec": 11,
+"died": "1926-12-05",
+"diedPrec": 11,
+"julian": false
+},
+"Claudia_Sheinbaum": {
+"born": "1962-06-24",
+"bornPrec": 11,
+"julian": false
+},
+"Claudio_Monteverdi": {
+"born": "1567-05-15",
+"bornPrec": 11,
+"died": "1643-11-29",
+"diedPrec": 11,
+"julian": true
+},
+"Cleve_Jones": {
+"born": "1954-10-11",
+"bornPrec": 11,
+"julian": false
+},
+"Clive_Sinclair": {
+"born": "1940-07-30",
+"bornPrec": 11,
+"died": "2021-09-16",
+"diedPrec": 11,
+"julian": false
+},
+"Coco_Chanel": {
+"born": "1883-08-19",
+"bornPrec": 11,
+"died": "1971-01-10",
+"diedPrec": 11,
+"julian": false
+},
+"Constantin_Brâncuși": {
+"born": "1876-02-19",
+"bornPrec": 11,
+"died": "1957-03-16",
+"diedPrec": 11,
+"julian": false
+},
+"Corazon_Aquino": {
+"born": "1933-01-25",
+"bornPrec": 11,
+"died": "2009-08-01",
+"diedPrec": 11,
+"julian": false
+},
+"Coretta_Scott_King": {
+"born": "1927-04-27",
+"bornPrec": 11,
+"died": "2006-01-30",
+"diedPrec": 11,
+"julian": false
+},
+"Cotton_Mather": {
+"born": "1663-02-12",
+"bornPrec": 11,
+"died": "1728-02-13",
+"diedPrec": 11,
+"julian": false
+},
+"Crazy_Horse": {
+"born": "1849-12-04",
+"bornPrec": 11,
+"died": "1877-09-05",
+"diedPrec": 11,
+"julian": false
+},
+"Cudjoe": {
+"born": "1680-00-00",
+"bornPrec": 9,
+"died": "1744-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Cyril_Ramaphosa": {
+"born": "1952-11-17",
+"bornPrec": 11,
+"julian": false
+},
+"D._F._Malan": {
+"born": "1874-05-22",
+"bornPrec": 11,
+"died": "1959-02-07",
+"diedPrec": 11,
+"julian": false
+},
+"Dan_Aykroyd": {
+"born": "1952-07-01",
+"bornPrec": 11,
+"julian": false
+},
+"Daniel_Defoe": {
+"born": "1660-09-13",
+"bornPrec": 11,
+"died": "1731-04-24",
+"diedPrec": 11,
+"julian": false
+},
+"Daniel_Ortega": {
+"born": "1945-11-11",
+"bornPrec": 11,
+"julian": false
+},
+"Danny_Boyle": {
+"born": "1956-10-20",
+"bornPrec": 11,
+"julian": false
+},
+"Dave_Beasant": {
+"born": "1959-03-20",
+"bornPrec": 11,
+"julian": false
+},
+"David_Ben-Gurion": {
+"born": "1886-10-16",
+"bornPrec": 11,
+"died": "1973-12-01",
+"diedPrec": 11,
+"julian": false
+},
+"David_Bowie": {
+"born": "1947-01-08",
+"bornPrec": 11,
+"died": "2016-01-10",
+"diedPrec": 11,
+"julian": false
+},
+"David_Chase": {
+"born": "1945-08-22",
+"bornPrec": 11,
+"julian": false
+},
+"David_Duchovny": {
+"born": "1960-08-07",
+"bornPrec": 11,
+"julian": false
+},
+"David_Gilmour": {
+"born": "1946-03-06",
+"bornPrec": 11,
+"julian": false
+},
+"David_H._Levy": {
+"born": "1948-05-22",
+"bornPrec": 11,
+"julian": false
+},
+"David_Hockney": {
+"born": "1937-07-09",
+"bornPrec": 11,
+"died": "2026-06-11",
+"diedPrec": 11,
+"julian": false
+},
+"David_Jason": {
+"born": "1940-02-02",
+"bornPrec": 11,
+"julian": false
+},
+"David_Livingstone": {
+"born": "1813-03-18",
+"bornPrec": 11,
+"died": "1873-05-01",
+"diedPrec": 11,
+"julian": false
+},
+"David_Lynch": {
+"born": "1946-01-20",
+"bornPrec": 11,
+"died": "2025-01-16",
+"diedPrec": 11,
+"julian": false
+},
+"David_Trimble": {
+"born": "1944-10-15",
+"bornPrec": 11,
+"died": "2022-07-25",
+"diedPrec": 11,
+"julian": false
+},
+"Demis_Hassabis": {
+"born": "1976-07-27",
+"bornPrec": 11,
+"julian": false
+},
+"Deng_Xiaoping": {
+"born": "1904-08-22",
+"bornPrec": 11,
+"died": "1997-02-19",
+"diedPrec": 11,
+"julian": false
+},
+"Denis_Diderot": {
+"born": "1713-10-05",
+"bornPrec": 11,
+"died": "1784-07-31",
+"diedPrec": 11,
+"julian": false
+},
+"Dennis_Taylor": {
+"born": "1949-01-19",
+"bornPrec": 11,
+"julian": false
+},
+"Denzel_Washington": {
+"born": "1954-12-28",
+"bornPrec": 11,
+"julian": false
+},
+"Desmond_Tutu": {
+"born": "1931-10-07",
+"bornPrec": 11,
+"died": "2021-12-26",
+"diedPrec": 11,
+"julian": false
+},
+"Diamela_Eltit": {
+"born": "1947-08-24",
+"bornPrec": 11,
+"julian": false
+},
+"Diana,_Princess_of_Wales": {
+"born": "1961-07-01",
+"bornPrec": 11,
+"died": "1997-08-31",
+"diedPrec": 11,
+"julian": false
+},
+"Dick_Rutan": {
+"born": "1938-07-01",
+"bornPrec": 11,
+"died": "2024-05-03",
+"diedPrec": 11,
+"julian": false
+},
+"Dick_Scobee": {
+"born": "1939-05-19",
+"bornPrec": 11,
+"died": "1986-01-28",
+"diedPrec": 11,
+"julian": false
+},
+"Didier_Queloz": {
+"born": "1966-02-23",
+"bornPrec": 11,
+"julian": false
+},
+"Diego_Maradona": {
+"born": "1960-10-30",
+"bornPrec": 11,
+"died": "2020-11-25",
+"diedPrec": 11,
+"julian": false
+},
+"Diego_Rivera": {
+"born": "1886-12-08",
+"bornPrec": 11,
+"died": "1957-11-25",
+"diedPrec": 11,
+"julian": false
+},
+"Diego_Velázquez": {
+"born": "1599-06-06",
+"bornPrec": 11,
+"died": "1660-08-06",
+"diedPrec": 11,
+"julian": false
+},
+"Dietrich_Mateschitz": {
+"born": "1944-05-20",
+"bornPrec": 11,
+"died": "2022-10-22",
+"diedPrec": 11,
+"julian": false
+},
+"Diponegoro": {
+"born": "1785-11-11",
+"bornPrec": 11,
+"died": "1855-01-08",
+"diedPrec": 11,
+"julian": false
+},
+"Dith_Pran": {
+"born": "1942-09-23",
+"bornPrec": 11,
+"died": "2008-03-30",
+"diedPrec": 11,
+"julian": false
+},
+"Diébédo_Francis_Kéré": {
+"born": "1965-04-10",
+"bornPrec": 11,
+"julian": false
+},
+"Dmitri_Mendeleev": {
+"born": "1834-01-27",
+"bornPrec": 11,
+"died": "1907-01-20",
+"diedPrec": 11,
+"julian": true
+},
+"Dmitri_Vrubel": {
+"born": "1960-07-14",
+"bornPrec": 11,
+"died": "2022-08-13",
+"diedPrec": 11,
+"julian": false
+},
+"Dodi_Fayed": {
+"born": "1955-04-15",
+"bornPrec": 11,
+"died": "1997-08-31",
+"diedPrec": 11,
+"julian": false
+},
+"Dolores_O'Riordan": {
+"born": "1971-09-06",
+"bornPrec": 11,
+"died": "2018-01-15",
+"diedPrec": 11,
+"julian": false
+},
+"Donald_Johanson": {
+"born": "1943-06-28",
+"bornPrec": 11,
+"julian": false
+},
+"Donald_Trump": {
+"born": "1946-06-14",
+"bornPrec": 11,
+"julian": false
+},
+"Donella_Meadows": {
+"born": "1941-03-13",
+"bornPrec": 11,
+"died": "2001-02-20",
+"diedPrec": 11,
+"julian": false
+},
+"Dorothea_Lange": {
+"born": "1895-05-25",
+"bornPrec": 11,
+"died": "1965-10-11",
+"diedPrec": 11,
+"julian": false
+},
+"Dwight_D._Eisenhower": {
+"born": "1890-10-14",
+"bornPrec": 11,
+"died": "1969-03-28",
+"diedPrec": 11,
+"julian": false
+},
+"E._F._Schumacher": {
+"born": "1911-08-16",
+"bornPrec": 11,
+"died": "1977-09-04",
+"diedPrec": 11,
+"julian": false
+},
+"Eddie_Mabo": {
+"born": "1936-06-29",
+"bornPrec": 11,
+"died": "1992-01-21",
+"diedPrec": 11,
+"julian": false
+},
+"Edmond_Halley": {
+"born": "1656-11-08",
+"bornPrec": 11,
+"died": "1742-01-14",
+"diedPrec": 11,
+"julian": false
+},
+"Edmund_Hillary": {
+"born": "1919-07-20",
+"bornPrec": 11,
+"died": "2008-01-11",
+"diedPrec": 11,
+"julian": false
+},
+"Edmund_Kean": {
+"born": "1787-11-04",
+"bornPrec": 11,
+"died": "1833-05-15",
+"diedPrec": 11,
+"julian": false
+},
+"Edvard_Munch": {
+"born": "1863-12-12",
+"bornPrec": 11,
+"died": "1944-01-23",
+"diedPrec": 11,
+"julian": false
+},
+"Edward_Gibbon": {
+"born": "1737-04-27",
+"bornPrec": 11,
+"died": "1794-01-16",
+"diedPrec": 11,
+"julian": false
+},
+"Edward_Grey,_1st_Viscount_Grey_of_Fallodon": {
+"born": "1862-04-25",
+"bornPrec": 11,
+"died": "1933-09-07",
+"diedPrec": 11,
+"julian": false
+},
+"Edward_Heath": {
+"born": "1916-07-09",
+"bornPrec": 11,
+"died": "2005-07-17",
+"diedPrec": 11,
+"julian": false
+},
+"Edward_Hopper": {
+"born": "1882-07-22",
+"bornPrec": 11,
+"died": "1967-05-15",
+"diedPrec": 11,
+"julian": false
+},
+"Edward_Jenner": {
+"born": "1749-05-17",
+"bornPrec": 11,
+"died": "1823-01-26",
+"diedPrec": 11,
+"julian": false
+},
+"Edward_Snowden": {
+"born": "1983-06-21",
+"bornPrec": 11,
+"julian": false
+},
+"Edwin_Hubble": {
+"born": "1889-11-20",
+"bornPrec": 11,
+"died": "1953-09-28",
+"diedPrec": 11,
+"julian": false
+},
+"El_Anatsui": {
+"born": "1944-01-01",
+"bornPrec": 9,
+"julian": false
+},
+"Eleanor_Roosevelt": {
+"born": "1884-10-11",
+"bornPrec": 11,
+"died": "1962-11-07",
+"diedPrec": 11,
+"julian": false
+},
+"Elena_Ceaușescu": {
+"born": "1919-01-07",
+"bornPrec": 11,
+"died": "1989-12-25",
+"diedPrec": 11,
+"julian": true
+},
+"Elena_Poniatowska": {
+"born": "1932-05-19",
+"bornPrec": 11,
+"julian": false
+},
+"Eli_Whitney": {
+"born": "1765-12-08",
+"bornPrec": 11,
+"died": "1825-01-08",
+"diedPrec": 11,
+"julian": false
+},
+"Eliezer_Ben-Yehuda": {
+"born": "1858-01-07",
+"bornPrec": 11,
+"died": "1922-12-16",
+"diedPrec": 11,
+"julian": false
+},
+"Elizabeth_Cady_Stanton": {
+"born": "1815-11-12",
+"bornPrec": 11,
+"died": "1902-10-26",
+"diedPrec": 11,
+"julian": false
+},
+"Elizabeth_I": {
+"born": "1533-09-07",
+"bornPrec": 11,
+"died": "1603-03-24",
+"diedPrec": 11,
+"julian": true
+},
+"Elizabeth_II": {
+"born": "1926-04-21",
+"bornPrec": 11,
+"died": "2022-09-08",
+"diedPrec": 11,
+"julian": false
+},
+"Ellen_Johnson_Sirleaf": {
+"born": "1938-10-29",
+"bornPrec": 11,
+"julian": false
+},
+"Elvis_Costello": {
+"born": "1954-08-25",
+"bornPrec": 11,
+"julian": false
+},
+"Elvis_Presley": {
+"born": "1935-01-08",
+"bornPrec": 11,
+"died": "1977-08-16",
+"diedPrec": 11,
+"julian": false
+},
+"Emiliano_Zapata": {
+"born": "1879-08-08",
+"bornPrec": 11,
+"died": "1919-04-10",
+"diedPrec": 11,
+"julian": false
+},
+"Emilio_Aguinaldo": {
+"born": "1869-03-22",
+"bornPrec": 11,
+"died": "1964-02-06",
+"diedPrec": 11,
+"julian": false
+},
+"Emily_Davison": {
+"born": "1867-10-11",
+"bornPrec": 11,
+"died": "1913-06-08",
+"diedPrec": 11,
+"julian": false
+},
+"Emir_Abdelkader": {
+"born": "1808-09-06",
+"bornPrec": 11,
+"died": "1883-05-26",
+"diedPrec": 11,
+"julian": false
+},
+"Emmanuel_Macron": {
+"born": "1977-12-21",
+"bornPrec": 11,
+"julian": false
+},
+"Emmeline_Pankhurst": {
+"born": "1858-07-15",
+"bornPrec": 11,
+"died": "1928-06-14",
+"diedPrec": 11,
+"julian": false
+},
+"Emmerson_Mnangagwa": {
+"born": "1942-09-15",
+"bornPrec": 11,
+"julian": false
+},
+"Emmett_Till": {
+"born": "1941-07-25",
+"bornPrec": 11,
+"died": "1955-08-28",
+"diedPrec": 11,
+"julian": false
+},
+"Emperor_Meiji": {
+"born": "1852-11-03",
+"bornPrec": 11,
+"died": "1912-07-30",
+"diedPrec": 11,
+"julian": false
+},
+"Empress_Dowager_Cixi": {
+"born": "1835-11-29",
+"bornPrec": 11,
+"died": "1908-11-15",
+"diedPrec": 11,
+"julian": false
+},
+"Empress_Myeongseong": {
+"born": "1851-09-25",
+"bornPrec": 11,
+"died": "1895-08-20",
+"diedPrec": 11,
+"julian": false
+},
+"Enoch_Sontonga": {
+"born": "1873-01-01",
+"bornPrec": 9,
+"died": "1905-04-18",
+"diedPrec": 11,
+"julian": false
+},
+"Erich_Maria_Remarque": {
+"born": "1898-06-22",
+"bornPrec": 11,
+"died": "1970-09-25",
+"diedPrec": 11,
+"julian": false
+},
+"Ernest_Rutherford": {
+"born": "1871-08-30",
+"bornPrec": 11,
+"died": "1937-10-19",
+"diedPrec": 11,
+"julian": false
+},
+"Ernest_Shackleton": {
+"born": "1874-02-15",
+"bornPrec": 11,
+"died": "1922-01-05",
+"diedPrec": 11,
+"julian": false
+},
+"Ernesto_Sabato": {
+"born": "1911-06-24",
+"bornPrec": 11,
+"died": "2011-04-30",
+"diedPrec": 11,
+"julian": false
+},
+"Ernie_Wise": {
+"born": "1925-11-27",
+"bornPrec": 11,
+"died": "1999-03-21",
+"diedPrec": 11,
+"julian": false
+},
+"Erwin_Rommel": {
+"born": "1891-11-15",
+"bornPrec": 11,
+"died": "1944-10-14",
+"diedPrec": 11,
+"julian": false
+},
+"Esther_Mahlangu": {
+"born": "1935-11-11",
+"bornPrec": 11,
+"julian": false
+},
+"Euclides_da_Cunha": {
+"born": "1866-01-20",
+"bornPrec": 11,
+"died": "1909-08-15",
+"diedPrec": 11,
+"julian": false
+},
+"Eugène_Delacroix": {
+"born": "1798-04-26",
+"bornPrec": 11,
+"died": "1863-08-13",
+"diedPrec": 11,
+"julian": false
+},
+"Eusébio": {
+"born": "1942-01-25",
+"bornPrec": 11,
+"died": "2014-01-05",
+"diedPrec": 11,
+"julian": false
+},
+"Eva_Perón": {
+"born": "1919-05-07",
+"bornPrec": 11,
+"died": "1952-07-26",
+"diedPrec": 11,
+"julian": false
+},
+"Evo_Morales": {
+"born": "1959-10-26",
+"bornPrec": 11,
+"julian": false
+},
+"Ewan_McGregor": {
+"born": "1971-03-31",
+"bornPrec": 11,
+"julian": false
+},
+"F._Scott_Fitzgerald": {
+"born": "1896-09-24",
+"bornPrec": 11,
+"died": "1940-12-21",
+"diedPrec": 11,
+"julian": false
+},
+"F._W._de_Klerk": {
+"born": "1936-03-18",
+"bornPrec": 11,
+"died": "2021-11-11",
+"diedPrec": 11,
+"julian": false
+},
+"Fabian_Gottlieb_von_Bellingshausen": {
+"born": "1778-09-09",
+"bornPrec": 11,
+"died": "1852-01-13",
+"diedPrec": 11,
+"julian": true
+},
+"Faisal_of_Saudi_Arabia": {
+"born": "1906-04-14",
+"bornPrec": 11,
+"died": "1975-03-25",
+"diedPrec": 11,
+"julian": false
+},
+"Fang_Lizhi": {
+"born": "1936-02-12",
+"bornPrec": 11,
+"died": "2012-04-06",
+"diedPrec": 11,
+"julian": false
+},
+"Federico_Faggin": {
+"born": "1941-12-01",
+"bornPrec": 11,
+"julian": false
+},
+"Fela_Kuti": {
+"born": "1938-10-15",
+"bornPrec": 11,
+"died": "1997-08-02",
+"diedPrec": 11,
+"julian": false
+},
+"Ferdinand_II_of_Aragon": {
+"born": "1452-03-10",
+"bornPrec": 11,
+"died": "1516-01-23",
+"diedPrec": 11,
+"julian": true
+},
+"Ferdinand_Marcos": {
+"born": "1917-09-11",
+"bornPrec": 11,
+"died": "1989-09-28",
+"diedPrec": 11,
+"julian": false
+},
+"Ferdinand_de_Lesseps": {
+"born": "1805-11-19",
+"bornPrec": 11,
+"died": "1894-12-07",
+"diedPrec": 11,
+"julian": false
+},
+"Fernando_Botero": {
+"born": "1932-04-19",
+"bornPrec": 11,
+"died": "2023-09-15",
+"diedPrec": 11,
+"julian": false
+},
+"Fidel_Castro": {
+"born": "1926-08-13",
+"bornPrec": 11,
+"died": "2016-11-25",
+"diedPrec": 11,
+"julian": false
+},
+"Florence_Nightingale": {
+"born": "1820-05-12",
+"bornPrec": 11,
+"died": "1910-08-13",
+"diedPrec": 11,
+"julian": false
+},
+"Francesco_Bartolomeo_Rastrelli": {
+"born": "1700-00-00",
+"bornPrec": 9,
+"died": "1771-04-29",
+"diedPrec": 11,
+"julian": false
+},
+"Francis_Bacon": {
+"born": "1561-01-22",
+"bornPrec": 11,
+"died": "1626-04-09",
+"diedPrec": 11,
+"julian": true
+},
+"Francis_Collins": {
+"born": "1950-04-14",
+"bornPrec": 11,
+"julian": false
+},
+"Francis_Crick": {
+"born": "1916-06-08",
+"bornPrec": 11,
+"died": "2004-07-28",
+"diedPrec": 11,
+"julian": false
+},
+"Francis_Ford_Coppola": {
+"born": "1939-04-07",
+"bornPrec": 11,
+"julian": false
+},
+"Francis_Fukuyama": {
+"born": "1952-10-27",
+"bornPrec": 11,
+"julian": false
+},
+"Francisco_Franco": {
+"born": "1892-12-04",
+"bornPrec": 11,
+"died": "1975-11-20",
+"diedPrec": 11,
+"julian": false
+},
+"Francisco_Goya": {
+"born": "1746-03-30",
+"bornPrec": 11,
+"died": "1828-04-16",
+"diedPrec": 11,
+"julian": false
+},
+"Francisco_I._Madero": {
+"born": "1873-10-30",
+"bornPrec": 11,
+"died": "1913-02-22",
+"diedPrec": 11,
+"julian": false
+},
+"Franjo_Tuđman": {
+"born": "1922-05-14",
+"bornPrec": 11,
+"died": "1999-12-10",
+"diedPrec": 11,
+"julian": false
+},
+"Frank_Drake": {
+"born": "1930-05-28",
+"bornPrec": 11,
+"died": "2022-09-02",
+"diedPrec": 11,
+"julian": false
+},
+"Frank_Gehry": {
+"born": "1929-02-28",
+"bornPrec": 11,
+"died": "2025-12-05",
+"diedPrec": 11,
+"julian": false
+},
+"Franklin_D._Roosevelt": {
+"born": "1882-01-30",
+"bornPrec": 11,
+"died": "1945-04-12",
+"diedPrec": 11,
+"julian": false
+},
+"Franz_Beckenbauer": {
+"born": "1945-09-11",
+"bornPrec": 11,
+"died": "2024-01-07",
+"diedPrec": 11,
+"julian": false
+},
+"Franz_Kafka": {
+"born": "1883-07-03",
+"bornPrec": 11,
+"died": "1924-06-03",
+"diedPrec": 11,
+"julian": false
+},
+"François_Mitterrand": {
+"born": "1916-10-26",
+"bornPrec": 11,
+"died": "1996-01-08",
+"diedPrec": 11,
+"julian": false
+},
+"Françoise_Barré-Sinoussi": {
+"born": "1947-07-30",
+"bornPrec": 11,
+"julian": false
+},
+"Freddie_Mercury": {
+"born": "1946-09-05",
+"bornPrec": 11,
+"died": "1991-11-24",
+"diedPrec": 11,
+"julian": false
+},
+"Frederick_Douglass": {
+"born": "1817-02-00",
+"bornPrec": 10,
+"died": "1895-02-20",
+"diedPrec": 11,
+"julian": false
+},
+"Frederick_Lugard,_1st_Baron_Lugard": {
+"born": "1858-01-22",
+"bornPrec": 11,
+"died": "1945-04-11",
+"diedPrec": 11,
+"julian": false
+},
+"Frederick_the_Great": {
+"born": "1712-01-24",
+"bornPrec": 11,
+"died": "1786-08-17",
+"diedPrec": 11,
+"julian": false
+},
+"Frida_Kahlo": {
+"born": "1907-07-06",
+"bornPrec": 11,
+"died": "1954-07-13",
+"diedPrec": 11,
+"julian": false
+},
+"Friedrich_Engels": {
+"born": "1820-11-28",
+"bornPrec": 11,
+"died": "1895-08-05",
+"diedPrec": 11,
+"julian": false
+},
+"Fritz_Haber": {
+"born": "1868-12-09",
+"bornPrec": 11,
+"died": "1934-01-29",
+"diedPrec": 11,
+"julian": false
+},
+"Fritz_Lang": {
+"born": "1890-12-05",
+"bornPrec": 11,
+"died": "1976-08-02",
+"diedPrec": 11,
+"julian": false
+},
+"Frédéric_Chopin": {
+"born": "1810-02-22",
+"bornPrec": 11,
+"died": "1849-10-17",
+"diedPrec": 11,
+"julian": false
+},
+"Funmilayo_Ransome-Kuti": {
+"born": "1900-10-25",
+"bornPrec": 11,
+"died": "1978-04-13",
+"diedPrec": 11,
+"julian": false
+},
+"Félix_Éboué": {
+"born": "1884-12-26",
+"bornPrec": 11,
+"died": "1944-03-17",
+"diedPrec": 11,
+"julian": false
+},
+"Gabriel_García_Márquez": {
+"born": "1927-03-06",
+"bornPrec": 11,
+"died": "2014-04-17",
+"diedPrec": 11,
+"julian": false
+},
+"Galileo_Galilei": {
+"born": "1564-02-15",
+"bornPrec": 11,
+"died": "1642-01-08",
+"diedPrec": 11,
+"julian": true
+},
+"Gamal_Abdel_Nasser": {
+"born": "1918-01-15",
+"bornPrec": 11,
+"died": "1970-09-28",
+"diedPrec": 11,
+"julian": false
+},
+"Garry_Kasparov": {
+"born": "1963-04-13",
+"bornPrec": 11,
+"julian": false
+},
+"Gavrilo_Princip": {
+"born": "1894-07-25",
+"bornPrec": 11,
+"died": "1918-04-28",
+"diedPrec": 11,
+"julian": false
+},
+"Gaylord_Nelson": {
+"born": "1916-06-04",
+"bornPrec": 11,
+"died": "2005-07-03",
+"diedPrec": 11,
+"julian": false
+},
+"George_Carey": {
+"born": "1935-11-13",
+"bornPrec": 11,
+"julian": false
+},
+"George_Eastman": {
+"born": "1854-07-12",
+"bornPrec": 11,
+"died": "1932-03-14",
+"diedPrec": 11,
+"julian": false
+},
+"George_Floyd": {
+"born": "1973-10-14",
+"bornPrec": 11,
+"died": "2020-05-25",
+"diedPrec": 11,
+"julian": false
+},
+"George_Foreman": {
+"born": "1949-01-10",
+"bornPrec": 11,
+"died": "2025-03-21",
+"diedPrec": 11,
+"julian": false
+},
+"George_Frideric_Handel": {
+"born": "1685-02-23",
+"bornPrec": 11,
+"died": "1759-04-14",
+"diedPrec": 11,
+"julian": true
+},
+"George_H._W._Bush": {
+"born": "1924-06-12",
+"bornPrec": 11,
+"died": "2018-11-30",
+"diedPrec": 11,
+"julian": false
+},
+"George_J._Mitchell": {
+"born": "1933-08-20",
+"bornPrec": 11,
+"julian": false
+},
+"George_Lucas": {
+"born": "1944-05-14",
+"bornPrec": 11,
+"julian": false
+},
+"George_Macartney,_1st_Earl_Macartney": {
+"born": "1737-05-14",
+"bornPrec": 11,
+"died": "1806-05-31",
+"diedPrec": 11,
+"julian": false
+},
+"George_Orwell": {
+"born": "1903-06-25",
+"bornPrec": 11,
+"died": "1950-01-21",
+"diedPrec": 11,
+"julian": false
+},
+"George_Soros": {
+"born": "1930-08-12",
+"bornPrec": 11,
+"julian": false
+},
+"George_Stephenson": {
+"born": "1781-06-09",
+"bornPrec": 11,
+"died": "1848-08-12",
+"diedPrec": 11,
+"julian": false
+},
+"George_Tupou_I": {
+"born": "1797-12-04",
+"bornPrec": 11,
+"died": "1893-02-18",
+"diedPrec": 11,
+"julian": false
+},
+"George_V": {
+"born": "1865-06-03",
+"bornPrec": 11,
+"died": "1936-01-20",
+"diedPrec": 11,
+"julian": false
+},
+"George_W._Bush": {
+"born": "1946-07-06",
+"bornPrec": 11,
+"julian": false
+},
+"George_Washington": {
+"born": "1732-02-22",
+"bornPrec": 11,
+"died": "1799-12-14",
+"diedPrec": 11,
+"julian": false
+},
+"Georges_Pompidou": {
+"born": "1911-07-05",
+"bornPrec": 11,
+"died": "1974-04-02",
+"diedPrec": 11,
+"julian": false
+},
+"Georges_Seurat": {
+"born": "1859-12-02",
+"bornPrec": 11,
+"died": "1891-03-29",
+"diedPrec": 11,
+"julian": false
+},
+"Gerald_Ford": {
+"born": "1913-07-14",
+"bornPrec": 11,
+"died": "2006-12-26",
+"diedPrec": 11,
+"julian": false
+},
+"Gerry_Adams": {
+"born": "1948-10-06",
+"bornPrec": 11,
+"julian": false
+},
+"Gia_Long": {
+"born": "1762-02-08",
+"bornPrec": 11,
+"died": "1820-02-03",
+"diedPrec": 11,
+"julian": false
+},
+"Gianni_Versace": {
+"born": "1946-12-02",
+"bornPrec": 11,
+"died": "1997-07-15",
+"diedPrec": 11,
+"julian": false
+},
+"Gillian_Anderson": {
+"born": "1968-08-09",
+"bornPrec": 11,
+"julian": false
+},
+"Giordano_Bruno": {
+"born": "1548-01-01",
+"bornPrec": 9,
+"died": "1600-02-17",
+"diedPrec": 11,
+"julian": true
+},
+"Giuseppe_Garibaldi": {
+"born": "1807-07-04",
+"bornPrec": 11,
+"died": "1882-06-02",
+"diedPrec": 11,
+"julian": false
+},
+"Giuseppe_Piazzi": {
+"born": "1746-07-16",
+"bornPrec": 11,
+"died": "1826-07-22",
+"diedPrec": 11,
+"julian": false
+},
+"Giuseppe_Verdi": {
+"born": "1813-04-10",
+"bornPrec": 11,
+"died": "1901-01-27",
+"diedPrec": 11,
+"julian": false
+},
+"Golda_Meir": {
+"born": "1898-04-21",
+"bornPrec": 11,
+"died": "1978-12-08",
+"diedPrec": 11,
+"julian": true
+},
+"Gordon_Granger": {
+"born": "1821-11-06",
+"bornPrec": 11,
+"died": "1876-01-10",
+"diedPrec": 11,
+"julian": false
+},
+"Gordon_Wilson_(peace_campaigner)": {
+"born": "1925-09-25",
+"bornPrec": 11,
+"died": "1995-06-27",
+"diedPrec": 11,
+"julian": false
+},
+"Gottfried_Wilhelm_Leibniz": {
+"born": "1646-06-21",
+"bornPrec": 11,
+"died": "1716-11-14",
+"diedPrec": 11,
+"julian": true
+},
+"Gough_Whitlam": {
+"born": "1916-07-11",
+"bornPrec": 11,
+"died": "2014-10-21",
+"diedPrec": 11,
+"julian": false
+},
+"Grace_Darling": {
+"born": "1815-11-24",
+"bornPrec": 11,
+"died": "1842-10-20",
+"diedPrec": 11,
+"julian": false
+},
+"Grace_Kelly": {
+"born": "1929-11-12",
+"bornPrec": 11,
+"died": "1982-09-14",
+"diedPrec": 11,
+"julian": false
+},
+"Grant_Wood": {
+"born": "1891-02-13",
+"bornPrec": 11,
+"died": "1942-02-12",
+"diedPrec": 11,
+"julian": false
+},
+"Gregor_Mendel": {
+"born": "1822-07-20",
+"bornPrec": 11,
+"died": "1884-01-06",
+"diedPrec": 11,
+"julian": false
+},
+"Greta_Thunberg": {
+"born": "2003-01-03",
+"bornPrec": 11,
+"julian": false
+},
+"Grigori_Rasputin": {
+"born": "1869-01-09",
+"bornPrec": 11,
+"died": "1916-12-17",
+"diedPrec": 11,
+"julian": true
+},
+"Guangxu_Emperor": {
+"born": "1871-08-14",
+"bornPrec": 11,
+"died": "1908-11-14",
+"diedPrec": 11,
+"julian": false
+},
+"Guglielmo_Marconi": {
+"born": "1874-04-25",
+"bornPrec": 11,
+"died": "1937-07-20",
+"diedPrec": 11,
+"julian": false
+},
+"Gunpei_Yokoi": {
+"born": "1941-09-10",
+"bornPrec": 11,
+"died": "1997-10-04",
+"diedPrec": 11,
+"julian": false
+},
+"Guru_Gobind_Singh": {
+"born": "1666-12-22",
+"bornPrec": 11,
+"died": "1708-10-07",
+"diedPrec": 11,
+"julian": false
+},
+"Gustav_Klimt": {
+"born": "1862-07-14",
+"bornPrec": 11,
+"died": "1918-02-06",
+"diedPrec": 11,
+"julian": false
+},
+"Gustave_Flaubert": {
+"born": "1821-12-12",
+"bornPrec": 11,
+"died": "1880-05-08",
+"diedPrec": 11,
+"julian": false
+},
+"Günter_Schabowski": {
+"born": "1929-01-04",
+"bornPrec": 11,
+"died": "2015-11-01",
+"diedPrec": 11,
+"julian": false
+},
+"H._H._Asquith": {
+"born": "1852-09-12",
+"bornPrec": 11,
+"died": "1928-02-15",
+"diedPrec": 11,
+"julian": false
+},
+"Haile_Selassie": {
+"born": "1892-07-23",
+"bornPrec": 11,
+"died": "1975-08-27",
+"diedPrec": 11,
+"julian": false
+},
+"Han_Kang": {
+"born": "1970-11-27",
+"bornPrec": 11,
+"julian": false
+},
+"Harold_Macmillan": {
+"born": "1894-02-10",
+"bornPrec": 11,
+"died": "1986-12-29",
+"diedPrec": 11,
+"julian": false
+},
+"Harold_Wilson": {
+"born": "1916-03-11",
+"bornPrec": 11,
+"died": "1995-05-24",
+"diedPrec": 11,
+"julian": false
+},
+"Harriet_Beecher_Stowe": {
+"born": "1811-06-14",
+"bornPrec": 11,
+"died": "1896-07-01",
+"diedPrec": 11,
+"julian": false
+},
+"Harriet_Tubman": {
+"born": "1821-00-00",
+"bornPrec": 9,
+"died": "1912-03-10",
+"diedPrec": 11,
+"julian": false
+},
+"Harrison_Ford": {
+"born": "1942-07-13",
+"bornPrec": 11,
+"julian": false
+},
+"Harry_Blackmun": {
+"born": "1908-11-12",
+"bornPrec": 11,
+"died": "1999-03-04",
+"diedPrec": 11,
+"julian": false
+},
+"Harry_Houdini": {
+"born": "1874-03-24",
+"bornPrec": 11,
+"died": "1926-10-31",
+"diedPrec": 11,
+"julian": false
+},
+"Harry_S._Truman": {
+"born": "1884-05-08",
+"bornPrec": 11,
+"died": "1972-12-26",
+"diedPrec": 11,
+"julian": false
+},
+"Harry_Thuku": {
+"born": "1895-01-01",
+"bornPrec": 9,
+"died": "1970-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Haruki_Murakami": {
+"born": "1949-01-12",
+"bornPrec": 11,
+"julian": false
+},
+"Hassan_al-Banna": {
+"born": "1906-10-14",
+"bornPrec": 11,
+"died": "1949-02-12",
+"diedPrec": 11,
+"julian": false
+},
+"He_Jiankui": {
+"born": "1984-00-00",
+"bornPrec": 9,
+"julian": false
+},
+"Hector_Pieterson": {
+"born": "1963-08-19",
+"bornPrec": 11,
+"died": "1976-06-16",
+"diedPrec": 11,
+"julian": false
+},
+"Helen_Joseph": {
+"born": "1905-04-08",
+"bornPrec": 11,
+"died": "1992-12-25",
+"diedPrec": 11,
+"julian": false
+},
+"Helmut_Kohl": {
+"born": "1930-04-03",
+"bornPrec": 11,
+"died": "2017-06-16",
+"diedPrec": 11,
+"julian": false
+},
+"Hendrik_Verwoerd": {
+"born": "1901-09-08",
+"bornPrec": 11,
+"died": "1966-09-06",
+"diedPrec": 11,
+"julian": false
+},
+"Henri_Becquerel": {
+"born": "1852-12-15",
+"bornPrec": 11,
+"died": "1908-08-25",
+"diedPrec": 11,
+"julian": false
+},
+"Henri_Paul": {
+"born": "1956-07-03",
+"bornPrec": 11,
+"died": "1997-08-31",
+"diedPrec": 11,
+"julian": false
+},
+"Henrik_Ibsen": {
+"born": "1828-03-20",
+"bornPrec": 11,
+"died": "1906-05-23",
+"diedPrec": 11,
+"julian": false
+},
+"Henry_Bessemer": {
+"born": "1813-01-19",
+"bornPrec": 11,
+"died": "1898-03-15",
+"diedPrec": 11,
+"julian": false
+},
+"Henry_Dunant": {
+"born": "1828-05-08",
+"bornPrec": 11,
+"died": "1910-10-30",
+"diedPrec": 11,
+"julian": false
+},
+"Henry_Ford": {
+"born": "1863-07-30",
+"bornPrec": 11,
+"died": "1947-04-07",
+"diedPrec": 11,
+"julian": false
+},
+"Henry_Kissinger": {
+"born": "1923-05-27",
+"bornPrec": 11,
+"died": "2023-11-29",
+"diedPrec": 11,
+"julian": false
+},
+"Henry_Morton_Stanley": {
+"born": "1841-01-28",
+"bornPrec": 11,
+"died": "1904-05-10",
+"diedPrec": 11,
+"julian": false
+},
+"Henry_Purcell": {
+"born": "1659-09-10",
+"bornPrec": 11,
+"died": "1695-11-21",
+"diedPrec": 11,
+"julian": false
+},
+"Herb_Brooks": {
+"born": "1937-08-05",
+"bornPrec": 11,
+"died": "2003-08-11",
+"diedPrec": 11,
+"julian": false
+},
+"Herbert_Hoover": {
+"born": "1874-08-10",
+"bornPrec": 11,
+"died": "1964-10-20",
+"diedPrec": 11,
+"julian": false
+},
+"Herman_Melville": {
+"born": "1819-08-01",
+"bornPrec": 11,
+"died": "1891-09-28",
+"diedPrec": 11,
+"julian": false
+},
+"Hervé_This": {
+"born": "1955-06-05",
+"bornPrec": 11,
+"julian": false
+},
+"Heston_Blumenthal": {
+"born": "1966-05-27",
+"bornPrec": 11,
+"julian": false
+},
+"Hintsa_kaKhawuta": {
+"born": "1789-01-01",
+"bornPrec": 9,
+"died": "1835-02-12",
+"diedPrec": 11,
+"julian": false
+},
+"Hiram_Bingham_III": {
+"born": "1875-11-19",
+"bornPrec": 11,
+"died": "1956-06-06",
+"diedPrec": 11,
+"julian": false
+},
+"Hirohito": {
+"born": "1901-04-29",
+"bornPrec": 11,
+"died": "1989-01-07",
+"diedPrec": 11,
+"julian": false
+},
+"Hiroshi_Yamauchi": {
+"born": "1927-11-07",
+"bornPrec": 11,
+"died": "2013-09-19",
+"diedPrec": 11,
+"julian": false
+},
+"Hiroshige": {
+"born": "1797-01-01",
+"bornPrec": 9,
+"died": "1858-10-12",
+"diedPrec": 11,
+"julian": false
+},
+"Ho_Chi_Minh": {
+"born": "1890-05-19",
+"bornPrec": 11,
+"died": "1969-09-02",
+"diedPrec": 11,
+"julian": false
+},
+"Hokusai": {
+"born": "1760-10-31",
+"bornPrec": 11,
+"died": "1849-05-10",
+"diedPrec": 11,
+"julian": false
+},
+"Hong_Xiuquan": {
+"born": "1814-01-01",
+"bornPrec": 11,
+"died": "1864-06-01",
+"diedPrec": 11,
+"julian": false
+},
+"Horatio_Nelson,_1st_Viscount_Nelson": {
+"born": "1758-09-29",
+"bornPrec": 11,
+"died": "1805-10-21",
+"diedPrec": 11,
+"julian": false
+},
+"Hosni_Mubarak": {
+"born": "1928-05-04",
+"bornPrec": 11,
+"died": "2020-02-25",
+"diedPrec": 11,
+"julian": false
+},
+"Howard_Carter": {
+"born": "1874-05-09",
+"bornPrec": 11,
+"died": "1939-03-02",
+"diedPrec": 11,
+"julian": false
+},
+"Hugh_Masekela": {
+"born": "1939-04-04",
+"bornPrec": 11,
+"died": "2018-01-23",
+"diedPrec": 11,
+"julian": false
+},
+"Hugo_Ball": {
+"born": "1886-02-22",
+"bornPrec": 11,
+"died": "1927-09-14",
+"diedPrec": 11,
+"julian": false
+},
+"Hugo_Chávez": {
+"born": "1954-07-28",
+"bornPrec": 11,
+"died": "2013-03-05",
+"diedPrec": 11,
+"julian": false
+},
+"I._M._Pei": {
+"born": "1917-04-26",
+"bornPrec": 11,
+"died": "2019-05-16",
+"diedPrec": 11,
+"julian": false
+},
+"Ian_Botham": {
+"born": "1955-11-24",
+"bornPrec": 11,
+"julian": false
+},
+"Ian_Brown": {
+"born": "1963-02-20",
+"bornPrec": 11,
+"julian": false
+},
+"Ian_Fleming": {
+"born": "1908-05-28",
+"bornPrec": 11,
+"died": "1964-08-12",
+"diedPrec": 11,
+"julian": false
+},
+"Ian_Smith": {
+"born": "1919-04-08",
+"bornPrec": 11,
+"died": "2007-11-20",
+"diedPrec": 11,
+"julian": false
+},
+"Ian_Wilmut": {
+"born": "1944-07-07",
+"bornPrec": 11,
+"died": "2023-09-10",
+"diedPrec": 11,
+"julian": false
+},
+"Ibrahim_Müteferrika": {
+"born": "1674-01-01",
+"bornPrec": 9,
+"died": "1745-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Idi_Amin": {
+"born": "1925-00-00",
+"bornPrec": 9,
+"died": "2003-08-16",
+"diedPrec": 11,
+"julian": false
+},
+"Ignaz_Semmelweis": {
+"born": "1818-07-01",
+"bornPrec": 11,
+"died": "1865-08-13",
+"diedPrec": 11,
+"julian": false
+},
+"Igor_Stravinsky": {
+"born": "1882-06-18",
+"bornPrec": 11,
+"died": "1971-04-06",
+"diedPrec": 11,
+"julian": false
+},
+"Immanuel_Kant": {
+"born": "1724-04-22",
+"bornPrec": 11,
+"died": "1804-02-12",
+"diedPrec": 11,
+"julian": false
+},
+"Indira_Gandhi": {
+"born": "1917-11-19",
+"bornPrec": 11,
+"died": "1984-10-31",
+"diedPrec": 11,
+"julian": false
+},
+"Irvine_Welsh": {
+"born": "1958-09-27",
+"bornPrec": 11,
+"julian": false
+},
+"Isaac_Newton": {
+"born": "1642-12-25",
+"bornPrec": 11,
+"died": "1727-03-31",
+"diedPrec": 11,
+"julian": true
+},
+"Isabel_Allende": {
+"born": "1942-08-02",
+"bornPrec": 11,
+"julian": false
+},
+"Isabella_I_of_Castile": {
+"born": "1451-04-22",
+"bornPrec": 11,
+"died": "1504-11-26",
+"diedPrec": 11,
+"julian": true
+},
+"Ismail_Ibn_Sharif": {
+"born": "1645-00-00",
+"bornPrec": 9,
+"died": "1727-03-22",
+"diedPrec": 11,
+"julian": false
+},
+"J._B._M._Hertzog": {
+"born": "1866-04-03",
+"bornPrec": 11,
+"died": "1942-11-21",
+"diedPrec": 11,
+"julian": false
+},
+"J._K._Rowling": {
+"born": "1965-07-31",
+"bornPrec": 11,
+"julian": false
+},
+"J._M._Coetzee": {
+"born": "1940-02-09",
+"bornPrec": 11,
+"julian": false
+},
+"J._M._W._Turner": {
+"born": "1775-04-23",
+"bornPrec": 11,
+"died": "1851-12-19",
+"diedPrec": 11,
+"julian": false
+},
+"J._R._R._Tolkien": {
+"born": "1892-01-03",
+"bornPrec": 11,
+"died": "1973-09-02",
+"diedPrec": 11,
+"julian": false
+},
+"Jacinda_Ardern": {
+"born": "1980-07-26",
+"bornPrec": 11,
+"julian": false
+},
+"Jack_Dorsey": {
+"born": "1976-11-19",
+"bornPrec": 11,
+"julian": false
+},
+"Jack_Kilby": {
+"born": "1923-11-08",
+"bornPrec": 11,
+"died": "2005-06-20",
+"diedPrec": 11,
+"julian": false
+},
+"Jack_Kirby": {
+"born": "1917-08-28",
+"bornPrec": 11,
+"died": "1994-02-06",
+"diedPrec": 11,
+"julian": false
+},
+"Jack_Nicholson": {
+"born": "1937-04-22",
+"bornPrec": 11,
+"julian": false
+},
+"Jackie_Robinson": {
+"born": "1919-01-31",
+"bornPrec": 11,
+"died": "1972-10-24",
+"diedPrec": 11,
+"julian": false
+},
+"Jackson_Pollock": {
+"born": "1912-01-28",
+"bornPrec": 11,
+"died": "1956-08-11",
+"diedPrec": 11,
+"julian": false
+},
+"Jacob_Roggeveen": {
+"born": "1659-02-01",
+"bornPrec": 11,
+"died": "1729-01-31",
+"diedPrec": 11,
+"julian": false
+},
+"Jacob_Zuma": {
+"born": "1942-04-12",
+"bornPrec": 11,
+"julian": false
+},
+"Jacobo_Timerman": {
+"born": "1923-01-06",
+"bornPrec": 11,
+"died": "1999-11-11",
+"diedPrec": 11,
+"julian": false
+},
+"Jacobo_Árbenz": {
+"born": "1913-09-14",
+"bornPrec": 11,
+"died": "1971-01-27",
+"diedPrec": 11,
+"julian": false
+},
+"Jacques-Louis_David": {
+"born": "1748-08-30",
+"bornPrec": 11,
+"died": "1825-12-29",
+"diedPrec": 11,
+"julian": false
+},
+"Jacques_Chirac": {
+"born": "1932-11-29",
+"bornPrec": 11,
+"died": "2019-09-26",
+"diedPrec": 11,
+"julian": false
+},
+"Jahangir": {
+"born": "1569-08-31",
+"bornPrec": 11,
+"died": "1627-10-28",
+"diedPrec": 11,
+"julian": true
+},
+"Jamal_Khashoggi": {
+"born": "1958-10-13",
+"bornPrec": 11,
+"died": "2018-10-02",
+"diedPrec": 11,
+"julian": false
+},
+"James_Brooke": {
+"born": "1803-04-29",
+"bornPrec": 11,
+"died": "1868-06-11",
+"diedPrec": 11,
+"julian": false
+},
+"James_Bruce": {
+"born": "1730-12-14",
+"bornPrec": 11,
+"died": "1794-04-27",
+"diedPrec": 11,
+"julian": false
+},
+"James_Cameron": {
+"born": "1954-08-16",
+"bornPrec": 11,
+"julian": false
+},
+"James_Clerk_Maxwell": {
+"born": "1831-06-13",
+"bornPrec": 11,
+"died": "1879-11-05",
+"diedPrec": 11,
+"julian": false
+},
+"James_Cook": {
+"born": "1728-01-01",
+"bornPrec": 9,
+"died": "1779-02-14",
+"diedPrec": 11,
+"julian": false
+},
+"James_Gandolfini": {
+"born": "1961-09-18",
+"bornPrec": 11,
+"died": "2013-06-19",
+"diedPrec": 11,
+"julian": false
+},
+"James_Hutton": {
+"born": "1726-06-03",
+"bornPrec": 11,
+"died": "1797-03-26",
+"diedPrec": 11,
+"julian": true
+},
+"James_Joyce": {
+"born": "1882-02-02",
+"bornPrec": 11,
+"died": "1941-01-13",
+"diedPrec": 11,
+"julian": false
+},
+"James_Madison": {
+"born": "1751-03-16",
+"bornPrec": 11,
+"died": "1836-06-28",
+"diedPrec": 11,
+"julian": false
+},
+"James_Murray_(lexicographer)": {
+"born": "1837-02-07",
+"bornPrec": 11,
+"died": "1915-07-26",
+"diedPrec": 11,
+"julian": false
+},
+"James_Naismith": {
+"born": "1861-11-06",
+"bornPrec": 11,
+"died": "1939-11-28",
+"diedPrec": 11,
+"julian": false
+},
+"James_Somerset": {
+"born": "1741-00-00",
+"bornPrec": 9,
+"julian": false
+},
+"James_Watson": {
+"born": "1928-04-06",
+"bornPrec": 11,
+"died": "2025-11-06",
+"diedPrec": 11,
+"julian": false
+},
+"James_Watt": {
+"born": "1736-01-19",
+"bornPrec": 11,
+"died": "1819-08-25",
+"diedPrec": 11,
+"julian": false
+},
+"James_Wolfe": {
+"born": "1727-01-02",
+"bornPrec": 11,
+"died": "1759-09-13",
+"diedPrec": 11,
+"julian": false
+},
+"Jan_Smuts": {
+"born": "1870-05-24",
+"bornPrec": 11,
+"died": "1950-09-11",
+"diedPrec": 11,
+"julian": false
+},
+"Jan_van_Riebeeck": {
+"born": "1619-04-21",
+"bornPrec": 11,
+"died": "1677-01-18",
+"diedPrec": 11,
+"julian": false
+},
+"Jane_Alexander_(artist)": {
+"born": "1959-00-00",
+"bornPrec": 9,
+"julian": false
+},
+"Jane_Austen": {
+"born": "1775-12-16",
+"bornPrec": 11,
+"died": "1817-07-18",
+"diedPrec": 11,
+"julian": false
+},
+"Janusz_Waluś": {
+"born": "1953-01-14",
+"bornPrec": 11,
+"julian": false
+},
+"Jawaharlal_Nehru": {
+"born": "1889-11-14",
+"bornPrec": 11,
+"died": "1964-05-27",
+"diedPrec": 11,
+"julian": false
+},
+"Jawed_Karim": {
+"born": "1979-10-28",
+"bornPrec": 11,
+"julian": false
+},
+"Jay_Miner": {
+"born": "1932-05-31",
+"bornPrec": 11,
+"died": "1994-06-20",
+"diedPrec": 11,
+"julian": false
+},
+"Jayne_Torvill": {
+"born": "1957-10-07",
+"bornPrec": 11,
+"julian": false
+},
+"Jean-Bertrand_Aristide": {
+"born": "1953-07-15",
+"bornPrec": 11,
+"julian": false
+},
+"Jean-Claude_Duvalier": {
+"born": "1951-07-03",
+"bornPrec": 11,
+"died": "2014-10-04",
+"diedPrec": 11,
+"julian": false
+},
+"Jean-François_Champollion": {
+"born": "1790-12-23",
+"bornPrec": 11,
+"died": "1832-03-04",
+"diedPrec": 11,
+"julian": false
+},
+"Jean-Honoré_Fragonard": {
+"born": "1732-04-05",
+"bornPrec": 11,
+"died": "1806-08-22",
+"diedPrec": 11,
+"julian": false
+},
+"Jean-Jacques_Dessalines": {
+"born": "1758-09-20",
+"bornPrec": 11,
+"died": "1806-10-17",
+"diedPrec": 11,
+"julian": false
+},
+"Jean-Jacques_Rousseau": {
+"born": "1712-06-28",
+"bornPrec": 11,
+"died": "1778-07-02",
+"diedPrec": 11,
+"julian": false
+},
+"Jean-Michel_Basquiat": {
+"born": "1960-12-22",
+"bornPrec": 11,
+"died": "1988-08-12",
+"diedPrec": 11,
+"julian": false
+},
+"Jean_Baudrillard": {
+"born": "1929-07-27",
+"bornPrec": 11,
+"died": "2007-03-06",
+"diedPrec": 11,
+"julian": false
+},
+"Jeana_Yeager": {
+"born": "1952-05-18",
+"bornPrec": 11,
+"julian": false
+},
+"Jeff_Bezos": {
+"born": "1964-01-12",
+"bornPrec": 11,
+"julian": false
+},
+"Jeff_Widener": {
+"born": "1956-08-11",
+"bornPrec": 11,
+"julian": false
+},
+"Jennifer_Grey": {
+"born": "1960-03-26",
+"bornPrec": 11,
+"julian": false
+},
+"Jeongjo_of_Joseon": {
+"born": "1752-09-22",
+"bornPrec": 11,
+"died": "1800-06-28",
+"diedPrec": 11,
+"julian": false
+},
+"Jeremy_Hansen": {
+"born": "1976-01-27",
+"bornPrec": 11,
+"julian": false
+},
+"Jerome_Kern": {
+"born": "1885-01-27",
+"bornPrec": 11,
+"died": "1945-11-11",
+"diedPrec": 11,
+"julian": false
+},
+"Jerry_Dammers": {
+"born": "1955-05-22",
+"bornPrec": 11,
+"julian": false
+},
+"Jerzy_Popiełuszko": {
+"born": "1947-09-14",
+"bornPrec": 11,
+"died": "1984-10-19",
+"diedPrec": 11,
+"julian": false
+},
+"Jesse_Owens": {
+"born": "1913-09-12",
+"bornPrec": 11,
+"died": "1980-03-31",
+"diedPrec": 11,
+"julian": false
+},
+"Jiang_Zemin": {
+"born": "1926-08-17",
+"bornPrec": 11,
+"died": "2022-11-30",
+"diedPrec": 11,
+"julian": false
+},
+"Jim_Jones": {
+"born": "1931-05-13",
+"bornPrec": 11,
+"died": "1978-11-18",
+"diedPrec": 11,
+"julian": false
+},
+"Jim_Lovell": {
+"born": "1928-03-25",
+"bornPrec": 11,
+"died": "2025-08-07",
+"diedPrec": 11,
+"julian": false
+},
+"Jim_Morrison": {
+"born": "1943-12-08",
+"bornPrec": 11,
+"died": "1971-07-03",
+"diedPrec": 11,
+"julian": false
+},
+"Jimi_Hendrix": {
+"born": "1942-11-27",
+"bornPrec": 11,
+"died": "1970-09-18",
+"diedPrec": 11,
+"julian": false
+},
+"Jimmy_Carter": {
+"born": "1924-10-01",
+"bornPrec": 11,
+"died": "2024-12-29",
+"diedPrec": 11,
+"julian": false
+},
+"Jimmy_Connors": {
+"born": "1952-09-02",
+"bornPrec": 11,
+"julian": false
+},
+"Jimmy_Wales": {
+"born": "1966-08-07",
+"bornPrec": 11,
+"julian": false
+},
+"Jo_Richardson": {
+"born": "1923-08-28",
+"bornPrec": 11,
+"died": "1994-02-01",
+"diedPrec": 11,
+"julian": false
+},
+"Joe_Biden": {
+"born": "1942-11-20",
+"bornPrec": 11,
+"julian": false
+},
+"Joe_Farman": {
+"born": "1930-08-07",
+"bornPrec": 11,
+"died": "2013-05-11",
+"diedPrec": 11,
+"julian": false
+},
+"Joe_Frazier": {
+"born": "1944-01-12",
+"bornPrec": 11,
+"died": "2011-11-07",
+"diedPrec": 11,
+"julian": false
+},
+"Joey_Ramone": {
+"born": "1951-05-19",
+"bornPrec": 11,
+"died": "2001-04-15",
+"diedPrec": 11,
+"julian": false
+},
+"Johan_Cruyff": {
+"born": "1947-04-25",
+"bornPrec": 11,
+"died": "2016-03-24",
+"diedPrec": 11,
+"julian": false
+},
+"Johann_Sebastian_Bach": {
+"born": "1685-03-21",
+"bornPrec": 11,
+"died": "1750-07-28",
+"diedPrec": 11,
+"julian": true
+},
+"Johann_Wolfgang_von_Goethe": {
+"born": "1749-08-28",
+"bornPrec": 11,
+"died": "1832-03-22",
+"diedPrec": 11,
+"julian": false
+},
+"Johannes_Kepler": {
+"born": "1571-12-27",
+"bornPrec": 11,
+"died": "1630-11-15",
+"diedPrec": 11,
+"julian": true
+},
+"Johannes_Rebmann": {
+"born": "1820-01-16",
+"bornPrec": 11,
+"died": "1876-10-04",
+"diedPrec": 11,
+"julian": false
+},
+"Johannes_Vermeer": {
+"born": "1632-10-00",
+"bornPrec": 10,
+"died": "1675-12-15",
+"diedPrec": 11,
+"julian": false
+},
+"John_A._Logan": {
+"born": "1826-02-09",
+"bornPrec": 11,
+"died": "1886-12-26",
+"diedPrec": 11,
+"julian": false
+},
+"John_Adams": {
+"born": "1735-10-30",
+"bornPrec": 11,
+"died": "1826-07-04",
+"diedPrec": 11,
+"julian": false
+},
+"John_Constable": {
+"born": "1776-06-11",
+"bornPrec": 11,
+"died": "1837-03-31",
+"diedPrec": 11,
+"julian": false
+},
+"John_Dalton": {
+"born": "1766-09-06",
+"bornPrec": 11,
+"died": "1844-07-27",
+"diedPrec": 11,
+"julian": false
+},
+"John_F._Kennedy": {
+"born": "1917-05-29",
+"bornPrec": 11,
+"died": "1963-11-22",
+"diedPrec": 11,
+"julian": false
+},
+"John_Filo": {
+"born": "1948-08-21",
+"bornPrec": 11,
+"julian": false
+},
+"John_Gay": {
+"born": "1685-06-30",
+"bornPrec": 11,
+"died": "1732-12-04",
+"diedPrec": 11,
+"julian": false
+},
+"John_Hanning_Speke": {
+"born": "1827-05-04",
+"bornPrec": 11,
+"died": "1864-09-15",
+"diedPrec": 11,
+"julian": false
+},
+"John_Harrison": {
+"born": "1693-03-24",
+"bornPrec": 11,
+"died": "1776-03-24",
+"diedPrec": 11,
+"julian": true
+},
+"John_Hinckley_Jr.": {
+"born": "1955-05-29",
+"bornPrec": 11,
+"julian": false
+},
+"John_Hume": {
+"born": "1937-01-18",
+"bornPrec": 11,
+"died": "2020-08-03",
+"diedPrec": 11,
+"julian": false
+},
+"John_Kerr_(governor-general)": {
+"born": "1914-09-24",
+"bornPrec": 11,
+"died": "1991-03-24",
+"diedPrec": 11,
+"julian": false
+},
+"John_Lasseter": {
+"born": "1957-01-12",
+"bornPrec": 11,
+"julian": false
+},
+"John_Lennon": {
+"born": "1940-10-09",
+"bornPrec": 11,
+"died": "1980-12-08",
+"diedPrec": 11,
+"julian": false
+},
+"John_Logie_Baird": {
+"born": "1888-08-13",
+"bornPrec": 11,
+"died": "1946-06-14",
+"diedPrec": 11,
+"julian": false
+},
+"John_Lubbock,_1st_Baron_Avebury": {
+"born": "1834-04-30",
+"bornPrec": 11,
+"died": "1913-05-28",
+"diedPrec": 11,
+"julian": false
+},
+"John_Lydon": {
+"born": "1956-01-31",
+"bornPrec": 11,
+"julian": false
+},
+"John_Major": {
+"born": "1943-03-29",
+"bornPrec": 11,
+"julian": false
+},
+"John_McEnroe": {
+"born": "1959-02-16",
+"bornPrec": 11,
+"julian": false
+},
+"John_Milton": {
+"born": "1608-12-09",
+"bornPrec": 11,
+"died": "1674-11-08",
+"diedPrec": 11,
+"julian": false
+},
+"John_Redmond": {
+"born": "1856-09-01",
+"bornPrec": 11,
+"died": "1918-03-06",
+"diedPrec": 11,
+"julian": false
+},
+"John_Snow": {
+"born": "1813-03-15",
+"bornPrec": 11,
+"died": "1858-06-16",
+"diedPrec": 11,
+"julian": false
+},
+"John_Steinbeck": {
+"born": "1902-02-27",
+"bornPrec": 11,
+"died": "1968-12-20",
+"diedPrec": 11,
+"julian": false
+},
+"John_Sullivan_(writer)": {
+"born": "1946-12-23",
+"bornPrec": 11,
+"died": "2011-04-22",
+"diedPrec": 11,
+"julian": false
+},
+"John_Travolta": {
+"born": "1954-02-18",
+"bornPrec": 11,
+"julian": false
+},
+"John_Wesley": {
+"born": "1703-06-17",
+"bornPrec": 11,
+"died": "1791-03-02",
+"diedPrec": 11,
+"julian": true
+},
+"John_Young_(astronaut)": {
+"born": "1930-09-24",
+"bornPrec": 11,
+"died": "2018-01-05",
+"diedPrec": 11,
+"julian": false
+},
+"Jomo_Kenyatta": {
+"born": "1893-10-20",
+"bornPrec": 11,
+"died": "1978-08-22",
+"diedPrec": 11,
+"julian": false
+},
+"Jonas_Salk": {
+"born": "1914-10-28",
+"bornPrec": 11,
+"died": "1995-06-23",
+"diedPrec": 11,
+"julian": false
+},
+"Jonas_Savimbi": {
+"born": "1934-08-03",
+"bornPrec": 11,
+"died": "2002-02-22",
+"diedPrec": 11,
+"julian": false
+},
+"Jonathan_Edwards_(theologian)": {
+"born": "1703-10-05",
+"bornPrec": 11,
+"died": "1758-03-22",
+"diedPrec": 11,
+"julian": false
+},
+"Jonathan_Larson": {
+"born": "1960-02-04",
+"bornPrec": 11,
+"died": "1996-01-25",
+"diedPrec": 11,
+"julian": false
+},
+"Jonathan_Swift": {
+"born": "1667-11-30",
+"bornPrec": 11,
+"died": "1745-10-19",
+"diedPrec": 11,
+"julian": false
+},
+"Jony_Ive": {
+"born": "1967-02-27",
+"bornPrec": 11,
+"julian": false
+},
+"Jorge_Eliécer_Gaitán": {
+"born": "1903-01-23",
+"bornPrec": 9,
+"died": "1948-04-09",
+"diedPrec": 11,
+"julian": false
+},
+"Jorge_Rafael_Videla": {
+"born": "1925-08-02",
+"bornPrec": 11,
+"died": "2013-05-17",
+"diedPrec": 11,
+"julian": false
+},
+"Joseph_Bazalgette": {
+"born": "1819-03-28",
+"bornPrec": 11,
+"died": "1891-03-15",
+"diedPrec": 11,
+"julian": false
+},
+"Joseph_Beuys": {
+"born": "1921-05-12",
+"bornPrec": 11,
+"died": "1986-01-23",
+"diedPrec": 11,
+"julian": false
+},
+"Joseph_Conrad": {
+"born": "1857-12-03",
+"bornPrec": 11,
+"died": "1924-08-03",
+"diedPrec": 11,
+"julian": false
+},
+"Joseph_Haydn": {
+"born": "1732-03-31",
+"bornPrec": 11,
+"died": "1809-05-31",
+"diedPrec": 11,
+"julian": false
+},
+"Joseph_Joffre": {
+"born": "1852-01-12",
+"bornPrec": 11,
+"died": "1931-01-03",
+"diedPrec": 11,
+"julian": false
+},
+"Joseph_Lister": {
+"born": "1827-04-05",
+"bornPrec": 11,
+"died": "1912-02-10",
+"diedPrec": 11,
+"julian": false
+},
+"Joseph_Smith": {
+"born": "1805-12-23",
+"bornPrec": 11,
+"died": "1844-06-27",
+"diedPrec": 11,
+"julian": false
+},
+"Joseph_Stalin": {
+"born": "1878-12-18",
+"bornPrec": 11,
+"died": "1953-03-05",
+"diedPrec": 11,
+"julian": false
+},
+"Joseph_Swan": {
+"born": "1828-10-31",
+"bornPrec": 11,
+"died": "1914-05-27",
+"diedPrec": 11,
+"julian": false
+},
+"Josephine_Baker": {
+"born": "1906-06-03",
+"bornPrec": 11,
+"died": "1975-04-12",
+"diedPrec": 11,
+"julian": false
+},
+"Joshua_Nkomo": {
+"born": "1917-06-19",
+"bornPrec": 11,
+"died": "1999-07-01",
+"diedPrec": 11,
+"julian": false
+},
+"Josiah_Wedgwood": {
+"born": "1730-07-12",
+"bornPrec": 11,
+"died": "1795-01-03",
+"diedPrec": 11,
+"julian": false
+},
+"José_Figueres_Ferrer": {
+"born": "1906-09-25",
+"bornPrec": 11,
+"died": "1990-06-08",
+"diedPrec": 11,
+"julian": false
+},
+"José_Martí": {
+"born": "1853-01-28",
+"bornPrec": 11,
+"died": "1895-05-19",
+"diedPrec": 11,
+"julian": false
+},
+"José_Rizal": {
+"born": "1861-06-19",
+"bornPrec": 11,
+"died": "1896-12-30",
+"diedPrec": 11,
+"julian": false
+},
+"José_de_San_Martín": {
+"born": "1778-02-25",
+"bornPrec": 11,
+"died": "1850-08-17",
+"diedPrec": 11,
+"julian": false
+},
+"Juan_Carlos_I": {
+"born": "1938-01-05",
+"bornPrec": 11,
+"julian": false
+},
+"Juan_Manuel_Santos": {
+"born": "1951-08-10",
+"bornPrec": 11,
+"julian": false
+},
+"Juan_Perón": {
+"born": "1895-10-08",
+"bornPrec": 11,
+"died": "1974-07-01",
+"diedPrec": 11,
+"julian": false
+},
+"Judy_Chicago": {
+"born": "1939-07-20",
+"bornPrec": 11,
+"julian": false
+},
+"Julian_Assange": {
+"born": "1971-07-03",
+"bornPrec": 11,
+"julian": false
+},
+"Jung_Chang": {
+"born": "1952-03-25",
+"bornPrec": 11,
+"julian": false
+},
+"Juvénal_Habyarimana": {
+"born": "1937-03-08",
+"bornPrec": 11,
+"died": "1994-04-06",
+"diedPrec": 11,
+"julian": false
+},
+"Jørn_Utzon": {
+"born": "1918-04-09",
+"bornPrec": 11,
+"died": "2008-11-29",
+"diedPrec": 11,
+"julian": false
+},
+"Kailash_Satyarthi": {
+"born": "1954-01-11",
+"bornPrec": 11,
+"julian": false
+},
+"Kamehameha_I": {
+"born": "1800-00-00",
+"bornPrec": 7,
+"died": "1819-05-00",
+"diedPrec": 10,
+"julian": false
+},
+"Kangxi_Emperor": {
+"born": "1654-05-04",
+"bornPrec": 11,
+"died": "1722-12-20",
+"diedPrec": 11,
+"julian": false
+},
+"Karel_Čapek": {
+"born": "1890-01-09",
+"bornPrec": 11,
+"died": "1938-12-25",
+"diedPrec": 11,
+"julian": false
+},
+"Karl_Drais": {
+"born": "1785-04-29",
+"bornPrec": 11,
+"died": "1851-12-10",
+"diedPrec": 11,
+"julian": false
+},
+"Karl_Marx": {
+"born": "1818-05-05",
+"bornPrec": 11,
+"died": "1883-03-14",
+"diedPrec": 11,
+"julian": false
+},
+"Kate_Sheppard": {
+"born": "1847-03-10",
+"bornPrec": 11,
+"died": "1934-07-13",
+"diedPrec": 11,
+"julian": false
+},
+"Kate_Winslet": {
+"born": "1975-10-05",
+"bornPrec": 11,
+"julian": false
+},
+"Katie_Bouman": {
+"born": "1989-05-09",
+"bornPrec": 11,
+"julian": false
+},
+"Kazimir_Malevich": {
+"born": "1878-02-11",
+"bornPrec": 11,
+"died": "1935-05-15",
+"diedPrec": 11,
+"julian": true
+},
+"Keanu_Reeves": {
+"born": "1964-09-02",
+"bornPrec": 11,
+"julian": false
+},
+"Kehinde_Wiley": {
+"born": "1977-01-01",
+"bornPrec": 9,
+"julian": false
+},
+"Keith_Haring": {
+"born": "1958-05-04",
+"bornPrec": 11,
+"died": "1989-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Ken_Kutaragi": {
+"born": "1950-08-02",
+"bornPrec": 11,
+"julian": false
+},
+"Ken_Saro-Wiwa": {
+"born": "1941-10-10",
+"bornPrec": 11,
+"died": "1995-11-10",
+"diedPrec": 11,
+"julian": false
+},
+"Kendrick_Lamar": {
+"born": "1987-06-17",
+"bornPrec": 11,
+"julian": false
+},
+"Kevin_Carter": {
+"born": "1960-09-13",
+"bornPrec": 11,
+"died": "1994-07-27",
+"diedPrec": 11,
+"julian": false
+},
+"Kevin_Rudd": {
+"born": "1957-09-21",
+"bornPrec": 11,
+"julian": false
+},
+"Khaled_Hosseini": {
+"born": "1965-03-04",
+"bornPrec": 11,
+"julian": false
+},
+"Kim_Il_Sung": {
+"born": "1912-04-15",
+"bornPrec": 11,
+"died": "1994-07-08",
+"diedPrec": 11,
+"julian": false
+},
+"Klaus_Meine": {
+"born": "1948-05-25",
+"bornPrec": 11,
+"julian": false
+},
+"Kofi_Annan": {
+"born": "1938-04-08",
+"bornPrec": 11,
+"died": "2018-08-18",
+"diedPrec": 11,
+"julian": false
+},
+"Konstantin_Novoselov": {
+"born": "1974-08-23",
+"bornPrec": 11,
+"julian": false
+},
+"Koxinga": {
+"born": "1624-08-28",
+"bornPrec": 11,
+"died": "1662-06-23",
+"diedPrec": 11,
+"julian": false
+},
+"Kurt_Cobain": {
+"born": "1967-02-20",
+"bornPrec": 11,
+"died": "1994-04-05",
+"diedPrec": 11,
+"julian": false
+},
+"Kwame_Nkrumah": {
+"born": "1909-09-21",
+"bornPrec": 11,
+"died": "1972-04-27",
+"diedPrec": 11,
+"julian": false
+},
+"L._L._Zamenhof": {
+"born": "1859-12-15",
+"bornPrec": 11,
+"died": "1917-04-14",
+"diedPrec": 11,
+"julian": false
+},
+"Laika": {
+"born": "1954-00-00",
+"bornPrec": 9,
+"died": "1957-11-03",
+"diedPrec": 11,
+"julian": false
+},
+"Langston_Hughes": {
+"born": "1902-02-01",
+"bornPrec": 11,
+"died": "1967-05-22",
+"diedPrec": 11,
+"julian": false
+},
+"Larry_Page": {
+"born": "1973-03-26",
+"bornPrec": 11,
+"julian": false
+},
+"Larry_Sanger": {
+"born": "1968-07-16",
+"bornPrec": 11,
+"julian": false
+},
+"Laurent-Désiré_Kabila": {
+"born": "1939-11-27",
+"bornPrec": 11,
+"died": "2001-01-16",
+"diedPrec": 11,
+"julian": false
+},
+"Leander_Starr_Jameson": {
+"born": "1853-02-09",
+"bornPrec": 11,
+"died": "1917-11-26",
+"diedPrec": 11,
+"julian": false
+},
+"Lebo_M": {
+"born": "1964-07-11",
+"bornPrec": 11,
+"julian": false
+},
+"Lech_Wałęsa": {
+"born": "1943-09-29",
+"bornPrec": 11,
+"julian": false
+},
+"Lee_Sedol": {
+"born": "1983-00-00",
+"bornPrec": 9,
+"julian": false
+},
+"Leo_Tolstoy": {
+"born": "1828-08-28",
+"bornPrec": 11,
+"died": "1910-11-07",
+"diedPrec": 11,
+"julian": true
+},
+"Leon_Klinghoffer": {
+"born": "1916-09-24",
+"bornPrec": 11,
+"died": "1985-10-08",
+"diedPrec": 11,
+"julian": false
+},
+"Leon_Spinks": {
+"born": "1953-07-11",
+"bornPrec": 11,
+"died": "2021-02-05",
+"diedPrec": 11,
+"julian": false
+},
+"Leonard_Bernstein": {
+"born": "1918-08-25",
+"bornPrec": 11,
+"died": "1990-10-14",
+"diedPrec": 11,
+"julian": false
+},
+"Leonardo_DiCaprio": {
+"born": "1974-11-11",
+"bornPrec": 11,
+"julian": false
+},
+"Leonid_Brezhnev": {
+"born": "1906-12-19",
+"bornPrec": 11,
+"died": "1982-11-10",
+"diedPrec": 11,
+"julian": true
+},
+"Leopold_II_of_Belgium": {
+"born": "1835-04-09",
+"bornPrec": 11,
+"died": "1909-12-17",
+"diedPrec": 11,
+"julian": false
+},
+"Leopoldo_Galtieri": {
+"born": "1926-07-15",
+"bornPrec": 11,
+"died": "2003-01-12",
+"diedPrec": 11,
+"julian": false
+},
+"Levi_Strauss": {
+"born": "1829-02-26",
+"bornPrec": 11,
+"died": "1902-09-26",
+"diedPrec": 11,
+"julian": false
+},
+"Lewis_Carroll": {
+"born": "1832-01-27",
+"bornPrec": 11,
+"died": "1898-01-14",
+"diedPrec": 11,
+"julian": false
+},
+"Leymah_Gbowee": {
+"born": "1972-02-01",
+"bornPrec": 11,
+"julian": false
+},
+"Liliʻuokalani": {
+"born": "1838-09-02",
+"bornPrec": 11,
+"died": "1917-11-11",
+"diedPrec": 11,
+"julian": false
+},
+"Lin-Manuel_Miranda": {
+"born": "1980-01-16",
+"bornPrec": 11,
+"julian": false
+},
+"Lin_Zexu": {
+"born": "1785-08-30",
+"bornPrec": 11,
+"died": "1850-11-22",
+"diedPrec": 11,
+"julian": false
+},
+"Linus_Torvalds": {
+"born": "1969-12-28",
+"bornPrec": 11,
+"julian": false
+},
+"Lionel_Messi": {
+"born": "1987-06-24",
+"bornPrec": 11,
+"julian": false
+},
+"Lise_Meitner": {
+"born": "1878-11-07",
+"bornPrec": 11,
+"died": "1968-10-27",
+"diedPrec": 11,
+"julian": false
+},
+"Liu_Xiaobo": {
+"born": "1955-12-28",
+"bornPrec": 11,
+"died": "2017-07-13",
+"diedPrec": 11,
+"julian": false
+},
+"Lorenzo_de'_Medici": {
+"born": "1449-01-01",
+"bornPrec": 11,
+"died": "1492-04-08",
+"diedPrec": 11,
+"julian": true
+},
+"Louis-Joseph_de_Montcalm": {
+"born": "1712-02-28",
+"bornPrec": 11,
+"died": "1759-09-14",
+"diedPrec": 11,
+"julian": false
+},
+"Louis_Armstrong": {
+"born": "1901-08-04",
+"bornPrec": 11,
+"died": "1971-07-06",
+"diedPrec": 11,
+"julian": false
+},
+"Louis_Botha": {
+"born": "1862-09-27",
+"bornPrec": 11,
+"died": "1919-08-27",
+"diedPrec": 11,
+"julian": false
+},
+"Louis_Braille": {
+"born": "1809-01-04",
+"bornPrec": 11,
+"died": "1852-01-06",
+"diedPrec": 11,
+"julian": false
+},
+"Louis_Daguerre": {
+"born": "1787-11-18",
+"bornPrec": 11,
+"died": "1851-07-10",
+"diedPrec": 11,
+"julian": false
+},
+"Louis_Pasteur": {
+"born": "1822-12-27",
+"bornPrec": 11,
+"died": "1895-09-28",
+"diedPrec": 11,
+"julian": false
+},
+"Louis_XIV": {
+"born": "1638-09-05",
+"bornPrec": 11,
+"died": "1715-09-01",
+"diedPrec": 11,
+"julian": false
+},
+"Louis_XVI": {
+"born": "1754-08-23",
+"bornPrec": 11,
+"died": "1793-01-21",
+"diedPrec": 11,
+"julian": false
+},
+"Louise_Bourgeois": {
+"born": "1911-12-25",
+"bornPrec": 11,
+"died": "2010-05-31",
+"diedPrec": 11,
+"julian": false
+},
+"Louise_Brown": {
+"born": "1978-07-25",
+"bornPrec": 11,
+"julian": false
+},
+"Luc_Montagnier": {
+"born": "1932-08-18",
+"bornPrec": 11,
+"died": "2022-02-08",
+"diedPrec": 11,
+"julian": false
+},
+"Ludwig_van_Beethoven": {
+"born": "1770-12-16",
+"bornPrec": 11,
+"died": "1827-03-26",
+"diedPrec": 11,
+"julian": false
+},
+"Luiz_Inácio_Lula_da_Silva": {
+"born": "1945-10-27",
+"bornPrec": 11,
+"julian": false
+},
+"Lyndon_B._Johnson": {
+"born": "1908-08-27",
+"bornPrec": 11,
+"died": "1973-01-22",
+"diedPrec": 11,
+"julian": false
+},
+"Lázaro_Cárdenas": {
+"born": "1895-05-21",
+"bornPrec": 11,
+"died": "1970-10-19",
+"diedPrec": 11,
+"julian": false
+},
+"Léopold_Sédar_Senghor": {
+"born": "1906-10-09",
+"bornPrec": 11,
+"died": "2001-12-20",
+"diedPrec": 11,
+"julian": false
+},
+"Madonna": {
+"born": "1958-08-16",
+"bornPrec": 11,
+"julian": false
+},
+"Mahatma_Gandhi": {
+"born": "1869-10-02",
+"bornPrec": 11,
+"died": "1948-01-30",
+"diedPrec": 11,
+"julian": false
+},
+"Mahmud_II": {
+"born": "1785-07-20",
+"bornPrec": 11,
+"died": "1839-07-01",
+"diedPrec": 11,
+"julian": false
+},
+"Makhanda_(prophet)": {
+"died": "1820-12-25",
+"diedPrec": 11
+},
+"Malala_Yousafzai": {
+"born": "1997-07-12",
+"bornPrec": 11,
+"julian": false
+},
+"Malcolm_X": {
+"born": "1925-05-19",
+"bornPrec": 11,
+"died": "1965-02-21",
+"diedPrec": 11,
+"julian": false
+},
+"Manie_Maritz": {
+"born": "1873-00-00",
+"bornPrec": 9,
+"died": "1940-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Manuel_Noriega": {
+"born": "1934-02-11",
+"bornPrec": 11,
+"died": "2017-05-29",
+"diedPrec": 11,
+"julian": false
+},
+"Mao_Zedong": {
+"born": "1893-12-26",
+"bornPrec": 11,
+"died": "1976-09-09",
+"diedPrec": 11,
+"julian": false
+},
+"Marcel_Duchamp": {
+"born": "1887-07-28",
+"bornPrec": 11,
+"died": "1968-10-02",
+"diedPrec": 11,
+"julian": false
+},
+"Marcel_Proust": {
+"born": "1871-07-10",
+"bornPrec": 11,
+"died": "1922-11-18",
+"diedPrec": 11,
+"julian": false
+},
+"Margaret_Atwood": {
+"born": "1939-11-18",
+"bornPrec": 11,
+"julian": false
+},
+"Margaret_Thatcher": {
+"born": "1925-10-13",
+"bornPrec": 11,
+"died": "2013-04-08",
+"diedPrec": 11,
+"julian": false
+},
+"Marie_Antoinette": {
+"born": "1755-11-02",
+"bornPrec": 11,
+"died": "1793-10-16",
+"diedPrec": 11,
+"julian": false
+},
+"Marie_Curie": {
+"born": "1867-11-07",
+"bornPrec": 11,
+"died": "1934-07-04",
+"diedPrec": 11,
+"julian": false
+},
+"Marielle_Franco": {
+"born": "1979-07-27",
+"bornPrec": 11,
+"died": "2018-03-14",
+"diedPrec": 11,
+"julian": false
+},
+"Marilyn_Monroe": {
+"born": "1926-06-01",
+"bornPrec": 11,
+"died": "1962-08-04",
+"diedPrec": 11,
+"julian": false
+},
+"Marina_Abramović": {
+"born": "1946-11-30",
+"bornPrec": 11,
+"julian": false
+},
+"Mario_Kempes": {
+"born": "1954-07-15",
+"bornPrec": 11,
+"julian": false
+},
+"Marjane_Satrapi": {
+"born": "1969-11-22",
+"bornPrec": 11,
+"died": "2026-06-04",
+"diedPrec": 11,
+"julian": false
+},
+"Mark_David_Chapman": {
+"born": "1955-05-10",
+"bornPrec": 11,
+"julian": false
+},
+"Mark_Hamill": {
+"born": "1951-09-25",
+"bornPrec": 11,
+"julian": false
+},
+"Mark_Post": {
+"born": "1957-07-20",
+"bornPrec": 11,
+"julian": false
+},
+"Mark_Twain": {
+"born": "1835-11-30",
+"bornPrec": 11,
+"died": "1910-04-21",
+"diedPrec": 11,
+"julian": false
+},
+"Mark_Zuckerberg": {
+"born": "1984-05-14",
+"bornPrec": 11,
+"julian": false
+},
+"Markus_Persson": {
+"born": "1979-06-01",
+"bornPrec": 11,
+"julian": false
+},
+"Marlon_Brando": {
+"born": "1924-04-03",
+"bornPrec": 11,
+"died": "2004-07-01",
+"diedPrec": 11,
+"julian": false
+},
+"Martin_Behaim": {
+"born": "1459-10-06",
+"bornPrec": 11,
+"died": "1507-07-29",
+"diedPrec": 11,
+"julian": true
+},
+"Martin_Cooper_(inventor)": {
+"born": "1928-12-26",
+"bornPrec": 11,
+"julian": false
+},
+"Martin_Fleischmann": {
+"born": "1927-03-29",
+"bornPrec": 11,
+"died": "2012-08-03",
+"diedPrec": 11,
+"julian": false
+},
+"Martin_Luther": {
+"born": "1483-11-10",
+"bornPrec": 11,
+"died": "1546-02-18",
+"diedPrec": 11,
+"julian": true
+},
+"Martin_Luther_King_Jr.": {
+"born": "1929-01-15",
+"bornPrec": 11,
+"died": "1968-04-04",
+"diedPrec": 11,
+"julian": false
+},
+"Mary_Richardson": {
+"born": "1889-01-01",
+"bornPrec": 9,
+"died": "1961-11-07",
+"diedPrec": 11,
+"julian": false
+},
+"Mary_Seacole": {
+"born": "1805-01-01",
+"bornPrec": 9,
+"died": "1881-05-14",
+"diedPrec": 11,
+"julian": false
+},
+"Mary_Shelley": {
+"born": "1797-08-30",
+"bornPrec": 11,
+"died": "1851-02-01",
+"diedPrec": 11,
+"julian": false
+},
+"Mary_Wollstonecraft": {
+"born": "1759-04-27",
+"bornPrec": 11,
+"died": "1797-09-10",
+"diedPrec": 11,
+"julian": false
+},
+"Master_KG": {
+"born": "1996-01-31",
+"bornPrec": 11,
+"julian": false
+},
+"Mata_Hari": {
+"born": "1876-08-07",
+"bornPrec": 11,
+"died": "1917-10-15",
+"diedPrec": 11,
+"julian": false
+},
+"Matsuo_Bashō": {
+"born": "1644-01-01",
+"bornPrec": 9,
+"died": "1694-11-28",
+"diedPrec": 11,
+"julian": false
+},
+"Matt_Groening": {
+"born": "1954-02-15",
+"bornPrec": 11,
+"julian": false
+},
+"Matteo_Ricci": {
+"born": "1552-10-06",
+"bornPrec": 11,
+"died": "1610-05-11",
+"diedPrec": 11,
+"julian": true
+},
+"Matthew_Boulton": {
+"born": "1728-09-03",
+"bornPrec": 11,
+"died": "1809-08-17",
+"diedPrec": 11,
+"julian": false
+},
+"Matthew_C._Perry": {
+"born": "1794-04-10",
+"bornPrec": 11,
+"died": "1858-03-04",
+"diedPrec": 11,
+"julian": false
+},
+"Maximilian_I_of_Mexico": {
+"born": "1832-07-06",
+"bornPrec": 11,
+"died": "1867-06-19",
+"diedPrec": 11,
+"julian": false
+},
+"Maximilien_Robespierre": {
+"born": "1758-05-06",
+"bornPrec": 11,
+"died": "1794-07-28",
+"diedPrec": 11,
+"julian": false
+},
+"Maya_Lin": {
+"born": "1959-10-05",
+"bornPrec": 11,
+"julian": false
+},
+"Mbongeni_Ngema": {
+"born": "1955-05-10",
+"bornPrec": 11,
+"died": "2023-12-27",
+"diedPrec": 11,
+"julian": false
+},
+"Mehmet_Ali_Ağca": {
+"born": "1958-01-09",
+"bornPrec": 11,
+"julian": false
+},
+"Menachem_Begin": {
+"born": "1913-08-16",
+"bornPrec": 11,
+"died": "1992-03-09",
+"diedPrec": 11,
+"julian": false
+},
+"Menelik_II": {
+"born": "1844-08-17",
+"bornPrec": 11,
+"died": "1913-12-12",
+"diedPrec": 11,
+"julian": false
+},
+"Mengistu_Haile_Mariam": {
+"born": "1937-05-21",
+"bornPrec": 11,
+"julian": false
+},
+"Meriwether_Lewis": {
+"born": "1774-08-18",
+"bornPrec": 11,
+"died": "1809-10-11",
+"diedPrec": 11,
+"julian": false
+},
+"Micaela_Bastidas": {
+"born": "1744-06-23",
+"bornPrec": 11,
+"died": "1781-05-18",
+"diedPrec": 11,
+"julian": false
+},
+"Michael_Buerk": {
+"born": "1946-02-18",
+"bornPrec": 11,
+"julian": false
+},
+"Michael_Collins_(Irish_leader)": {
+"born": "1890-10-16",
+"bornPrec": 11,
+"died": "1922-08-22",
+"diedPrec": 11,
+"julian": false
+},
+"Michael_Crawford": {
+"born": "1942-01-19",
+"bornPrec": 11,
+"julian": false
+},
+"Michael_Faraday": {
+"born": "1791-09-22",
+"bornPrec": 11,
+"died": "1867-08-25",
+"diedPrec": 11,
+"julian": false
+},
+"Michael_Fish": {
+"born": "1944-04-27",
+"bornPrec": 11,
+"julian": false
+},
+"Michael_Foot": {
+"born": "1913-07-23",
+"bornPrec": 11,
+"died": "2010-03-03",
+"diedPrec": 11,
+"julian": false
+},
+"Michael_Herr": {
+"born": "1940-04-13",
+"bornPrec": 11,
+"died": "2016-06-23",
+"diedPrec": 11,
+"julian": false
+},
+"Michael_J._Fox": {
+"born": "1961-06-09",
+"bornPrec": 11,
+"julian": false
+},
+"Michael_Jackson": {
+"born": "1958-08-29",
+"bornPrec": 11,
+"died": "2009-06-25",
+"diedPrec": 11,
+"julian": false
+},
+"Michael_Jordan": {
+"born": "1963-02-17",
+"bornPrec": 11,
+"julian": false
+},
+"Michael_Phelps": {
+"born": "1985-06-30",
+"bornPrec": 11,
+"julian": false
+},
+"Michel_Mayor": {
+"born": "1942-01-12",
+"bornPrec": 11,
+"julian": false
+},
+"Michelle_Bachelet": {
+"born": "1951-09-29",
+"bornPrec": 11,
+"julian": false
+},
+"Midge_Ure": {
+"born": "1953-10-10",
+"bornPrec": 11,
+"julian": false
+},
+"Miguel_Hidalgo_y_Costilla": {
+"born": "1753-05-08",
+"bornPrec": 11,
+"died": "1811-07-30",
+"diedPrec": 11,
+"julian": false
+},
+"Miguel_de_Cervantes": {
+"born": "1547-09-29",
+"bornPrec": 11,
+"died": "1616-04-22",
+"diedPrec": 11,
+"julian": true
+},
+"Mike_Tyson": {
+"born": "1966-06-30",
+"bornPrec": 11,
+"julian": false
+},
+"Mikhail_Chernyayev": {
+"born": "1828-10-22",
+"bornPrec": 11,
+"died": "1898-08-16",
+"diedPrec": 11,
+"julian": true
+},
+"Mikhail_Gorbachev": {
+"born": "1931-03-02",
+"bornPrec": 11,
+"died": "2022-08-30",
+"diedPrec": 11,
+"julian": false
+},
+"Mikhail_Skobelev": {
+"born": "1843-09-17",
+"bornPrec": 11,
+"died": "1882-06-25",
+"diedPrec": 11,
+"julian": true
+},
+"Milton_Obote": {
+"born": "1925-12-28",
+"bornPrec": 11,
+"died": "2005-10-10",
+"diedPrec": 11,
+"julian": false
+},
+"Min_Aung_Hlaing": {
+"born": "1956-07-03",
+"bornPrec": 11,
+"julian": false
+},
+"Minoru_Yamasaki": {
+"born": "1912-12-01",
+"bornPrec": 11,
+"died": "1986-02-06",
+"diedPrec": 11,
+"julian": false
+},
+"Mireya_Moscoso": {
+"born": "1946-07-01",
+"bornPrec": 11,
+"julian": false
+},
+"Miriam_Makeba": {
+"born": "1932-03-04",
+"bornPrec": 11,
+"died": "2008-11-09",
+"diedPrec": 11,
+"julian": false
+},
+"Mobutu_Sese_Seko": {
+"born": "1930-10-14",
+"bornPrec": 11,
+"died": "1997-09-07",
+"diedPrec": 11,
+"julian": false
+},
+"Mohamed_Amin": {
+"born": "1943-08-29",
+"bornPrec": 11,
+"died": "1996-11-23",
+"diedPrec": 11,
+"julian": false
+},
+"Mohamed_Bouazizi": {
+"born": "1984-03-29",
+"bornPrec": 11,
+"died": "2011-01-04",
+"diedPrec": 11,
+"julian": false
+},
+"Mohamed_Farrah_Aidid": {
+"born": "1934-12-15",
+"bornPrec": 11,
+"died": "1996-08-02",
+"diedPrec": 11,
+"julian": false
+},
+"Mohammad_Reza_Pahlavi": {
+"born": "1919-10-26",
+"bornPrec": 11,
+"died": "1980-07-27",
+"diedPrec": 11,
+"julian": false
+},
+"Molière": {
+"born": "1622-01-15",
+"bornPrec": 11,
+"died": "1673-02-17",
+"diedPrec": 11,
+"julian": false
+},
+"Momofuku_Ando": {
+"born": "1910-03-05",
+"bornPrec": 11,
+"died": "2007-01-05",
+"diedPrec": 11,
+"julian": false
+},
+"Mona_Hatoum": {
+"born": "1952-00-00",
+"bornPrec": 9,
+"julian": false
+},
+"Mongkut": {
+"born": "1804-10-18",
+"bornPrec": 11,
+"died": "1868-10-01",
+"diedPrec": 11,
+"julian": false
+},
+"Monica_Lewinsky": {
+"born": "1973-07-23",
+"bornPrec": 11,
+"julian": false
+},
+"Morgan_Spurlock": {
+"born": "1970-11-07",
+"bornPrec": 11,
+"died": "2024-05-23",
+"diedPrec": 11,
+"julian": false
+},
+"Moshoeshoe_I": {
+"born": "1786-00-00",
+"bornPrec": 9,
+"died": "1870-03-11",
+"diedPrec": 11,
+"julian": false
+},
+"Mother_Teresa": {
+"born": "1910-08-26",
+"bornPrec": 11,
+"died": "1997-09-05",
+"diedPrec": 11,
+"julian": false
+},
+"Muammar_Gaddafi": {
+"born": "1942-06-19",
+"bornPrec": 11,
+"died": "2011-10-20",
+"diedPrec": 11,
+"julian": false
+},
+"Muhammad_Ahmad": {
+"born": "1844-08-12",
+"bornPrec": 11,
+"died": "1885-06-22",
+"diedPrec": 11,
+"julian": false
+},
+"Muhammad_Ali": {
+"born": "1942-01-17",
+"bornPrec": 11,
+"died": "2016-06-03",
+"diedPrec": 11,
+"julian": false
+},
+"Muhammad_Ali_Jinnah": {
+"born": "1876-12-25",
+"bornPrec": 11,
+"died": "1948-09-11",
+"diedPrec": 11,
+"julian": false
+},
+"Muhammad_Ali_of_Egypt": {
+"born": "1769-03-04",
+"bornPrec": 11,
+"died": "1849-08-02",
+"diedPrec": 11,
+"julian": false
+},
+"Muhammad_XII_of_Granada": {
+"born": "1444-00-00",
+"bornPrec": 9,
+"died": "1494-05-06",
+"diedPrec": 11,
+"julian": true
+},
+"Muhammad_Yunus": {
+"born": "1940-06-28",
+"bornPrec": 11,
+"julian": false
+},
+"Muhammad_ibn_Abd_al-Wahhab": {
+"born": "1703-00-00",
+"bornPrec": 9,
+"died": "1792-06-22",
+"diedPrec": 11,
+"julian": false
+},
+"Mullah_Omar": {
+"born": "1960-00-00",
+"bornPrec": 9,
+"died": "2013-04-23",
+"diedPrec": 11,
+"julian": false
+},
+"Multatuli": {
+"born": "1820-03-02",
+"bornPrec": 11,
+"died": "1887-02-19",
+"diedPrec": 11,
+"julian": false
+},
+"Mungo_Park": {
+"born": "1771-09-11",
+"bornPrec": 11,
+"died": "1806-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Mustafa_Kemal_Atatürk": {
+"born": "1881-00-00",
+"bornPrec": 9,
+"died": "1938-11-10",
+"diedPrec": 11,
+"julian": false
+},
+"Mwanga_II_of_Buganda": {
+"born": "1868-01-01",
+"bornPrec": 9,
+"died": "1903-05-08",
+"diedPrec": 11,
+"julian": false
+},
+"Nader_Shah": {
+"born": "1688-10-22",
+"bornPrec": 11,
+"died": "1747-06-19",
+"diedPrec": 11,
+"julian": false
+},
+"Nadia_Comăneci": {
+"born": "1961-11-12",
+"bornPrec": 11,
+"julian": false
+},
+"Nadine_Gordimer": {
+"born": "1923-11-20",
+"bornPrec": 11,
+"died": "2014-07-13",
+"diedPrec": 11,
+"julian": false
+},
+"Nando_Parrado": {
+"born": "1949-12-09",
+"bornPrec": 11,
+"julian": false
+},
+"Napoleon": {
+"born": "1769-08-15",
+"bornPrec": 11,
+"died": "1821-05-05",
+"diedPrec": 11,
+"julian": false
+},
+"Narendra_Modi": {
+"born": "1950-09-17",
+"bornPrec": 11,
+"julian": false
+},
+"Naser_al-Din_Shah_Qajar": {
+"born": "1831-07-16",
+"bornPrec": 11,
+"died": "1896-05-01",
+"diedPrec": 11,
+"julian": false
+},
+"Nat_Turner": {
+"born": "1800-10-01",
+"bornPrec": 11,
+"died": "1831-11-11",
+"diedPrec": 11,
+"julian": false
+},
+"Nathan_Hale": {
+"born": "1755-06-06",
+"bornPrec": 11,
+"died": "1776-09-22",
+"diedPrec": 11,
+"julian": false
+},
+"Ned_Kelly": {
+"born": "1854-12-00",
+"bornPrec": 10,
+"died": "1880-11-11",
+"diedPrec": 11,
+"julian": false
+},
+"Neerja_Bhanot": {
+"born": "1963-09-07",
+"bornPrec": 11,
+"died": "1986-09-05",
+"diedPrec": 11,
+"julian": false
+},
+"Neil_Armstrong": {
+"born": "1930-08-05",
+"bornPrec": 11,
+"died": "2012-08-25",
+"diedPrec": 11,
+"julian": false
+},
+"Neil_Papworth": {
+"born": "1969-12-28",
+"bornPrec": 11,
+"julian": false
+},
+"Neil_Young": {
+"born": "1945-11-12",
+"bornPrec": 11,
+"julian": false
+},
+"Nelson_Mandela": {
+"born": "1918-07-18",
+"bornPrec": 11,
+"died": "2013-12-05",
+"diedPrec": 11,
+"julian": false
+},
+"Neville_Chamberlain": {
+"born": "1869-03-18",
+"bornPrec": 11,
+"died": "1940-11-09",
+"diedPrec": 11,
+"julian": false
+},
+"Ngũgĩ_wa_Thiong'o": {
+"born": "1938-01-05",
+"bornPrec": 11,
+"died": "2025-05-28",
+"diedPrec": 11,
+"julian": false
+},
+"Nicholas_II": {
+"born": "1868-05-06",
+"bornPrec": 11,
+"died": "1918-07-17",
+"diedPrec": 11,
+"julian": true
+},
+"Nicholas_Kurti": {
+"born": "1908-05-14",
+"bornPrec": 11,
+"died": "1998-11-24",
+"diedPrec": 11,
+"julian": false
+},
+"Nick_Ut": {
+"born": "1951-03-29",
+"bornPrec": 11,
+"julian": false
+},
+"Nicolae_Ceaușescu": {
+"born": "1918-01-26",
+"bornPrec": 11,
+"died": "1989-12-25",
+"diedPrec": 11,
+"julian": false
+},
+"Nicolas_Appert": {
+"born": "1749-11-17",
+"bornPrec": 11,
+"died": "1841-06-01",
+"diedPrec": 11,
+"julian": false
+},
+"Nicéphore_Niépce": {
+"born": "1765-03-07",
+"bornPrec": 11,
+"died": "1833-07-05",
+"diedPrec": 11,
+"julian": false
+},
+"Nikita_Khrushchev": {
+"born": "1894-04-03",
+"bornPrec": 11,
+"died": "1971-09-11",
+"diedPrec": 11,
+"julian": true
+},
+"Nina_Simone": {
+"born": "1933-02-21",
+"bornPrec": 11,
+"died": "2003-04-21",
+"diedPrec": 11,
+"julian": false
+},
+"Noah_Webster": {
+"born": "1758-10-16",
+"bornPrec": 11,
+"died": "1843-05-28",
+"diedPrec": 11,
+"julian": false
+},
+"Nolan_Bushnell": {
+"born": "1943-02-05",
+"bornPrec": 11,
+"julian": false
+},
+"Nongqawuse": {
+"born": "1841-01-01",
+"bornPrec": 9,
+"died": "1898-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Norman_Borlaug": {
+"born": "1914-03-25",
+"bornPrec": 11,
+"died": "2009-09-12",
+"diedPrec": 11,
+"julian": false
+},
+"Norman_Lamont": {
+"born": "1942-05-08",
+"bornPrec": 11,
+"julian": false
+},
+"Norman_Schwarzkopf_Jr.": {
+"born": "1934-08-22",
+"bornPrec": 11,
+"died": "2012-12-27",
+"diedPrec": 11,
+"julian": false
+},
+"Nur_Muhammad_Taraki": {
+"born": "1917-07-15",
+"bornPrec": 11,
+"died": "1979-10-09",
+"diedPrec": 11,
+"julian": false
+},
+"Nurhaci": {
+"born": "1559-02-11",
+"bornPrec": 11,
+"died": "1626-09-30",
+"diedPrec": 11,
+"julian": true
+},
+"Nzinga_of_Ndongo_and_Matamba": {
+"born": "1582-00-00",
+"bornPrec": 9,
+"died": "1663-12-17",
+"diedPrec": 11,
+"julian": true
+},
+"O._J._Simpson": {
+"born": "1947-07-09",
+"bornPrec": 11,
+"died": "2024-04-10",
+"diedPrec": 11,
+"julian": false
+},
+"Olaudah_Equiano": {
+"born": "1745-00-00",
+"bornPrec": 9,
+"died": "1797-03-31",
+"diedPrec": 11,
+"julian": false
+},
+"Ole_Gunnar_Solskjær": {
+"born": "1973-02-26",
+"bornPrec": 11,
+"julian": false
+},
+"Oliver_North": {
+"born": "1943-10-07",
+"bornPrec": 11,
+"julian": false
+},
+"Olivia_Newton-John": {
+"born": "1948-09-26",
+"bornPrec": 11,
+"died": "2022-08-08",
+"diedPrec": 11,
+"julian": false
+},
+"Olof_Palme": {
+"born": "1927-01-30",
+"bornPrec": 11,
+"died": "1986-02-28",
+"diedPrec": 11,
+"julian": false
+},
+"Olympe_de_Gouges": {
+"born": "1748-05-07",
+"bornPrec": 11,
+"died": "1793-11-03",
+"diedPrec": 11,
+"julian": false
+},
+"Omar_al-Bashir": {
+"born": "1944-01-01",
+"bornPrec": 11,
+"julian": false
+},
+"Onesimus_(Bostonian)": {
+"born": "1650-00-00",
+"bornPrec": 7,
+"julian": false
+},
+"Opal_Lee": {
+"born": "1926-10-07",
+"bornPrec": 11,
+"julian": false
+},
+"Orson_Welles": {
+"born": "1915-05-06",
+"bornPrec": 11,
+"died": "1985-10-10",
+"diedPrec": 11,
+"julian": false
+},
+"Osama_bin_Laden": {
+"born": "1957-03-10",
+"bornPrec": 11,
+"died": "2011-05-02",
+"diedPrec": 11,
+"julian": false
+},
+"Osamu_Tezuka": {
+"born": "1928-11-03",
+"bornPrec": 11,
+"died": "1989-02-09",
+"diedPrec": 11,
+"julian": false
+},
+"Oscar_Hammerstein_II": {
+"born": "1895-07-12",
+"bornPrec": 11,
+"died": "1960-08-23",
+"diedPrec": 11,
+"julian": false
+},
+"Oscar_Niemeyer": {
+"born": "1907-12-15",
+"bornPrec": 11,
+"died": "2012-12-05",
+"diedPrec": 11,
+"julian": false
+},
+"Oscar_Wilde": {
+"born": "1854-10-16",
+"bornPrec": 11,
+"died": "1900-11-30",
+"diedPrec": 11,
+"julian": false
+},
+"Otelo_Saraiva_de_Carvalho": {
+"born": "1936-08-31",
+"bornPrec": 11,
+"died": "2021-07-25",
+"diedPrec": 11,
+"julian": false
+},
+"Otto_Hahn": {
+"born": "1879-03-08",
+"bornPrec": 11,
+"died": "1968-07-28",
+"diedPrec": 11,
+"julian": false
+},
+"Otto_von_Bismarck": {
+"born": "1815-04-01",
+"bornPrec": 11,
+"died": "1898-07-30",
+"diedPrec": 11,
+"julian": false
+},
+"Otto_von_Habsburg": {
+"born": "1912-11-20",
+"bornPrec": 11,
+"died": "2011-07-04",
+"diedPrec": 11,
+"julian": false
+},
+"Ousmane_Sembène": {
+"born": "1923-01-01",
+"bornPrec": 11,
+"died": "2007-06-09",
+"diedPrec": 11,
+"julian": false
+},
+"P._W._Botha": {
+"born": "1916-01-12",
+"bornPrec": 11,
+"died": "2006-10-31",
+"diedPrec": 11,
+"julian": false
+},
+"Pablo_Bartholomew": {
+"born": "1955-12-18",
+"bornPrec": 11,
+"julian": false
+},
+"Pablo_Escobar": {
+"born": "1949-12-01",
+"bornPrec": 11,
+"died": "1993-12-02",
+"diedPrec": 11,
+"julian": false
+},
+"Pablo_Picasso": {
+"born": "1881-10-25",
+"bornPrec": 11,
+"died": "1973-04-08",
+"diedPrec": 11,
+"julian": false
+},
+"Paolo_Rossi": {
+"born": "1956-09-23",
+"bornPrec": 11,
+"died": "2020-12-09",
+"diedPrec": 11,
+"julian": false
+},
+"Patrice_Lumumba": {
+"born": "1925-07-02",
+"bornPrec": 11,
+"died": "1961-01-17",
+"diedPrec": 11,
+"julian": false
+},
+"Patrick_Pearse": {
+"born": "1879-11-10",
+"bornPrec": 11,
+"died": "1916-05-03",
+"diedPrec": 11,
+"julian": false
+},
+"Patrick_Steptoe": {
+"born": "1913-06-09",
+"bornPrec": 11,
+"died": "1988-03-21",
+"diedPrec": 11,
+"julian": false
+},
+"Patrick_Swayze": {
+"born": "1952-08-18",
+"bornPrec": 11,
+"died": "2009-09-14",
+"diedPrec": 11,
+"julian": false
+},
+"Patrisse_Cullors": {
+"born": "1984-00-00",
+"bornPrec": 9,
+"julian": false
+},
+"Paul_Allen": {
+"born": "1953-01-21",
+"bornPrec": 11,
+"died": "2018-10-15",
+"diedPrec": 11,
+"julian": false
+},
+"Paul_Bogle": {
+"born": "1822-01-01",
+"bornPrec": 9,
+"died": "1865-10-01",
+"diedPrec": 10,
+"julian": false
+},
+"Paul_Gascoigne": {
+"born": "1967-05-27",
+"bornPrec": 11,
+"julian": false
+},
+"Paul_Gauguin": {
+"born": "1848-06-07",
+"bornPrec": 11,
+"died": "1903-05-09",
+"diedPrec": 11,
+"julian": false
+},
+"Paul_Kagame": {
+"born": "1957-10-23",
+"bornPrec": 11,
+"julian": false
+},
+"Paul_Kruger": {
+"born": "1825-10-10",
+"bornPrec": 11,
+"died": "1904-07-14",
+"diedPrec": 11,
+"julian": false
+},
+"Paul_McCartney": {
+"born": "1942-06-18",
+"bornPrec": 11,
+"julian": false
+},
+"Pelé": {
+"born": "1940-10-23",
+"bornPrec": 11,
+"died": "2022-12-29",
+"diedPrec": 11,
+"julian": false
+},
+"Pemulwuy": {
+"born": "1750-01-01",
+"bornPrec": 9,
+"died": "1802-06-01",
+"diedPrec": 11,
+"julian": false
+},
+"Peter_Carington,_6th_Baron_Carrington": {
+"born": "1919-06-06",
+"bornPrec": 11,
+"died": "2018-07-09",
+"diedPrec": 11,
+"julian": false
+},
+"Peter_Gabriel": {
+"born": "1950-02-13",
+"bornPrec": 11,
+"julian": false
+},
+"Peter_Garrett": {
+"born": "1953-04-16",
+"bornPrec": 11,
+"julian": false
+},
+"Peter_Higgs": {
+"born": "1929-05-29",
+"bornPrec": 11,
+"died": "2024-04-08",
+"diedPrec": 11,
+"julian": false
+},
+"Peter_the_Great": {
+"born": "1672-05-30",
+"bornPrec": 11,
+"died": "1725-01-28",
+"diedPrec": 11,
+"julian": true
+},
+"Philip_Gourevitch": {
+"born": "1961-01-01",
+"bornPrec": 9,
+"julian": false
+},
+"Phillis_Wheatley": {
+"born": "1753-05-08",
+"bornPrec": 9,
+"died": "1784-12-05",
+"diedPrec": 11,
+"julian": false
+},
+"Pierre_Trudeau": {
+"born": "1919-10-18",
+"bornPrec": 11,
+"died": "2000-09-28",
+"diedPrec": 11,
+"julian": false
+},
+"Piet_Retief": {
+"born": "1780-11-12",
+"bornPrec": 11,
+"died": "1838-02-06",
+"diedPrec": 11,
+"julian": false
+},
+"Pixley_ka_Isaka_Seme": {
+"born": "1881-10-01",
+"bornPrec": 11,
+"died": "1951-06-07",
+"diedPrec": 11,
+"julian": false
+},
+"Pocahontas": {
+"born": "1596-00-00",
+"bornPrec": 9,
+"died": "1617-03-00",
+"diedPrec": 10,
+"julian": false
+},
+"Pol_Pot": {
+"born": "1925-05-19",
+"bornPrec": 11,
+"died": "1998-04-15",
+"diedPrec": 11,
+"julian": false
+},
+"Pope_Alexander_VI": {
+"born": "1431-01-01",
+"bornPrec": 11,
+"died": "1503-08-18",
+"diedPrec": 11,
+"julian": true
+},
+"Pope_Benedict_XV": {
+"born": "1854-11-21",
+"bornPrec": 11,
+"died": "1922-01-22",
+"diedPrec": 11,
+"julian": false
+},
+"Pope_Benedict_XVI": {
+"born": "1927-04-16",
+"bornPrec": 11,
+"died": "2022-12-31",
+"diedPrec": 11,
+"julian": false
+},
+"Pope_Francis": {
+"born": "1936-12-17",
+"bornPrec": 11,
+"died": "2025-04-21",
+"diedPrec": 11,
+"julian": false
+},
+"Pope_John_Paul_II": {
+"born": "1920-05-18",
+"bornPrec": 11,
+"died": "2005-04-02",
+"diedPrec": 11,
+"julian": false
+},
+"Pope_John_XXIII": {
+"born": "1881-11-25",
+"bornPrec": 11,
+"died": "1963-06-03",
+"diedPrec": 11,
+"julian": false
+},
+"Pope_Leo_XIV": {
+"born": "1955-09-14",
+"bornPrec": 11,
+"julian": false
+},
+"Pope_Pius_IX": {
+"born": "1792-05-13",
+"bornPrec": 11,
+"died": "1878-02-07",
+"diedPrec": 11,
+"julian": false
+},
+"Porfirio_Díaz": {
+"born": "1830-09-15",
+"bornPrec": 11,
+"died": "1915-07-02",
+"diedPrec": 11,
+"julian": false
+},
+"Primo_Levi": {
+"born": "1918-07-31",
+"bornPrec": 11,
+"died": "1987-04-11",
+"diedPrec": 11,
+"julian": false
+},
+"Prithvi_Narayan_Shah": {
+"born": "1723-01-07",
+"bornPrec": 11,
+"died": "1775-01-11",
+"diedPrec": 11,
+"julian": false
+},
+"Psy": {
+"born": "1977-12-31",
+"bornPrec": 11,
+"julian": false
+},
+"Puyi": {
+"born": "1906-02-07",
+"bornPrec": 11,
+"died": "1967-10-17",
+"diedPrec": 11,
+"julian": false
+},
+"Pyotr_Ilyich_Tchaikovsky": {
+"born": "1840-04-25",
+"bornPrec": 11,
+"died": "1893-10-25",
+"diedPrec": 11,
+"julian": true
+},
+"Qianlong_Emperor": {
+"born": "1711-09-25",
+"bornPrec": 11,
+"died": "1799-02-07",
+"diedPrec": 11,
+"julian": false
+},
+"Queen_Victoria": {
+"born": "1819-05-24",
+"bornPrec": 11,
+"died": "1901-01-22",
+"diedPrec": 11,
+"julian": false
+},
+"Quentin_Tarantino": {
+"born": "1963-03-27",
+"bornPrec": 11,
+"julian": false
+},
+"Quincy_Jones": {
+"born": "1933-03-14",
+"bornPrec": 11,
+"died": "2024-11-03",
+"diedPrec": 11,
+"julian": false
+},
+"Rabindranath_Tagore": {
+"born": "1861-05-07",
+"bornPrec": 11,
+"died": "1941-08-07",
+"diedPrec": 11,
+"julian": false
+},
+"Rachel_Carson": {
+"born": "1907-05-27",
+"bornPrec": 11,
+"died": "1964-04-14",
+"diedPrec": 11,
+"julian": false
+},
+"Rachel_Whiteread": {
+"born": "1963-04-20",
+"bornPrec": 11,
+"julian": false
+},
+"Radovan_Karadžić": {
+"born": "1945-06-19",
+"bornPrec": 11,
+"julian": false
+},
+"Rafael_Trujillo": {
+"born": "1891-10-24",
+"bornPrec": 11,
+"died": "1961-05-30",
+"diedPrec": 11,
+"julian": false
+},
+"Rama_I": {
+"born": "1737-03-20",
+"bornPrec": 11,
+"died": "1809-09-07",
+"diedPrec": 11,
+"julian": false
+},
+"Ramzi_Yousef": {
+"born": "1968-04-27",
+"bornPrec": 11,
+"julian": false
+},
+"Randy_Shilts": {
+"born": "1951-08-08",
+"bornPrec": 11,
+"died": "1994-02-17",
+"diedPrec": 11,
+"julian": false
+},
+"Ranjit_Singh": {
+"born": "1780-11-13",
+"bornPrec": 11,
+"died": "1839-06-27",
+"diedPrec": 11,
+"julian": false
+},
+"Ratko_Mladić": {
+"born": "1943-03-12",
+"bornPrec": 11,
+"died": "2026-08-27",
+"diedPrec": 11,
+"julian": false
+},
+"Raymond_Briggs": {
+"born": "1934-01-18",
+"bornPrec": 11,
+"died": "2022-08-09",
+"diedPrec": 11,
+"julian": false
+},
+"Raúl_Zurita": {
+"born": "1950-01-10",
+"bornPrec": 11,
+"julian": false
+},
+"Reid_Wiseman": {
+"born": "1975-11-11",
+"bornPrec": 11,
+"julian": false
+},
+"Rembrandt": {
+"born": "1606-07-15",
+"bornPrec": 11,
+"died": "1669-10-04",
+"diedPrec": 11,
+"julian": false
+},
+"Renzo_Piano": {
+"born": "1937-09-14",
+"bornPrec": 11,
+"julian": false
+},
+"René_Descartes": {
+"born": "1596-03-31",
+"bornPrec": 11,
+"died": "1650-02-11",
+"diedPrec": 11,
+"julian": false
+},
+"René_Laennec": {
+"born": "1781-02-17",
+"bornPrec": 11,
+"died": "1826-08-13",
+"diedPrec": 11,
+"julian": false
+},
+"René_Magritte": {
+"born": "1898-11-21",
+"bornPrec": 11,
+"died": "1967-08-15",
+"diedPrec": 11,
+"julian": false
+},
+"René_Redzepi": {
+"born": "1977-12-16",
+"bornPrec": 11,
+"julian": false
+},
+"Richard_Arkwright": {
+"born": "1732-12-23",
+"bornPrec": 11,
+"died": "1792-08-03",
+"diedPrec": 11,
+"julian": false
+},
+"Richard_Attenborough": {
+"born": "1923-08-29",
+"bornPrec": 11,
+"died": "2014-08-24",
+"diedPrec": 11,
+"julian": false
+},
+"Richard_Hamilton_(artist)": {
+"born": "1922-02-24",
+"bornPrec": 11,
+"died": "2011-09-13",
+"diedPrec": 11,
+"julian": false
+},
+"Richard_Holbrooke": {
+"born": "1941-04-24",
+"bornPrec": 11,
+"died": "2010-12-13",
+"diedPrec": 11,
+"julian": false
+},
+"Richard_Nixon": {
+"born": "1913-01-09",
+"bornPrec": 11,
+"died": "1994-04-22",
+"diedPrec": 11,
+"julian": false
+},
+"Richard_Rodgers": {
+"born": "1902-06-28",
+"bornPrec": 11,
+"died": "1979-12-30",
+"diedPrec": 11,
+"julian": false
+},
+"Richard_Rogers": {
+"born": "1933-07-23",
+"bornPrec": 11,
+"died": "2021-12-18",
+"diedPrec": 11,
+"julian": false
+},
+"Richard_Trevithick": {
+"born": "1771-04-13",
+"bornPrec": 11,
+"died": "1833-04-22",
+"diedPrec": 11,
+"julian": false
+},
+"Richard_Wagner": {
+"born": "1813-05-22",
+"bornPrec": 11,
+"died": "1883-02-13",
+"diedPrec": 11,
+"julian": false
+},
+"Rick_Astley": {
+"born": "1966-02-06",
+"bornPrec": 11,
+"julian": false
+},
+"Ridley_Scott": {
+"born": "1937-11-30",
+"bornPrec": 11,
+"julian": false
+},
+"Roald_Amundsen": {
+"born": "1872-07-16",
+"bornPrec": 11,
+"died": "1928-06-18",
+"diedPrec": 11,
+"julian": false
+},
+"Robert_Ballard": {
+"born": "1942-06-30",
+"bornPrec": 11,
+"julian": false
+},
+"Robert_Clive": {
+"born": "1725-09-25",
+"bornPrec": 11,
+"died": "1774-11-22",
+"diedPrec": 11,
+"julian": false
+},
+"Robert_Crippen": {
+"born": "1937-09-11",
+"bornPrec": 11,
+"julian": false
+},
+"Robert_Edwards_(physiologist)": {
+"born": "1925-09-27",
+"bornPrec": 11,
+"died": "2013-04-10",
+"diedPrec": 11,
+"julian": false
+},
+"Robert_Falcon_Scott": {
+"born": "1868-06-06",
+"bornPrec": 11,
+"died": "1912-03-29",
+"diedPrec": 11,
+"julian": false
+},
+"Robert_Gallo": {
+"born": "1937-03-23",
+"bornPrec": 11,
+"julian": false
+},
+"Robert_Jarvik": {
+"born": "1946-05-11",
+"bornPrec": 11,
+"died": "2025-05-26",
+"diedPrec": 11,
+"julian": false
+},
+"Robert_Koch": {
+"born": "1843-12-11",
+"bornPrec": 11,
+"died": "1910-05-27",
+"diedPrec": 11,
+"julian": false
+},
+"Robert_Mapplethorpe": {
+"born": "1946-11-04",
+"bornPrec": 11,
+"died": "1989-03-09",
+"diedPrec": 11,
+"julian": false
+},
+"Robert_Mugabe": {
+"born": "1924-02-21",
+"bornPrec": 11,
+"died": "2019-09-06",
+"diedPrec": 11,
+"julian": false
+},
+"Robert_Sobukwe": {
+"born": "1924-12-05",
+"bornPrec": 11,
+"died": "1978-02-27",
+"diedPrec": 11,
+"julian": false
+},
+"Robert_Tappan_Morris": {
+"born": "1965-11-08",
+"bornPrec": 11,
+"julian": false
+},
+"Robert_Wyatt": {
+"born": "1945-01-28",
+"bornPrec": 11,
+"julian": false
+},
+"Robert_Zemeckis": {
+"born": "1952-05-14",
+"bornPrec": 11,
+"julian": false
+},
+"Roberto_Goizueta": {
+"born": "1931-11-18",
+"bornPrec": 11,
+"died": "1997-10-18",
+"diedPrec": 11,
+"julian": false
+},
+"Rock_Hudson": {
+"born": "1925-11-17",
+"bornPrec": 11,
+"died": "1985-10-02",
+"diedPrec": 11,
+"julian": false
+},
+"Rodney_King": {
+"born": "1965-04-02",
+"bornPrec": 11,
+"died": "2012-06-17",
+"diedPrec": 11,
+"julian": false
+},
+"Roger_Bannister": {
+"born": "1929-03-23",
+"bornPrec": 11,
+"died": "2018-03-03",
+"diedPrec": 11,
+"julian": false
+},
+"Roger_Casement": {
+"born": "1864-09-01",
+"bornPrec": 11,
+"died": "1916-08-03",
+"diedPrec": 11,
+"julian": false
+},
+"Roger_Waters": {
+"born": "1943-09-06",
+"bornPrec": 11,
+"julian": false
+},
+"Roland_Joffé": {
+"born": "1945-11-17",
+"bornPrec": 11,
+"julian": false
+},
+"Ronald_Reagan": {
+"born": "1911-02-06",
+"bornPrec": 11,
+"died": "2004-06-05",
+"diedPrec": 11,
+"julian": false
+},
+"Rosa_Luxemburg": {
+"born": "1871-03-05",
+"bornPrec": 11,
+"died": "1919-01-15",
+"diedPrec": 11,
+"julian": false
+},
+"Rosa_Parks": {
+"born": "1913-02-04",
+"bornPrec": 11,
+"died": "2005-10-24",
+"diedPrec": 11,
+"julian": false
+},
+"Rosalind_Franklin": {
+"born": "1920-07-25",
+"bornPrec": 11,
+"died": "1958-04-16",
+"diedPrec": 11,
+"julian": false
+},
+"Roy_Lichtenstein": {
+"born": "1923-10-27",
+"bornPrec": 11,
+"died": "1997-09-15",
+"diedPrec": 11,
+"julian": false
+},
+"Roy_O._Disney": {
+"born": "1893-06-24",
+"bornPrec": 11,
+"died": "1971-12-20",
+"diedPrec": 11,
+"julian": false
+},
+"Ruhollah_Khomeini": {
+"born": "1902-09-24",
+"bornPrec": 11,
+"died": "1989-06-03",
+"diedPrec": 11,
+"julian": false
+},
+"Rupert_Murdoch": {
+"born": "1931-03-11",
+"bornPrec": 11,
+"julian": false
+},
+"Ruth_Handler": {
+"born": "1916-11-04",
+"bornPrec": 11,
+"died": "2002-04-27",
+"diedPrec": 11,
+"julian": false
+},
+"Ryszard_Kapuściński": {
+"born": "1932-03-04",
+"bornPrec": 11,
+"died": "2007-01-23",
+"diedPrec": 11,
+"julian": false
+},
+"Saad_Zaghloul": {
+"born": "1858-07-00",
+"bornPrec": 10,
+"died": "1927-08-23",
+"diedPrec": 11,
+"julian": false
+},
+"Sacagawea": {
+"born": "1788-05-16",
+"bornPrec": 11,
+"died": "1812-12-12",
+"diedPrec": 11,
+"julian": false
+},
+"Saddam_Hussein": {
+"born": "1937-04-28",
+"bornPrec": 11,
+"died": "2006-12-30",
+"diedPrec": 11,
+"julian": false
+},
+"Said_bin_Sultan": {
+"born": "1791-06-08",
+"bornPrec": 11,
+"died": "1856-10-19",
+"diedPrec": 11,
+"julian": false
+},
+"Saigō_Takamori": {
+"born": "1828-01-23",
+"bornPrec": 11,
+"died": "1877-09-24",
+"diedPrec": 11,
+"julian": false
+},
+"Sally_Ride": {
+"born": "1951-05-26",
+"bornPrec": 11,
+"died": "2012-07-23",
+"diedPrec": 11,
+"julian": false
+},
+"Salman_Rushdie": {
+"born": "1947-06-19",
+"bornPrec": 11,
+"julian": false
+},
+"Salvador_Allende": {
+"born": "1908-06-26",
+"bornPrec": 11,
+"died": "1973-09-11",
+"diedPrec": 11,
+"julian": false
+},
+"Salvador_Dalí": {
+"born": "1904-05-11",
+"bornPrec": 11,
+"died": "1989-01-23",
+"diedPrec": 11,
+"julian": false
+},
+"Sam_Nzima": {
+"born": "1934-08-08",
+"bornPrec": 11,
+"died": "2018-05-12",
+"diedPrec": 11,
+"julian": false
+},
+"Samora_Machel": {
+"born": "1933-09-29",
+"bornPrec": 11,
+"died": "1986-10-19",
+"diedPrec": 11,
+"julian": false
+},
+"Samori_Ture": {
+"born": "1830-01-01",
+"bornPrec": 9,
+"died": "1900-06-02",
+"diedPrec": 11,
+"julian": false
+},
+"Samuel_Beckett": {
+"born": "1906-04-13",
+"bornPrec": 11,
+"died": "1989-12-22",
+"diedPrec": 11,
+"julian": false
+},
+"Samuel_Johnson": {
+"born": "1709-09-18",
+"bornPrec": 11,
+"died": "1784-12-13",
+"diedPrec": 11,
+"julian": false
+},
+"Samuel_Sharpe": {
+"born": "1801-01-01",
+"bornPrec": 9,
+"died": "1832-05-23",
+"diedPrec": 11,
+"julian": false
+},
+"Samuel_Taylor_Coleridge": {
+"born": "1772-10-21",
+"bornPrec": 11,
+"died": "1834-07-25",
+"diedPrec": 11,
+"julian": false
+},
+"Samuel_Wallis": {
+"born": "1728-04-23",
+"bornPrec": 11,
+"died": "1795-01-21",
+"diedPrec": 11,
+"julian": false
+},
+"Sandro_Pertini": {
+"born": "1896-09-25",
+"bornPrec": 11,
+"died": "1990-02-24",
+"diedPrec": 11,
+"julian": false
+},
+"Sarah_Baartman": {
+"born": "1789-00-00",
+"bornPrec": 9,
+"died": "1815-12-29",
+"diedPrec": 11,
+"julian": false
+},
+"Sarah_Brightman": {
+"born": "1960-08-14",
+"bornPrec": 11,
+"julian": false
+},
+"Sarah_Josepha_Hale": {
+"born": "1788-10-13",
+"bornPrec": 11,
+"died": "1879-04-30",
+"diedPrec": 11,
+"julian": true
+},
+"Satoshi_Tajiri": {
+"born": "1965-08-28",
+"bornPrec": 11,
+"julian": false
+},
+"Satyajit_Ray": {
+"born": "1921-05-02",
+"bornPrec": 11,
+"died": "1992-04-23",
+"diedPrec": 11,
+"julian": false
+},
+"Scott_Joplin": {
+"born": "1868-03-31",
+"bornPrec": 11,
+"died": "1917-04-01",
+"diedPrec": 11,
+"julian": false
+},
+"Seamus_Heaney": {
+"born": "1939-04-13",
+"bornPrec": 11,
+"died": "2013-08-30",
+"diedPrec": 11,
+"julian": false
+},
+"Sergei_Eisenstein": {
+"born": "1898-01-10",
+"bornPrec": 11,
+"died": "1948-02-11",
+"diedPrec": 11,
+"julian": true
+},
+"Sergey_Brin": {
+"born": "1973-08-21",
+"bornPrec": 11,
+"julian": false
+},
+"Seru_Epenisa_Cakobau": {
+"born": "1815-01-01",
+"bornPrec": 9,
+"died": "1883-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Shah_Jahan": {
+"born": "1592-01-15",
+"bornPrec": 11,
+"died": "1666-01-22",
+"diedPrec": 11,
+"julian": false
+},
+"Shaka": {
+"born": "1787-07-00",
+"bornPrec": 10,
+"died": "1828-09-22",
+"diedPrec": 11,
+"julian": false
+},
+"Sharbat_Gula": {
+"born": "1972-03-20",
+"bornPrec": 11,
+"julian": false
+},
+"Shawn_Fanning": {
+"born": "1980-11-22",
+"bornPrec": 11,
+"julian": false
+},
+"Sheikh_Hasina": {
+"born": "1947-09-28",
+"bornPrec": 11,
+"julian": false
+},
+"Sheikh_Mujibur_Rahman": {
+"born": "1920-03-17",
+"bornPrec": 11,
+"died": "1975-08-15",
+"diedPrec": 11,
+"julian": false
+},
+"Shepard_Fairey": {
+"born": "1970-02-15",
+"bornPrec": 11,
+"julian": false
+},
+"Shervin_Hajipour": {
+"born": "1997-03-30",
+"bornPrec": 11,
+"julian": false
+},
+"Shirin_Neshat": {
+"born": "1957-03-26",
+"bornPrec": 11,
+"julian": false
+},
+"Shivaji": {
+"born": "1627-02-19",
+"bornPrec": 11,
+"died": "1680-04-03",
+"diedPrec": 11,
+"julian": true
+},
+"Shoko_Asahara": {
+"born": "1955-03-02",
+"bornPrec": 11,
+"died": "2018-07-06",
+"diedPrec": 11,
+"julian": false
+},
+"Sigmund_Freud": {
+"born": "1856-05-06",
+"bornPrec": 11,
+"died": "1939-09-23",
+"diedPrec": 11,
+"julian": false
+},
+"Sigourney_Weaver": {
+"born": "1949-10-08",
+"bornPrec": 11,
+"julian": false
+},
+"Simon_Kimbangu": {
+"born": "1887-09-12",
+"bornPrec": 11,
+"died": "1951-10-12",
+"diedPrec": 11,
+"julian": false
+},
+"Simone_de_Beauvoir": {
+"born": "1908-01-09",
+"bornPrec": 11,
+"died": "1986-04-14",
+"diedPrec": 11,
+"julian": false
+},
+"Simón_Bolívar": {
+"born": "1783-07-24",
+"bornPrec": 11,
+"died": "1830-12-17",
+"diedPrec": 11,
+"julian": false
+},
+"Sinéad_O'Connor": {
+"born": "1966-12-08",
+"bornPrec": 11,
+"died": "2023-07-26",
+"diedPrec": 11,
+"julian": false
+},
+"Sirimavo_Bandaranaike": {
+"born": "1916-04-17",
+"bornPrec": 11,
+"died": "2000-10-10",
+"diedPrec": 11,
+"julian": false
+},
+"Sitting_Bull": {
+"born": "1831-01-01",
+"bornPrec": 9,
+"died": "1890-12-15",
+"diedPrec": 11,
+"julian": false
+},
+"Siya_Kolisi": {
+"born": "1991-06-16",
+"bornPrec": 11,
+"julian": false
+},
+"Slash_(musician)": {
+"born": "1965-07-23",
+"bornPrec": 11,
+"julian": false
+},
+"Slobodan_Milošević": {
+"born": "1941-08-20",
+"bornPrec": 11,
+"died": "2006-03-11",
+"diedPrec": 11,
+"julian": false
+},
+"Sol_Plaatje": {
+"born": "1876-10-09",
+"bornPrec": 11,
+"died": "1932-01-19",
+"diedPrec": 11,
+"julian": false
+},
+"Solomon_Linda": {
+"born": "1909-00-00",
+"bornPrec": 9,
+"died": "1962-09-08",
+"diedPrec": 11,
+"julian": false
+},
+"Sophie,_Duchess_of_Hohenberg": {
+"born": "1868-03-01",
+"bornPrec": 11,
+"died": "1914-06-28",
+"diedPrec": 11,
+"julian": false
+},
+"Stamford_Raffles": {
+"born": "1781-07-06",
+"bornPrec": 11,
+"died": "1826-07-05",
+"diedPrec": 11,
+"julian": false
+},
+"Stan_Lee": {
+"born": "1922-12-28",
+"bornPrec": 11,
+"died": "2018-11-12",
+"diedPrec": 11,
+"julian": false
+},
+"Stanislav_Petrov": {
+"born": "1939-09-07",
+"bornPrec": 11,
+"died": "2017-05-19",
+"diedPrec": 11,
+"julian": false
+},
+"Stanley_Kubrick": {
+"born": "1928-07-26",
+"bornPrec": 11,
+"died": "1999-03-07",
+"diedPrec": 11,
+"julian": false
+},
+"Stanley_Pons": {
+"born": "1943-08-23",
+"bornPrec": 11,
+"julian": false
+},
+"Stephen_Hawking": {
+"born": "1942-01-08",
+"bornPrec": 11,
+"died": "2018-03-14",
+"diedPrec": 11,
+"julian": false
+},
+"Steve_Biko": {
+"born": "1946-12-18",
+"bornPrec": 11,
+"died": "1977-09-12",
+"diedPrec": 11,
+"julian": false
+},
+"Steve_Davis": {
+"born": "1957-08-22",
+"bornPrec": 11,
+"julian": false
+},
+"Steve_Jobs": {
+"born": "1955-02-24",
+"bornPrec": 11,
+"died": "2011-10-05",
+"diedPrec": 11,
+"julian": false
+},
+"Steve_McCurry": {
+"born": "1950-04-23",
+"bornPrec": 11,
+"julian": false
+},
+"Steve_Wozniak": {
+"born": "1950-08-11",
+"bornPrec": 11,
+"julian": false
+},
+"Steven_Spielberg": {
+"born": "1946-12-18",
+"bornPrec": 11,
+"julian": false
+},
+"Steven_Van_Zandt": {
+"born": "1950-11-22",
+"bornPrec": 11,
+"julian": false
+},
+"Stevie_Wonder": {
+"born": "1950-05-13",
+"bornPrec": 11,
+"julian": false
+},
+"Sting_(musician)": {
+"born": "1951-10-02",
+"bornPrec": 11,
+"julian": false
+},
+"Sue_Williamson": {
+"born": "1941-01-21",
+"bornPrec": 11,
+"julian": false
+},
+"Sukarno": {
+"born": "1901-06-06",
+"bornPrec": 11,
+"died": "1970-06-21",
+"diedPrec": 11,
+"julian": false
+},
+"Sun_Yat-sen": {
+"born": "1866-11-12",
+"bornPrec": 11,
+"died": "1925-03-12",
+"diedPrec": 11,
+"julian": false
+},
+"Svante_Arrhenius": {
+"born": "1859-02-19",
+"bornPrec": 11,
+"died": "1927-10-02",
+"diedPrec": 11,
+"julian": false
+},
+"Svetlana_Alexievich": {
+"born": "1948-05-31",
+"bornPrec": 11,
+"julian": false
+},
+"Swami_Vivekananda": {
+"born": "1863-01-12",
+"bornPrec": 11,
+"died": "1902-07-04",
+"diedPrec": 11,
+"julian": false
+},
+"Sylvester_Stallone": {
+"born": "1946-07-06",
+"bornPrec": 11,
+"julian": false
+},
+"Sylvia_Robinson": {
+"born": "1936-03-06",
+"bornPrec": 11,
+"died": "2011-09-29",
+"diedPrec": 11,
+"julian": false
+},
+"Sándor_Petőfi": {
+"born": "1823-01-01",
+"bornPrec": 11,
+"died": "1849-07-31",
+"diedPrec": 11,
+"julian": false
+},
+"T._E._Lawrence": {
+"born": "1888-08-16",
+"bornPrec": 11,
+"died": "1935-05-19",
+"diedPrec": 11,
+"julian": false
+},
+"T._S._Eliot": {
+"born": "1888-09-26",
+"bornPrec": 11,
+"died": "1965-01-04",
+"diedPrec": 11,
+"julian": false
+},
+"Taksin": {
+"born": "1734-04-17",
+"bornPrec": 11,
+"died": "1782-04-07",
+"diedPrec": 11,
+"julian": false
+},
+"Tarana_Burke": {
+"born": "1973-09-12",
+"bornPrec": 11,
+"julian": false
+},
+"Tarsila_do_Amaral": {
+"born": "1886-09-01",
+"bornPrec": 11,
+"died": "1973-01-17",
+"diedPrec": 11,
+"julian": false
+},
+"Taytu_Betul": {
+"born": "1851-01-01",
+"bornPrec": 9,
+"died": "1918-02-11",
+"diedPrec": 11,
+"julian": false
+},
+"Ted_Turner": {
+"born": "1938-11-19",
+"bornPrec": 11,
+"died": "2026-05-06",
+"diedPrec": 11,
+"julian": false
+},
+"Tedros_Adhanom_Ghebreyesus": {
+"born": "1965-03-03",
+"bornPrec": 11,
+"julian": false
+},
+"Tennessee_Williams": {
+"born": "1911-03-26",
+"bornPrec": 11,
+"died": "1983-02-25",
+"diedPrec": 11,
+"julian": false
+},
+"Tenzing_Norgay": {
+"born": "1914-05-29",
+"bornPrec": 11,
+"died": "1986-05-09",
+"diedPrec": 11,
+"julian": false
+},
+"Terry_Fox": {
+"born": "1958-07-28",
+"bornPrec": 11,
+"died": "1981-06-28",
+"diedPrec": 11,
+"julian": false
+},
+"Tewodros_II": {
+"born": "1818-01-01",
+"bornPrec": 9,
+"died": "1868-04-13",
+"diedPrec": 11,
+"julian": false
+},
+"Thabo_Mbeki": {
+"born": "1942-06-18",
+"bornPrec": 11,
+"julian": false
+},
+"The_Notorious_B.I.G.": {
+"born": "1972-05-21",
+"bornPrec": 11,
+"died": "1997-03-09",
+"diedPrec": 11,
+"julian": false
+},
+"Theodor_Herzl": {
+"born": "1860-05-02",
+"bornPrec": 11,
+"died": "1904-07-03",
+"diedPrec": 11,
+"julian": false
+},
+"Theodore_Maiman": {
+"born": "1927-07-11",
+"bornPrec": 11,
+"died": "2007-05-05",
+"diedPrec": 11,
+"julian": false
+},
+"Thom_Yorke": {
+"born": "1968-10-07",
+"bornPrec": 11,
+"julian": false
+},
+"Thomas_Babington_Macaulay": {
+"born": "1800-10-25",
+"bornPrec": 11,
+"died": "1859-12-28",
+"diedPrec": 11,
+"julian": false
+},
+"Thomas_Clarkson": {
+"born": "1760-03-28",
+"bornPrec": 11,
+"died": "1846-09-26",
+"diedPrec": 11,
+"julian": false
+},
+"Thomas_Edison": {
+"born": "1847-02-11",
+"bornPrec": 11,
+"died": "1931-10-18",
+"diedPrec": 11,
+"julian": false
+},
+"Thomas_Gainsborough": {
+"born": "1727-05-14",
+"bornPrec": 11,
+"died": "1788-08-02",
+"diedPrec": 11,
+"julian": false
+},
+"Thomas_Jefferson": {
+"born": "1743-04-13",
+"bornPrec": 11,
+"died": "1826-07-04",
+"diedPrec": 11,
+"julian": false
+},
+"Thomas_Newcomen": {
+"born": "1663-02-24",
+"bornPrec": 11,
+"died": "1729-08-05",
+"diedPrec": 11,
+"julian": false
+},
+"Thomas_P._Stafford": {
+"born": "1930-09-17",
+"bornPrec": 11,
+"died": "2024-03-18",
+"diedPrec": 11,
+"julian": false
+},
+"Thomas_Paine": {
+"born": "1737-02-09",
+"bornPrec": 11,
+"died": "1809-06-08",
+"diedPrec": 11,
+"julian": false
+},
+"Thomas_Robert_Malthus": {
+"born": "1766-02-13",
+"bornPrec": 11,
+"died": "1834-12-23",
+"diedPrec": 11,
+"julian": false
+},
+"Thomas_Sankara": {
+"born": "1949-12-21",
+"bornPrec": 11,
+"died": "1987-10-15",
+"diedPrec": 11,
+"julian": false
+},
+"Théodore_Géricault": {
+"born": "1791-09-26",
+"bornPrec": 11,
+"died": "1824-01-26",
+"diedPrec": 11,
+"julian": false
+},
+"Tim_Berners-Lee": {
+"born": "1955-06-08",
+"bornPrec": 11,
+"julian": false
+},
+"Tim_Burton": {
+"born": "1958-08-25",
+"bornPrec": 11,
+"julian": false
+},
+"Tim_O'Brien_(author)": {
+"born": "1946-10-01",
+"bornPrec": 11,
+"julian": false
+},
+"Timothy_McVeigh": {
+"born": "1968-04-23",
+"bornPrec": 11,
+"died": "2001-06-11",
+"diedPrec": 11,
+"julian": false
+},
+"Tipu_Sultan": {
+"born": "1751-11-20",
+"bornPrec": 11,
+"died": "1799-05-04",
+"diedPrec": 11,
+"julian": false
+},
+"Tiradentes": {
+"born": "1746-11-12",
+"bornPrec": 11,
+"died": "1792-04-21",
+"diedPrec": 11,
+"julian": false
+},
+"Todd_Matshikiza": {
+"born": "1921-01-01",
+"bornPrec": 9,
+"died": "1968-03-04",
+"diedPrec": 11,
+"julian": false
+},
+"Tokugawa_Ieyasu": {
+"born": "1543-01-31",
+"bornPrec": 11,
+"died": "1616-06-01",
+"diedPrec": 11,
+"julian": true
+},
+"Tokugawa_Yoshimune": {
+"born": "1684-11-27",
+"bornPrec": 11,
+"died": "1751-07-12",
+"diedPrec": 11,
+"julian": false
+},
+"Tom_Cruise": {
+"born": "1962-07-03",
+"bornPrec": 11,
+"julian": false
+},
+"Tom_Hanks": {
+"born": "1956-07-09",
+"bornPrec": 11,
+"julian": false
+},
+"Toni_Morrison": {
+"born": "1931-02-18",
+"bornPrec": 11,
+"died": "2019-08-05",
+"diedPrec": 11,
+"julian": false
+},
+"Tony_Blair": {
+"born": "1953-05-06",
+"bornPrec": 11,
+"julian": false
+},
+"Tony_Jannus": {
+"born": "1889-07-22",
+"bornPrec": 11,
+"died": "1916-10-12",
+"diedPrec": 11,
+"julian": false
+},
+"Toussaint_Louverture": {
+"born": "1743-05-20",
+"bornPrec": 11,
+"died": "1803-04-07",
+"diedPrec": 11,
+"julian": false
+},
+"Tu_Youyou": {
+"born": "1930-12-30",
+"bornPrec": 11,
+"julian": false
+},
+"Tulio_de_Oliveira": {
+"born": "1976-00-00",
+"bornPrec": 9,
+"julian": false
+},
+"Tupac_Shakur": {
+"born": "1971-06-16",
+"bornPrec": 11,
+"died": "1996-09-13",
+"diedPrec": 11,
+"julian": false
+},
+"Tupaia": {
+"born": "1725-01-01",
+"bornPrec": 9,
+"died": "1770-11-11",
+"diedPrec": 11,
+"julian": false
+},
+"Tycho_Brahe": {
+"born": "1546-12-14",
+"bornPrec": 11,
+"died": "1601-10-24",
+"diedPrec": 11,
+"julian": true
+},
+"Túpac_Amaru_II": {
+"born": "1738-03-10",
+"bornPrec": 11,
+"died": "1781-05-18",
+"diedPrec": 11,
+"julian": false
+},
+"Umm_Kulthum": {
+"born": "1898-12-31",
+"bornPrec": 11,
+"died": "1975-02-03",
+"diedPrec": 11,
+"julian": false
+},
+"Urbain_Le_Verrier": {
+"born": "1811-03-11",
+"bornPrec": 11,
+"died": "1877-09-23",
+"diedPrec": 11,
+"julian": false
+},
+"Usain_Bolt": {
+"born": "1986-08-21",
+"bornPrec": 11,
+"julian": false
+},
+"Usman_dan_Fodio": {
+"born": "1754-12-15",
+"bornPrec": 11,
+"died": "1817-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Valentina_Tereshkova": {
+"born": "1937-03-06",
+"bornPrec": 11,
+"julian": false
+},
+"Vedran_Smailović": {
+"born": "1956-11-11",
+"bornPrec": 11,
+"julian": false
+},
+"Vicente_Fox": {
+"born": "1942-07-02",
+"bornPrec": 11,
+"julian": false
+},
+"Victor_Glover": {
+"born": "1976-04-30",
+"bornPrec": 11,
+"julian": false
+},
+"Victor_Hugo": {
+"born": "1802-02-26",
+"bornPrec": 11,
+"died": "1885-05-22",
+"diedPrec": 11,
+"julian": false
+},
+"Viktor_Yushchenko": {
+"born": "1954-02-23",
+"bornPrec": 11,
+"julian": false
+},
+"Vincent_van_Gogh": {
+"born": "1853-03-30",
+"bornPrec": 11,
+"died": "1890-07-29",
+"diedPrec": 11,
+"julian": false
+},
+"Vinnie_Jones": {
+"born": "1965-01-05",
+"bornPrec": 11,
+"julian": false
+},
+"Vint_Cerf": {
+"born": "1943-06-23",
+"bornPrec": 11,
+"julian": false
+},
+"Virgil_Abloh": {
+"born": "1980-09-30",
+"bornPrec": 11,
+"died": "2021-11-28",
+"diedPrec": 11,
+"julian": false
+},
+"Virginia_Woolf": {
+"born": "1882-01-25",
+"bornPrec": 11,
+"died": "1941-03-28",
+"diedPrec": 11,
+"julian": false
+},
+"Vittorio_De_Sica": {
+"born": "1901-07-07",
+"bornPrec": 11,
+"died": "1974-11-13",
+"diedPrec": 11,
+"julian": false
+},
+"Vladimir_Lenin": {
+"born": "1870-04-10",
+"bornPrec": 11,
+"died": "1924-01-21",
+"diedPrec": 11,
+"julian": true
+},
+"Vladimir_Putin": {
+"born": "1952-10-07",
+"bornPrec": 11,
+"julian": false
+},
+"Vladimir_Tretchikoff": {
+"born": "1913-12-13",
+"bornPrec": 11,
+"died": "2006-08-26",
+"diedPrec": 11,
+"julian": false
+},
+"Vladimír_Mečiar": {
+"born": "1942-07-26",
+"bornPrec": 11,
+"julian": false
+},
+"Volodymyr_Zelenskyy": {
+"born": "1978-01-25",
+"bornPrec": 11,
+"julian": false
+},
+"Voltaire": {
+"born": "1694-11-21",
+"bornPrec": 11,
+"died": "1778-05-30",
+"diedPrec": 11,
+"julian": false
+},
+"Vytautas_Landsbergis": {
+"born": "1932-10-18",
+"bornPrec": 11,
+"julian": false
+},
+"Václav_Havel": {
+"born": "1936-10-05",
+"bornPrec": 11,
+"died": "2011-12-18",
+"diedPrec": 11,
+"julian": false
+},
+"Václav_Klaus": {
+"born": "1941-06-19",
+"bornPrec": 11,
+"julian": false
+},
+"Walt_Disney": {
+"born": "1901-12-05",
+"bornPrec": 11,
+"died": "1966-12-15",
+"diedPrec": 11,
+"julian": false
+},
+"Walter_Gropius": {
+"born": "1883-05-18",
+"bornPrec": 11,
+"died": "1969-07-05",
+"diedPrec": 11,
+"julian": false
+},
+"Werner_Heisenberg": {
+"born": "1901-12-05",
+"bornPrec": 11,
+"died": "1976-02-01",
+"diedPrec": 11,
+"julian": false
+},
+"Whoopi_Goldberg": {
+"born": "1955-11-13",
+"bornPrec": 11,
+"julian": false
+},
+"Wilfred_Owen": {
+"born": "1893-03-18",
+"bornPrec": 11,
+"died": "1918-11-04",
+"diedPrec": 11,
+"julian": false
+},
+"Wilhelm_II": {
+"born": "1859-01-27",
+"bornPrec": 11,
+"died": "1941-06-04",
+"diedPrec": 11,
+"julian": false
+},
+"Wilhelm_Röntgen": {
+"born": "1845-03-27",
+"bornPrec": 11,
+"died": "1923-02-10",
+"diedPrec": 11,
+"julian": false
+},
+"Wilhelm_Steinitz": {
+"born": "1836-05-17",
+"bornPrec": 11,
+"died": "1900-08-12",
+"diedPrec": 11,
+"julian": false
+},
+"William,_Prince_of_Wales": {
+"born": "1982-06-21",
+"bornPrec": 11,
+"julian": false
+},
+"William_Bligh": {
+"born": "1754-09-09",
+"bornPrec": 11,
+"died": "1817-12-07",
+"diedPrec": 11,
+"julian": false
+},
+"William_Friedkin": {
+"born": "1935-08-29",
+"bornPrec": 11,
+"died": "2023-08-07",
+"diedPrec": 11,
+"julian": false
+},
+"William_Gilbert_(physicist)": {
+"born": "1544-05-24",
+"bornPrec": 11,
+"died": "1603-11-30",
+"diedPrec": 11,
+"julian": true
+},
+"William_Herschel": {
+"born": "1738-11-15",
+"bornPrec": 11,
+"died": "1822-08-15",
+"diedPrec": 11,
+"julian": false
+},
+"William_Howe,_5th_Viscount_Howe": {
+"born": "1729-08-10",
+"bornPrec": 11,
+"died": "1814-07-12",
+"diedPrec": 11,
+"julian": false
+},
+"William_Jones_(philologist)": {
+"born": "1746-09-28",
+"bornPrec": 11,
+"died": "1794-04-27",
+"diedPrec": 11,
+"julian": false
+},
+"William_Kentridge": {
+"born": "1955-04-28",
+"bornPrec": 11,
+"julian": false
+},
+"William_Shakespeare": {
+"born": "1564-04-00",
+"bornPrec": 10,
+"died": "1616-04-23",
+"diedPrec": 11,
+"julian": true
+},
+"William_Smith_(geologist)": {
+"born": "1769-03-23",
+"bornPrec": 11,
+"died": "1839-08-28",
+"diedPrec": 11,
+"julian": false
+},
+"William_Walker_(filibuster)": {
+"born": "1824-05-08",
+"bornPrec": 11,
+"died": "1860-09-12",
+"diedPrec": 11,
+"julian": false
+},
+"William_Wilberforce": {
+"born": "1759-08-24",
+"bornPrec": 11,
+"died": "1833-07-29",
+"diedPrec": 11,
+"julian": false
+},
+"William_Wordsworth": {
+"born": "1770-04-07",
+"bornPrec": 11,
+"died": "1850-04-23",
+"diedPrec": 11,
+"julian": false
+},
+"Wim_Duisenberg": {
+"born": "1935-07-09",
+"bornPrec": 11,
+"died": "2005-07-31",
+"diedPrec": 11,
+"julian": false
+},
+"Winston_Churchill": {
+"born": "1874-11-30",
+"bornPrec": 11,
+"died": "1965-01-24",
+"diedPrec": 11,
+"julian": false
+},
+"Wojciech_Jaruzelski": {
+"born": "1923-07-06",
+"bornPrec": 11,
+"died": "2014-05-25",
+"diedPrec": 11,
+"julian": false
+},
+"Wole_Soyinka": {
+"born": "1934-07-13",
+"bornPrec": 11,
+"julian": false
+},
+"Wolfe_Tone": {
+"born": "1763-06-20",
+"bornPrec": 11,
+"died": "1798-11-19",
+"diedPrec": 11,
+"julian": false
+},
+"Wolfgang_Amadeus_Mozart": {
+"born": "1756-01-27",
+"bornPrec": 11,
+"died": "1791-12-05",
+"diedPrec": 11,
+"julian": false
+},
+"Woodrow_Wilson": {
+"born": "1856-12-28",
+"bornPrec": 11,
+"died": "1924-02-03",
+"diedPrec": 11,
+"julian": false
+},
+"Xi_Jinping": {
+"born": "1953-06-15",
+"bornPrec": 11,
+"julian": false
+},
+"Yaa_Asantewaa": {
+"born": "1832-00-00",
+"bornPrec": 9,
+"died": "1921-10-17",
+"diedPrec": 11,
+"julian": false
+},
+"Yakubu_Gowon": {
+"born": "1934-10-19",
+"bornPrec": 11,
+"julian": false
+},
+"Yang_Liwei": {
+"born": "1965-06-21",
+"bornPrec": 11,
+"julian": false
+},
+"Yasser_Arafat": {
+"born": "1929-08-04",
+"bornPrec": 11,
+"died": "2004-11-11",
+"diedPrec": 11,
+"julian": false
+},
+"Yayoi_Kusama": {
+"born": "1929-03-22",
+"bornPrec": 11,
+"died": "2026-08-14",
+"diedPrec": 11,
+"julian": false
+},
+"Yemelyan_Pugachev": {
+"born": "1742-00-00",
+"bornPrec": 9,
+"died": "1775-01-10",
+"diedPrec": 11,
+"julian": false
+},
+"Yevgeny_Prigozhin": {
+"born": "1961-06-01",
+"bornPrec": 11,
+"died": "2023-08-23",
+"diedPrec": 11,
+"julian": false
+},
+"Yigal_Amir": {
+"born": "1970-05-23",
+"bornPrec": 11,
+"julian": false
+},
+"Yitzhak_Rabin": {
+"born": "1922-03-01",
+"bornPrec": 11,
+"died": "1995-11-04",
+"diedPrec": 11,
+"julian": false
+},
+"Yoko_Ono": {
+"born": "1933-02-18",
+"bornPrec": 11,
+"julian": false
+},
+"Yonatan_Netanyahu": {
+"born": "1946-03-13",
+"bornPrec": 11,
+"died": "1976-07-04",
+"diedPrec": 11,
+"julian": false
+},
+"Yongzheng_Emperor": {
+"born": "1678-12-13",
+"bornPrec": 11,
+"died": "1735-10-08",
+"diedPrec": 11,
+"julian": false
+},
+"Yoon_Suk_Yeol": {
+"born": "1960-12-18",
+"bornPrec": 11,
+"julian": false
+},
+"Yuri_Gagarin": {
+"born": "1934-03-09",
+"bornPrec": 11,
+"died": "1968-03-27",
+"diedPrec": 11,
+"julian": false
+},
+"Yusra_Mardini": {
+"born": "1998-03-05",
+"bornPrec": 11,
+"julian": false
+},
+"Zaha_Hadid": {
+"born": "1950-10-31",
+"bornPrec": 11,
+"died": "2016-03-31",
+"diedPrec": 11,
+"julian": false
+},
+"Zhou_Enlai": {
+"born": "1898-03-05",
+"bornPrec": 11,
+"died": "1976-01-08",
+"diedPrec": 11,
+"julian": false
+},
+"Zinedine_Zidane": {
+"born": "1972-06-23",
+"bornPrec": 11,
+"julian": false
+},
+"Zlata_Filipović": {
+"born": "1980-12-03",
+"bornPrec": 11,
+"julian": false
+},
+"Zora_Neale_Hurston": {
+"born": "1891-01-07",
+"bornPrec": 11,
+"died": "1960-01-28",
+"diedPrec": 11,
+"julian": false
+},
+"Zumbi": {
+"born": "1655-00-00",
+"bornPrec": 9,
+"died": "1695-11-20",
+"diedPrec": 11,
+"julian": false
+},
+"Zwangendaba": {
+"born": "1785-00-00",
+"bornPrec": 9,
+"died": "1848-00-00",
+"diedPrec": 9,
+"julian": false
+},
+"Édouard_Manet": {
+"born": "1832-01-23",
+"bornPrec": 11,
+"died": "1883-04-30",
+"diedPrec": 11,
+"julian": false
+},
+"Élisabeth_Vigée_Le_Brun": {
+"born": "1755-04-16",
+"bornPrec": 11,
+"died": "1842-03-30",
+"diedPrec": 11,
+"julian": false
+},
+"Émile_Zola": {
+"born": "1840-04-02",
+"bornPrec": 11,
+"died": "1902-09-29",
+"diedPrec": 11,
+"julian": false
+}
+}
