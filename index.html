@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="description" content="World history woven together: see how events, art and people connect across time.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Weft">
+<meta property="og:title" content="Weft: history, woven together">
+<meta property="og:description" content="World history woven together: see how events, art and people connect across time.">
 <meta name="theme-color" content="#080c14">
 <title>Weft 3D</title>
 <style>
@@ -48,6 +53,7 @@
   .card-gen { font-size: 0.78rem; line-height: 1.45; margin: -0.2rem 0 0.6rem; }
   .card-gen:empty { display: none; }
   .card-body { font-size: 0.78rem; line-height: 1.6; }
+  .card-share { margin: 0.8rem 0 0 0.6rem; vertical-align: top; }
   .report-link { display: inline-block; margin: 0.8rem 0 0 0.8rem; font-family: 'Space Mono', monospace; font-size: 0.58rem; color: var(--dim); text-decoration: none; }
   .report-link:hover { text-decoration: underline; }
   .card-link { display: inline-block; margin-top: 0.8rem; font-family: 'Space Mono', monospace; font-size: 0.62rem; padding: 0.35rem 0.7rem; border: 1px solid; border-radius: 6px; text-decoration: none; }
@@ -275,6 +281,7 @@
   <div class="card-gen" id="cGen"></div>
   <div class="card-body" id="cBody"></div>
   <a class="card-link" id="cWiki" target="_blank" rel="noopener">&rarr; Wikipedia</a>
+  <button class="share-btn card-share" id="cShare">Share</button>
   <a class="report-link" id="cReport" target="_blank" rel="noopener">Report an error</a>
   <button class="mine-add" id="cMine" title="Save this event to one of your own subjects">+ My subjects</button>
   <div class="mine-pick" id="cMinePick"></div>
@@ -393,6 +400,8 @@
   .gp-n { flex: 1; } .gp-y { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: #5a6a80; }
   .gp-f { display: flex; justify-content: space-between; padding: 0.4rem 0.3rem 0.15rem; }
   .gp-f button { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); color: #c8d4e8; font-family: 'Space Mono', monospace; font-size: 0.6rem; padding: 0.35rem 0.7rem; border-radius: 7px; cursor: pointer; }
+  .share-btn { background: none; border: 1px solid rgba(255,255,255,0.18); color: #c8d4e8; font-family: 'Space Mono', monospace; font-size: 0.62rem; padding: 0.3rem 0.65rem; border-radius: 6px; cursor: pointer; white-space: nowrap; }
+  .share-btn:hover { border-color: #e8c878; color: #e8c878; }
   .otd-pop { position: fixed; inset: 0; z-index: 70; display: none; align-items: center; justify-content: center; background: rgba(4,7,14,0.55); padding: 1rem; }
   .otd-pop.on { display: flex; }
   .otd-card { position: relative; width: min(420px, 100%); max-height: calc(100vh - 2rem); overflow-y: auto; background: rgba(15,22,36,0.98); border: 1px solid rgba(232,200,120,0.3); border-radius: 16px; padding: 1.1rem 1.1rem 0.8rem; box-shadow: 0 20px 60px rgba(0,0,0,0.6); font-family: 'Space Grotesk', system-ui, sans-serif; color: #c8d4e8; }
@@ -1091,6 +1100,25 @@ window.WeftWho = (() => {
     pop.querySelectorAll('[data-ev]').forEach(b => b.addEventListener('click', () => { pop.classList.remove('on'); onJump(+b.dataset.ev); }));
     pop.querySelectorAll('[data-p]').forEach(b => b.addEventListener('click', () => { pop.classList.remove('on'); openPerson(b.dataset.p); }));
   }
+  // share an event: the phone's share sheet where there is one, otherwise copy the link
+  function shareUrl(ev) { const u = new URL(location.pathname, location.origin); u.searchParams.set('e', ev.id); return u.href; }
+  function linkedEventId() { const v = parseInt(new URLSearchParams(location.search).get('e'), 10); return isNaN(v) ? null : v; }
+  function flashShare(btn, t) { if (!btn) return; const was = btn.dataset.label || btn.textContent; btn.dataset.label = was; btn.textContent = t; clearTimeout(btn._t); btn._t = setTimeout(() => { btn.textContent = was; }, 2200); }
+  async function share(ev, btn) {
+    const url = shareUrl(ev), text = `${ev.title}, ${fmtEvDate(ev)}, on Weft`;
+    if (navigator.share) {
+      try { await navigator.share({ title: ev.title + ' \u00b7 Weft', text, url }); return; }
+      catch (x) { if (x && x.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(url); flashShare(btn, 'Link copied'); return; } catch (x) {}
+    const ta = document.createElement('textarea'); ta.value = url; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0;top:0';
+    document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (x) {} ta.remove();
+    flashShare(btn, ok ? 'Link copied' : url);
+  }
+  function shareButton(ev, cls) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'share-btn' + (cls ? ' ' + cls : ''); b.textContent = 'Share';
+    b.title = 'Share a link to this event'; b.addEventListener('click', e => { e.stopPropagation(); share(ev, b); }); return b;
+  }
   // shows itself once a day; a button brings it back
   function mountOnThisDay(btn, auto) {
     if (btn) btn.addEventListener('click', () => openOnThisDay());
@@ -1132,7 +1160,7 @@ window.WeftWho = (() => {
   }
   function getLens() { return lensKey; }
 
-  return { onThisDay, openOnThisDay, mountOnThisDay, gensAll: gens, getGen, getGens, genSpan, genNote, genNotes, setGen, setGens, mountGen, inGen, spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
+  return { share, shareButton, shareUrl, linkedEventId, onThisDay, openOnThisDay, mountOnThisDay, gensAll: gens, getGen, getGens, genSpan, genNote, genNotes, setGen, setGens, mountGen, inGen, spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
 })();
 </script>
 <!--/WEFT-WHO-->
@@ -1891,6 +1919,7 @@ function openCard(ev) {
   if (ev.wiki) { w.style.display = 'inline-block'; w.href = ev.wiki; w.style.borderColor = d.color + '44'; w.style.color = d.color; }
   else w.style.display = 'none';
   document.getElementById('cReport').href = 'report.html?id=' + ev.id;
+  document.getElementById('cShare').onclick = () => WeftWho.share(ev, document.getElementById('cShare'));
   WeftWho.renderSources(document.getElementById('cSources'), ev);
   const ct = document.getElementById('cThreads'); ct.innerHTML = '';
   WeftWho.renderResponses(document.getElementById('cResp'), ev);
@@ -2473,13 +2502,16 @@ setShowAll(showAllThreads);
     WeftWho.mountSearch(document.getElementById('wsInput'), document.getElementById('wsList'), { onFuture: id => goAhead(id) });
     WeftWho.mountLens(document.getElementById('lensSel'), () => { applyLens(); if (mode === 'globe') updateGlobeTime(true); });
     // On this day: opens once a day for returning visitors (first-timers see the intro instead)
-    WeftWho.mountOnThisDay(document.getElementById('otdBtn'), introSeen());
+    const linkId = WeftWho.linkedEventId(), linkEv = linkId != null ? ALL_EVENTS.find(e => e.id === linkId) : null;
+    WeftWho.mountOnThisDay(document.getElementById('otdBtn'), introSeen() && !linkEv);
     WeftWho.mountGen(document.getElementById('genSel'), () => { buildGenBand(); applyLens(); if (mode === 'globe') updateGlobeTime(true); if (currentFocusId != null) { const e = ALL_EVENTS.find(x => x.id === currentFocusId); if (e) setCardGen(e); } });
     build();
     makeEraButtons();
     // a link can ask for a moment: ?year=1985
     const askYear = parseFloat(new URLSearchParams(location.search).get('year'));
-    if (askYear) goTo(askYear + 0.5);
+    // a shared link opens its event: ?e=17325 (the intro waits for another visit)
+    if (linkEv) { goTo(fracYear(linkEv.year, linkEv.month, linkEv.day)); jumpTo(linkEv); }
+    else if (askYear) goTo(askYear + 0.5);
     else if (!introSeen()) { goNow(); openIntro(true); }
     else goNow();
     loop();
