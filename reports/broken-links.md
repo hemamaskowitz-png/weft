@@ -1,6 +1,6 @@
 # Broken Wikipedia links
 
-Checked 4478 links on 2026-12-12.
+Checked 4478 links on 2026-12-14.
 
 ## Page does not exist (0)
 
