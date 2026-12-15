@@ -12116,6 +12116,1606 @@
 "from": 60850,
 "type": "E",
 "why": "Tudor taxes."
+},
+"70012-70021": {
+"from": 70012,
+"type": "L",
+"why": "Boniface's quarrel with Philip IV."
+},
+"70021-70030": {
+"from": 70021,
+"type": "L",
+"why": "Philip's men seized the pope."
+},
+"70030-70051": {
+"from": 70030,
+"type": "L",
+"why": "After Anagni, a French pope."
+},
+"70051-70090": {
+"from": 70051,
+"type": "L",
+"why": "The popes settled in Avignon."
+},
+"70070-70110": {
+"from": 70070,
+"type": "L",
+"why": "The Templars were tried at Vienne."
+},
+"70110-70120": {
+"from": 70110,
+"type": "L",
+"why": "The order was abolished."
+},
+"70120-70141": {
+"from": 70120,
+"type": "L",
+"why": "The last Grand Master was burned."
+},
+"70120-70172": {
+"from": 70120,
+"type": "L",
+"why": "Portugal replaced the Templars."
+},
+"70172-70193": {
+"from": 70172,
+"type": "L",
+"why": "The Order of Christ was approved."
+},
+"70061-70142": {
+"from": 70061,
+"type": "E",
+"why": "Philip IV's reign."
+},
+"70142-70164": {
+"from": 70142,
+"type": "L",
+"why": "Philip's sons died young, and the throne passed to his brothers."
+},
+"70013-70024": {
+"from": 70013,
+"type": "E",
+"why": "Giotto in Padua."
+},
+"70024-70052": {
+"from": 70024,
+"type": "L",
+"why": "Giotto's Scrovegni frescoes."
+},
+"70080-70113": {
+"from": 70080,
+"type": "L",
+"why": "Duccio finished the Maestà."
+},
+"70113-70154": {
+"from": 70113,
+"type": "E",
+"why": "Sienese painting."
+},
+"70014-70022": {
+"from": 70014,
+"type": "L",
+"why": "Dante was exiled."
+},
+"70022-70073": {
+"from": 70022,
+"type": "L",
+"why": "In exile Dante began the Comedy."
+},
+"70001-70073": {
+"from": 70001,
+"type": "E",
+"why": "The Divine Comedy."
+},
+"70073-70204": {
+"from": 70073,
+"type": "L",
+"why": "Dante finished Paradiso."
+},
+"70204-70210": {
+"from": 70204,
+"type": "L",
+"why": "Dante died in Ravenna."
+},
+"70101-70130": {
+"from": 70101,
+"type": "L",
+"why": "Dante's hopes for Henry VII ended."
+},
+"70101-70122": {
+"from": 70101,
+"type": "L",
+"why": "Henry VII went to Rome."
+},
+"70122-70130": {
+"from": 70122,
+"type": "E",
+"why": "Henry VII's reign."
+},
+"70020-70041": {
+"from": 70020,
+"type": "E",
+"why": "The French war in Flanders."
+},
+"70050-70060": {
+"from": 70050,
+"type": "L",
+"why": "Wallace's death left Bruce to lead."
+},
+"70042-70050": {
+"from": 70042,
+"type": "E",
+"why": "Edward I against Scotland."
+},
+"70060-70071": {
+"from": 70060,
+"type": "E",
+"why": "Edward I against Bruce."
+},
+"70071-70140": {
+"from": 70071,
+"type": "L",
+"why": "Edward I's son lost at Bannockburn."
+},
+"70140-70152": {
+"from": 70140,
+"type": "L",
+"why": "After Bannockburn, the Bruces invaded Ireland."
+},
+"70152-70171": {
+"from": 70152,
+"type": "L",
+"why": "Edward Bruce was proclaimed High King."
+},
+"70171-70180": {
+"from": 70171,
+"type": "L",
+"why": "Edward Bruce was killed."
+},
+"70140-70182": {
+"from": 70140,
+"type": "E",
+"why": "Scotland after Bannockburn."
+},
+"70182-70192": {
+"from": 70182,
+"type": "E",
+"why": "Scottish raids."
+},
+"70140-70200": {
+"from": 70140,
+"type": "L",
+"why": "After victory, the Declaration of Arbroath."
+},
+"70114-70121": {
+"from": 70114,
+"type": "E",
+"why": "Edward II's barons."
+},
+"70121-70212": {
+"from": 70121,
+"type": "E",
+"why": "Edward II's barons."
+},
+"70212-70220": {
+"from": 70212,
+"type": "L",
+"why": "Edward II defeated the rebels."
+},
+"70150-70160": {
+"from": 70150,
+"type": "L",
+"why": "The Great Famine."
+},
+"70074-70151": {
+"from": 70074,
+"type": "E",
+"why": "Swiss freedom."
+},
+"70090-70161": {
+"from": 70090,
+"type": "E",
+"why": "The Avignon popes."
+},
+"70161-70170": {
+"from": 70161,
+"type": "L",
+"why": "John XXII cracked down on the Spirituals."
+},
+"70170-70181": {
+"from": 70170,
+"type": "L",
+"why": "Friars were burned."
+},
+"70181-70222": {
+"from": 70181,
+"type": "L",
+"why": "The dispute over poverty."
+},
+"70222-70232": {
+"from": 70222,
+"type": "L",
+"why": "The pope ruled poverty heretical."
+},
+"70161-70244": {
+"from": 70161,
+"type": "E",
+"why": "John XXII against Ludwig."
+},
+"70134-70221": {
+"from": 70134,
+"type": "E",
+"why": "Ludwig's struggle for the crown."
+},
+"70221-70244": {
+"from": 70221,
+"type": "E",
+"why": "Ludwig against the pope."
+},
+"70242-70244": {
+"from": 70242,
+"type": "E",
+"why": "Marsilius backed Ludwig."
+},
+"70072-70123": {
+"from": 70072,
+"type": "E",
+"why": "Mansa Musa's Mali."
+},
+"70123-70240": {
+"from": 70123,
+"type": "L",
+"why": "Mansa Musa made his pilgrimage."
+},
+"70004-70072": {
+"from": 70004,
+"type": "E",
+"why": "Mali's rise."
+},
+"70023-70034": {
+"from": 70023,
+"type": "E",
+"why": "The Catalan Company in Byzantium."
+},
+"70034-70112": {
+"from": 70034,
+"type": "L",
+"why": "The Catalans took Athens."
+},
+"70081-70091": {
+"from": 70081,
+"type": "E",
+"why": "The Teutonic Knights in Prussia."
+},
+"70163-70234": {
+"from": 70163,
+"type": "E",
+"why": "Gediminas's Lithuania."
+},
+"60100-70163": {
+"from": 70163,
+"type": "E",
+"why": "Lithuania's rise."
+},
+"60100-70091": {
+"from": 70091,
+"type": "E",
+"why": "The Teutonic Knights in Prussia."
+},
+"70240-70254": {
+"from": 70240,
+"type": "L",
+"why": "Musa brought Timbuktu into Mali."
+},
+"70004-70254": {
+"from": 70004,
+"type": "E",
+"why": "Mali's cities."
+},
+"70251-70323": {
+"from": 70251,
+"type": "E",
+"why": "Ibn Battuta's travels."
+},
+"70323-70342": {
+"from": 70323,
+"type": "E",
+"why": "Ibn Battuta's travels."
+},
+"70342-70444": {
+"from": 70342,
+"type": "E",
+"why": "Ibn Battuta's travels."
+},
+"70444-70454": {
+"from": 70444,
+"type": "E",
+"why": "Ibn Battuta's travels."
+},
+"70252-70291": {
+"from": 70252,
+"type": "E",
+"why": "Muhammad bin Tughlaq's experiments."
+},
+"70291-70293": {
+"from": 70291,
+"type": "E",
+"why": "Muhammad bin Tughlaq's experiments."
+},
+"70002-70260": {
+"from": 70002,
+"type": "L",
+"why": "Osman's son took Bursa."
+},
+"70260-70292": {
+"from": 70260,
+"type": "E",
+"why": "Orhan's conquests."
+},
+"70292-70310": {
+"from": 70292,
+"type": "L",
+"why": "After Pelekanos, Nicaea fell."
+},
+"70212-70261": {
+"from": 70212,
+"type": "E",
+"why": "Edward II's fall."
+},
+"70261-70270": {
+"from": 70261,
+"type": "L",
+"why": "Isabella deposed her husband."
+},
+"70270-70271": {
+"from": 70270,
+"type": "L",
+"why": "The deposed king died."
+},
+"70270-70300": {
+"from": 70270,
+"type": "L",
+"why": "Edward III took power."
+},
+"70300-70370": {
+"from": 70300,
+"type": "E",
+"why": "Edward III's war."
+},
+"70164-70280": {
+"from": 70164,
+"type": "L",
+"why": "The Capetian line ran out."
+},
+"70280-70370": {
+"from": 70280,
+"type": "L",
+"why": "Edward III claimed the French throne."
+},
+"70370-70400": {
+"from": 70370,
+"type": "L",
+"why": "The war at sea."
+},
+"70382-70400": {
+"from": 70382,
+"type": "E",
+"why": "The war at sea."
+},
+"70400-70460": {
+"from": 70400,
+"type": "L",
+"why": "England invaded France."
+},
+"70460-70464": {
+"from": 70460,
+"type": "L",
+"why": "After Crécy, Calais."
+},
+"70464-70470": {
+"from": 70464,
+"type": "L",
+"why": "Calais surrendered."
+},
+"70200-70281": {
+"from": 70200,
+"type": "L",
+"why": "Scotland's independence was recognised."
+},
+"70281-70290": {
+"from": 70281,
+"type": "E",
+"why": "Robert the Bruce's reign."
+},
+"70290-70320": {
+"from": 70290,
+"type": "L",
+"why": "Bruce's death opened the way to invasion."
+},
+"70320-70330": {
+"from": 70320,
+"type": "E",
+"why": "The second war of Scottish independence."
+},
+"70330-70461": {
+"from": 70330,
+"type": "E",
+"why": "The Scots against England."
+},
+"70244-70282": {
+"from": 70244,
+"type": "L",
+"why": "Ludwig was crowned in defiance of the pope."
+},
+"70282-70380": {
+"from": 70282,
+"type": "L",
+"why": "The electors backed Ludwig."
+},
+"70183-70350": {
+"from": 70183,
+"type": "L",
+"why": "Abu Sa'id's death ended the Ilkhanate."
+},
+"70253-70283": {
+"from": 70253,
+"type": "E",
+"why": "Moscow's rise."
+},
+"70274-70283": {
+"from": 70274,
+"type": "L",
+"why": "Moscow helped crush Tver."
+},
+"70311-70331": {
+"from": 70311,
+"type": "L",
+"why": "Go-Daigo's rising ended the shogunate."
+},
+"70331-70341": {
+"from": 70331,
+"type": "L",
+"why": "The emperor tried to rule."
+},
+"70341-70361": {
+"from": 70341,
+"type": "L",
+"why": "Takauji took Kyoto."
+},
+"70361-70381": {
+"from": 70361,
+"type": "L",
+"why": "Takauji became shogun."
+},
+"70381-70393": {
+"from": 70381,
+"type": "E",
+"why": "The war of the two courts."
+},
+"70052-70371": {
+"from": 70052,
+"type": "E",
+"why": "Giotto's life."
+},
+"70340-70371": {
+"from": 70340,
+"type": "L",
+"why": "Giotto's last work was the bell tower."
+},
+"70113-70374": {
+"from": 70113,
+"type": "E",
+"why": "Sienese painting."
+},
+"70374-70390": {
+"from": 70374,
+"type": "E",
+"why": "Siena at its height."
+},
+"70390-70480": {
+"from": 70390,
+"type": "L",
+"why": "The plague halted Siena's cathedral."
+},
+"70272-70353": {
+"from": 70272,
+"type": "E",
+"why": "Petrarch and Laura."
+},
+"70353-70363": {
+"from": 70353,
+"type": "E",
+"why": "Petrarch's early work."
+},
+"70363-70410": {
+"from": 70363,
+"type": "L",
+"why": "Petrarch was crowned poet."
+},
+"70040-70272": {
+"from": 70040,
+"type": "E",
+"why": "Petrarch's life."
+},
+"70313-70463": {
+"from": 70313,
+"type": "L",
+"why": "Plague moved west across Asia."
+},
+"70434-70463": {
+"from": 70434,
+"type": "L",
+"why": "Plague broke out at the siege."
+},
+"70463-70471": {
+"from": 70463,
+"type": "L",
+"why": "Ships from Caffa carried it to Sicily."
+},
+"70471-70480": {
+"from": 70471,
+"type": "L",
+"why": "The plague spread across Europe."
+},
+"70480-70481": {
+"from": 70480,
+"type": "L",
+"why": "The plague inspired the Decameron."
+},
+"70480-70482": {
+"from": 70482,
+"type": "L",
+"why": "The plague reached England."
+},
+"70482-70492": {
+"from": 70482,
+"type": "L",
+"why": "Labour shortages followed."
+},
+"70480-70484": {
+"from": 70480,
+"type": "L",
+"why": "Jews were blamed."
+},
+"70484-70490": {
+"from": 70484,
+"type": "L",
+"why": "Massacres went on."
+},
+"70480-70491": {
+"from": 70480,
+"type": "E",
+"why": "Responses to the plague."
+},
+"70480-70493": {
+"from": 70480,
+"type": "E",
+"why": "The plague moves north."
+},
+"70131-70481": {
+"from": 70131,
+"type": "E",
+"why": "Boccaccio's life."
+},
+"60000-70402": {
+"from": 70402,
+"type": "E",
+"why": "Chaucer's life."
+},
+"60011-70362": {
+"from": 70362,
+"type": "L",
+"why": "Timur's life."
+},
+"70413-70430": {
+"from": 70413,
+"type": "E",
+"why": "Florence's banks lend to kings."
+},
+"70430-70451": {
+"from": 70430,
+"type": "E",
+"why": "Florence's banks fail."
+},
+"70364-70372": {
+"from": 70364,
+"type": "L",
+"why": "The wool embargo pushed Flanders to England."
+},
+"70372-70452": {
+"from": 70372,
+"type": "E",
+"why": "Van Artevelde's life."
+},
+"70314-70462": {
+"from": 70314,
+"type": "L",
+"why": "Dušan was crowned emperor."
+},
+"70373-70450": {
+"from": 70373,
+"type": "E",
+"why": "The Black Prince."
+},
+"70450-70460": {
+"from": 70450,
+"type": "L",
+"why": "The Black Prince fought at Crécy."
+},
+"70441-70474": {
+"from": 70441,
+"type": "L",
+"why": "Prague got its university."
+},
+"70440-70441": {
+"from": 70440,
+"type": "E",
+"why": "Prague's rise."
+},
+"70470-70501": {
+"from": 70470,
+"type": "E",
+"why": "The war at sea."
+},
+"70460-70560": {
+"from": 70460,
+"type": "L",
+"why": "After Crécy, Poitiers."
+},
+"70450-70552": {
+"from": 70450,
+"type": "L",
+"why": "The Black Prince's raids."
+},
+"70552-70560": {
+"from": 70552,
+"type": "L",
+"why": "The raid ended at Poitiers."
+},
+"70560-70570": {
+"from": 70560,
+"type": "L",
+"why": "With the king captive, Paris rose."
+},
+"70570-70580": {
+"from": 70570,
+"type": "L",
+"why": "Peasants rose too."
+},
+"70580-70581": {
+"from": 70580,
+"type": "L",
+"why": "Marcel was killed."
+},
+"70560-70592": {
+"from": 70560,
+"type": "L",
+"why": "Edward pressed for the crown."
+},
+"70592-70600": {
+"from": 70592,
+"type": "L",
+"why": "Peace at Brétigny."
+},
+"70600-70601": {
+"from": 70600,
+"type": "L",
+"why": "The franc paid the king's ransom."
+},
+"70600-70603": {
+"from": 70600,
+"type": "L",
+"why": "Peace left soldiers without pay."
+},
+"70560-70640": {
+"from": 70560,
+"type": "E",
+"why": "John II's captivity."
+},
+"70641-70691": {
+"from": 70641,
+"type": "E",
+"why": "Du Guesclin's war."
+},
+"70691-70702": {
+"from": 70691,
+"type": "E",
+"why": "Du Guesclin's war."
+},
+"70691-70700": {
+"from": 70691,
+"type": "E",
+"why": "The war resumes."
+},
+"70700-70720": {
+"from": 70700,
+"type": "E",
+"why": "The war at sea."
+},
+"70450-70700": {
+"from": 70450,
+"type": "E",
+"why": "The Black Prince."
+},
+"70492-70511": {
+"from": 70492,
+"type": "L",
+"why": "The wage freeze became law."
+},
+"70480-70500": {
+"from": 70480,
+"type": "E",
+"why": "Responses to the plague."
+},
+"70480-70610": {
+"from": 70480,
+"type": "L",
+"why": "The plague returned."
+},
+"70481-70530": {
+"from": 70481,
+"type": "L",
+"why": "The Decameron was finished."
+},
+"70504-70530": {
+"from": 70504,
+"type": "E",
+"why": "Boccaccio and Petrarch."
+},
+"70530-70733": {
+"from": 70530,
+"type": "E",
+"why": "Boccaccio's life."
+},
+"70410-70504": {
+"from": 70410,
+"type": "E",
+"why": "Petrarch's life."
+},
+"70504-70663": {
+"from": 70504,
+"type": "E",
+"why": "Petrarch's life."
+},
+"70663-70740": {
+"from": 70663,
+"type": "E",
+"why": "Petrarch's life."
+},
+"70272-70663": {
+"from": 70272,
+"type": "L",
+"why": "The poems for Laura."
+},
+"70402-70693": {
+"from": 70402,
+"type": "E",
+"why": "Chaucer's early work."
+},
+"70693-70722": {
+"from": 70693,
+"type": "L",
+"why": "Chaucer went to Italy."
+},
+"70722-70743": {
+"from": 70722,
+"type": "E",
+"why": "Chaucer's life."
+},
+"60000-70743": {
+"from": 70743,
+"type": "E",
+"why": "Chaucer's life."
+},
+"70210-70733": {
+"from": 70210,
+"type": "L",
+"why": "Boccaccio lectured on Dante."
+},
+"70454-70520": {
+"from": 70454,
+"type": "E",
+"why": "Ibn Battuta's travels."
+},
+"70520-70542": {
+"from": 70520,
+"type": "L",
+"why": "He dictated his travels."
+},
+"70251-70542": {
+"from": 70251,
+"type": "E",
+"why": "Ibn Battuta's travels."
+},
+"70310-70524": {
+"from": 70310,
+"type": "E",
+"why": "The Ottomans cross into Europe."
+},
+"70524-70540": {
+"from": 70524,
+"type": "L",
+"why": "The earthquake let the Ottomans into Gallipoli."
+},
+"70540-70612": {
+"from": 70540,
+"type": "L",
+"why": "The Ottomans took Adrianople."
+},
+"70612-70652": {
+"from": 70612,
+"type": "L",
+"why": "Edirne became the capital."
+},
+"70652-70711": {
+"from": 70652,
+"type": "L",
+"why": "The Ottomans crushed the Serbs."
+},
+"70462-70553": {
+"from": 70462,
+"type": "L",
+"why": "Dušan's empire broke up."
+},
+"70553-70711": {
+"from": 70553,
+"type": "E",
+"why": "Serbia divided."
+},
+"70590-70652": {
+"from": 70590,
+"type": "E",
+"why": "Murad I's reign."
+},
+"70313-70510": {
+"from": 70313,
+"type": "E",
+"why": "Yuan China in crisis."
+},
+"70510-70543": {
+"from": 70510,
+"type": "E",
+"why": "The Red Turbans."
+},
+"70543-70564": {
+"from": 70543,
+"type": "L",
+"why": "The rebels survived to take Nanjing."
+},
+"70564-70631": {
+"from": 70564,
+"type": "L",
+"why": "Zhu won at Lake Poyang."
+},
+"70631-70680": {
+"from": 70631,
+"type": "L",
+"why": "Zhu founded the Ming."
+},
+"70680-70681": {
+"from": 70680,
+"type": "L",
+"why": "The Mongols fled north."
+},
+"70680-70684": {
+"from": 70680,
+"type": "E",
+"why": "The fall of the Yuan."
+},
+"70681-70721": {
+"from": 70681,
+"type": "E",
+"why": "Ming wars with the Mongols."
+},
+"70680-70714": {
+"from": 70680,
+"type": "E",
+"why": "The Ming close the seas."
+},
+"70680-70744": {
+"from": 70680,
+"type": "E",
+"why": "Hongwu's rule."
+},
+"60021-70680": {
+"from": 70680,
+"type": "E",
+"why": "The early Ming."
+},
+"60050-70712": {
+"from": 70712,
+"type": "L",
+"why": "Zheng He grew up to command the fleets."
+},
+"70634-70692": {
+"from": 70634,
+"type": "L",
+"why": "Timur took Samarkand."
+},
+"60003-70692": {
+"from": 70692,
+"type": "E",
+"why": "Timur's conquests."
+},
+"70362-70634": {
+"from": 70362,
+"type": "E",
+"why": "Timur's rise."
+},
+"70441-70572": {
+"from": 70441,
+"type": "L",
+"why": "Charles IV built Prague."
+},
+"70474-70572": {
+"from": 70474,
+"type": "E",
+"why": "Charles IV's Prague."
+},
+"70550-70561": {
+"from": 70550,
+"type": "L",
+"why": "The emperor fixed the election."
+},
+"70333-70642": {
+"from": 70333,
+"type": "L",
+"why": "Casimir founded a university."
+},
+"70642-70703": {
+"from": 70642,
+"type": "E",
+"why": "Casimir's reign."
+},
+"70703-70742": {
+"from": 70703,
+"type": "L",
+"why": "Casimir's death left a succession puzzle."
+},
+"70563-70671": {
+"from": 70563,
+"type": "L",
+"why": "The Hanse united against Denmark."
+},
+"70604-70611": {
+"from": 70604,
+"type": "L",
+"why": "Valdemar took Gotland."
+},
+"70611-70671": {
+"from": 70611,
+"type": "L",
+"why": "Danish attacks drove the Hanse to war."
+},
+"70671-70701": {
+"from": 70671,
+"type": "L",
+"why": "The Hanse won."
+},
+"70563-70723": {
+"from": 70563,
+"type": "E",
+"why": "The Hanse."
+},
+"70574-70661": {
+"from": 70574,
+"type": "E",
+"why": "Peter the Cruel."
+},
+"70661-70670": {
+"from": 70661,
+"type": "L",
+"why": "The Black Prince backed Peter."
+},
+"70670-70690": {
+"from": 70670,
+"type": "L",
+"why": "Peter was killed."
+},
+"70690-70720": {
+"from": 70690,
+"type": "L",
+"why": "New Castile fought for France."
+},
+"70630-70694": {
+"from": 70630,
+"type": "E",
+"why": "Burgundy."
+},
+"70694-70724": {
+"from": 70694,
+"type": "E",
+"why": "Burgundy."
+},
+"60044-70724": {
+"from": 70724,
+"type": "E",
+"why": "Philip the Bold."
+},
+"70283-70594": {
+"from": 70283,
+"type": "E",
+"why": "Moscow's princes."
+},
+"70594-70662": {
+"from": 70594,
+"type": "L",
+"why": "Dmitry rebuilt the Kremlin."
+},
+"70340-70653": {
+"from": 70340,
+"type": "E",
+"why": "Florence Cathedral."
+},
+"60202-70653": {
+"from": 70653,
+"type": "L",
+"why": "The dome plan waited for Brunelleschi."
+},
+"70651-70654": {
+"from": 70651,
+"type": "E",
+"why": "Majapahit."
+},
+"70474-70642": {
+"from": 70474,
+"type": "E",
+"why": "Central Europe's first universities."
+},
+"70642-70643": {
+"from": 70642,
+"type": "E",
+"why": "New universities."
+},
+"60020-70664": {
+"from": 70664,
+"type": "L",
+"why": "Bayezid met Timur at Ankara."
+},
+"60002-70674": {
+"from": 70674,
+"type": "E",
+"why": "Richard II's life."
+},
+"60042-70682": {
+"from": 70682,
+"type": "E",
+"why": "Yoshimitsu's Japan."
+},
+"70123-70750": {
+"from": 70123,
+"type": "L",
+"why": "Mansa Musa's gold put him on the map."
+},
+"70733-70751": {
+"from": 70733,
+"type": "E",
+"why": "Boccaccio's life."
+},
+"70450-70760": {
+"from": 70450,
+"type": "E",
+"why": "The Black Prince."
+},
+"70760-70771": {
+"from": 70760,
+"type": "L",
+"why": "The Black Prince's son became king."
+},
+"70674-70771": {
+"from": 70674,
+"type": "E",
+"why": "Richard II's life."
+},
+"70762-70770": {
+"from": 70762,
+"type": "L",
+"why": "Catherine urged the pope home."
+},
+"70770-70780": {
+"from": 70770,
+"type": "L",
+"why": "Rome and Avignon elected rival popes."
+},
+"60090-70780": {
+"from": 70780,
+"type": "L",
+"why": "Two popes became three at Pisa."
+},
+"70672-70770": {
+"from": 70672,
+"type": "E",
+"why": "The popes' return to Rome."
+},
+"70762-70803": {
+"from": 70762,
+"type": "E",
+"why": "Catherine of Siena."
+},
+"70763-70792": {
+"from": 70763,
+"type": "L",
+"why": "Wycliffe's ideas grew more radical."
+},
+"70792-70822": {
+"from": 70792,
+"type": "L",
+"why": "Wycliffe was condemned."
+},
+"70822-70823": {
+"from": 70822,
+"type": "L",
+"why": "His followers translated the Bible."
+},
+"70823-70840": {
+"from": 70823,
+"type": "E",
+"why": "Wycliffe's last years."
+},
+"60013-70840": {
+"from": 70840,
+"type": "L",
+"why": "England moved to burn Lollards."
+},
+"60092-70823": {
+"from": 70823,
+"type": "E",
+"why": "Wycliffe's ideas reached Prague."
+},
+"70772-70810": {
+"from": 70772,
+"type": "L",
+"why": "The poll tax sparked the revolt."
+},
+"70810-70811": {
+"from": 70810,
+"type": "L",
+"why": "Wat Tyler was killed."
+},
+"70811-70812": {
+"from": 70811,
+"type": "L",
+"why": "The rebels were punished."
+},
+"70511-70810": {
+"from": 70511,
+"type": "E",
+"why": "Wage laws and the revolt."
+},
+"70771-70874": {
+"from": 70771,
+"type": "E",
+"why": "Richard II's reign."
+},
+"70874-70881": {
+"from": 70874,
+"type": "L",
+"why": "The Lords Appellant purged Richard's friends."
+},
+"70881-70892": {
+"from": 70881,
+"type": "L",
+"why": "Richard took back power."
+},
+"70892-70983": {
+"from": 70892,
+"type": "L",
+"why": "Richard exiled Bolingbroke."
+},
+"70983-70993": {
+"from": 70983,
+"type": "L",
+"why": "Richard seized Gaunt's lands."
+},
+"70990-70993": {
+"from": 70993,
+"type": "L",
+"why": "Bolingbroke returned and took the crown."
+},
+"60002-70990": {
+"from": 70990,
+"type": "L",
+"why": "The deposed king died."
+},
+"60030-70990": {
+"from": 70990,
+"type": "E",
+"why": "Henry IV's troubled reign."
+},
+"60010-70773": {
+"from": 70773,
+"type": "E",
+"why": "Brunelleschi's life."
+},
+"60032-70774": {
+"from": 70774,
+"type": "E",
+"why": "Korean metal type."
+},
+"60400-70774": {
+"from": 70774,
+"type": "E",
+"why": "Printing with metal type."
+},
+"60400-70984": {
+"from": 70984,
+"type": "L",
+"why": "Gutenberg grew up to build the press."
+},
+"70782-70791": {
+"from": 70782,
+"type": "E",
+"why": "The War of Chioggia."
+},
+"70791-70801": {
+"from": 70791,
+"type": "L",
+"why": "Venice retook Chioggia."
+},
+"70801-70813": {
+"from": 70801,
+"type": "L",
+"why": "The war ended in peace."
+},
+"70594-70784": {
+"from": 70594,
+"type": "E",
+"why": "Moscow against the Horde."
+},
+"70784-70800": {
+"from": 70784,
+"type": "L",
+"why": "Moscow won at Kulikovo."
+},
+"70800-70820": {
+"from": 70800,
+"type": "L",
+"why": "Tokhtamysh took revenge."
+},
+"70814-70820": {
+"from": 70814,
+"type": "L",
+"why": "Tokhtamysh burned Moscow."
+},
+"70814-70911": {
+"from": 70814,
+"type": "L",
+"why": "Timur turned on Tokhtamysh."
+},
+"70911-70950": {
+"from": 70911,
+"type": "L",
+"why": "Timur crushed him again."
+},
+"70950-70953": {
+"from": 70950,
+"type": "L",
+"why": "Moscow prayed as Timur came near."
+},
+"70692-70834": {
+"from": 70692,
+"type": "E",
+"why": "Timur's conquests."
+},
+"70834-70843": {
+"from": 70834,
+"type": "E",
+"why": "Timur's conquests."
+},
+"70843-70864": {
+"from": 70843,
+"type": "E",
+"why": "Timur's conquests."
+},
+"70864-70873": {
+"from": 70864,
+"type": "E",
+"why": "Timur's conquests."
+},
+"70873-70932": {
+"from": 70873,
+"type": "E",
+"why": "Timur's conquests."
+},
+"70932-70980": {
+"from": 70932,
+"type": "E",
+"why": "Timur's conquests."
+},
+"70980-70992": {
+"from": 70980,
+"type": "L",
+"why": "Timur turned west."
+},
+"60003-70992": {
+"from": 70992,
+"type": "L",
+"why": "Timur reached Aleppo."
+},
+"70711-70890": {
+"from": 70711,
+"type": "E",
+"why": "The Ottomans against the Serbs."
+},
+"70890-70891": {
+"from": 70890,
+"type": "L",
+"why": "Murad died; Bayezid took over."
+},
+"70891-70931": {
+"from": 70891,
+"type": "E",
+"why": "Bayezid's conquests."
+},
+"70931-70960": {
+"from": 70931,
+"type": "E",
+"why": "Bayezid's conquests."
+},
+"70960-70973": {
+"from": 70960,
+"type": "L",
+"why": "Victory let Bayezid blockade Constantinople."
+},
+"60020-70973": {
+"from": 70973,
+"type": "L",
+"why": "Bayezid broke off to face Timur."
+},
+"70913-70973": {
+"from": 70913,
+"type": "E",
+"why": "Byzantium under siege."
+},
+"70742-70841": {
+"from": 70742,
+"type": "L",
+"why": "Casimir's settlement put Jadwiga on the throne."
+},
+"70841-70851": {
+"from": 70841,
+"type": "L",
+"why": "Jadwiga's marriage was arranged."
+},
+"70851-70861": {
+"from": 70851,
+"type": "L",
+"why": "Jogaila was crowned."
+},
+"70861-70871": {
+"from": 70861,
+"type": "L",
+"why": "Lithuania became Christian."
+},
+"60100-70861": {
+"from": 70861,
+"type": "E",
+"why": "The Jagiellonian union."
+},
+"70923-70991": {
+"from": 70923,
+"type": "E",
+"why": "Vytautas's wars."
+},
+"60100-70923": {
+"from": 70923,
+"type": "E",
+"why": "Vytautas."
+},
+"70831-70842": {
+"from": 70831,
+"type": "L",
+"why": "Castile claimed Portugal."
+},
+"70842-70850": {
+"from": 70842,
+"type": "L",
+"why": "Portugal won at Aljubarrota."
+},
+"70850-70852": {
+"from": 70852,
+"type": "L",
+"why": "John I was king."
+},
+"70850-70853": {
+"from": 70853,
+"type": "L",
+"why": "Victory was celebrated in stone."
+},
+"70852-70863": {
+"from": 70852,
+"type": "L",
+"why": "England and Portugal allied."
+},
+"70731-70863": {
+"from": 70731,
+"type": "E",
+"why": "The Anglo-Portuguese alliance."
+},
+"70852-70941": {
+"from": 70852,
+"type": "L",
+"why": "John I's son became Henry the Navigator."
+},
+"60152-70941": {
+"from": 70941,
+"type": "E",
+"why": "Henry the Navigator."
+},
+"70764-70872": {
+"from": 70764,
+"type": "E",
+"why": "Margaret's rise."
+},
+"70872-70894": {
+"from": 70872,
+"type": "E",
+"why": "Margaret against Sweden."
+},
+"70894-70970": {
+"from": 70894,
+"type": "L",
+"why": "Margaret united the Nordic crowns."
+},
+"70964-70970": {
+"from": 70964,
+"type": "L",
+"why": "Eric was crowned in all three."
+},
+"70884-70920": {
+"from": 70884,
+"type": "L",
+"why": "Yi Seong-gye founded Joseon."
+},
+"70920-70940": {
+"from": 70920,
+"type": "L",
+"why": "Seoul became the capital."
+},
+"70940-70944": {
+"from": 70940,
+"type": "L",
+"why": "The new palace."
+},
+"70920-70982": {
+"from": 70920,
+"type": "E",
+"why": "Joseon's early troubles."
+},
+"60183-70982": {
+"from": 70982,
+"type": "E",
+"why": "Joseon's early kings."
+},
+"70681-70883": {
+"from": 70681,
+"type": "E",
+"why": "Ming wars with the Mongols."
+},
+"70744-70793": {
+"from": 70744,
+"type": "E",
+"why": "Hongwu's rule."
+},
+"70793-70954": {
+"from": 70793,
+"type": "E",
+"why": "Hongwu's rule."
+},
+"70954-70981": {
+"from": 70954,
+"type": "E",
+"why": "Hongwu's reign."
+},
+"70981-70994": {
+"from": 70981,
+"type": "L",
+"why": "Hongwu's death led to civil war."
+},
+"60021-70994": {
+"from": 70994,
+"type": "L",
+"why": "Zhu Di won and became the Yongle Emperor."
+},
+"70682-70921": {
+"from": 70682,
+"type": "E",
+"why": "Yoshimitsu reunited the courts."
+},
+"70921-70972": {
+"from": 70921,
+"type": "E",
+"why": "Yoshimitsu's Japan."
+},
+"60042-70972": {
+"from": 70972,
+"type": "E",
+"why": "Yoshimitsu's Japan."
+},
+"70802-70922": {
+"from": 70802,
+"type": "L",
+"why": "The new king went mad."
+},
+"70922-70930": {
+"from": 70922,
+"type": "L",
+"why": "The king's madness worsened."
+},
+"60070-70930": {
+"from": 70930,
+"type": "L",
+"why": "With the king mad, his relatives fought for power."
+},
+"70630-70833": {
+"from": 70630,
+"type": "E",
+"why": "Burgundy's art."
+},
+"70724-70833": {
+"from": 70724,
+"type": "E",
+"why": "Champmol."
+},
+"60323-70971": {
+"from": 70971,
+"type": "E",
+"why": "The Medici rise."
+},
+"60010-70962": {
+"from": 70962,
+"type": "E",
+"why": "Greek learning in Florence."
+},
+"70391-70860": {
+"from": 70391,
+"type": "E",
+"why": "Swiss victories."
+},
+"70151-70860": {
+"from": 70151,
+"type": "E",
+"why": "Swiss victories."
+},
+"70722-70854": {
+"from": 70722,
+"type": "L",
+"why": "Italy shaped Chaucer's love poem."
+},
+"70854-70870": {
+"from": 70854,
+"type": "L",
+"why": "Chaucer began the Tales."
+},
+"70870-70912": {
+"from": 70870,
+"type": "E",
+"why": "Chaucer's life."
+},
+"60000-70912": {
+"from": 70912,
+"type": "E",
+"why": "Chaucer's life."
+},
+"60030-70880": {
+"from": 70880,
+"type": "E",
+"why": "Hotspur's battles."
+},
+"70461-70880": {
+"from": 70461,
+"type": "E",
+"why": "Border wars."
+},
+"70484-70910": {
+"from": 70484,
+"type": "E",
+"why": "Anti-Jewish violence."
+},
+"70061-70942": {
+"from": 70061,
+"type": "E",
+"why": "France expels its Jews."
 }
 }
 }
