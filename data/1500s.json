@@ -16,7 +16,9 @@
    "imageCredit": null,
    "place": "ghent",
    "people": [],
-   "threads": []
+   "threads": [
+    60960
+   ]
   },
   {
    "id": 50000,
@@ -154,7 +156,9 @@
    "imageCredit": null,
    "place": "florence",
    "people": [],
-   "threads": []
+   "threads": [
+    60982
+   ]
   },
   {
    "id": 50013,
@@ -188,7 +192,9 @@
    "imageCredit": null,
    "place": "honduras",
    "people": [],
-   "threads": []
+   "threads": [
+    60983
+   ]
   },
   {
    "id": 50021,
@@ -240,7 +246,8 @@
    "place": "calicut",
    "people": [],
    "threads": [
-    50002
+    50002,
+    60980
    ]
   },
   {
@@ -4082,7 +4089,8 @@
    "place": "frombork",
    "people": [],
    "threads": [
-    50144
+    50144,
+    60730
    ]
   },
   {

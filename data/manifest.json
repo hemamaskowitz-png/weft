@@ -2,6 +2,12 @@
  "about": "Weft data. Each century is its own file; to add one, add its file and a line under \"files\". Files listed under \"hidden\" are kept but not shown.",
  "files": [
   {
+   "name": "1400s",
+   "file": "data/1400s.json",
+   "from": 1400,
+   "to": 1499
+  },
+  {
    "name": "1500s",
    "file": "data/1500s.json",
    "from": 1500,
@@ -175,14 +181,7 @@
    "color": "#ffb347"
   }
  },
- "hidden": [
-  {
-   "name": "1400s",
-   "file": "data/1400s.json",
-   "from": 1400,
-   "to": 1499
-  }
- ],
+ "hidden": [],
  "regions": [
   {
    "key": "africa",
