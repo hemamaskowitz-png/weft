@@ -1,9 +1,91 @@
 # Broken Wikipedia links
 
-Checked 4977 links on 2026-12-15.
+Checked 5477 links on 2026-12-15.
 
-## Page does not exist (0)
+## Page does not exist (37)
 
+- `1333 Arno flood`: event 70332 (1333) The Florence Flood
+  - try: 1333 | Ponte Vecchio | Ponte Santa Trinita | Ponte alla Carraia
+- `Adoration of the Magi (Giotto)`: event 70013 (1301) Halley's Comet Painted
+  - try: Adoration of the Magi | Adoration of the Magi (Botticelli) | Biblical Magi | Giotto (spacecraft)
+- `Battle of Gaoyou`: event 70543 (1354) The Siege of Gaoyou
+  - try: Gaoyou | List of wars and battles involving China | Gaoyou–Shaobo campaign | Battle of Shaobo
+- `Battle of Sapienza (1354)`: event 70544 (1354) Venice Defeated
+  - try: Battle of Sapienza | 1354 | Sapienza (disambiguation) | List of battles by geographic location
+- `Blackfriars Council`: event 70822 (1382) The Earthquake Synod
+  - try: Blackfriars, London | One Blackfriars | Lollardy | Blackfriars and Trinity
+- `Chaucer's Troilus`: event 70854 (1385) Troilus and Criseyde
+  - try: Troilus | Cressida | Troilus and Criseyde | Geoffrey Chaucer
+- `Crusade of 1334`: event 70324 (1332) The Crusade Plan
+  - try: Battle of Adramyttion (1334) | List of Crusades | Iberian Crusades | Emicho
+- `Cum inter nonnullos`: event 70232 (1323) Cum inter nonnullos
+  - try: Papal infallibility | Fraticelli | List of papal bulls | William of Ockham
+- `Dialogue of Saint Catherine`: event 70803 (1380) Catherine of Siena Dies
+  - try: The Dialogue of Saint Catherine of Siena | Catherine of Siena | Catherine of Genoa | Saint Benedict Press
+- `Expulsion of Jews from France`: event 70061 (1306) Jews Expelled from France
+  - try: Expulsion of Jews from Spain | Edict of Expulsion | Expulsions and exoduses of Jews | History of the Jews in France
+- `Expulsion of Jews from France (1394)`: event 70942 (1394) Jews Expelled from France Again
+  - try: Expulsion of Jews from Spain | History of the Jews in France | Expulsions and exoduses of Jews | Ashkenazi Jews
+- `Flanders galleys`: event 70173 (1317) Venice Sends Galleys to Flanders
+  - try: Galley | Battle of Sluis (1603) | Battle of Sluys | Bruges
+- `Ghent revolt (1379–1385)`: event 70794 (1379) Ghent Rises
+  - try: Revolt of Ghent (1379–1385) | Revolt of Ghent | Siege of Ypres (1383) | Battle of Roosebeke
+- `Giovanni Boccaccio's Decameron`: event 70530 (1353) The Decameron Finished
+  - try: The Decameron | Giovanni Boccaccio | The Decameron (TV series) | Summary of Decameron tales
+- `Hajj of Mansa Musa`: event 70240 (1324) Mansa Musa's Hajj
+  - try: Mansa Musa | Mansa Muhammad | Atlantic voyage of the predecessor of Mansa Musa | Maghan I
+- `Heart of Robert the Bruce`: event 70290 (1329) Robert the Bruce Dies
+  - try: Simon Locard | Melrose Abbey | Robert the Bruce | Heart symbol
+- `Ibn Battuta in Mali`: event 70520 (1352) Ibn Battuta Crosses the Sahara
+  - try: Mali Empire | Mansa Musa | The Travels of Ibn Battuta | Sulayman of Mali
+- `Ibn Battuta's travels`: event 70342 (1334) Ibn Battuta in Delhi
+  - try: The Travels of Ibn Battuta | Ibn Battuta | Unearthed: Trail of Ibn Battuta | Ibn Jubayr
+- `In agro dominico`: event 70294 (1329) Eckhart Condemned
+  - try: Meister Eckhart | Pope John XXII | Brethren of the Free Spirit | List of papal bulls
+- `Infante Dom Henrique`: event 70941 (1394) Henry the Navigator Born
+  - try: Order of Prince Henry | Infante Dom Henrique Bridge | Prince Henry the Navigator | Escola Superior Náutica Infante Dom Henrique
+- `Lectura Dantis`: event 70733 (1373) Boccaccio Lectures on Dante
+  - try: Sordello | Sloth (deadly sin) | Inferno (Dante) | Allen Mandelbaum
+- `Milemete manuscript`: event 70262 (1326) The First Picture of a Cannon
+  - try: Walter de Milemete | Military history | Gunpowder | Pot-de-fer
+- `Ming–Northern Yuan wars`: event 70721 (1372) Ming Defeat in Mongolia
+  - try: Northern Yuan | Ming conquest of Yunnan | Ming campaigns against the Mongols | Hongwu Emperor
+- `Neri di Fioravante`: event 70653 (1365) Florence Cathedral Design
+  - try: Orsanmichele | Late medieval domes | Bargello | List of buildings and structures in Florence
+- `Peace of Turin (1381)`: event 70813 (1381) The Peace of Turin
+  - try: War of Chioggia | Treaty of Turin (1381) | Battle of Chioggia | List of rulers of Montferrat
+- `Petrarch and Boccaccio`: event 70504 (1350) Petrarch Meets Boccaccio
+  - try: Giovanni Boccaccio | Influence of Italian humanism on Chaucer | Petrarch | Florence
+- `Plague of 1361`: event 70610 (1361) The Second Plague
+  - try: 1361 | History of plague | Brian Mac Cathmhaoil | Isabel of Beaumont
+- `Prague pogrom (1389)`: event 70893 (1389) The Prague Pogrom
+  - try: Prague | Pogrom | History of the Jews in Prague | Avigdor Kara
+- `Raid on Southampton`: event 70384 (1338) Southampton Raided
+  - try: Southampton | Southampton Blitz | History of Southampton | Supermarine
+- `Richard II's Irish expedition`: event 70943 (1394) Richard II in Ireland
+  - try: Richard II of England | Charles II of England | Irish Army (1661–1801) | Franklin's lost expedition
+- `Siege of Reims (1359–1360)`: event 70592 (1359) The Siege of Reims
+  - try: Reims campaign | 1360 | Hundred Years' War | Reims Cathedral
+- `Timur in Baghdad`: event 70932 (1393) Timur Takes Baghdad
+  - try: Siege of Baghdad (1393) | Timur | Siege of Baghdad (1401) | Jalayirid Sultanate
+- `Timur's campaign in the Levant`: event 70992 (1399) Timur in Syria
+  - try: Timur | Timurid conquests and invasions | Bayezid I | Boucicaut's expedition to the Levant (1403)
+- `Token currency`: event 70291 (1329) The Token Currency
+  - try: Muhammad bin Tughluq | Cryptocurrency | Token | Chinese token (alternative currency)
+- `Tomb of Edward the Black Prince`: event 70760 (1376) The Black Prince Dies
+  - try: Tomb of Edward, the Black Prince | Edward the Black Prince | Edward VII | Tomb effigy
+- `Valdemar's invasion of Gotland`: event 70604 (1360) Valdemar Takes Gotland
+  - try: Valdemar Atterdag's invasion of Gotland | War in Gotland | Battle of Visby | Invasion of Gotland (1676)
+- `Venetian victory at Chioggia`: event 70801 (1380) Venice Saves Itself
+  - try: Battle of Chioggia | War of Chioggia | Republic of Venice | Venetian–Genoese Wars
 
-## Disambiguation page (0)
+## Disambiguation page (4)
 
+- `Castilian Civil War`: event 70661 (1366) The Castilian Civil War
+  - try: Castilian Civil War | War of the Castilian Succession | Castilian Civil War of 1351–1369 | Castilian Civil War of 1437–1445
+- `Daulatabad`: event 70293 (1329) Daulatabad
+  - try: Daulatabad Fort | Siege of Daulatabad | Doulatabad | Aurangabad
+- `Hanyang`: event 70940 (1394) Seoul the Capital
+  - try: Hanyang | Hanyang University | Hanyang, Wuhan | Hanyang 88
+- `Ludwig of Bavaria`: event 70244 (1324) Excommunicated Emperor
+  - try: Ludwig II of Bavaria | Ludwig III of Bavaria | Ludwig I of Bavaria | Luitpold Prinz von Bayern
