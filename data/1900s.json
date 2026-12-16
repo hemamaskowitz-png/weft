@@ -3757,7 +3757,7 @@
    "month": 12,
    "day": 27,
    "precision": "day",
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "mid",
    "title": "Show Boat",
    "body": "Jerome Kern and Oscar Hammerstein's Show Boat opens on Broadway: a musical with a serious story, including racism on the Mississippi.",
@@ -3769,7 +3769,8 @@
     "Jerome_Kern",
     "Oscar_Hammerstein_II"
    ],
-   "threads": []
+   "threads": [],
+   "form": "musical"
   },
   {
    "id": 6900,
@@ -5810,7 +5811,7 @@
    "month": 3,
    "day": 31,
    "precision": "day",
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "mid",
    "title": "Oklahoma!",
    "body": "Rodgers and Hammerstein's first musical, where songs and dance move the story forward. It sets the pattern for decades.",
@@ -5824,7 +5825,8 @@
    ],
    "threads": [
     7120
-   ]
+   ],
+   "form": "musical"
   },
   {
    "year": 1943,
@@ -6518,7 +6520,7 @@
    "month": 4,
    "day": 6,
    "precision": "day",
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "mid",
    "title": "The First Tony Awards",
    "body": "The American Theatre Wing gives its first awards for Broadway, named after the actress and producer Antoinette Perry.",
@@ -6527,7 +6529,8 @@
    "imageCredit": null,
    "place": "nyc",
    "people": [],
-   "threads": []
+   "threads": [],
+   "form": "musical"
   },
   {
    "year": 1947,
@@ -8464,7 +8467,7 @@
    "month": 9,
    "day": 26,
    "precision": "day",
-   "domain": "musicals",
+   "domain": "theatre",
    "title": "West Side Story",
    "body": "Romeo and Juliet moves to the gang streets of New York's Upper West Side, with music by Leonard Bernstein and lyrics by Stephen Sondheim.",
    "wiki": "https://en.wikipedia.org/wiki/West_Side_Story",
@@ -8478,7 +8481,8 @@
    "id": 5335,
    "position": "mid",
    "image": null,
-   "imageCredit": null
+   "imageCredit": null,
+   "form": "musical"
   },
   {
    "year": 1957,
@@ -8727,7 +8731,7 @@
    "month": 2,
    "day": 2,
    "precision": "day",
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "mid",
    "title": "King Kong",
    "body": "An 'all-African jazz opera' about a boxer from Sophiatown opens at Wits University's Great Hall, one of the few venues allowed a mixed audience. It launches Miriam Makeba and Hugh Masekela.",
@@ -8741,7 +8745,8 @@
    ],
    "threads": [
     5225
-   ]
+   ],
+   "form": "musical"
   },
   {
    "year": 1959,
@@ -10309,7 +10314,7 @@
    "month": 4,
    "day": 29,
    "precision": "day",
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "mid",
    "title": "Hair",
    "body": "The 'American tribal love-rock musical' opens on Broadway, bringing the counterculture and the anti-war movement to the stage.",
@@ -10320,7 +10325,8 @@
    "people": [],
    "threads": [
     5275
-   ]
+   ],
+   "form": "musical"
   },
   {
    "year": 1968,
@@ -14478,7 +14484,7 @@
    "year": 1981,
    "month": 5,
    "day": 11,
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "mid",
    "title": "Cats Opens in the West End",
    "body": "Andrew Lloyd Webber sets T. S. Eliot's poems to music at the New London Theatre. Critics are baffled; audiences queue for 21 years.",
@@ -14491,7 +14497,8 @@
    "place": "london",
    "people": [
     "Andrew_Lloyd_Webber"
-   ]
+   ],
+   "form": "musical"
   },
   {
    "id": 1030,
@@ -16126,7 +16133,7 @@
    "year": 1984,
    "month": 3,
    "day": 27,
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "lower",
    "title": "Starlight Express Opens",
    "body": "Lloyd Webber's trains-on-roller-skates spectacle opens at the Apollo Victoria, with the entire theatre rebuilt as a racetrack.",
@@ -16137,7 +16144,8 @@
    "people": [
     "Andrew_Lloyd_Webber"
    ],
-   "threads": []
+   "threads": [],
+   "form": "musical"
   },
   {
    "id": 106,
@@ -17119,7 +17127,7 @@
    "year": 1985,
    "month": 10,
    "day": 8,
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "lower",
    "title": "Les Misérables Opens in London",
    "body": "The RSC's musical of Hugo's novel opens at the Barbican to sniffy reviews — and becomes the longest-running musical in West End history.",
@@ -17131,7 +17139,8 @@
     "Cameron_Mackintosh",
     "Claude-Michel_Schönberg"
    ],
-   "threads": []
+   "threads": [],
+   "form": "musical"
   },
   {
    "id": 23,
@@ -17682,7 +17691,7 @@
    "year": 1986,
    "month": 10,
    "day": 17,
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "mid",
    "title": "Phantom of the Opera Opens in London",
    "body": "Andrew Lloyd Webber's The Phantom of the Opera opens at Her Majesty's Theatre. It becomes the longest-running show in Broadway history when it transfers to New York in 1988.",
@@ -17695,7 +17704,8 @@
     "Michael_Crawford",
     "Sarah_Brightman"
    ],
-   "threads": []
+   "threads": [],
+   "form": "musical"
   },
   {
    "id": 1334,
@@ -18056,7 +18066,7 @@
    "month": 7,
    "day": 1,
    "precision": "year",
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "mid",
    "title": "Sarafina!",
    "body": "Mbongeni Ngema's musical about schoolchildren in the Soweto uprising opens at the Market Theatre, then on Broadway. Its young cast sings mbaqanga and gospel about guns and classrooms.",
@@ -18073,7 +18083,8 @@
    ],
    "threads": [
     2088
-   ]
+   ],
+   "form": "musical"
   },
   {
    "id": 3032,
@@ -21806,7 +21817,7 @@
    "month": 4,
    "day": 29,
    "precision": "day",
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "mid",
    "title": "Rent",
    "body": "Jonathan Larson's musical about young artists living with HIV moves to Broadway. Larson had died suddenly on the day of its first preview, months earlier.",
@@ -21819,7 +21830,8 @@
    ],
    "threads": [
     21
-   ]
+   ],
+   "form": "musical"
   },
   {
    "id": 2211,
@@ -22245,7 +22257,7 @@
    "month": 11,
    "day": 13,
    "precision": "day",
-   "domain": "musicals",
+   "domain": "theatre",
    "position": "mid",
    "title": "The Lion King",
    "body": "Disney's stage musical opens on Broadway, with Zulu chants and music by South Africa's Lebo M. It becomes the highest-grossing Broadway show.",
@@ -22256,7 +22268,8 @@
    "people": [
     "Lebo_M"
    ],
-   "threads": []
+   "threads": [],
+   "form": "musical"
   },
   {
    "id": 2230,

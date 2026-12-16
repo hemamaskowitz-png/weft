@@ -40,7 +40,7 @@
   #tip { position: fixed; z-index: 10; background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0.7rem; pointer-events: none; opacity: 0; transition: opacity 0.1s; max-width: 260px; box-shadow: 0 6px 24px rgba(0,0,0,0.5); }
   #tip.on { opacity: 1; }
   .tip-t { font-size: 0.75rem; font-weight: 600; color: var(--bright); }
-  .tip-d { font-family: 'Space Mono', monospace; font-size: 0.55rem; color: var(--dim); margin-top: 0.2rem; }
+  .tip-d { font-family: 'Space Mono', monospace; font-size: 0.55rem; color: #a3b3cc; margin-top: 0.2rem; }
   #card { position: fixed; top: 70px; right: 1rem; width: 340px; max-width: calc(100vw - 2rem); max-height: calc(100vh - 260px); overflow-y: auto; background: rgba(19,29,46,0.96); border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem 1.2rem; z-index: 8; display: none; backdrop-filter: blur(6px); }
   #card.on { display: block; }
   .card-img { margin: -1.1rem -1.2rem 0.9rem; border-radius: 14px 14px 0 0; overflow: hidden; position: relative; display: none; background: #0b111d; }
@@ -49,7 +49,7 @@
   .card-close { position: sticky; top: -0.5rem; margin: -0.6rem -0.6rem -32px auto; z-index: 3; width: 32px; height: 32px; border-radius: 50%; background: rgba(8,12,22,0.75); border: 1px solid rgba(255,255,255,0.18); color: #e8ecf4; font-size: 0.95rem; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; }
   .card-dom { display: flex; align-items: center; gap: 0.4rem; font-family: 'Space Mono', monospace; font-size: 0.58rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.4rem; }
   .card-title { font-size: 1.05rem; font-weight: 600; color: var(--bright); line-height: 1.3; }
-  .card-date { font-family: 'Space Mono', monospace; font-size: 0.58rem; color: var(--dim); margin: 0.25rem 0 0.7rem; }
+  .card-date { font-family: 'Space Mono', monospace; font-size: 0.58rem; color: #a3b3cc; margin: 0.25rem 0 0.7rem; }
   .card-gen { font-size: 0.78rem; line-height: 1.45; margin: -0.2rem 0 0.6rem; }
   .card-gen:empty { display: none; }
   .card-body { font-size: 0.78rem; line-height: 1.6; }
@@ -305,7 +305,7 @@
   .resp-chip { display: inline-flex; align-items: center; gap: 0.4rem; background: rgba(232,125,184,0.07); border: 1px solid rgba(232,125,184,0.35); color: #c8d4e8; font-size: 0.68rem; padding: 0.3rem 0.6rem; border-radius: 14px; cursor: pointer; font-family: 'Space Grotesk', system-ui, sans-serif; text-align: left; }
   .resp-chip:hover { border-color: rgba(232,125,184,0.8); }
   .resp-chip .d { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
-  .resp-chip .y { font-family: 'Space Mono', monospace; font-size: 0.55rem; color: #5a6a80; }
+  .resp-chip .y { font-family: 'Space Mono', monospace; font-size: 0.55rem; color: #a3b3cc; }
   .who-globe { width: 84px; height: 84px; border-radius: 50%; cursor: pointer; flex-shrink: 0; margin-right: 0.35rem; box-shadow: 0 0 18px rgba(92,160,224,0.28); transition: box-shadow 0.2s, transform 0.2s; }
   .who-globe:hover { box-shadow: 0 0 26px rgba(232,200,120,0.55); transform: scale(1.05); }
   .wp-globe { float: right; width: 120px; height: 120px; border-radius: 50%; margin: 0 0 0.5rem 0.6rem; box-shadow: 0 0 22px rgba(92,160,224,0.3); }
@@ -332,7 +332,7 @@
   .wp-ev { display: grid; grid-template-columns: 10px 1fr auto; gap: 0.55rem; align-items: center; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); border-radius: 9px; padding: 0.45rem 0.6rem; cursor: pointer; text-align: left; color: #c8d4e8; font: inherit; font-size: 0.74rem; }
   .wp-ev:hover { border-color: rgba(255,255,255,0.25); }
   .wp-ev .d { width: 8px; height: 8px; border-radius: 50%; }
-  .wp-ev .y { font-family: 'Space Mono', monospace; font-size: 0.58rem; color: #5a6a80; }
+  .wp-ev .y { font-family: 'Space Mono', monospace; font-size: 0.58rem; color: #a3b3cc; }
   .wp-ev.life { cursor: default; border-style: dashed; color: #e8c878; }
   .wp-ev .why { grid-column: 2 / 4; font-size: 0.66rem; color: #8a9ab8; line-height: 1.4; }
   .wp-ev.fut { border-style: dashed; }
@@ -362,7 +362,7 @@
   .ws-row .i { width: 1rem; text-align: center; flex-shrink: 0; font-size: 0.8rem; }
   .ws-row .t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .ws-row .s { display: block; font-size: 0.66rem; color: #8a9ab8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .ws-row .y { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: #5a6a80; flex-shrink: 0; }
+  .ws-row .y { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: #a3b3cc; flex-shrink: 0; }
   @media (max-width: 599px) { .ws-wrap { order: 3; flex: 1 1 100%; max-width: none; } .ws-list { width: 100%; max-height: 62vh; } }
   .ws-row.art .d { outline: 1.5px solid rgba(255,255,255,0.85); outline-offset: 1.5px; }
   /* Region lens — shared */
@@ -397,7 +397,7 @@
   .gp-row:hover { background: rgba(255,255,255,0.05); }
   .gp-row input { accent-color: #e8c878; width: 16px; height: 16px; margin: 0; }
   .gp-sw { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
-  .gp-n { flex: 1; } .gp-y { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: #5a6a80; }
+  .gp-n { flex: 1; } .gp-y { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: #a3b3cc; }
   .gp-f { display: flex; justify-content: space-between; padding: 0.4rem 0.3rem 0.15rem; }
   .gp-f button { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); color: #c8d4e8; font-family: 'Space Mono', monospace; font-size: 0.6rem; padding: 0.35rem 0.7rem; border-radius: 7px; cursor: pointer; }
   .share-btn { background: none; border: 1px solid rgba(255,255,255,0.18); color: #c8d4e8; font-family: 'Space Mono', monospace; font-size: 0.62rem; padding: 0.3rem 0.65rem; border-radius: 6px; cursor: pointer; white-space: nowrap; }
@@ -1177,7 +1177,7 @@ const GROUPS = [
   { name: 'POWER',          keys: ['politics','conflict','economics','law'] },
   { name: 'SCIENCE',        keys: ['space','physics','biology','earth','disasters'] },
   { name: 'DISCOVERY',      keys: ['tech','transport','exploration'] },
-  { name: 'ARTS',           keys: ['fineart','visualart','theatre','musicals','music','film','literature','architecture','fashion'] },
+  { name: 'ARTS',           keys: ['fineart','visualart','theatre','music','film','literature','architecture','fashion'] },
   { name: 'LIFE',           keys: ['food','religion','sport','people','society','language'] },
 ];
 // ── TIME SCALE ─────────────────────────────────────────────────────────────────
@@ -1540,7 +1540,7 @@ function mountMine() {
 // ── SPANS ──────────────────────────────────────────────────────────────────────
 // Things that grow rather than happen, like languages: a slightly thicker strand under the lane that fades in
 // from nothing and is solid once established. Its events still sit on the lane as ordinary dots.
-// All languages share the one Language lane. A language's band is hidden until one of its moments is picked,
+// All languages share the one Languages lane. A language's band is hidden until one of its moments is picked,
 // then it fades in along the lane under that moment, with its name at the start.
 let spanGroups = [];
 function buildSpans(laneYZ) {
@@ -1779,7 +1779,7 @@ function selectThread(line) {
   line.material.color.copy(GOLD_THREAD); line.material.opacity = 1;
   const a = line.geometry.attributes.position, pts = [];
   for (let i = 0; i < a.count; i++) pts.push(new THREE.Vector3(a.getX(i), a.getY(i), a.getZ(i)));
-  const onGlobe = globeArcs.includes(line);
+  const onGlobe = !!line.userData.globe;
   selectedGlow = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), Math.max(32, pts.length * 2), onGlobe ? 0.7 : 1.4, 8, false),
     new THREE.MeshBasicMaterial({ color: GOLD_THREAD, transparent: true, opacity: 0.55, depthWrite: false }));
   line.parent.add(selectedGlow);
@@ -1792,16 +1792,20 @@ function updateHover(force) {
   ray.setFromCamera(mouse, camera);
   const list = mode === 'globe' ? (globeSphere ? [globeSphere, ...globePins] : globePins) : pickables;
   const hit = ray.intersectObjects(list, false)[0];
-  const obj = hit && hit.object !== globeSphere ? hit.object : null;
+  const obj = !hit || hit.object === globeSphere ? null : hit.object === globeInst ? pinProxies[hit.instanceId] : hit.object;
   // no star under the pointer: look for a thread, with a margin that grows as you pull back
   let line = null;
   if (!obj) {
-    const lines = mode === 'globe' ? globeArcs.filter(l => l.material.opacity > 0.2) : threadLines.filter(l => l.material.opacity > 0.2);
+    const lines = mode === 'globe' ? globeArcs : threadLines.filter(l => l.material.opacity > 0.2);
     const dist = camera.position.distanceTo(controls.target);
     ray.params.Line.threshold = (mode === 'globe' ? 2.5 : Math.max(2, dist * 0.012)) * (touchPick ? 2.5 : 1);
     const blockers = mode === 'globe' && globeSphere ? [globeSphere] : [];
-    const th = ray.intersectObjects([...blockers, ...lines], false)[0];
-    if (th && th.object !== globeSphere) line = th.object;
+    const ths = ray.intersectObjects([...blockers, ...lines], false);
+    for (const th of ths) {
+      if (th.object === globeSphere) break;
+      if (th.object === globeArcObj) { const i = arcAt(th.index); if (arcData[i] && arcData[i].lit) { line = arcProxy(i); break; } continue; }
+      line = th.object; break;
+    }
   }
   if (obj !== hovered) {
     if (hovered) hovered.scale.setScalar(litMeshes.includes(hovered) ? 1.35 : (hovered.userData.base || 1));
@@ -2307,80 +2311,172 @@ function disposeGroup(g) {
   g.clear();
 }
 
+// The globe draws every star, glow, stalk and thread as a handful of batches, not one object each,
+// so a phone can turn it smoothly with thousands of events.
+const GLOBE_ARC_STEPS = COARSE ? 20 : 32;
+const pointsMat = (tex) => new THREE.ShaderMaterial({
+  uniforms: { map: { value: tex }, vh: { value: 800 } },
+  vertexShader: `attribute float size; attribute vec4 rgba; varying vec4 vC; uniform float vh;
+    void main() { vC = rgba; vec4 mv = modelViewMatrix * vec4(position, 1.0); gl_Position = projectionMatrix * mv;
+      gl_PointSize = rgba.a > 0.001 ? size * projectionMatrix[1][1] * vh * 0.5 / -mv.z : 0.0; }`,
+  fragmentShader: `uniform sampler2D map; varying vec4 vC;
+    void main() { vec4 t = texture2D(map, gl_PointCoord); gl_FragColor = vec4(vC.rgb * t.rgb, vC.a * t.a);
+      #include <colorspace_fragment>
+    }`,
+  transparent: true, depthWrite: false
+});
+// lines with their own colour and fade per point, for the stalks and the threads
+const fadeLineMat = () => new THREE.ShaderMaterial({
+  vertexShader: `attribute vec4 rgba; varying vec4 vC; void main() { vC = rgba; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+  fragmentShader: `varying vec4 vC; void main() { if (vC.a < 0.005) discard; gl_FragColor = vC;
+    #include <colorspace_fragment>
+  }`,
+  transparent: true, depthWrite: false
+});
+// stars that fade one by one, in a single batch
+function fadeInstMat() {
+  const m = new THREE.MeshBasicMaterial({ transparent: true });
+  m.onBeforeCompile = sh => {
+    sh.vertexShader = 'attribute float ialpha; varying float vA;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n vA = ialpha;');
+    sh.fragmentShader = 'varying float vA;\n' + sh.fragmentShader.replace('vec4 diffuseColor = vec4( diffuse, opacity );', 'vec4 diffuseColor = vec4( diffuse, opacity * vA );');
+  };
+  return m;
+}
+let globeInst = null, globeHalo = null, globeRing = null, globeStalks = null, globeArcObj = null;
+let pinProxies = [], arcData = [], arcStarts = [], arcProxies = new Map();
+const globeLabelCache = new Map();
+const ARC_C = new THREE.Color(0xcfe0ff), _m4 = new THREE.Matrix4(), _q = new THREE.Quaternion(), _s3 = new THREE.Vector3(), _c = new THREE.Color();
+
+function pinProxy(i, ev, t, col, r, tip) {
+  // stands in for a star, so hovering and clicking work as they do on the loom
+  const P = { isPin: true, i, userData: { ev, t, base: 1, tip, col, r }, scale: { setScalar: v => setPinScale(i, v) } };
+  return P;
+}
+function setPinScale(i, v) {
+  const u = pinProxies[i].userData;
+  _m4.compose(u.tip, _q, _s3.setScalar(u.r * v)); globeInst.setMatrixAt(i, _m4); globeInst.instanceMatrix.needsUpdate = true;
+}
+
 function buildGlobe() {
-  disposeGroup(globeDyn); globePins = []; globeArcs = []; globeLastT = null; globeBuilt = true;
+  disposeGroup(globeDyn); globeLabels.clear(); arcProxies.clear(); globeLastT = null; globeBuilt = true;
   const evs = ALL_EVENTS.filter(e => placeOf(e));
-  const stack = {};
-  const tipById = new Map();
-  evs.forEach(e => {
-    const p = placeOf(e), d = DOMAINS[e.domain], col = new THREE.Color(d.color);
+  const N = evs.length, stack = {}, idx = new Map();
+  pinProxies = [];
+  const sg = new THREE.SphereGeometry(1, COARSE ? 7 : 10, COARSE ? 5 : 7); sg.setAttribute('ialpha', new THREE.InstancedBufferAttribute(new Float32Array(N).fill(1), 1));
+  globeInst = new THREE.InstancedMesh(sg, fadeInstMat(), N);
+  globeInst.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+  const stalkPos = new Float32Array(N * 6), stalkCol = new Float32Array(N * 8);
+  const hPos = new Float32Array(N * 3), hRgba = new Float32Array(N * 4), hSize = new Float32Array(N);
+  const arts = evs.filter(e => e.art), rPos = new Float32Array(arts.length * 3), rRgba = new Float32Array(arts.length * 4), rSize = new Float32Array(arts.length).fill(8);
+  let ri = 0;
+  evs.forEach((e, i) => {
+    const p = placeOf(e), col = new THREE.Color(DOMAINS[e.domain].color);
     // several events at one place spread into a small cluster of stars around the spot
     const k = stack[e.place] = (stack[e.place] || 0) + 1;
     const ang = (k - 1) * 2.39996, rad = k === 1 ? 0 : 0.55 * Math.sqrt(k - 1);
     const la = p.lat + rad * Math.sin(ang), lo = p.lon + rad * Math.cos(ang) / Math.max(0.3, Math.cos(p.lat * Math.PI / 180));
-    const h = 6 + ((k - 1) % 4) * 1.6;
-    const stalk = new THREE.Line(new THREE.BufferGeometry().setFromPoints([ll(p.lat, p.lon, GR + 0.3), ll(la, lo, GR + h)]),
-      new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: 0.5 }));
-    const gr = 1.4 + 0.6 * Math.sqrt((THREAD_MAP.get(e.id) || new Set()).size);
-    const head = new THREE.Mesh(new THREE.SphereGeometry(gr, 14, 10), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 1 }));
-    head.position.copy(ll(la, lo, GR + h));
-    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: haloTex, color: col, transparent: true, opacity: 0.5, depthWrite: false }));
-    halo.scale.set(13, 13, 1); halo.position.copy(head.position);
-    head.userData = { ev: e, t: evT(e), stalk, halo, base: 1, tip: ll(la, lo, GR + h) };
-    globeDyn.add(stalk, head, halo); globePins.push(head); tipById.set(e.id, head);
-    if (e.art) { const ring = new THREE.Sprite(new THREE.SpriteMaterial({ map: ringTex, transparent: true, opacity: 0.9, depthWrite: false })); ring.scale.set(8, 8, 1); ring.position.copy(head.position); globeDyn.add(ring); head.userData.ring = ring; }
+    const h = 6 + ((k - 1) % 4) * 1.6, tip = ll(la, lo, GR + h), foot = ll(p.lat, p.lon, GR + 0.3);
+    const r = 1.4 + 0.6 * Math.sqrt((THREAD_MAP.get(e.id) || new Set()).size);
+    stalkPos.set([foot.x, foot.y, foot.z, tip.x, tip.y, tip.z], i * 6);
+    hPos.set([tip.x, tip.y, tip.z], i * 3); hSize[i] = 13;
+    const P = pinProxy(i, e, evT(e), col, r, tip);
+    if (e.art) { P.userData.ring = ri; rPos.set([tip.x, tip.y, tip.z], ri * 3); ri++; }
+    pinProxies.push(P); idx.set(e.id, i);
+    globeInst.setColorAt(i, col); setPinScale(i, 1);
   });
-  // threads as great-circle arcs, lifted off the surface in proportion to their length
-  const done = new Set();
+  const geo = (pos, n) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, n)); return g; };
+  globeStalks = new THREE.LineSegments(geo(stalkPos, 3), fadeLineMat());
+  globeStalks.geometry.setAttribute('rgba', new THREE.BufferAttribute(stalkCol, 4));
+  const hg = geo(hPos, 3); hg.setAttribute('rgba', new THREE.BufferAttribute(hRgba, 4)); hg.setAttribute('size', new THREE.BufferAttribute(hSize, 1));
+  globeHalo = new THREE.Points(hg, pointsMat(haloTex));
+  const rg = geo(rPos, 3); rg.setAttribute('rgba', new THREE.BufferAttribute(rRgba, 4)); rg.setAttribute('size', new THREE.BufferAttribute(rSize, 1));
+  globeRing = new THREE.Points(rg, pointsMat(ringTex));
+  const setVh = r => { const h = r.domElement.height; globeHalo.material.uniforms.vh.value = h; globeRing.material.uniforms.vh.value = h; };
+  globeHalo.onBeforeRender = setVh; globeRing.onBeforeRender = setVh;
+  globeInst.computeBoundingSphere();
+  globeDyn.add(globeStalks, globeInst, globeHalo, globeRing);
+  // threads as great-circle arcs, lifted off the surface in proportion to their length, all in one batch
+  const done = new Set(), segs = [];
+  arcData = []; arcStarts = [];
   evs.forEach(e => (THREAD_MAP.get(e.id) || new Set()).forEach(id2 => {
     const key = Math.min(e.id, id2) + '-' + Math.max(e.id, id2); if (done.has(key)) return; done.add(key);
-    const A = tipById.get(e.id), B = tipById.get(id2); if (!A || !B) return;
-    const a = A.userData.tip.clone().normalize(), b = B.userData.tip.clone().normalize();
-    const ang = a.angleTo(b);
+    const ia = idx.get(e.id), ib = idx.get(id2); if (ia == null || ib == null) return;
+    const A = pinProxies[ia].userData, B = pinProxies[ib].userData;
+    const a = A.tip.clone().normalize(), b = B.tip.clone().normalize(), ang = a.angleTo(b);
     if (ang < 0.004) return; // same place: the stacked pins already show it
-    const lift = Math.min(110, ang * GR * 0.45) + 6;
-    const pts = [];
-    for (let i = 0; i <= 64; i++) {
-      const f = i / 64;
-      const v = new THREE.Vector3().copy(a).multiplyScalar(Math.sin((1 - f) * ang)).add(b.clone().multiplyScalar(Math.sin(f * ang))).divideScalar(Math.sin(ang));
+    const lift = Math.min(110, ang * GR * 0.45) + 6, pts = [];
+    for (let j = 0; j <= GLOBE_ARC_STEPS; j++) {
+      const f = j / GLOBE_ARC_STEPS;
+      const v = a.clone().multiplyScalar(Math.sin((1 - f) * ang)).add(b.clone().multiplyScalar(Math.sin(f * ang))).divideScalar(Math.sin(ang));
       pts.push(v.multiplyScalar(GR + 6 + Math.sin(Math.PI * f) * lift));
     }
-    const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: 0xcfe0ff, transparent: true, opacity: 0.12 }));
-    line.userData = { ta: A.userData.t, tb: B.userData.t, thread: [A.userData.ev, B.userData.ev] };
-    globeDyn.add(line); globeArcs.push(line);
+    arcStarts.push(segs.length / 3);
+    for (let j = 1; j < pts.length; j++) segs.push(pts[j - 1].x, pts[j - 1].y, pts[j - 1].z, pts[j].x, pts[j].y, pts[j].z);
+    arcData.push({ ta: A.t, tb: B.t, thread: [A.ev, B.ev], pts, lit: null });
   }));
+  globeArcObj = new THREE.LineSegments(geo(new Float32Array(segs), 3), fadeLineMat());
+  globeArcObj.geometry.setAttribute('rgba', new THREE.BufferAttribute(new Float32Array(segs.length / 3 * 4), 4));
+  globeArcObj.renderOrder = -0.5;
+  globeDyn.add(globeArcObj);
+  globePins = [globeInst]; globeArcs = [globeArcObj];
   updateGlobeTime(true);
+}
+
+// which arc a picked segment belongs to
+function arcAt(vertex) {
+  let lo = 0, hi = arcStarts.length - 1;
+  while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (arcStarts[mid] <= vertex) lo = mid; else hi = mid - 1; }
+  return lo;
+}
+// a picked arc gets its own line on top, so hover and selection can colour it gold
+function arcProxy(i) {
+  if (arcProxies.has(i)) return arcProxies.get(i);
+  const d = arcData[i];
+  const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(d.pts), new THREE.LineBasicMaterial({ color: 0xcfe0ff, transparent: true, opacity: 0 }));
+  line.userData = { ta: d.ta, tb: d.tb, thread: d.thread, globe: true };
+  globeDyn.add(line); arcProxies.set(i, line);
+  return line;
 }
 
 // how far either side of the moment a pin stays lit: half a year near today, wider in the thinner past
 function globeWindow() { return Math.max(0.5, (TNOW - globeT) / 100); }
 function updateGlobeTime(force) {
-  if (!force && globeLastT === globeT) return;
+  if (!globeInst || (!force && globeLastT === globeT)) return;
   globeLastT = globeT;
-  const W = globeWindow();
-  const litPins = [];
-  globePins.forEach(h => {
-    const d = Math.abs(h.userData.t - globeT), inL = WeftWho.inLens(h.userData.ev), lit = d <= W && inL;
-    h.userData.base = lit ? 1.35 : inL ? 0.7 : 0.5;
-    if (h !== hovered) h.scale.setScalar(h.userData.base);
-    h.material.opacity = lit ? 1 : inL ? 0.28 : 0.07;
-    h.userData.stalk.material.opacity = lit ? 0.85 : inL ? 0.14 : 0.03;
-    h.userData.halo.material.opacity = lit ? 0.55 * (1 - d / W * 0.6) : 0;
-    if (h.userData.ring) h.userData.ring.material.opacity = lit ? 0.9 : inL ? 0.15 : 0.04;
-    if (lit) litPins.push([d, h]);
+  const W = globeWindow(), litPins = [];
+  const sc = globeStalks.geometry.attributes.rgba, ia = globeInst.geometry.attributes.ialpha, hr = globeHalo.geometry.attributes.rgba, rr = globeRing.geometry.attributes.rgba;
+  pinProxies.forEach((P, i) => {
+    const u = P.userData, d = Math.abs(u.t - globeT), inL = WeftWho.inLens(u.ev), lit = d <= W && inL;
+    const base = lit ? 1.35 : inL ? 0.7 : 0.5;
+    if (base !== u.base || force) { u.base = base; if (P !== hovered) setPinScale(i, base); }
+    ia.setX(i, lit ? 1 : inL ? 0.28 : 0.07);
+    const so = lit ? 0.85 : inL ? 0.14 : 0.03;
+    sc.setXYZW(i * 2, u.col.r, u.col.g, u.col.b, so); sc.setXYZW(i * 2 + 1, u.col.r, u.col.g, u.col.b, so);
+    hr.setXYZW(i, u.col.r, u.col.g, u.col.b, lit ? 0.55 * (1 - d / W * 0.6) : 0);
+    if (u.ring != null) rr.setXYZW(u.ring, 1, 1, 1, lit ? 0.9 : inL ? 0.15 : 0.04);
+    if (lit) litPins.push([d, P]);
   });
-  globeArcs.forEach(l => {
-    const [ea, eb] = l.userData.thread, inL = WeftWho.inLens(ea) || WeftWho.inLens(eb);
-    const lit = inL && (Math.abs(l.userData.ta - globeT) <= W || Math.abs(l.userData.tb - globeT) <= W);
-    if (l !== selectedThread && l !== hoveredThread) l.material.opacity = lit ? 0.85 : 0.03;
+  ia.needsUpdate = true; sc.needsUpdate = true; hr.needsUpdate = true; rr.needsUpdate = true;
+  const ac = globeArcObj.geometry.attributes.rgba; let arcsChanged = false;
+  arcData.forEach((A, i) => {
+    const [ea, eb] = A.thread, inL = WeftWho.inLens(ea) || WeftWho.inLens(eb);
+    const lit = inL && (Math.abs(A.ta - globeT) <= W || Math.abs(A.tb - globeT) <= W);
+    if (lit === A.lit) return;
+    A.lit = lit; arcsChanged = true;
+    const v = lit ? 0.85 : 0.03, from = arcStarts[i], to = i + 1 < arcStarts.length ? arcStarts[i + 1] : ac.count;
+    for (let j = from; j < to; j++) ac.setXYZW(j, ARC_C.r, ARC_C.g, ARC_C.b, v);
   });
-  // name the events lit right now (nearest in time first)
-  disposeGroup(globeLabels);
-  litPins.sort((a, b) => a[0] - b[0]).slice(0, 14).forEach(([, h]) => {
-    const e = h.userData.ev, p = placeOf(e);
-    const t = textSprite(e.title, { size: 16, color: DOMAINS[e.domain].color });
-    t.scale.multiplyScalar(0.55);
-    t.position.copy(h.userData.tip.clone().setLength(h.userData.tip.length() + 9));
+  if (arcsChanged) ac.needsUpdate = true;
+  // name the events lit right now (nearest in time first); each label is made once and kept
+  globeLabels.clear();
+  litPins.sort((a, b) => a[0] - b[0]).slice(0, COARSE ? 6 : 14).forEach(([, P]) => {
+    const e = P.userData.ev;
+    let t = globeLabelCache.get(e.id);
+    if (!t) {
+      t = textSprite(e.title, { size: 16, color: DOMAINS[e.domain].color }); t.scale.multiplyScalar(0.55);
+      t.position.copy(P.userData.tip.clone().setLength(P.userData.tip.length() + 9));
+      globeLabelCache.set(e.id, t);
+    }
     globeLabels.add(t);
   });
 }
@@ -2393,6 +2489,8 @@ async function setMode(m) {
     mode = 'globe';
     world.visible = false; lifeGroup.visible = false; globeGroup.visible = true;
     await buildGlobeBase();
+    // a phone draws the globe at a slightly lower resolution; on a small screen the difference is hard to see
+    if (COARSE) renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
     if (!globeBuilt) buildGlobe(); else updateGlobeTime(true);
     controls.target.set(0, 0, 0);
     camera.position.copy(ll(18, 25, GR * 3.3));
@@ -2401,6 +2499,7 @@ async function setMode(m) {
     mode = 'loom';
     controls.autoRotate = false;
     world.visible = true; lifeGroup.visible = true; globeGroup.visible = false;
+    if (COARSE) renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     if (loomCam) { camera.position.copy(loomCam.pos); controls.target.copy(loomCam.tgt); }
     const dx = xOfT(globeT) - controls.target.x;   // carry the date across
     controls.target.x += dx; camera.position.x += dx;

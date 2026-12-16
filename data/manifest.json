@@ -126,11 +126,6 @@
    "icon": "🎭",
    "color": "#e85ca8"
   },
-  "musicals": {
-   "label": "Musical Theatre",
-   "icon": "🎶",
-   "color": "#ff7a9a"
-  },
   "music": {
    "label": "Music",
    "icon": "🎵",
@@ -182,7 +177,7 @@
    "color": "#78e8a0"
   },
   "language": {
-   "label": "Language",
+   "label": "Languages",
    "icon": "🔤",
    "color": "#ffb347"
   }

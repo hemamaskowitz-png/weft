@@ -4115,7 +4115,7 @@
    "month": 8,
    "day": 6,
    "precision": "day",
-   "domain": "musicals",
+   "domain": "theatre",
    "title": "Hamilton Opens on Broadway",
    "body": "Lin-Manuel Miranda's hip-hop musical about an American founding father, cast mostly with actors of colour, opens to rapturous reviews.",
    "wiki": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
@@ -4129,7 +4129,8 @@
    "id": 20188,
    "position": "mid",
    "image": null,
-   "imageCredit": null
+   "imageCredit": null,
+   "form": "musical"
   },
   {
    "year": 2015,
