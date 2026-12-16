@@ -1832,6 +1832,23 @@
    ]
   },
   {
+   "id": 80010,
+   "year": 1519,
+   "month": 9,
+   "day": 6,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Chambord Begun",
+   "body": "Francis I begins the Château de Chambord in the Loire Valley, with its famous double-spiral staircase.",
+   "wiki": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord",
+   "image": null,
+   "imageCredit": null,
+   "place": "chambord",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 50190,
    "year": 1519,
    "month": 9,
@@ -4610,6 +4627,25 @@
    "threads": []
   },
   {
+   "id": 80011,
+   "year": 1548,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Lincoln's Spire Falls",
+   "body": "The spire of Lincoln Cathedral, the world's tallest building for over 200 years, blows down. St Mary's in Stralsund becomes the tallest.",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_the_world's_tallest_buildings",
+   "image": null,
+   "imageCredit": null,
+   "place": "lincoln",
+   "people": [],
+   "threads": [
+    70111
+   ]
+  },
+  {
    "id": 50491,
    "year": 1549,
    "month": 3,
@@ -5695,6 +5731,23 @@
    "threads": []
   },
   {
+   "id": 80012,
+   "year": 1560,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Uffizi Begun",
+   "body": "Giorgio Vasari begins offices for Florence's magistrates. They later become one of the world's great art galleries.",
+   "wiki": "https://en.wikipedia.org/wiki/Uffizi",
+   "image": null,
+   "imageCredit": null,
+   "place": "florence",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 50601,
    "year": 1560,
    "month": 8,
@@ -6295,6 +6348,23 @@
    "threads": []
   },
   {
+   "id": 80013,
+   "year": 1567,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Villa La Rotonda Begun",
+   "body": "Palladio begins a villa near Vicenza with a portico on every side. It is copied across Europe and America.",
+   "wiki": "https://en.wikipedia.org/wiki/Villa_La_Rotonda",
+   "image": null,
+   "imageCredit": null,
+   "place": "vicenza",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 50672,
    "year": 1567,
    "month": 7,
@@ -6691,6 +6761,23 @@
    ]
   },
   {
+   "id": 80014,
+   "year": 1571,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Fatehpur Sikri",
+   "body": "Akbar begins a new red sandstone capital at Fatehpur Sikri. Lack of water forces it to be abandoned within about 15 years.",
+   "wiki": "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+   "image": null,
+   "imageCredit": null,
+   "place": "fatehpursikri",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 50714,
    "year": 1571,
    "month": 9,
@@ -6760,6 +6847,23 @@
    "image": null,
    "imageCredit": null,
    "place": "lisbon",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80015,
+   "year": 1572,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Humayun's Tomb Completed",
+   "body": "The garden tomb of the emperor Humayun is completed in Delhi. It points the way to the Taj Mahal.",
+   "wiki": "https://en.wikipedia.org/wiki/Humayun's_tomb",
+   "image": null,
+   "imageCredit": null,
+   "place": "delhi",
    "people": [],
    "threads": []
   },
@@ -7069,6 +7173,23 @@
    "image": null,
    "imageCredit": null,
    "place": "luanda",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80016,
+   "year": 1575,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Selimiye Mosque",
+   "body": "Sinan completes the Selimiye Mosque in Edirne, which he called his masterpiece.",
+   "wiki": "https://en.wikipedia.org/wiki/Selimiye_Mosque",
+   "image": null,
+   "imageCredit": null,
+   "place": "edirne",
    "people": [],
    "threads": []
   },
@@ -8541,6 +8662,23 @@
    "threads": []
   },
   {
+   "id": 80017,
+   "year": 1591,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Rialto Bridge",
+   "body": "Venice finishes a stone bridge across the Grand Canal, lined with shops.",
+   "wiki": "https://en.wikipedia.org/wiki/Rialto_Bridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "venice",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 50920,
    "year": 1592,
    "month": 5,
@@ -9132,6 +9270,23 @@
    "threads": [
     50941
    ]
+  },
+  {
+   "id": 80018,
+   "year": 1598,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Isfahan's Great Square",
+   "body": "Shah Abbas begins the vast Naqsh-e Jahan Square as the heart of his new capital.",
+   "wiki": "https://en.wikipedia.org/wiki/Naqsh-e_Jahan_Square",
+   "image": null,
+   "imageCredit": null,
+   "place": "isfahan",
+   "people": [],
+   "threads": []
   },
   {
    "id": 50985,
@@ -10982,6 +11137,36 @@
    "country": "France",
    "lat": 46.97,
    "lon": 0.7
+  },
+  "chambord": {
+   "name": "Château de Chambord",
+   "country": "France",
+   "lat": 47.62,
+   "lon": 1.52
+  },
+  "lincoln": {
+   "name": "Lincoln",
+   "country": "United Kingdom",
+   "lat": 53.23,
+   "lon": -0.54
+  },
+  "delhi": {
+   "name": "Delhi",
+   "country": "India",
+   "lat": 28.66,
+   "lon": 77.23
+  },
+  "edirne": {
+   "name": "Edirne",
+   "country": "Turkey",
+   "lat": 41.68,
+   "lon": 26.56
+  },
+  "isfahan": {
+   "name": "Isfahan",
+   "country": "Iran",
+   "lat": 32.65,
+   "lon": 51.67
   }
  }
 }

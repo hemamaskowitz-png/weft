@@ -671,6 +671,23 @@
    ]
   },
   {
+   "id": 80040,
+   "year": 1706,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Dome of Les Invalides",
+   "body": "Jules Hardouin-Mansart completes the gilded dome of Les Invalides in Paris.",
+   "wiki": "https://en.wikipedia.org/wiki/Les_Invalides",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1706,
    "month": 7,
    "day": 2,
@@ -2429,6 +2446,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80041,
+   "year": 1723,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Upper Belvedere",
+   "body": "Prince Eugene's Upper Belvedere palace is completed in Vienna.",
+   "wiki": "https://en.wikipedia.org/wiki/Belvedere,_Vienna",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": []
   },
   {
    "id": 41233,
@@ -4451,6 +4485,23 @@
    "threads": []
   },
   {
+   "id": 80042,
+   "year": 1743,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Dresden's Frauenkirche",
+   "body": "Dresden's Frauenkirche is completed with its great stone dome. Destroyed in 1945, it is rebuilt by 2005.",
+   "wiki": "https://en.wikipedia.org/wiki/Frauenkirche,_Dresden",
+   "image": null,
+   "imageCredit": null,
+   "place": "dresden",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 41433,
    "year": 1743,
    "month": 8,
@@ -4815,6 +4866,23 @@
    "image": null,
    "imageCredit": null,
    "place": "leiden",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80043,
+   "year": 1747,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Sanssouci",
+   "body": "Frederick the Great completes his summer palace at Potsdam.",
+   "wiki": "https://en.wikipedia.org/wiki/Sanssouci",
+   "image": null,
+   "imageCredit": null,
+   "place": "potsdam",
    "people": [],
    "threads": []
   },
@@ -5295,6 +5363,23 @@
    "image": null,
    "imageCredit": null,
    "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80044,
+   "year": 1752,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Caserta Begun",
+   "body": "The Bourbon kings of Naples begin the Royal Palace of Caserta, one of the largest palaces ever built.",
+   "wiki": "https://en.wikipedia.org/wiki/Royal_Palace_of_Caserta",
+   "image": null,
+   "imageCredit": null,
+   "place": "caserta",
    "people": [],
    "threads": []
   },
@@ -6021,6 +6106,23 @@
    ]
   },
   {
+   "id": 80045,
+   "year": 1759,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Smeaton's Lighthouse",
+   "body": "John Smeaton's Eddystone Lighthouse is lit, using interlocking stone and a new hydraulic lime.",
+   "wiki": "https://en.wikipedia.org/wiki/Smeaton's_Tower",
+   "image": null,
+   "imageCredit": null,
+   "place": "plymouth",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 41591,
    "year": 1759,
    "month": 8,
@@ -6328,6 +6430,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80046,
+   "year": 1762,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Trevi Fountain",
+   "body": "Rome's Trevi Fountain is completed after three decades of work.",
+   "wiki": "https://en.wikipedia.org/wiki/Trevi_Fountain",
+   "image": null,
+   "imageCredit": null,
+   "place": "rome",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1762,
@@ -7508,6 +7627,23 @@
    "threads": []
   },
   {
+   "id": 80047,
+   "year": 1774,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Royal Crescent",
+   "body": "Bath's Royal Crescent, a sweeping row of 30 houses, is completed.",
+   "wiki": "https://en.wikipedia.org/wiki/Royal_Crescent",
+   "image": null,
+   "imageCredit": null,
+   "place": "bath",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1774,
    "month": 7,
    "day": 21,
@@ -8505,6 +8641,23 @@
    "threads": []
   },
   {
+   "id": 80048,
+   "year": 1782,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Bangkok's Grand Palace",
+   "body": "King Rama I founds Bangkok as his capital and begins the Grand Palace.",
+   "wiki": "https://en.wikipedia.org/wiki/Grand_Palace",
+   "image": null,
+   "imageCredit": null,
+   "place": "bangkok",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 41822,
    "year": 1782,
    "month": 7,
@@ -9332,6 +9485,23 @@
    "imageCredit": null
   },
   {
+   "id": 80049,
+   "year": 1790,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Panthéon",
+   "body": "The church of Sainte-Geneviève is completed in Paris. The Revolution turns it into the Panthéon, a tomb for great citizens.",
+   "wiki": "https://en.wikipedia.org/wiki/Panth%C3%A9on",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 41900,
    "year": 1790,
    "month": 7,
@@ -9443,6 +9613,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80050,
+   "year": 1791,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Brandenburg Gate",
+   "body": "Berlin's Brandenburg Gate is completed.",
+   "wiki": "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+   "image": null,
+   "imageCredit": null,
+   "place": "berlin",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1791,
@@ -9770,6 +9957,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80051,
+   "year": 1793,
+   "month": 9,
+   "day": 18,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Capitol Begun",
+   "body": "George Washington lays the cornerstone of the United States Capitol.",
+   "wiki": "https://en.wikipedia.org/wiki/United_States_Capitol",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1794,
@@ -10301,6 +10505,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80052,
+   "year": 1799,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Hawa Mahal",
+   "body": "Jaipur's Palace of the Winds is built, with 953 small windows so royal women could watch the street unseen.",
+   "wiki": "https://en.wikipedia.org/wiki/Hawa_Mahal",
+   "image": null,
+   "imageCredit": null,
+   "place": "jaipur",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1799,
@@ -13070,6 +13291,30 @@
    "country": "Portugal",
    "lat": 37.02,
    "lon": -8.99
+  },
+  "potsdam": {
+   "name": "Potsdam",
+   "country": "Germany",
+   "lat": 52.4,
+   "lon": 13.07
+  },
+  "caserta": {
+   "name": "Caserta",
+   "country": "Italy",
+   "lat": 41.07,
+   "lon": 14.33
+  },
+  "rome": {
+   "name": "Rome",
+   "country": "Italy",
+   "lat": 41.9,
+   "lon": 12.5
+  },
+  "jaipur": {
+   "name": "Jaipur",
+   "country": "India",
+   "lat": 26.92,
+   "lon": 75.82
   }
  }
 }

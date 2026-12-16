@@ -13716,6 +13716,211 @@
 "from": 70061,
 "type": "E",
 "why": "France expels its Jews."
+},
+"70111-80011": {
+"from": 70111,
+"type": "L",
+"why": "Lincoln's spire was the tallest until it fell."
+},
+"80011-80027": {
+"from": 80011,
+"type": "L",
+"why": "St Mary's in Stralsund held the title until its spire burned."
+},
+"60393-80027": {
+"from": 60393,
+"type": "L",
+"why": "When Stralsund's spire burned, Strasbourg became the world's tallest building."
+},
+"60393-80068": {
+"from": 60393,
+"type": "L",
+"why": "St Nikolai in Hamburg overtook Strasbourg."
+},
+"80068-80069": {
+"from": 80068,
+"type": "L",
+"why": "Rouen's iron spire overtook Hamburg."
+},
+"11937-80069": {
+"from": 80069,
+"type": "L",
+"why": "Cologne Cathedral overtook Rouen."
+},
+"11937-80073": {
+"from": 11937,
+"type": "L",
+"why": "The Washington Monument overtook Cologne."
+},
+"10195-80073": {
+"from": 80073,
+"type": "L",
+"why": "The Eiffel Tower overtook the Washington Monument."
+},
+"10195-80085": {
+"from": 10195,
+"type": "L",
+"why": "The Chrysler Building's spire overtook the Eiffel Tower."
+},
+"5323-80085": {
+"from": 80085,
+"type": "L",
+"why": "The Empire State Building overtook the Chrysler Building within a year."
+},
+"2051-5323": {
+"from": 5323,
+"type": "L",
+"why": "The World Trade Center overtook the Empire State Building."
+},
+"2051-80095": {
+"from": 2051,
+"type": "L",
+"why": "The Sears Tower overtook the World Trade Center."
+},
+"80095-80105": {
+"from": 80095,
+"type": "L",
+"why": "The Petronas Towers overtook the Sears Tower."
+},
+"20345-80105": {
+"from": 80105,
+"type": "L",
+"why": "Taipei 101 overtook the Petronas Towers."
+},
+"20119-20345": {
+"from": 20345,
+"type": "L",
+"why": "The Burj Khalifa overtook Taipei 101."
+},
+"80074-80080": {
+"from": 80074,
+"type": "M",
+"why": "Steel frames made ever-taller towers possible."
+},
+"80074-80084": {
+"from": 80074,
+"type": "M",
+"why": "Steel frames made ever-taller towers possible."
+},
+"30043-80028": {
+"from": 30043,
+"type": "L",
+"why": "The Taj Mahal took about 20 years to finish."
+},
+"30043-80015": {
+"from": 80015,
+"type": "M",
+"why": "Humayun's tomb set the pattern the Taj Mahal followed."
+},
+"80026-80034": {
+"from": 80026,
+"type": "L",
+"why": "The Potala was finished half a century after it was begun."
+},
+"50061-80031": {
+"from": 50061,
+"type": "L",
+"why": "Bernini framed the new St Peter's."
+},
+"30037-80031": {
+"from": 30037,
+"type": "L",
+"why": "The square completed the new basilica."
+},
+"80051-80065": {
+"from": 80051,
+"type": "L",
+"why": "The Capitol was crowned with its iron dome."
+},
+"42590-80067": {
+"from": 42590,
+"type": "E",
+"why": "Big Ben and the new Palace of Westminster."
+},
+"80018-80024": {
+"from": 80018,
+"type": "L",
+"why": "The great mosque was built on Isfahan's new square."
+},
+"70662-80006": {
+"from": 70662,
+"type": "L",
+"why": "Moscow's stone Kremlin was rebuilt in brick."
+},
+"50574-80022": {
+"from": 50574,
+"type": "E",
+"why": "The great mosques of Istanbul."
+},
+"80060-80064": {
+"from": 80060,
+"type": "E",
+"why": "Suspension bridges grow longer."
+},
+"11938-80064": {
+"from": 80064,
+"type": "E",
+"why": "Suspension bridges grow longer."
+},
+"11938-80088": {
+"from": 11938,
+"type": "E",
+"why": "Suspension bridges grow longer."
+},
+"80088-80104": {
+"from": 80088,
+"type": "E",
+"why": "Suspension bridges grow longer."
+},
+"2011-80087": {
+"from": 80087,
+"type": "E",
+"why": "The great dams."
+},
+"2011-80097": {
+"from": 2011,
+"type": "E",
+"why": "The great dams."
+},
+"80097-80112": {
+"from": 80097,
+"type": "E",
+"why": "The great dams."
+},
+"2051-80117": {
+"from": 2051,
+"type": "L",
+"why": "The new tower rose at the site of the old."
+},
+"5315-80200": {
+"from": 5315,
+"type": "M",
+"why": "Studies of the Alaska quake helped turn Wegener's drift into plate tectonics."
+},
+"5247-80200": {
+"from": 5247,
+"type": "E",
+"why": "The two largest earthquakes ever recorded, four years apart."
+},
+"20062-80200": {
+"from": 80200,
+"type": "E",
+"why": "Great megathrust earthquakes and their tsunamis."
+},
+"20131-80200": {
+"from": 80200,
+"type": "E",
+"why": "Great megathrust earthquakes and their tsunamis."
+},
+"5138-80090": {
+"from": 5138,
+"type": "L",
+"why": "The foundation stone was laid at the centenary of the Great Trek."
+},
+"5022-80003": {
+"from": 80003,
+"type": "L",
+"why": "The Inca estate came to world attention in 1911."
 }
 }
 }

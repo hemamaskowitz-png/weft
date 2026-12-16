@@ -401,6 +401,23 @@
    "threads": []
   },
   {
+   "id": 80020,
+   "year": 1604,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Golden Temple Completed",
+   "body": "The Harmandir Sahib is completed at Amritsar, and the Sikh scripture is installed there.",
+   "wiki": "https://en.wikipedia.org/wiki/Golden_Temple",
+   "image": null,
+   "imageCredit": null,
+   "place": "amritsar",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 40012,
    "year": 1604,
    "month": 8,
@@ -948,6 +965,23 @@
    "threads": [
     50964
    ]
+  },
+  {
+   "id": 80021,
+   "year": 1609,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Himeji Castle",
+   "body": "The great keep of Himeji Castle is completed. The white castle survives wars and bombing intact.",
+   "wiki": "https://en.wikipedia.org/wiki/Himeji_Castle",
+   "image": null,
+   "imageCredit": null,
+   "place": "himeji",
+   "people": [],
+   "threads": []
   },
   {
    "id": 30017,
@@ -1684,6 +1718,25 @@
    "threads": []
   },
   {
+   "id": 80022,
+   "year": 1616,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Blue Mosque",
+   "body": "The Sultan Ahmed Mosque, known for its blue tiles, is completed in Istanbul.",
+   "wiki": "https://en.wikipedia.org/wiki/Sultan_Ahmed_Mosque",
+   "image": null,
+   "imageCredit": null,
+   "place": "istanbul",
+   "people": [],
+   "threads": [
+    50574
+   ]
+  },
+  {
    "id": 40064,
    "year": 1617,
    "month": 2,
@@ -2243,6 +2296,23 @@
    "image": null,
    "imageCredit": null,
    "place": "kandahar",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80023,
+   "year": 1622,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Banqueting House",
+   "body": "Inigo Jones completes the Banqueting House in London, bringing Palladio's style to England.",
+   "wiki": "https://en.wikipedia.org/wiki/Banqueting_House,_Whitehall",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
    "people": [],
    "threads": []
   },
@@ -2952,6 +3022,25 @@
    ]
   },
   {
+   "id": 80024,
+   "year": 1629,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Shah Mosque",
+   "body": "The Shah Mosque in Isfahan, covered in seven-colour tiles, is largely completed.",
+   "wiki": "https://en.wikipedia.org/wiki/Shah_Mosque_(Isfahan)",
+   "image": null,
+   "imageCredit": null,
+   "place": "isfahan",
+   "people": [],
+   "threads": [
+    80018
+   ]
+  },
+  {
    "id": 40202,
    "year": 1630,
    "month": 2,
@@ -3200,7 +3289,8 @@
    "threads": [
     30010,
     40117,
-    40206
+    40206,
+    80015
    ]
   },
   {
@@ -3629,6 +3719,23 @@
    "image": null,
    "imageCredit": null,
    "place": "mystic",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80025,
+   "year": 1636,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Nikkō Tōshō-gū",
+   "body": "The lavish shrine to Tokugawa Ieyasu is rebuilt at Nikkō.",
+   "wiki": "https://en.wikipedia.org/wiki/Nikk%C5%8D_T%C5%8Dsh%C5%8D-g%C5%AB",
+   "image": null,
+   "imageCredit": null,
+   "place": "nikko",
    "people": [],
    "threads": []
   },
@@ -4600,6 +4707,23 @@
    "threads": []
   },
   {
+   "id": 80026,
+   "year": 1645,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Potala Palace Begun",
+   "body": "The Fifth Dalai Lama begins the Potala Palace in Lhasa. The Red Palace is finished in 1694.",
+   "wiki": "https://en.wikipedia.org/wiki/Potala_Palace",
+   "image": null,
+   "imageCredit": null,
+   "place": "lhasa",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 40326,
    "year": 1645,
    "month": 7,
@@ -4759,6 +4883,26 @@
    "place": "gdansk",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 80027,
+   "year": 1647,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Stralsund's Spire Burns",
+   "body": "Lightning destroys the spire of St Mary's in Stralsund. Strasbourg Cathedral becomes the world's tallest building.",
+   "wiki": "https://en.wikipedia.org/wiki/St._Mary's_Church,_Stralsund",
+   "image": null,
+   "imageCredit": null,
+   "place": "stralsund",
+   "people": [],
+   "threads": [
+    60393,
+    80011
+   ]
   },
   {
    "id": 40335,
@@ -5422,6 +5566,25 @@
    "threads": []
   },
   {
+   "id": 80028,
+   "year": 1653,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Taj Mahal Completed",
+   "body": "Around this time the Taj Mahal complex is finished, about 20 years after work began. Its chief architect is usually named as Ustad Ahmad Lahori.",
+   "wiki": "https://en.wikipedia.org/wiki/Ustad_Ahmad_Lahori",
+   "image": null,
+   "imageCredit": null,
+   "place": "agra",
+   "people": [],
+   "threads": [
+    30043
+   ]
+  },
+  {
    "id": 40414,
    "year": 1653,
    "month": 12,
@@ -5638,6 +5801,23 @@
    "threads": []
   },
   {
+   "id": 80029,
+   "year": 1655,
+   "month": 7,
+   "day": 29,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Amsterdam's Town Hall",
+   "body": "Amsterdam opens a huge new town hall, a symbol of the Dutch Golden Age. It is now the Royal Palace.",
+   "wiki": "https://en.wikipedia.org/wiki/Royal_Palace_of_Amsterdam",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 40428,
    "year": 1655,
    "month": 12,
@@ -5687,6 +5867,23 @@
    "image": null,
    "imageCredit": null,
    "place": "naples",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80030,
+   "year": 1656,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Jama Masjid",
+   "body": "Shah Jahan completes the Jama Masjid in Delhi, then India's largest mosque.",
+   "wiki": "https://en.wikipedia.org/wiki/Jama_Masjid,_Delhi",
+   "image": null,
+   "imageCredit": null,
+   "place": "delhi",
    "people": [],
    "threads": []
   },
@@ -6887,6 +7084,26 @@
    "threads": []
   },
   {
+   "id": 80031,
+   "year": 1667,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Bernini's Colonnade",
+   "body": "Bernini completes the colonnades that embrace St Peter's Square.",
+   "wiki": "https://en.wikipedia.org/wiki/St._Peter's_Square",
+   "image": null,
+   "imageCredit": null,
+   "place": "vatican",
+   "people": [],
+   "threads": [
+    30037,
+    50061
+   ]
+  },
+  {
    "id": 40478,
    "year": 1667,
    "month": 7,
@@ -7529,6 +7746,23 @@
    "threads": []
   },
   {
+   "id": 80032,
+   "year": 1673,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Badshahi Mosque",
+   "body": "Aurangzeb completes the Badshahi Mosque in Lahore.",
+   "wiki": "https://en.wikipedia.org/wiki/Badshahi_Mosque",
+   "image": null,
+   "imageCredit": null,
+   "place": "lahore",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 40522,
    "year": 1673,
    "month": 11,
@@ -8137,6 +8371,23 @@
    "image": null,
    "imageCredit": null,
    "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80033,
+   "year": 1679,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Castle of Good Hope",
+   "body": "The Dutch finish the five-pointed Castle of Good Hope in Cape Town, the oldest surviving colonial building in South Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/Castle_of_Good_Hope",
+   "image": null,
+   "imageCredit": null,
+   "place": "capetown",
    "people": [],
    "threads": []
   },
@@ -9673,6 +9924,25 @@
    "people": [],
    "threads": [
     40124
+   ]
+  },
+  {
+   "id": 80034,
+   "year": 1694,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Red Palace",
+   "body": "The Red Palace of the Potala is completed.",
+   "wiki": "https://en.wikipedia.org/wiki/White_Palace_(Potala_Palace)",
+   "image": null,
+   "imageCredit": null,
+   "place": "lhasa",
+   "people": [],
+   "threads": [
+    80026
    ]
   },
   {
@@ -11862,6 +12132,48 @@
    "country": "Australia",
    "lat": -25.9,
    "lon": 113.6
+  },
+  "amritsar": {
+   "name": "Amritsar",
+   "country": "India",
+   "lat": 31.62,
+   "lon": 74.88
+  },
+  "himeji": {
+   "name": "Himeji",
+   "country": "Japan",
+   "lat": 34.84,
+   "lon": 134.69
+  },
+  "nikko": {
+   "name": "Nikkō",
+   "country": "Japan",
+   "lat": 36.76,
+   "lon": 139.6
+  },
+  "lhasa": {
+   "name": "Lhasa",
+   "country": "China",
+   "lat": 29.65,
+   "lon": 91.11
+  },
+  "stralsund": {
+   "name": "Stralsund",
+   "country": "Germany",
+   "lat": 54.31,
+   "lon": 13.09
+  },
+  "delhi": {
+   "name": "Delhi",
+   "country": "India",
+   "lat": 28.66,
+   "lon": 77.23
+  },
+  "lahore": {
+   "name": "Lahore",
+   "country": "Pakistan",
+   "lat": 31.55,
+   "lon": 74.34
   }
  }
 }

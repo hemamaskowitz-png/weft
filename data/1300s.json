@@ -3651,6 +3651,23 @@
    "threads": []
   },
   {
+   "id": 80001,
+   "year": 1340,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Doge's Palace Rebuilt",
+   "body": "Venice begins rebuilding the Doge's Palace in the Gothic style that still lines St Mark's Square.",
+   "wiki": "https://en.wikipedia.org/wiki/Doge's_Palace",
+   "image": null,
+   "imageCredit": null,
+   "place": "venice",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 70401,
    "year": 1340,
    "month": 10,

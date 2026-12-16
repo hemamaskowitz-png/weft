@@ -1135,6 +1135,23 @@
    "imageCredit": null
   },
   {
+   "id": 80111,
+   "year": 2004,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Gherkin",
+   "body": "Norman Foster's 30 St Mary Axe is completed in London.",
+   "wiki": "https://en.wikipedia.org/wiki/30_St_Mary_Axe",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 2004,
    "month": 8,
    "day": 13,
@@ -1274,6 +1291,23 @@
    "imageCredit": null
   },
   {
+   "id": 80110,
+   "year": 2004,
+   "month": 12,
+   "day": 16,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "The Millau Viaduct",
+   "body": "France opens the Millau Viaduct, with the tallest bridge piers in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Millau_Viaduct",
+   "image": null,
+   "imageCredit": null,
+   "place": "millau",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 2004,
    "month": 12,
    "day": 26,
@@ -1284,7 +1318,9 @@
    "wiki": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
    "place": "aceh",
    "people": [],
-   "threads": [],
+   "threads": [
+    80200
+   ],
    "id": 20062,
    "position": "mid",
    "image": null,
@@ -1301,7 +1337,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Taipei_101",
    "place": "taipei",
    "people": [],
-   "threads": [],
+   "threads": [
+    80105
+   ],
    "id": 20345,
    "position": "mid",
    "image": null,
@@ -1639,6 +1677,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80112,
+   "year": 2006,
+   "month": 5,
+   "day": 20,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Three Gorges Dam Wall",
+   "body": "The main wall of the Three Gorges Dam on the Yangtze is completed. It becomes the world's largest power station.",
+   "wiki": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+   "image": null,
+   "imageCredit": null,
+   "place": "yichang",
+   "people": [],
+   "threads": [
+    80097
+   ]
   },
   {
    "year": 2006,
@@ -2206,6 +2263,23 @@
    "imageCredit": null
   },
   {
+   "id": 80113,
+   "year": 2008,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Bird's Nest",
+   "body": "Beijing's National Stadium, built for the Olympic Games, is completed.",
+   "wiki": "https://en.wikipedia.org/wiki/Beijing_National_Stadium",
+   "image": null,
+   "imageCredit": null,
+   "place": "beijing",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 2008,
    "month": 8,
    "day": 8,
@@ -2596,7 +2670,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Burj_Khalifa",
    "place": "dubai",
    "people": [],
-   "threads": [],
+   "threads": [
+    20345
+   ],
    "id": 20119,
    "position": "mid",
    "image": null,
@@ -2750,6 +2826,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80114,
+   "year": 2010,
+   "month": 6,
+   "day": 23,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Marina Bay Sands",
+   "body": "Singapore's three towers with a ship-like park on top open.",
+   "wiki": "https://en.wikipedia.org/wiki/Marina_Bay_Sands",
+   "image": null,
+   "imageCredit": null,
+   "place": "singapore",
+   "people": [],
+   "threads": []
   },
   {
    "year": 2010,
@@ -2915,7 +3008,8 @@
    "place": "fukushima",
    "people": [],
    "threads": [
-    209
+    209,
+    80200
    ],
    "id": 20131,
    "position": "mid",
@@ -3214,6 +3308,23 @@
    "imageCredit": null
   },
   {
+   "id": 80116,
+   "year": 2012,
+   "month": 5,
+   "day": 10,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Heydar Aliyev Center",
+   "body": "Zaha Hadid's flowing cultural centre opens in Baku.",
+   "wiki": "https://en.wikipedia.org/wiki/Heydar_Aliyev_Center",
+   "image": null,
+   "imageCredit": null,
+   "place": "baku",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 2012,
    "month": 7,
    "day": 4,
@@ -3233,6 +3344,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80115,
+   "year": 2012,
+   "month": 7,
+   "day": 5,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Shard",
+   "body": "The Shard is inaugurated in London, then the tallest building in the European Union.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Shard",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
   },
   {
    "year": 2012,
@@ -3959,6 +4087,25 @@
    "imageCredit": null
   },
   {
+   "id": 80117,
+   "year": 2014,
+   "month": 11,
+   "day": 3,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "One World Trade Center",
+   "body": "The new tower at Ground Zero opens in New York.",
+   "wiki": "https://en.wikipedia.org/wiki/One_World_Trade_Center",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    2051
+   ]
+  },
+  {
    "year": 2014,
    "month": 11,
    "day": 12,
@@ -4069,6 +4216,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80118,
+   "year": 2015,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Shanghai Tower",
+   "body": "The Shanghai Tower is completed, twisting as it rises.",
+   "wiki": "https://en.wikipedia.org/wiki/Shanghai_Tower",
+   "image": null,
+   "imageCredit": null,
+   "place": "shanghai",
+   "people": [],
+   "threads": []
   },
   {
    "year": 2015,
@@ -4531,6 +4695,23 @@
    "imageCredit": null
   },
   {
+   "id": 80119,
+   "year": 2016,
+   "month": 9,
+   "day": 24,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The African American Museum",
+   "body": "The National Museum of African American History and Culture opens on the National Mall.",
+   "wiki": "https://en.wikipedia.org/wiki/National_Museum_of_African_American_History_and_Culture",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 2016,
    "month": 10,
    "day": 13,
@@ -4626,6 +4807,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80120,
+   "year": 2017,
+   "month": 1,
+   "day": 11,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Elbphilharmonie",
+   "body": "Hamburg's concert hall opens on top of an old warehouse.",
+   "wiki": "https://en.wikipedia.org/wiki/Elbphilharmonie",
+   "image": null,
+   "imageCredit": null,
+   "place": "hamburg",
+   "people": [],
+   "threads": []
   },
   {
    "year": 2017,
@@ -4793,6 +4991,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80121,
+   "year": 2017,
+   "month": 11,
+   "day": 8,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Louvre Abu Dhabi",
+   "body": "Jean Nouvel's museum opens under a vast lattice dome.",
+   "wiki": "https://en.wikipedia.org/wiki/Louvre_Abu_Dhabi",
+   "image": null,
+   "imageCredit": null,
+   "place": "abudhabi",
+   "people": [],
+   "threads": []
   },
   {
    "year": 2017,
@@ -5083,6 +5298,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80122,
+   "year": 2018,
+   "month": 10,
+   "day": 23,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "The Hong Kong–Zhuhai–Macau Bridge",
+   "body": "China opens a 55 km bridge and tunnel across the Pearl River estuary.",
+   "wiki": "https://en.wikipedia.org/wiki/Hong_Kong%E2%80%93Zhuhai%E2%80%93Macau_Bridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "zhuhai",
+   "people": [],
+   "threads": []
   },
   {
    "year": 2018,
@@ -10059,6 +10291,60 @@
    "country": "South Africa",
    "lat": -25.75,
    "lon": 28.19
+  },
+  "millau": {
+   "name": "Millau",
+   "country": "France",
+   "lat": 44.1,
+   "lon": 3.08
+  },
+  "yichang": {
+   "name": "Yichang",
+   "country": "China",
+   "lat": 30.69,
+   "lon": 111.29
+  },
+  "singapore": {
+   "name": "Singapore",
+   "country": "Singapore",
+   "lat": 1.29,
+   "lon": 103.85
+  },
+  "baku": {
+   "name": "Baku",
+   "country": "Azerbaijan",
+   "lat": 40.41,
+   "lon": 49.87
+  },
+  "newyork": {
+   "name": "New York City",
+   "country": "United States",
+   "lat": 40.71,
+   "lon": -74.01
+  },
+  "shanghai": {
+   "name": "Shanghai",
+   "country": "China",
+   "lat": 31.23,
+   "lon": 121.47
+  },
+  "hamburg": {
+   "name": "Hamburg",
+   "country": "Germany",
+   "lat": 53.55,
+   "lon": 9.99
+  },
+  "abudhabi": {
+   "name": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "lat": 24.45,
+   "lon": 54.38
+  },
+  "zhuhai": {
+   "name": "Zhuhai",
+   "country": "China",
+   "lat": 22.27,
+   "lon": 113.58
   }
  }
 }

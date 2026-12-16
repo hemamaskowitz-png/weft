@@ -277,6 +277,25 @@
    "imageCredit": null
   },
   {
+   "id": 80080,
+   "year": 1902,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Flatiron Building",
+   "body": "New York's wedge-shaped Flatiron Building is completed.",
+   "wiki": "https://en.wikipedia.org/wiki/Flatiron_Building",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    80074
+   ]
+  },
+  {
    "id": 7203,
    "year": 1902,
    "month": 9,
@@ -456,6 +475,23 @@
    "image": null,
    "imageCredit": null,
    "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80081,
+   "year": 1904,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Hungarian Parliament",
+   "body": "Budapest's Parliament building, the largest in Hungary, is completed.",
+   "wiki": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building",
+   "image": null,
+   "imageCredit": null,
+   "place": "budapest",
    "people": [],
    "threads": []
   },
@@ -1131,7 +1167,9 @@
    "people": [
     "Hiram_Bingham_III"
    ],
-   "threads": [],
+   "threads": [
+    80003
+   ],
    "id": 5022,
    "position": "mid",
    "image": null,
@@ -1297,6 +1335,42 @@
    "imageCredit": null
   },
   {
+   "id": 80082,
+   "year": 1912,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Mysore Palace",
+   "body": "The rebuilt Mysore Palace is completed after fire destroyed the old one.",
+   "wiki": "https://en.wikipedia.org/wiki/Mysore_Palace",
+   "image": null,
+   "imageCredit": null,
+   "place": "mysore",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80084,
+   "year": 1913,
+   "month": 4,
+   "day": 24,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Woolworth Building",
+   "body": "The Woolworth Building opens in New York, the tallest building in the world until 1930.",
+   "wiki": "https://en.wikipedia.org/wiki/Woolworth_Building",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    80074
+   ]
+  },
+  {
    "year": 1913,
    "month": 5,
    "day": 29,
@@ -1375,6 +1449,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80083,
+   "year": 1913,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Union Buildings",
+   "body": "Herbert Baker's Union Buildings are completed in Pretoria, the seat of South Africa's government.",
+   "wiki": "https://en.wikipedia.org/wiki/Union_Buildings",
+   "image": null,
+   "imageCredit": null,
+   "place": "pretoria",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1913,
@@ -4154,6 +4245,25 @@
    "imageCredit": null
   },
   {
+   "id": 80085,
+   "year": 1930,
+   "month": 5,
+   "day": 27,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Chrysler Building",
+   "body": "The Chrysler Building opens. With its spire it overtakes the Eiffel Tower as the tallest structure in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Chrysler_Building",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    10195
+   ]
+  },
+  {
    "year": 1930,
    "month": 7,
    "day": 1,
@@ -4225,7 +4335,8 @@
    "place": "nyc",
    "people": [],
    "threads": [
-    5098
+    5098,
+    80085
    ],
    "id": 5323,
    "position": "mid",
@@ -4317,6 +4428,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80086,
+   "year": 1931,
+   "month": 10,
+   "day": 12,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Christ the Redeemer",
+   "body": "The statue of Christ the Redeemer is dedicated on Corcovado above Rio de Janeiro.",
+   "wiki": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
+   "image": null,
+   "imageCredit": null,
+   "place": "rio",
+   "people": [],
+   "threads": []
   },
   {
    "id": 7009,
@@ -4738,6 +4866,23 @@
    "imageCredit": null
   },
   {
+   "id": 80087,
+   "year": 1935,
+   "month": 9,
+   "day": 30,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Hoover Dam",
+   "body": "President Roosevelt dedicates the Hoover Dam on the Colorado River.",
+   "wiki": "https://en.wikipedia.org/wiki/Hoover_Dam",
+   "image": null,
+   "imageCredit": null,
+   "place": "hooverdam",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1935,
    "month": 10,
    "day": 3,
@@ -4926,6 +5071,25 @@
    "imageCredit": null
   },
   {
+   "id": 80088,
+   "year": 1937,
+   "month": 5,
+   "day": 27,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "The Golden Gate Bridge",
+   "body": "The Golden Gate Bridge opens in San Francisco, then the longest suspension span in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "sanfrancisco",
+   "people": [],
+   "threads": [
+    11938
+   ]
+  },
+  {
    "year": 1937,
    "month": 6,
    "day": 15,
@@ -4991,6 +5155,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80089,
+   "year": 1937,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Fallingwater",
+   "body": "Frank Lloyd Wright's house over a waterfall in Pennsylvania is completed.",
+   "wiki": "https://en.wikipedia.org/wiki/Fallingwater",
+   "image": null,
+   "imageCredit": null,
+   "place": "millrun",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1937,
@@ -7114,6 +7295,25 @@
    ]
   },
   {
+   "id": 80090,
+   "year": 1949,
+   "month": 12,
+   "day": 16,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Voortrekker Monument",
+   "body": "The Voortrekker Monument is inaugurated outside Pretoria, a year after the National Party came to power. Gerard Moerdijk designed it.",
+   "wiki": "https://en.wikipedia.org/wiki/Gerard_Moerdijk",
+   "image": null,
+   "imageCredit": null,
+   "place": "pretoria",
+   "people": [],
+   "threads": [
+    5138
+   ]
+  },
+  {
    "id": 7230,
    "year": 1950,
    "month": 5,
@@ -8607,6 +8807,23 @@
    "imageCredit": null
   },
   {
+   "id": 80091,
+   "year": 1958,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Seagram Building",
+   "body": "Mies van der Rohe's bronze and glass tower is completed in New York.",
+   "wiki": "https://en.wikipedia.org/wiki/Seagram_Building",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1958,
    "month": 7,
    "day": 14,
@@ -8824,6 +9041,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80092,
+   "year": 1959,
+   "month": 10,
+   "day": 21,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Guggenheim Museum",
+   "body": "Frank Lloyd Wright's spiral museum opens in New York, six months after his death.",
+   "wiki": "https://en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1960,
@@ -9315,6 +9549,23 @@
    "imageCredit": null
   },
   {
+   "id": 80093,
+   "year": 1962,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Chandigarh's Assembly",
+   "body": "Le Corbusier's Palace of Assembly is completed in Chandigarh, India's planned modern city.",
+   "wiki": "https://en.wikipedia.org/wiki/Palace_of_Assembly_(Chandigarh)",
+   "image": null,
+   "imageCredit": null,
+   "place": "chandigarh",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1962,
    "month": 7,
    "day": 5,
@@ -9692,6 +9943,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80200,
+   "year": 1964,
+   "month": 3,
+   "day": 27,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Great Alaska Earthquake",
+   "body": "A magnitude 9.2 earthquake shakes south-central Alaska for about four and a half minutes, the largest ever recorded in North America. Landslides and tsunamis kill about 131 people, as far away as California. Studying it helped prove plate tectonics.",
+   "wiki": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake",
+   "image": null,
+   "imageCredit": null,
+   "place": "anchorage",
+   "people": [],
+   "threads": [
+    5247,
+    5315
+   ]
   },
   {
    "year": 1964,
@@ -10625,6 +10896,23 @@
    "imageCredit": null
   },
   {
+   "id": 80094,
+   "year": 1969,
+   "month": 10,
+   "day": 3,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Berlin TV Tower",
+   "body": "East Germany opens the Fernsehturm in Berlin.",
+   "wiki": "https://en.wikipedia.org/wiki/Fernsehturm_Berlin",
+   "image": null,
+   "imageCredit": null,
+   "place": "berlin",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1969,
    "month": 10,
    "day": 29,
@@ -10907,7 +11195,9 @@
    "people": [
     "Gamal_Abdel_Nasser"
    ],
-   "threads": []
+   "threads": [
+    80087
+   ]
   },
   {
    "id": 2012,
@@ -11749,7 +12039,9 @@
    "people": [
     "Minoru_Yamasaki"
    ],
-   "threads": []
+   "threads": [
+    5323
+   ]
   },
   {
    "id": 2052,
@@ -12104,6 +12396,25 @@
    "threads": [
     2038,
     2065
+   ]
+  },
+  {
+   "id": 80095,
+   "year": 1974,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Sears Tower",
+   "body": "Chicago's Sears Tower is completed, the tallest building in the world for 24 years.",
+   "wiki": "https://en.wikipedia.org/wiki/Willis_Tower",
+   "image": null,
+   "imageCredit": null,
+   "place": "chicago",
+   "people": [],
+   "threads": [
+    2051
    ]
   },
   {
@@ -12697,6 +13008,23 @@
    "threads": [
     2088
    ]
+  },
+  {
+   "id": 80096,
+   "year": 1976,
+   "month": 6,
+   "day": 26,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The CN Tower",
+   "body": "Toronto's CN Tower opens, the world's tallest free-standing structure until 2007.",
+   "wiki": "https://en.wikipedia.org/wiki/CN_Tower",
+   "image": null,
+   "imageCredit": null,
+   "place": "toronto",
+   "people": [],
+   "threads": []
   },
   {
    "id": 2089,
@@ -16186,6 +16514,25 @@
    "threads": []
   },
   {
+   "id": 80097,
+   "year": 1984,
+   "month": 5,
+   "day": 5,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Itaipu Dam",
+   "body": "The Itaipu Dam on the Brazil–Paraguay border starts generating power. It becomes one of the world's largest power stations.",
+   "wiki": "https://en.wikipedia.org/wiki/Itaipu_Dam",
+   "image": null,
+   "imageCredit": null,
+   "place": "itaipu",
+   "people": [],
+   "threads": [
+    2011
+   ]
+  },
+  {
    "id": 108,
    "year": 1984,
    "month": 6,
@@ -16929,6 +17276,23 @@
    ]
   },
   {
+   "id": 80098,
+   "year": 1985,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The HSBC Building",
+   "body": "Norman Foster's HSBC headquarters is completed in Hong Kong.",
+   "wiki": "https://en.wikipedia.org/wiki/HSBC_Main_Building",
+   "image": null,
+   "imageCredit": null,
+   "place": "hongkong",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 14,
    "year": 1985,
    "month": 7,
@@ -17552,6 +17916,23 @@
    "threads": []
   },
   {
+   "id": 80099,
+   "year": 1986,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Lloyd's Building",
+   "body": "Richard Rogers' Lloyd's building opens in London, with its pipes and lifts on the outside.",
+   "wiki": "https://en.wikipedia.org/wiki/Lloyd's_building",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 220,
    "year": 1986,
    "month": 7,
@@ -17757,6 +18138,23 @@
    "people": [
     "Fang_Lizhi"
    ],
+   "threads": []
+  },
+  {
+   "id": 80100,
+   "year": 1986,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Lotus Temple",
+   "body": "The Bahá'í House of Worship opens in Delhi, shaped like a lotus flower.",
+   "wiki": "https://en.wikipedia.org/wiki/Lotus_Temple",
+   "image": null,
+   "imageCredit": null,
+   "place": "delhi",
+   "people": [],
    "threads": []
   },
   {
@@ -19803,6 +20201,23 @@
    ]
   },
   {
+   "id": 80101,
+   "year": 1990,
+   "month": 9,
+   "day": 10,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Our Lady of Peace",
+   "body": "The pope consecrates a basilica in Yamoussoukro, Côte d'Ivoire, modelled on St Peter's.",
+   "wiki": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace_of_Yamoussoukro",
+   "image": null,
+   "imageCredit": null,
+   "place": "yamoussoukro",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 3042,
    "year": 1990,
    "month": 9,
@@ -20868,6 +21283,23 @@
    "threads": []
   },
   {
+   "id": 80102,
+   "year": 1993,
+   "month": 8,
+   "day": 30,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Hassan II Mosque",
+   "body": "The Hassan II Mosque opens in Casablanca, its minaret over the Atlantic.",
+   "wiki": "https://en.wikipedia.org/wiki/Hassan_II_Mosque",
+   "image": null,
+   "imageCredit": null,
+   "place": "casablanca",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 2178,
    "year": 1993,
    "month": 9,
@@ -21284,6 +21716,23 @@
    "threads": [
     2188
    ]
+  },
+  {
+   "id": 80103,
+   "year": 1994,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Oriental Pearl Tower",
+   "body": "Shanghai's Oriental Pearl Tower is completed in Pudong.",
+   "wiki": "https://en.wikipedia.org/wiki/Oriental_Pearl_Tower",
+   "image": null,
+   "imageCredit": null,
+   "place": "shanghai",
+   "people": [],
+   "threads": []
   },
   {
    "id": 2189,
@@ -22344,6 +22793,25 @@
    "threads": []
   },
   {
+   "id": 80104,
+   "year": 1998,
+   "month": 4,
+   "day": 5,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "The Akashi Kaikyō Bridge",
+   "body": "Japan opens the bridge with the longest suspension span in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Akashi_Kaiky%C5%8D_Bridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "kobe",
+   "people": [],
+   "threads": [
+    80088
+   ]
+  },
+  {
    "id": 2233,
    "year": 1998,
    "month": 4,
@@ -22445,6 +22913,25 @@
    "threads": [
     2210,
     3058
+   ]
+  },
+  {
+   "id": 80105,
+   "year": 1998,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Petronas Towers",
+   "body": "Kuala Lumpur's twin towers are completed, the tallest buildings in the world until 2004.",
+   "wiki": "https://en.wikipedia.org/wiki/Petronas_Towers",
+   "image": null,
+   "imageCredit": null,
+   "place": "kualalumpur",
+   "people": [],
+   "threads": [
+    80095
    ]
   },
   {
@@ -22878,6 +23365,23 @@
    "people": [
     "Kofi_Annan"
    ],
+   "threads": []
+  },
+  {
+   "id": 80106,
+   "year": 1999,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Burj Al Arab",
+   "body": "Dubai's sail-shaped hotel opens on its own island.",
+   "wiki": "https://en.wikipedia.org/wiki/Burj_Al_Arab",
+   "image": null,
+   "imageCredit": null,
+   "place": "dubai",
+   "people": [],
    "threads": []
   },
   {
@@ -29333,6 +29837,78 @@
    "country": "Netherlands",
    "lat": 52.08,
    "lon": 4.3
+  },
+  "newyork": {
+   "name": "New York City",
+   "country": "United States",
+   "lat": 40.71,
+   "lon": -74.01
+  },
+  "mysore": {
+   "name": "Mysuru",
+   "country": "India",
+   "lat": 12.3,
+   "lon": 76.65
+  },
+  "hooverdam": {
+   "name": "Hoover Dam",
+   "country": "United States",
+   "lat": 36.02,
+   "lon": -114.74
+  },
+  "millrun": {
+   "name": "Mill Run, Pennsylvania",
+   "country": "United States",
+   "lat": 39.91,
+   "lon": -79.47
+  },
+  "chandigarh": {
+   "name": "Chandigarh",
+   "country": "India",
+   "lat": 30.73,
+   "lon": 76.78
+  },
+  "itaipu": {
+   "name": "Itaipu Dam",
+   "country": "Brazil",
+   "lat": -25.41,
+   "lon": -54.59
+  },
+  "delhi": {
+   "name": "Delhi",
+   "country": "India",
+   "lat": 28.66,
+   "lon": 77.23
+  },
+  "yamoussoukro": {
+   "name": "Yamoussoukro",
+   "country": "Côte d'Ivoire",
+   "lat": 6.82,
+   "lon": -5.28
+  },
+  "casablanca": {
+   "name": "Casablanca",
+   "country": "Morocco",
+   "lat": 33.57,
+   "lon": -7.59
+  },
+  "kualalumpur": {
+   "name": "Kuala Lumpur",
+   "country": "Malaysia",
+   "lat": 2.75,
+   "lon": 101.71
+  },
+  "dubai": {
+   "name": "Dubai",
+   "country": "United Arab Emirates",
+   "lat": 25.2,
+   "lon": 55.27
+  },
+  "anchorage": {
+   "name": "Anchorage",
+   "country": "United States",
+   "lat": 61.22,
+   "lon": -149.9
   }
  }
 }

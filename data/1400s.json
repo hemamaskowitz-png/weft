@@ -4277,6 +4277,23 @@
    "threads": []
   },
   {
+   "id": 80002,
+   "year": 1446,
+   "month": 7,
+   "day": 25,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "King's College Chapel Begun",
+   "body": "Henry VI lays the first stone of King's College Chapel in Cambridge. Its fan vault is finished in 1515.",
+   "wiki": "https://en.wikipedia.org/wiki/King's_College_Chapel,_Cambridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "cambridge",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 60460,
    "year": 1446,
    "month": 10,
@@ -4652,6 +4669,40 @@
    "image": null,
    "imageCredit": null,
    "place": "benincity",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80003,
+   "year": 1450,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Machu Picchu Built",
+   "body": "Around this time the Inca build Machu Picchu high in the Andes, probably as an estate for the emperor Pachacuti.",
+   "wiki": "https://en.wikipedia.org/wiki/Inca_architecture",
+   "image": null,
+   "imageCredit": null,
+   "place": "machupicchu",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80004,
+   "year": 1450,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Ryōan-ji Rock Garden",
+   "body": "Around this time Kyoto's Ryōan-ji temple is founded. Its garden of fifteen stones in raked gravel becomes the best-known Zen garden.",
+   "wiki": "https://en.wikipedia.org/wiki/Ry%C5%8Dan-ji",
+   "image": null,
+   "imageCredit": null,
+   "place": "kyoto",
    "people": [],
    "threads": []
   },
@@ -6818,6 +6869,23 @@
    ]
   },
   {
+   "id": 80005,
+   "year": 1474,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Ming Great Wall",
+   "body": "The Ming begin rebuilding the Great Wall in brick and stone. Most of the wall visitors see today is Ming work.",
+   "wiki": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+   "image": null,
+   "imageCredit": null,
+   "place": "badaling",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 60740,
    "year": 1474,
    "month": 12,
@@ -7798,6 +7866,25 @@
    "threads": []
   },
   {
+   "id": 80006,
+   "year": 1485,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Kremlin's Red Walls",
+   "body": "Italian builders begin the Kremlin's red brick walls and towers for Ivan III. They are finished in 1495.",
+   "wiki": "https://en.wikipedia.org/wiki/Moscow_Kremlin_Wall",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [],
+   "threads": [
+    70662
+   ]
+  },
+  {
    "id": 60851,
    "year": 1485,
    "month": 7,
@@ -8292,6 +8379,23 @@
    "threads": [
     60694
    ]
+  },
+  {
+   "id": 80007,
+   "year": 1490,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Silver Pavilion",
+   "body": "Ashikaga Yoshimasa's retreat in Kyoto, later the temple Ginkaku-ji, is completed after his death.",
+   "wiki": "https://en.wikipedia.org/wiki/Ginkaku-ji",
+   "image": null,
+   "imageCredit": null,
+   "place": "kyoto",
+   "people": [],
+   "threads": []
   },
   {
    "id": 60911,
@@ -10791,6 +10895,18 @@
    "country": "Greece",
    "lat": 36.91,
    "lon": 21.7
+  },
+  "badaling": {
+   "name": "Badaling (Great Wall)",
+   "country": "China",
+   "lat": 40.36,
+   "lon": 116.02
+  },
+  "machupicchu": {
+   "name": "Machu Picchu",
+   "country": "Peru",
+   "lat": -13.16,
+   "lon": -72.55
   }
  }
 }

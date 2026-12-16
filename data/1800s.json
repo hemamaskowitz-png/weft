@@ -2641,6 +2641,23 @@
    "imageCredit": null
   },
   {
+   "id": 80060,
+   "year": 1826,
+   "month": 1,
+   "day": 30,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "The Menai Bridge",
+   "body": "Thomas Telford's suspension bridge opens across the Menai Strait to Anglesey.",
+   "wiki": "https://en.wikipedia.org/wiki/Menai_Suspension_Bridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "menai",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 42260,
    "year": 1826,
    "month": 2,
@@ -3742,6 +3759,23 @@
      "url": "https://sahistory.org.za/article/great-trek-1835-1846"
     }
    ]
+  },
+  {
+   "id": 80061,
+   "year": 1836,
+   "month": 7,
+   "day": 29,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Arc de Triomphe",
+   "body": "The Arc de Triomphe is inaugurated in Paris, 30 years after Napoleon ordered it.",
+   "wiki": "https://en.wikipedia.org/wiki/Arc_de_Triomphe",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1836,
@@ -5046,6 +5080,23 @@
    "threads": []
   },
   {
+   "id": 80062,
+   "year": 1849,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Grand Kremlin Palace",
+   "body": "The Grand Kremlin Palace is completed in Moscow.",
+   "wiki": "https://en.wikipedia.org/wiki/Grand_Kremlin_Palace",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 11927,
    "year": 1849,
    "month": 8,
@@ -5777,6 +5828,23 @@
     10063
    ],
    "art": true
+  },
+  {
+   "id": 80063,
+   "year": 1856,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Dolmabahçe Palace",
+   "body": "The Ottoman sultans move into the European-style Dolmabahçe Palace on the Bosphorus.",
+   "wiki": "https://en.wikipedia.org/wiki/Dolmabah%C3%A7e_Palace",
+   "image": null,
+   "imageCredit": null,
+   "place": "istanbul",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1856,
@@ -6723,6 +6791,25 @@
    "threads": []
   },
   {
+   "id": 80064,
+   "year": 1864,
+   "month": 12,
+   "day": 8,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "The Clifton Suspension Bridge",
+   "body": "Brunel's bridge over the Avon Gorge opens in Bristol, five years after his death.",
+   "wiki": "https://en.wikipedia.org/wiki/Clifton_Suspension_Bridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "bristol",
+   "people": [],
+   "threads": [
+    80060
+   ]
+  },
+  {
    "year": 1864,
    "month": 12,
    "day": 15,
@@ -6967,6 +7054,25 @@
    "people": [],
    "threads": [
     10116
+   ]
+  },
+  {
+   "id": 80065,
+   "year": 1866,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Capitol Dome",
+   "body": "The cast-iron dome of the United States Capitol is completed, built through the Civil War.",
+   "wiki": "https://en.wikipedia.org/wiki/United_States_Capitol_dome",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    80051
    ]
   },
   {
@@ -7364,6 +7470,23 @@
    "imageCredit": null
   },
   {
+   "id": 80066,
+   "year": 1869,
+   "month": 9,
+   "day": 5,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Neuschwanstein Begun",
+   "body": "Ludwig II of Bavaria lays the foundation stone of his fairy-tale castle.",
+   "wiki": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+   "image": null,
+   "imageCredit": null,
+   "place": "fussen",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1869,
    "month": 11,
    "day": 17,
@@ -7420,6 +7543,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80067,
+   "year": 1870,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Palace of Westminster",
+   "body": "The rebuilt Houses of Parliament are completed after 30 years.",
+   "wiki": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    42590
+   ]
   },
   {
    "year": 1870,
@@ -7839,6 +7981,25 @@
    "threads": []
   },
   {
+   "id": 80068,
+   "year": 1874,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "St Nikolai, Hamburg",
+   "body": "The spire of St Nikolai in Hamburg is finished, briefly making it the world's tallest building.",
+   "wiki": "https://en.wikipedia.org/wiki/St._Nikolai,_Hamburg",
+   "image": null,
+   "imageCredit": null,
+   "place": "hamburg",
+   "people": [],
+   "threads": [
+    60393
+   ]
+  },
+  {
    "id": 42741,
    "year": 1874,
    "month": 10,
@@ -8051,6 +8212,25 @@
    "imageCredit": null
   },
   {
+   "id": 80069,
+   "year": 1876,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Rouen's Iron Spire",
+   "body": "Rouen Cathedral gets a cast-iron spire and becomes the world's tallest building.",
+   "wiki": "https://en.wikipedia.org/wiki/Rouen_Cathedral",
+   "image": null,
+   "imageCredit": null,
+   "place": "rouen",
+   "people": [],
+   "threads": [
+    80068
+   ]
+  },
+  {
    "year": 1876,
    "month": 8,
    "day": 13,
@@ -8188,6 +8368,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80070,
+   "year": 1877,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Galleria in Milan",
+   "body": "The Galleria Vittorio Emanuele II, a glass-roofed shopping arcade, is completed in Milan.",
+   "wiki": "https://en.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II",
+   "image": null,
+   "imageCredit": null,
+   "place": "milan",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1877,
@@ -8529,7 +8726,9 @@
    "imageCredit": null,
    "place": "cologne",
    "people": [],
-   "threads": []
+   "threads": [
+    80069
+   ]
   },
   {
    "id": 11807,
@@ -8711,6 +8910,23 @@
    "imageCredit": null
   },
   {
+   "id": 80071,
+   "year": 1882,
+   "month": 3,
+   "day": 19,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Sagrada Família Begun",
+   "body": "Work begins on the Sagrada Família in Barcelona. Antoni Gaudí takes over the next year. It is still being built.",
+   "wiki": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+   "image": null,
+   "imageCredit": null,
+   "place": "barcelona",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1882,
    "month": 3,
    "day": 24,
@@ -8825,6 +9041,25 @@
    "image": null,
    "imageCredit": null,
    "place": "nyc",
+   "people": [],
+   "threads": [
+    80064
+   ]
+  },
+  {
+   "id": 80072,
+   "year": 1883,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Cathedral of Christ the Saviour",
+   "body": "Moscow's largest church is consecrated. Stalin demolishes it in 1931; it is rebuilt in the 1990s.",
+   "wiki": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Saviour",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
    "people": [],
    "threads": []
   },
@@ -8980,6 +9215,25 @@
    "imageCredit": null
   },
   {
+   "id": 80073,
+   "year": 1884,
+   "month": 12,
+   "day": 6,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Washington Monument",
+   "body": "The capstone is set on the Washington Monument, now the world's tallest structure.",
+   "wiki": "https://en.wikipedia.org/wiki/Washington_Monument",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    11937
+   ]
+  },
+  {
    "year": 1885,
    "month": 1,
    "day": 26,
@@ -9043,6 +9297,40 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80074,
+   "year": 1885,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The First Skyscraper",
+   "body": "Chicago's Home Insurance Building is finished, the first tall building held up by a metal frame.",
+   "wiki": "https://en.wikipedia.org/wiki/Home_Insurance_Building",
+   "image": null,
+   "imageCredit": null,
+   "place": "chicago",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 80075,
+   "year": 1885,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Rijksmuseum",
+   "body": "The Rijksmuseum opens in its new building in Amsterdam.",
+   "wiki": "https://en.wikipedia.org/wiki/Rijksmuseum",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1885,
@@ -9408,6 +9696,23 @@
    "threads": []
   },
   {
+   "id": 80076,
+   "year": 1888,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "Victoria Terminus",
+   "body": "Bombay's Victoria Terminus, now Chhatrapati Shivaji Maharaj Terminus, is completed.",
+   "wiki": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_Terminus",
+   "image": null,
+   "imageCredit": null,
+   "place": "mumbai",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1888,
    "month": 8,
    "day": 15,
@@ -9478,7 +9783,8 @@
    "place": "paris",
    "people": [],
    "threads": [
-    10188
+    10188,
+    80073
    ],
    "id": 10195,
    "position": "mid",
@@ -9546,6 +9852,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80077,
+   "year": 1890,
+   "month": 3,
+   "day": 4,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "The Forth Bridge",
+   "body": "The Forth Bridge opens in Scotland, a record-breaking steel cantilever railway bridge.",
+   "wiki": "https://en.wikipedia.org/wiki/Forth_Bridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "queensferry",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1890,
@@ -9946,6 +10269,23 @@
    "imageCredit": null
   },
   {
+   "id": 80078,
+   "year": 1894,
+   "month": 6,
+   "day": 30,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "Tower Bridge",
+   "body": "Tower Bridge opens across the Thames in London.",
+   "wiki": "https://en.wikipedia.org/wiki/Tower_Bridge",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1894,
    "month": 7,
    "day": 1,
@@ -9965,6 +10305,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 80079,
+   "year": 1894,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The Reichstag Building",
+   "body": "The German parliament moves into its new building in Berlin.",
+   "wiki": "https://en.wikipedia.org/wiki/Reichstag_building",
+   "image": null,
+   "imageCredit": null,
+   "place": "berlin",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1894,
@@ -13956,6 +14313,42 @@
    "country": "United States",
    "lat": 41.26,
    "lon": -95.94
+  },
+  "menai": {
+   "name": "Menai Bridge",
+   "country": "United Kingdom",
+   "lat": 53.22,
+   "lon": -4.16
+  },
+  "fussen": {
+   "name": "Füssen",
+   "country": "Germany",
+   "lat": 47.57,
+   "lon": 10.7
+  },
+  "hamburg": {
+   "name": "Hamburg",
+   "country": "Germany",
+   "lat": 53.55,
+   "lon": 9.99
+  },
+  "rouen": {
+   "name": "Rouen",
+   "country": "France",
+   "lat": 49.44,
+   "lon": 1.1
+  },
+  "barcelona": {
+   "name": "Barcelona",
+   "country": "Spain",
+   "lat": 41.39,
+   "lon": 2.17
+  },
+  "queensferry": {
+   "name": "South Queensferry",
+   "country": "United Kingdom",
+   "lat": 55.99,
+   "lon": -3.39
   }
  }
 }
