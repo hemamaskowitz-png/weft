@@ -2513,7 +2513,7 @@
    "place": null,
    "people": [
     "Victor_Grignard",
-    "Paul_Sabatier"
+    "Paul_Sabatier_(chemist)"
    ],
    "threads": [],
    "aka": "nobel prize laureate"
@@ -5336,7 +5336,7 @@
    "place": null,
    "people": [
     "Frederick_Banting",
-    "John_Macleod"
+    "John_Macleod_(physiologist)"
    ],
    "threads": [
     5064
@@ -15557,7 +15557,7 @@
    "place": null,
    "people": [
     "Charles_H._Townes",
-    "Nicolay_Basov",
+    "Nikolay_Basov",
     "Alexander_Prokhorov"
    ],
    "threads": [
@@ -21429,7 +21429,7 @@
    "place": null,
    "people": [
     "Theodore_Schultz",
-    "Arthur_Lewis"
+    "W._Arthur_Lewis"
    ],
    "threads": [],
    "aka": "nobel prize laureate"
@@ -37734,10 +37734,10 @@
    "desc": "Physics Nobel laureate (1964)",
    "wiki": "https://en.wikipedia.org/wiki/Charles_H._Townes"
   },
-  "Nicolay_Basov": {
-   "name": "Nicolay Basov",
+  "Nikolay_Basov": {
+   "name": "Nikolay Basov",
    "desc": "Physics Nobel laureate (1964)",
-   "wiki": "https://en.wikipedia.org/wiki/Nicolay_Basov"
+   "wiki": "https://en.wikipedia.org/wiki/Nikolay_Basov"
   },
   "Alexander_Prokhorov": {
    "name": "Alexander Prokhorov",
@@ -38169,10 +38169,10 @@
    "desc": "Chemistry Nobel laureate (1912)",
    "wiki": "https://en.wikipedia.org/wiki/Victor_Grignard"
   },
-  "Paul_Sabatier": {
-   "name": "Paul Sabatier",
+  "Paul_Sabatier_(chemist)": {
+   "name": "Paul Sabatier (chemist)",
    "desc": "Chemistry Nobel laureate (1912)",
-   "wiki": "https://en.wikipedia.org/wiki/Paul_Sabatier"
+   "wiki": "https://en.wikipedia.org/wiki/Paul_Sabatier_(chemist)"
   },
   "Alfred_Werner": {
    "name": "Alfred Werner",
@@ -38859,10 +38859,10 @@
    "desc": "Medicine Nobel laureate (1923)",
    "wiki": "https://en.wikipedia.org/wiki/Frederick_Banting"
   },
-  "John_Macleod": {
-   "name": "John Macleod",
+  "John_Macleod_(physiologist)": {
+   "name": "John Macleod (physiologist)",
    "desc": "Medicine Nobel laureate (1923)",
-   "wiki": "https://en.wikipedia.org/wiki/John_Macleod"
+   "wiki": "https://en.wikipedia.org/wiki/John_Macleod_(physiologist)"
   },
   "Willem_Einthoven": {
    "name": "Willem Einthoven",
@@ -40429,10 +40429,10 @@
    "desc": "Economics Nobel laureate (1979)",
    "wiki": "https://en.wikipedia.org/wiki/Theodore_Schultz"
   },
-  "Arthur_Lewis": {
-   "name": "Arthur Lewis",
+  "W._Arthur_Lewis": {
+   "name": "W. Arthur Lewis",
    "desc": "Economics Nobel laureate (1979)",
-   "wiki": "https://en.wikipedia.org/wiki/Arthur_Lewis"
+   "wiki": "https://en.wikipedia.org/wiki/W._Arthur_Lewis"
   },
   "Lawrence_Klein": {
    "name": "Lawrence Klein",

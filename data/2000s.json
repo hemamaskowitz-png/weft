@@ -5911,7 +5911,7 @@
    "place": null,
    "people": [
     "Martin_Karplus",
-    "Michael_Levitt",
+    "Michael_Levitt_(biophysicist)",
     "Arieh_Warshel"
    ],
    "threads": [],
@@ -7335,12 +7335,12 @@
    "position": "mid",
    "title": "Economics Nobel: Hart and Holmström",
    "body": "The 2016 Nobel memorial prize in economics goes to Oliver Hart and Bengt Holmström for contract theory.",
-   "wiki": "https://en.wikipedia.org/wiki/Oliver_Hart",
+   "wiki": "https://en.wikipedia.org/wiki/Oliver_Hart_(economist)",
    "image": null,
    "imageCredit": null,
    "place": null,
    "people": [
-    "Oliver_Hart",
+    "Oliver_Hart_(economist)",
     "Bengt_Holmström"
    ],
    "threads": [],
@@ -8571,12 +8571,12 @@
    "position": "mid",
    "title": "Physics Nobel: Peebles, Mayor and Queloz",
    "body": "The 2019 Nobel Prize in Physics goes to James Peebles, Michel Mayor and Didier Queloz for physical cosmology, and the first planet found orbiting a Sun-like star.",
-   "wiki": "https://en.wikipedia.org/wiki/James_Peebles",
+   "wiki": "https://en.wikipedia.org/wiki/Jim_Peebles",
    "image": null,
    "imageCredit": null,
    "place": null,
    "people": [
-    "James_Peebles",
+    "Jim_Peebles",
     "Michel_Mayor",
     "Didier_Queloz"
    ],
@@ -11365,7 +11365,7 @@
    "place": null,
    "people": [
     "Susumu_Kitagawa",
-    "Richard_Robson",
+    "Richard_Robson_(chemist)",
     "Omar_M._Yaghi"
    ],
    "threads": [],
@@ -11450,7 +11450,7 @@
    "people": [
     "Joel_Mokyr",
     "Philippe_Aghion",
-    "Peter_Howitt"
+    "Peter_Howitt_(economist)"
    ],
    "threads": [],
    "aka": "nobel prize laureate"
@@ -13096,10 +13096,10 @@
    "desc": "Physics Nobel laureate (2018)",
    "wiki": "https://en.wikipedia.org/wiki/Donna_Strickland"
   },
-  "James_Peebles": {
-   "name": "James Peebles",
+  "Jim_Peebles": {
+   "name": "Jim Peebles",
    "desc": "Physics Nobel laureate (2019)",
-   "wiki": "https://en.wikipedia.org/wiki/James_Peebles"
+   "wiki": "https://en.wikipedia.org/wiki/Jim_Peebles"
   },
   "Michel_Mayor": {
    "name": "Michel Mayor",
@@ -13361,10 +13361,10 @@
    "desc": "Chemistry Nobel laureate (2013)",
    "wiki": "https://en.wikipedia.org/wiki/Martin_Karplus"
   },
-  "Michael_Levitt": {
-   "name": "Michael Levitt",
+  "Michael_Levitt_(biophysicist)": {
+   "name": "Michael Levitt (biophysicist)",
    "desc": "Chemistry Nobel laureate (2013)",
-   "wiki": "https://en.wikipedia.org/wiki/Michael_Levitt"
+   "wiki": "https://en.wikipedia.org/wiki/Michael_Levitt_(biophysicist)"
   },
   "Arieh_Warshel": {
    "name": "Arieh Warshel",
@@ -13511,10 +13511,10 @@
    "desc": "Chemistry Nobel laureate (2025)",
    "wiki": "https://en.wikipedia.org/wiki/Susumu_Kitagawa"
   },
-  "Richard_Robson": {
-   "name": "Richard Robson",
+  "Richard_Robson_(chemist)": {
+   "name": "Richard Robson (chemist)",
    "desc": "Chemistry Nobel laureate (2025)",
-   "wiki": "https://en.wikipedia.org/wiki/Richard_Robson"
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Robson_(chemist)"
   },
   "Omar_M._Yaghi": {
    "name": "Omar M. Yaghi",
@@ -14196,10 +14196,10 @@
    "desc": "Economics Nobel laureate (2015)",
    "wiki": "https://en.wikipedia.org/wiki/Angus_Deaton"
   },
-  "Oliver_Hart": {
-   "name": "Oliver Hart",
+  "Oliver_Hart_(economist)": {
+   "name": "Oliver Hart (economist)",
    "desc": "Economics Nobel laureate (2016)",
-   "wiki": "https://en.wikipedia.org/wiki/Oliver_Hart"
+   "wiki": "https://en.wikipedia.org/wiki/Oliver_Hart_(economist)"
   },
   "Bengt_Holmström": {
    "name": "Bengt Holmström",
@@ -14306,10 +14306,10 @@
    "desc": "Economics Nobel laureate (2025)",
    "wiki": "https://en.wikipedia.org/wiki/Philippe_Aghion"
   },
-  "Peter_Howitt": {
-   "name": "Peter Howitt",
+  "Peter_Howitt_(economist)": {
+   "name": "Peter Howitt (economist)",
    "desc": "Economics Nobel laureate (2025)",
-   "wiki": "https://en.wikipedia.org/wiki/Peter_Howitt"
+   "wiki": "https://en.wikipedia.org/wiki/Peter_Howitt_(economist)"
   },
   "Robert_Hall_(economist)": {
    "name": "Robert Hall",
@@ -14424,7 +14424,7 @@
   "Ramon_Vilalta": {
    "name": "Ramon Vilalta",
    "desc": "Architect, Pritzker laureate (2017)",
-   "wiki": "https://en.wikipedia.org/wiki/Ramon_Vilalta"
+   "wiki": "https://en.wikipedia.org/wiki/RCR_Arquitectes"
   },
   "Balkrishna_Doshi": {
    "name": "Balkrishna Doshi",
