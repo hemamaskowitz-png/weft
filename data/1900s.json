@@ -21776,6 +21776,26 @@
    ]
   },
   {
+   "id": 81001,
+   "year": 1994,
+   "month": 9,
+   "day": 22,
+   "precision": "day",
+   "domain": "film",
+   "position": "mid",
+   "title": "Friends Premieres",
+   "body": "Six friends in a Manhattan coffee shop arrive on NBC. Friends runs for ten years and shapes how a generation talks, dresses and cuts its hair.",
+   "wiki": "https://en.wikipedia.org/wiki/Friends",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    7246
+   ],
+   "aka": "tv television sitcom"
+  },
+  {
    "id": 2191,
    "year": 1994,
    "month": 9,
@@ -22370,7 +22390,9 @@
    "people": [
     "Mullah_Omar"
    ],
-   "threads": []
+   "threads": [
+    2134
+   ]
   },
   {
    "id": 2216,

@@ -4930,7 +4930,7 @@
 "20021-20265": {
 "from": 20021,
 "type": "L",
-"why": "The Taliban returned as US forces withdrew."
+"why": "Twenty years after the invasion, the Taliban returned to power."
 },
 "20022-20087": {
 "from": 20022,
@@ -13921,6 +13921,96 @@
 "from": 80003,
 "type": "L",
 "why": "The Inca estate came to world attention in 1911."
+},
+"81001-81002": {
+"from": 81001,
+"type": "L",
+"why": "Friends ran for ten years."
+},
+"7246-81001": {
+"from": 7246,
+"type": "E",
+"why": "The sitcoms a whole country watched together."
+},
+"2134-2215": {
+"from": 2134,
+"type": "L",
+"why": "The war against the Soviets in Afghanistan gave rise to the Taliban."
+},
+"2215-20020": {
+"from": 2215,
+"type": "L",
+"why": "The Taliban gave al-Qaeda a base in Afghanistan."
+},
+"2173-20020": {
+"from": 2173,
+"type": "E",
+"why": "Al-Qaeda's first attack on the World Trade Center, eight years earlier."
+},
+"2236-20020": {
+"from": 2236,
+"type": "L",
+"why": "The embassy bombings put al-Qaeda on the map; three years later it struck America."
+},
+"2051-20020": {
+"from": 2051,
+"type": "L",
+"why": "The towers that opened in 1973 fell in 2001."
+},
+"20020-81010": {
+"from": 20020,
+"type": "A",
+"why": "The photograph of a man falling from the North Tower."
+},
+"20020-81011": {
+"from": 20020,
+"type": "L",
+"why": "The attacks brought sweeping new surveillance powers."
+},
+"20020-81012": {
+"from": 20020,
+"type": "L",
+"why": "The attacks changed how the world flies."
+},
+"20020-81013": {
+"from": 20020,
+"type": "L",
+"why": "The 'war on terror' brought detention without trial."
+},
+"20020-81014": {
+"from": 20020,
+"type": "A",
+"why": "Light where the towers stood."
+},
+"20020-81015": {
+"from": 20020,
+"type": "A",
+"why": "Springsteen's album answered the attacks."
+},
+"20020-81016": {
+"from": 20020,
+"type": "A",
+"why": "A child's search through New York after his father died in the towers."
+},
+"20020-20041": {
+"from": 20020,
+"type": "L",
+"why": "The attacks were used to make the case for invading Iraq."
+},
+"81012-81017": {
+"from": 81012,
+"type": "L",
+"why": "Another plot brought another layer of airport rules."
+},
+"20020-81018": {
+"from": 20020,
+"type": "L",
+"why": "The memorial opened ten years to the day."
+},
+"80117-81018": {
+"from": 81018,
+"type": "L",
+"why": "The new tower rose beside the memorial."
 }
 }
 }

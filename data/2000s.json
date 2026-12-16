@@ -396,11 +396,40 @@
    "people": [
     "Osama_bin_Laden"
    ],
-   "threads": [],
+   "threads": [
+    2051,
+    2173,
+    2215,
+    2236
+   ],
    "id": 20020,
    "position": "mid",
    "image": null,
-   "imageCredit": null
+   "imageCredit": null,
+   "aka": "9/11 nine eleven september 11th twin towers"
+  },
+  {
+   "id": 81010,
+   "year": 2001,
+   "month": 9,
+   "day": 12,
+   "precision": "day",
+   "domain": "visualart",
+   "position": "mid",
+   "title": "The Falling Man",
+   "body": "Richard Drew's photograph of a man falling from the North Tower runs in newspapers, then is quietly withdrawn after complaints. It becomes the image of the day few could look at.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Falling_Man",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    20020
+   ],
+   "art": true,
+   "respondsTo": [
+    20020
+   ]
   },
   {
    "year": 2001,
@@ -458,6 +487,44 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 81011,
+   "year": 2001,
+   "month": 10,
+   "day": 26,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Patriot Act",
+   "body": "The United States widens surveillance and police powers in the name of fighting terrorism.",
+   "wiki": "https://en.wikipedia.org/wiki/Patriot_Act",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    20020
+   ]
+  },
+  {
+   "id": 81012,
+   "year": 2001,
+   "month": 11,
+   "day": 19,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "Airport Security Remade",
+   "body": "The US creates the Transportation Security Administration. Security queues, shoe checks and locked cockpit doors spread around the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Transportation_Security_Administration",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    20020
+   ]
   },
   {
    "year": 2001,
@@ -530,6 +597,25 @@
    "imageCredit": null
   },
   {
+   "id": 81013,
+   "year": 2002,
+   "month": 1,
+   "day": 11,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "Guantánamo Bay",
+   "body": "The first prisoners of the 'war on terror' arrive at a US camp in Cuba, held without trial.",
+   "wiki": "https://en.wikipedia.org/wiki/Guantanamo_Bay_detention_camp",
+   "image": null,
+   "imageCredit": null,
+   "place": "guantanamo",
+   "people": [],
+   "threads": [
+    20020
+   ]
+  },
+  {
    "year": 2002,
    "month": 2,
    "day": 22,
@@ -547,6 +633,29 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 81014,
+   "year": 2002,
+   "month": 3,
+   "day": 11,
+   "precision": "day",
+   "domain": "visualart",
+   "position": "mid",
+   "title": "Tribute in Light",
+   "body": "Two columns of light rise where the Twin Towers stood. They return every year on 11 September.",
+   "wiki": "https://en.wikipedia.org/wiki/Tribute_in_Light",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    20020
+   ],
+   "art": true,
+   "respondsTo": [
+    20020
+   ]
   },
   {
    "year": 2002,
@@ -639,6 +748,29 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 81015,
+   "year": 2002,
+   "month": 7,
+   "day": 30,
+   "precision": "day",
+   "domain": "music",
+   "position": "mid",
+   "title": "The Rising",
+   "body": "Bruce Springsteen releases an album written in answer to the attacks.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Rising_(album)",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    20020
+   ],
+   "art": true,
+   "respondsTo": [
+    20020
+   ]
   },
   {
    "year": 2002,
@@ -798,6 +930,7 @@
     "Saddam_Hussein"
    ],
    "threads": [
+    20020,
     20039
    ],
    "id": 20041,
@@ -1115,6 +1248,26 @@
    "imageCredit": null
   },
   {
+   "id": 81002,
+   "year": 2004,
+   "month": 5,
+   "day": 6,
+   "precision": "day",
+   "domain": "film",
+   "position": "mid",
+   "title": "The Last Friends",
+   "body": "Friends ends after ten seasons. Around 52 million Americans watch the finale.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Last_One_(Friends)",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    81001
+   ],
+   "aka": "tv television sitcom finale"
+  },
+  {
    "year": 2004,
    "month": 7,
    "day": 1,
@@ -1397,6 +1550,29 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 81016,
+   "year": 2005,
+   "month": 4,
+   "day": 15,
+   "precision": "month",
+   "domain": "literature",
+   "position": "mid",
+   "title": "Extremely Loud & Incredibly Close",
+   "body": "Jonathan Safran Foer's novel follows a nine-year-old searching New York after his father dies in the towers.",
+   "wiki": "https://en.wikipedia.org/wiki/Extremely_Loud_%26_Incredibly_Close",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    20020
+   ],
+   "art": true,
+   "respondsTo": [
+    20020
+   ]
   },
   {
    "year": 2005,
@@ -1799,6 +1975,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 81017,
+   "year": 2006,
+   "month": 8,
+   "day": 10,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "The Liquids Ban",
+   "body": "After a plot to bomb transatlantic flights with liquid explosives is foiled, airports limit the liquids passengers can carry.",
+   "wiki": "https://en.wikipedia.org/wiki/2006_transatlantic_aircraft_plot",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    81012
+   ]
   },
   {
    "year": 2006,
@@ -3127,6 +3322,26 @@
    "imageCredit": null
   },
   {
+   "id": 81018,
+   "year": 2011,
+   "month": 9,
+   "day": 11,
+   "precision": "day",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The 9/11 Memorial",
+   "body": "Ten years on, the memorial opens at Ground Zero: two pools in the towers' footprints, edged with the names of the dead.",
+   "wiki": "https://en.wikipedia.org/wiki/National_September_11_Memorial_%26_Museum",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [],
+   "threads": [
+    20020
+   ],
+   "aka": "9/11 nine eleven ground zero"
+  },
+  {
    "year": 2011,
    "month": 9,
    "day": 17,
@@ -4102,7 +4317,8 @@
    "place": "newyork",
    "people": [],
    "threads": [
-    2051
+    2051,
+    81018
    ]
   },
   {
@@ -10345,6 +10561,12 @@
    "country": "China",
    "lat": 22.27,
    "lon": 113.58
+  },
+  "guantanamo": {
+   "name": "Guantánamo Bay",
+   "country": "Cuba",
+   "lat": 19.9,
+   "lon": -75.15
   }
  }
 }

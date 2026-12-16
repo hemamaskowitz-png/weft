@@ -866,7 +866,7 @@ window.WeftWho = (() => {
       ev: D.events.map(e => {
         const pl = D.places[e.place];
         const ppl = (e.people || []).map(t => D.people[t] ? D.people[t].name : t.replace(/_/g, ' '));
-        return { e, title: fold(e.title), hay: fold([e.title, e.body, pl && pl.name, pl && pl.country, ...ppl, dom(e.domain), e.art ? 'art response' : ''].join(' ')) };
+        return { e, title: fold(e.title + ' ' + (e.aka || '')), hay: fold([e.title, e.aka, e.body, pl && pl.name, pl && pl.country, ...ppl, dom(e.domain), e.art ? 'art response' : ''].join(' ')) };
       }),
       pp: Object.entries(D.people).map(([k, p]) => ({ k, p, name: fold(p.name), hay: fold(p.name + ' ' + (p.desc || '')) })),
       pl: Object.entries(D.places).map(([k, p]) => ({ k, p, name: fold(p.name), hay: fold(p.name + ' ' + p.country) })),
