@@ -158,6 +158,26 @@
    "imageCredit": null
   },
   {
+   "id": 83300,
+   "year": 2000,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Koolhaas",
+   "body": "The 2000 Pritzker Architecture Prize goes to Rem Koolhaas, for buildings and books that rethought the modern city.",
+   "wiki": "https://en.wikipedia.org/wiki/Rem_Koolhaas",
+   "image": null,
+   "imageCredit": null,
+   "place": "rotterdam",
+   "people": [
+    "Rem_Koolhaas"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2000,
    "month": 7,
    "day": 2,
@@ -509,6 +529,29 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 83301,
+   "year": 2001,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Herzog and de Meuron",
+   "body": "The 2001 Pritzker Architecture Prize goes to Jacques Herzog and Pierre de Meuron, for buildings including Tate Modern in London.",
+   "wiki": "https://en.wikipedia.org/wiki/Jacques_Herzog",
+   "image": null,
+   "imageCredit": null,
+   "place": "basel",
+   "people": [
+    "Jacques_Herzog",
+    "Pierre_de_Meuron"
+   ],
+   "threads": [
+    20005
+   ],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2001,
@@ -986,6 +1029,26 @@
    "imageCredit": null
   },
   {
+   "id": 83302,
+   "year": 2002,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Murcutt",
+   "body": "The 2002 Pritzker Architecture Prize goes to Glenn Murcutt, for light, climate-wise houses in the Australian landscape.",
+   "wiki": "https://en.wikipedia.org/wiki/Glenn_Murcutt",
+   "image": null,
+   "imageCredit": null,
+   "place": "sydney",
+   "people": [
+    "Glenn_Murcutt"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2002,
    "month": 7,
    "day": 9,
@@ -1403,6 +1466,28 @@
    "imageCredit": null
   },
   {
+   "id": 83303,
+   "year": 2003,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Utzon",
+   "body": "The 2003 Pritzker Architecture Prize goes to Jørn Utzon, the architect of the Sydney Opera House.",
+   "wiki": "https://en.wikipedia.org/wiki/J%C3%B8rn_Utzon",
+   "image": null,
+   "imageCredit": null,
+   "place": "copenhagen",
+   "people": [
+    "Jørn_Utzon"
+   ],
+   "threads": [
+    2058
+   ],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2003,
    "month": 8,
    "day": 11,
@@ -1811,7 +1896,29 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": []
+   "threads": [
+    83299
+   ]
+  },
+  {
+   "id": 83304,
+   "year": 2004,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Hadid",
+   "body": "The 2004 Pritzker Architecture Prize goes to Zaha Hadid, the first woman to win the Pritzker.",
+   "wiki": "https://en.wikipedia.org/wiki/Zaha_Hadid_Architects",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Zaha_Hadid"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2004,
@@ -2272,6 +2379,26 @@
    ]
   },
   {
+   "id": 83305,
+   "year": 2005,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Mayne",
+   "body": "The 2005 Pritzker Architecture Prize goes to Thom Mayne, for bold, raw buildings by his firm Morphosis.",
+   "wiki": "https://en.wikipedia.org/wiki/Thom_Mayne",
+   "image": null,
+   "imageCredit": null,
+   "place": "la",
+   "people": [
+    "Thom_Mayne"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2005,
    "month": 7,
    "day": 2,
@@ -2682,6 +2809,26 @@
    "imageCredit": null
   },
   {
+   "id": 83306,
+   "year": 2006,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Mendes da Rocha",
+   "body": "The 2006 Pritzker Architecture Prize goes to Paulo Mendes da Rocha, for Brazilian buildings of raw concrete and social purpose.",
+   "wiki": "https://en.wikipedia.org/wiki/Paulo_Mendes_da_Rocha",
+   "image": null,
+   "imageCredit": null,
+   "place": "saopaulo",
+   "people": [
+    "Paulo_Mendes_da_Rocha"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2006,
    "month": 7,
    "day": 9,
@@ -2995,6 +3142,29 @@
    ],
    "threads": [],
    "art": true
+  },
+  {
+   "id": 83307,
+   "year": 2007,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Rogers",
+   "body": "The 2007 Pritzker Architecture Prize goes to Richard Rogers, co-designer of the Pompidou Centre and architect of the Lloyd's building.",
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Rogers",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Richard_Rogers"
+   ],
+   "threads": [
+    2098,
+    80099
+   ],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2007,
@@ -3420,7 +3590,29 @@
    "imageCredit": null,
    "place": "beijing",
    "people": [],
-   "threads": []
+   "threads": [
+    83301
+   ]
+  },
+  {
+   "id": 83308,
+   "year": 2008,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Nouvel",
+   "body": "The 2008 Pritzker Architecture Prize goes to Jean Nouvel, for buildings from the Arab World Institute in Paris onward.",
+   "wiki": "https://en.wikipedia.org/wiki/Jean_Nouvel",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Jean_Nouvel"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2008,
@@ -3868,6 +4060,26 @@
    "imageCredit": null
   },
   {
+   "id": 83309,
+   "year": 2009,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Zumthor",
+   "body": "The 2009 Pritzker Architecture Prize goes to Peter Zumthor, for buildings of great material care, including the Therme Vals.",
+   "wiki": "https://en.wikipedia.org/wiki/Peter_Zumthor",
+   "image": null,
+   "imageCredit": null,
+   "place": "haldenstein",
+   "people": [
+    "Peter_Zumthor"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2009,
    "month": 8,
    "day": 19,
@@ -4243,6 +4455,27 @@
    "threads": []
   },
   {
+   "id": 83310,
+   "year": 2010,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Sejima and Nishizawa",
+   "body": "The 2010 Pritzker Architecture Prize goes to Kazuyo Sejima and Ryue Nishizawa, the firm SANAA, for light, open buildings.",
+   "wiki": "https://en.wikipedia.org/wiki/Kazuyo_Sejima",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [
+    "Kazuyo_Sejima",
+    "Ryue_Nishizawa"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2010,
    "month": 10,
    "day": 6,
@@ -4577,6 +4810,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 83311,
+   "year": 2011,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Souto de Moura",
+   "body": "The 2011 Pritzker Architecture Prize goes to Eduardo Souto de Moura, for buildings including the Braga stadium carved from a quarry.",
+   "wiki": "https://en.wikipedia.org/wiki/Eduardo_Souto_de_Moura",
+   "image": null,
+   "imageCredit": null,
+   "place": "porto",
+   "people": [
+    "Eduardo_Souto_de_Moura"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2011,
@@ -4976,7 +5229,29 @@
    "imageCredit": null,
    "place": "baku",
    "people": [],
-   "threads": []
+   "threads": [
+    83304
+   ]
+  },
+  {
+   "id": 83312,
+   "year": 2012,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Wang Shu",
+   "body": "The 2012 Pritzker Architecture Prize goes to Wang Shu, the first Chinese citizen to win, for buildings made with recycled tiles and bricks.",
+   "wiki": "https://en.wikipedia.org/wiki/Wang_Shu",
+   "image": null,
+   "imageCredit": null,
+   "place": "hangzhou",
+   "people": [
+    "Wang_Shu"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2012,
@@ -5014,7 +5289,9 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": []
+   "threads": [
+    83298
+   ]
   },
   {
    "year": 2012,
@@ -5413,6 +5690,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 83313,
+   "year": 2013,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Ito",
+   "body": "The 2013 Pritzker Architecture Prize goes to Toyo Ito, for buildings including the Sendai Mediatheque.",
+   "wiki": "https://en.wikipedia.org/wiki/Toyo_Ito",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [
+    "Toyo_Ito"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2013,
@@ -5840,6 +6137,26 @@
    "imageCredit": null
   },
   {
+   "id": 83314,
+   "year": 2014,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Ban",
+   "body": "The 2014 Pritzker Architecture Prize goes to Shigeru Ban, for buildings including disaster shelters made of paper tubes.",
+   "wiki": "https://en.wikipedia.org/wiki/Shigeru_Ban",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [
+    "Shigeru_Ban"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2014,
    "month": 7,
    "day": 8,
@@ -6243,6 +6560,26 @@
    "place": "shanghai",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 83315,
+   "year": 2015,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Otto",
+   "body": "The 2015 Pritzker Architecture Prize goes to Frei Otto, for lightweight tent and cable-net structures; he died just before the announcement.",
+   "wiki": "https://en.wikipedia.org/wiki/Frei_Otto",
+   "image": null,
+   "imageCredit": null,
+   "place": "stuttgart",
+   "people": [
+    "Frei_Otto"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2015,
@@ -6650,7 +6987,9 @@
    "people": [
     "Zaha_Hadid"
    ],
-   "threads": [],
+   "threads": [
+    83304
+   ],
    "id": 20346,
    "position": "mid",
    "image": null,
@@ -6725,6 +7064,26 @@
      "url": "https://www.rnz.co.nz/news/world/307155/how-the-brexit-result-unfolded"
     }
    ]
+  },
+  {
+   "id": 83316,
+   "year": 2016,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Aravena",
+   "body": "The 2016 Pritzker Architecture Prize goes to Alejandro Aravena, for 'half a good house' social housing that families finish themselves.",
+   "wiki": "https://en.wikipedia.org/wiki/Alejandro_Aravena",
+   "image": null,
+   "imageCredit": null,
+   "place": "santiago",
+   "people": [
+    "Alejandro_Aravena"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2016,
@@ -7021,7 +7380,9 @@
    "imageCredit": null,
    "place": "hamburg",
    "people": [],
-   "threads": []
+   "threads": [
+    83301
+   ]
   },
   {
    "year": 2017,
@@ -7079,6 +7440,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 83317,
+   "year": 2017,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Aranda, Pigem and Vilalta",
+   "body": "The 2017 Pritzker Architecture Prize goes to Rafael Aranda, Carme Pigem and Ramon Vilalta, the Catalan firm RCR Arquitectes, for buildings rooted in place.",
+   "wiki": "https://en.wikipedia.org/wiki/Rafael_Aranda",
+   "image": null,
+   "imageCredit": null,
+   "place": "olot",
+   "people": [
+    "Rafael_Aranda",
+    "Carme_Pigem",
+    "Ramon_Vilalta"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2017,
@@ -7205,7 +7588,9 @@
    "imageCredit": null,
    "place": "abudhabi",
    "people": [],
-   "threads": []
+   "threads": [
+    83308
+   ]
   },
   {
    "year": 2017,
@@ -7509,6 +7894,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 83318,
+   "year": 2018,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Doshi",
+   "body": "The 2018 Pritzker Architecture Prize goes to Balkrishna Doshi, the first Indian laureate, for low-cost housing and buildings in India.",
+   "wiki": "https://en.wikipedia.org/wiki/Balkrishna_Doshi",
+   "image": null,
+   "imageCredit": null,
+   "place": "ahmedabad",
+   "people": [
+    "Balkrishna_Doshi"
+   ],
+   "threads": [
+    80093
+   ],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2018,
@@ -8000,6 +8407,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 83319,
+   "year": 2019,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Isozaki",
+   "body": "The 2019 Pritzker Architecture Prize goes to Arata Isozaki, for buildings that joined Japanese and Western ideas.",
+   "wiki": "https://en.wikipedia.org/wiki/Arata_Isozaki",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [
+    "Arata_Isozaki"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2019,
@@ -8506,6 +8933,27 @@
    "imageCredit": null
   },
   {
+   "id": 83320,
+   "year": 2020,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Farrell and McNamara",
+   "body": "The 2020 Pritzker Architecture Prize goes to Yvonne Farrell and Shelley McNamara, the founders of Grafton Architects.",
+   "wiki": "https://en.wikipedia.org/wiki/Yvonne_Farrell",
+   "image": null,
+   "imageCredit": null,
+   "place": "dublin",
+   "people": [
+    "Yvonne_Farrell",
+    "Shelley_McNamara"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2020,
    "month": 8,
    "day": 4,
@@ -8824,6 +9272,27 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 83321,
+   "year": 2021,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Lacaton and Vassal",
+   "body": "The 2021 Pritzker Architecture Prize goes to Anne Lacaton and Jean-Philippe Vassal, for transforming old housing blocks instead of demolishing them.",
+   "wiki": "https://en.wikipedia.org/wiki/Anne_Lacaton",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Anne_Lacaton",
+    "Jean-Philippe_Vassal"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2021,
@@ -9245,7 +9714,9 @@
    "people": [
     "Diébédo_Francis_Kéré"
    ],
-   "threads": [],
+   "threads": [
+    83321
+   ],
    "id": 20348,
    "position": "mid",
    "image": null,
@@ -9769,6 +10240,26 @@
    "imageCredit": null
   },
   {
+   "id": 83323,
+   "year": 2023,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Chipperfield",
+   "body": "The 2023 Pritzker Architecture Prize goes to David Chipperfield, for buildings including the restoration of the Neues Museum in Berlin.",
+   "wiki": "https://en.wikipedia.org/wiki/David_Chipperfield",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "David_Chipperfield"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2023,
    "month": 7,
    "day": 14,
@@ -10225,6 +10716,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 83324,
+   "year": 2024,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Yamamoto",
+   "body": "The 2024 Pritzker Architecture Prize goes to Riken Yamamoto, for housing that builds community.",
+   "wiki": "https://en.wikipedia.org/wiki/Riken_Yamamoto",
+   "image": null,
+   "imageCredit": null,
+   "place": "yokohama",
+   "people": [
+    "Riken_Yamamoto"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2024,
@@ -10704,6 +11215,26 @@
    "imageCredit": null
   },
   {
+   "id": 83325,
+   "year": 2025,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Liu Jiakun",
+   "body": "The 2025 Pritzker Architecture Prize goes to Liu Jiakun, for buildings in Chengdu that serve everyday life.",
+   "wiki": "https://en.wikipedia.org/wiki/Liu_Jiakun",
+   "image": null,
+   "imageCredit": null,
+   "place": "chengdu",
+   "people": [
+    "Liu_Jiakun"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "year": 2025,
    "month": 10,
    "day": 13,
@@ -10981,6 +11512,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 83326,
+   "year": 2026,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Radić",
+   "body": "The 2026 Pritzker Architecture Prize goes to Smiljan Radić, for buildings that are 'immediately recognizable, yet conceptually evasive'.",
+   "wiki": "https://en.wikipedia.org/wiki/Smiljan_Radi%C4%87",
+   "image": null,
+   "imageCredit": null,
+   "place": "santiago",
+   "people": [
+    "Smiljan_Radić"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "year": 2026,
@@ -13769,6 +14320,161 @@
    "name": "Michael Woodford",
    "desc": "Economics Nobel laureate (2026)",
    "wiki": "https://en.wikipedia.org/wiki/Michael_Woodford_(economist)"
+  },
+  "Rem_Koolhaas": {
+   "name": "Rem Koolhaas",
+   "desc": "Architect, Pritzker laureate (2000)",
+   "wiki": "https://en.wikipedia.org/wiki/Rem_Koolhaas"
+  },
+  "Jacques_Herzog": {
+   "name": "Jacques Herzog",
+   "desc": "Architect, Pritzker laureate (2001)",
+   "wiki": "https://en.wikipedia.org/wiki/Jacques_Herzog"
+  },
+  "Pierre_de_Meuron": {
+   "name": "Pierre de Meuron",
+   "desc": "Architect, Pritzker laureate (2001)",
+   "wiki": "https://en.wikipedia.org/wiki/Pierre_de_Meuron"
+  },
+  "Glenn_Murcutt": {
+   "name": "Glenn Murcutt",
+   "desc": "Architect, Pritzker laureate (2002)",
+   "wiki": "https://en.wikipedia.org/wiki/Glenn_Murcutt"
+  },
+  "Jørn_Utzon": {
+   "name": "Jørn Utzon",
+   "desc": "Danish architect of the Sydney Opera House",
+   "wiki": "https://en.wikipedia.org/wiki/Jørn_Utzon"
+  },
+  "Thom_Mayne": {
+   "name": "Thom Mayne",
+   "desc": "Architect, Pritzker laureate (2005)",
+   "wiki": "https://en.wikipedia.org/wiki/Thom_Mayne"
+  },
+  "Paulo_Mendes_da_Rocha": {
+   "name": "Paulo Mendes da Rocha",
+   "desc": "Architect, Pritzker laureate (2006)",
+   "wiki": "https://en.wikipedia.org/wiki/Paulo_Mendes_da_Rocha"
+  },
+  "Richard_Rogers": {
+   "name": "Richard Rogers",
+   "desc": "British architect",
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Rogers"
+  },
+  "Jean_Nouvel": {
+   "name": "Jean Nouvel",
+   "desc": "Architect, Pritzker laureate (2008)",
+   "wiki": "https://en.wikipedia.org/wiki/Jean_Nouvel"
+  },
+  "Peter_Zumthor": {
+   "name": "Peter Zumthor",
+   "desc": "Architect, Pritzker laureate (2009)",
+   "wiki": "https://en.wikipedia.org/wiki/Peter_Zumthor"
+  },
+  "Kazuyo_Sejima": {
+   "name": "Kazuyo Sejima",
+   "desc": "Architect, Pritzker laureate (2010)",
+   "wiki": "https://en.wikipedia.org/wiki/Kazuyo_Sejima"
+  },
+  "Ryue_Nishizawa": {
+   "name": "Ryue Nishizawa",
+   "desc": "Architect, Pritzker laureate (2010)",
+   "wiki": "https://en.wikipedia.org/wiki/Ryue_Nishizawa"
+  },
+  "Eduardo_Souto_de_Moura": {
+   "name": "Eduardo Souto de Moura",
+   "desc": "Architect, Pritzker laureate (2011)",
+   "wiki": "https://en.wikipedia.org/wiki/Eduardo_Souto_de_Moura"
+  },
+  "Wang_Shu": {
+   "name": "Wang Shu",
+   "desc": "Architect, Pritzker laureate (2012)",
+   "wiki": "https://en.wikipedia.org/wiki/Wang_Shu"
+  },
+  "Toyo_Ito": {
+   "name": "Toyo Ito",
+   "desc": "Architect, Pritzker laureate (2013)",
+   "wiki": "https://en.wikipedia.org/wiki/Toyo_Ito"
+  },
+  "Shigeru_Ban": {
+   "name": "Shigeru Ban",
+   "desc": "Architect, Pritzker laureate (2014)",
+   "wiki": "https://en.wikipedia.org/wiki/Shigeru_Ban"
+  },
+  "Frei_Otto": {
+   "name": "Frei Otto",
+   "desc": "Architect, Pritzker laureate (2015)",
+   "wiki": "https://en.wikipedia.org/wiki/Frei_Otto"
+  },
+  "Alejandro_Aravena": {
+   "name": "Alejandro Aravena",
+   "desc": "Architect, Pritzker laureate (2016)",
+   "wiki": "https://en.wikipedia.org/wiki/Alejandro_Aravena"
+  },
+  "Rafael_Aranda": {
+   "name": "Rafael Aranda",
+   "desc": "Architect, Pritzker laureate (2017)",
+   "wiki": "https://en.wikipedia.org/wiki/Rafael_Aranda"
+  },
+  "Carme_Pigem": {
+   "name": "Carme Pigem",
+   "desc": "Architect, Pritzker laureate (2017)",
+   "wiki": "https://en.wikipedia.org/wiki/Carme_Pigem"
+  },
+  "Ramon_Vilalta": {
+   "name": "Ramon Vilalta",
+   "desc": "Architect, Pritzker laureate (2017)",
+   "wiki": "https://en.wikipedia.org/wiki/Ramon_Vilalta"
+  },
+  "Balkrishna_Doshi": {
+   "name": "Balkrishna Doshi",
+   "desc": "Architect, Pritzker laureate (2018)",
+   "wiki": "https://en.wikipedia.org/wiki/Balkrishna_Doshi"
+  },
+  "Arata_Isozaki": {
+   "name": "Arata Isozaki",
+   "desc": "Architect, Pritzker laureate (2019)",
+   "wiki": "https://en.wikipedia.org/wiki/Arata_Isozaki"
+  },
+  "Yvonne_Farrell": {
+   "name": "Yvonne Farrell",
+   "desc": "Architect, Pritzker laureate (2020)",
+   "wiki": "https://en.wikipedia.org/wiki/Yvonne_Farrell"
+  },
+  "Shelley_McNamara": {
+   "name": "Shelley McNamara",
+   "desc": "Architect, Pritzker laureate (2020)",
+   "wiki": "https://en.wikipedia.org/wiki/Shelley_McNamara"
+  },
+  "Anne_Lacaton": {
+   "name": "Anne Lacaton",
+   "desc": "Architect, Pritzker laureate (2021)",
+   "wiki": "https://en.wikipedia.org/wiki/Anne_Lacaton"
+  },
+  "Jean-Philippe_Vassal": {
+   "name": "Jean-Philippe Vassal",
+   "desc": "Architect, Pritzker laureate (2021)",
+   "wiki": "https://en.wikipedia.org/wiki/Jean-Philippe_Vassal"
+  },
+  "David_Chipperfield": {
+   "name": "David Chipperfield",
+   "desc": "Architect, Pritzker laureate (2023)",
+   "wiki": "https://en.wikipedia.org/wiki/David_Chipperfield"
+  },
+  "Riken_Yamamoto": {
+   "name": "Riken Yamamoto",
+   "desc": "Architect, Pritzker laureate (2024)",
+   "wiki": "https://en.wikipedia.org/wiki/Riken_Yamamoto"
+  },
+  "Liu_Jiakun": {
+   "name": "Liu Jiakun",
+   "desc": "Architect, Pritzker laureate (2025)",
+   "wiki": "https://en.wikipedia.org/wiki/Liu_Jiakun"
+  },
+  "Smiljan_Radić": {
+   "name": "Smiljan Radić",
+   "desc": "Architect, Pritzker laureate (2026)",
+   "wiki": "https://en.wikipedia.org/wiki/Smiljan_Radi%C4%87"
   }
  },
  "places": {
@@ -15199,6 +15905,66 @@
    "country": "Cuba",
    "lat": 19.9,
    "lon": -75.15
+  },
+  "rotterdam": {
+   "name": "Rotterdam",
+   "country": "Netherlands",
+   "lat": 51.92,
+   "lon": 4.48
+  },
+  "basel": {
+   "name": "Basel",
+   "country": "Switzerland",
+   "lat": 47.56,
+   "lon": 7.59
+  },
+  "saopaulo": {
+   "name": "São Paulo",
+   "country": "Brazil",
+   "lat": -23.55,
+   "lon": -46.63
+  },
+  "haldenstein": {
+   "name": "Haldenstein",
+   "country": "Switzerland",
+   "lat": 46.88,
+   "lon": 9.52
+  },
+  "porto": {
+   "name": "Porto",
+   "country": "Portugal",
+   "lat": 41.15,
+   "lon": -8.61
+  },
+  "stuttgart": {
+   "name": "Stuttgart",
+   "country": "Germany",
+   "lat": 48.78,
+   "lon": 9.18
+  },
+  "olot": {
+   "name": "Olot",
+   "country": "Spain",
+   "lat": 42.18,
+   "lon": 2.49
+  },
+  "ahmedabad": {
+   "name": "Ahmedabad",
+   "country": "India",
+   "lat": 23.03,
+   "lon": 72.58
+  },
+  "dublin": {
+   "name": "Dublin",
+   "country": "Ireland",
+   "lat": 53.35,
+   "lon": -6.26
+  },
+  "chengdu": {
+   "name": "Chengdu",
+   "country": "China",
+   "lat": 30.57,
+   "lon": 104.07
   }
  }
 }

@@ -21134,6 +21134,28 @@
    ]
   },
   {
+   "id": 83279,
+   "year": 1979,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Johnson",
+   "body": "The 1979 Pritzker Architecture Prize goes to Philip Johnson, the first laureate, whose Glass House and work with Mies van der Rohe shaped American modernism.",
+   "wiki": "https://en.wikipedia.org/wiki/Philip_Johnson",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [
+    "Philip_Johnson"
+   ],
+   "threads": [
+    80091
+   ],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 2127,
    "year": 1979,
    "month": 7,
@@ -21745,6 +21767,26 @@
    "threads": [
     2105
    ]
+  },
+  {
+   "id": 83280,
+   "year": 1980,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Barragán",
+   "body": "The 1980 Pritzker Architecture Prize goes to Luis Barragán, for houses and gardens of bold colour, light and silence in Mexico.",
+   "wiki": "https://en.wikipedia.org/wiki/Luis_Barrag%C3%A1n",
+   "image": null,
+   "imageCredit": null,
+   "place": "mexicocity",
+   "people": [
+    "Luis_Barragán"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "id": 1014,
@@ -22368,6 +22410,26 @@
    "threads": [
     2085
    ]
+  },
+  {
+   "id": 83281,
+   "year": 1981,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Stirling",
+   "body": "The 1981 Pritzker Architecture Prize goes to James Stirling, for British buildings from the Leicester Engineering Building to the Staatsgalerie Stuttgart.",
+   "wiki": "https://en.wikipedia.org/wiki/James_Stirling_(architect)",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "James_Stirling_(architect)"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "id": 1035,
@@ -23042,6 +23104,26 @@
    ],
    "threads": [],
    "art": true
+  },
+  {
+   "id": 83282,
+   "year": 1982,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Roche",
+   "body": "The 1982 Pritzker Architecture Prize goes to Kevin Roche, for corporate and museum buildings including the Ford Foundation in New York.",
+   "wiki": "https://en.wikipedia.org/wiki/Kevin_Roche",
+   "image": null,
+   "imageCredit": null,
+   "place": "newhaven",
+   "people": [
+    "Kevin_Roche"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "id": 1055,
@@ -23723,6 +23805,26 @@
    ]
   },
   {
+   "id": 83283,
+   "year": 1983,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Pei",
+   "body": "The 1983 Pritzker Architecture Prize goes to I. M. Pei, who later designed the glass pyramid at the Louvre.",
+   "wiki": "https://en.wikipedia.org/wiki/I._M._Pei",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [
+    "I._M._Pei"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 1077,
    "year": 1983,
    "month": 7,
@@ -24339,6 +24441,26 @@
    "threads": [
     1044
    ]
+  },
+  {
+   "id": 83284,
+   "year": 1984,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Meier",
+   "body": "The 1984 Pritzker Architecture Prize goes to Richard Meier, for white, light-filled modern buildings, later including the Getty Center.",
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Meier",
+   "image": null,
+   "imageCredit": null,
+   "place": "newyork",
+   "people": [
+    "Richard_Meier"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "id": 111,
@@ -25144,6 +25266,26 @@
    "threads": []
   },
   {
+   "id": 83285,
+   "year": 1985,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Hollein",
+   "body": "The 1985 Pritzker Architecture Prize goes to Hans Hollein, for buildings and design in Vienna and beyond.",
+   "wiki": "https://en.wikipedia.org/wiki/Hans_Hollein",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [
+    "Hans_Hollein"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 14,
    "year": 1985,
    "month": 7,
@@ -25904,6 +26046,26 @@
    "threads": []
   },
   {
+   "id": 83286,
+   "year": 1986,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Böhm",
+   "body": "The 1986 Pritzker Architecture Prize goes to Gottfried Böhm, for sculptural concrete churches in post-war Germany.",
+   "wiki": "https://en.wikipedia.org/wiki/Gottfried_B%C3%B6hm",
+   "image": null,
+   "imageCredit": null,
+   "place": "cologne",
+   "people": [
+    "Gottfried_Böhm"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 220,
    "year": 1986,
    "month": 7,
@@ -26657,6 +26819,28 @@
    ]
   },
   {
+   "id": 83287,
+   "year": 1987,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Tange",
+   "body": "The 1987 Pritzker Architecture Prize goes to Kenzo Tange, the first Japanese laureate, designer of the Hiroshima Peace Memorial Park.",
+   "wiki": "https://en.wikipedia.org/wiki/Kenzo_Tange",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [
+    "Kenzo_Tange"
+   ],
+   "threads": [
+    5166
+   ],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 1098,
    "year": 1987,
    "month": 7,
@@ -27294,6 +27478,29 @@
    "threads": []
   },
   {
+   "id": 83288,
+   "year": 1988,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Niemeyer and Bunshaft",
+   "body": "The 1988 Pritzker Architecture Prize goes to Oscar Niemeyer and Gordon Bunshaft, for the curving buildings of Brasília, and glass towers such as Lever House.",
+   "wiki": "https://en.wikipedia.org/wiki/Oscar_Niemeyer",
+   "image": null,
+   "imageCredit": null,
+   "place": "rio",
+   "people": [
+    "Oscar_Niemeyer",
+    "Gordon_Bunshaft"
+   ],
+   "threads": [
+    5339
+   ],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 1116,
    "year": 1988,
    "month": 7,
@@ -27845,7 +28052,9 @@
    "people": [
     "I._M._Pei"
    ],
-   "threads": []
+   "threads": [
+    83283
+   ]
   },
   {
    "id": 1138,
@@ -28070,6 +28279,26 @@
    "threads": [
     1150
    ]
+  },
+  {
+   "id": 83289,
+   "year": 1989,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Gehry",
+   "body": "The 1989 Pritzker Architecture Prize goes to Frank Gehry, for buildings of bold, twisting forms, later including the Guggenheim Bilbao.",
+   "wiki": "https://en.wikipedia.org/wiki/Frank_Gehry",
+   "image": null,
+   "imageCredit": null,
+   "place": "la",
+   "people": [
+    "Frank_Gehry"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "id": 1144,
@@ -28635,6 +28864,26 @@
    ]
   },
   {
+   "id": 83290,
+   "year": 1990,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Rossi",
+   "body": "The 1990 Pritzker Architecture Prize goes to Aldo Rossi, for architecture built from the memory of cities.",
+   "wiki": "https://en.wikipedia.org/wiki/Aldo_Rossi",
+   "image": null,
+   "imageCredit": null,
+   "place": "milan",
+   "people": [
+    "Aldo_Rossi"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 2142,
    "year": 1990,
    "month": 7,
@@ -29154,6 +29403,26 @@
    "art": true
   },
   {
+   "id": 83291,
+   "year": 1991,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Venturi",
+   "body": "The 1991 Pritzker Architecture Prize goes to Robert Venturi, who challenged modernism with 'less is a bore'.",
+   "wiki": "https://en.wikipedia.org/wiki/Robert_Venturi",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [
+    "Robert_Venturi"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 2151,
    "year": 1991,
    "month": 7,
@@ -29648,6 +29917,26 @@
    "threads": []
   },
   {
+   "id": 83292,
+   "year": 1992,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Siza",
+   "body": "The 1992 Pritzker Architecture Prize goes to Álvaro Siza, for quiet, precise buildings in Portugal.",
+   "wiki": "https://en.wikipedia.org/wiki/%C3%81lvaro_Siza",
+   "image": null,
+   "imageCredit": null,
+   "place": "porto",
+   "people": [
+    "Álvaro_Siza"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 2165,
    "year": 1992,
    "month": 7,
@@ -30108,6 +30397,26 @@
    "threads": [
     2161
    ]
+  },
+  {
+   "id": 83293,
+   "year": 1993,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Maki",
+   "body": "The 1993 Pritzker Architecture Prize goes to Fumihiko Maki, for modern buildings joining East and West.",
+   "wiki": "https://en.wikipedia.org/wiki/Fumihiko_Maki",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [
+    "Fumihiko_Maki"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "id": 2177,
@@ -30684,6 +30993,26 @@
    "threads": []
   },
   {
+   "id": 83294,
+   "year": 1994,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for de Portzamparc",
+   "body": "The 1994 Pritzker Architecture Prize goes to Christian de Portzamparc, for the Cité de la Musique in Paris and other works.",
+   "wiki": "https://en.wikipedia.org/wiki/Christian_de_Portzamparc",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [
+    "Christian_de_Portzamparc"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 2189,
    "year": 1994,
    "month": 7,
@@ -31036,6 +31365,26 @@
    "threads": [
     2144
    ]
+  },
+  {
+   "id": 83295,
+   "year": 1995,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Ando",
+   "body": "The 1995 Pritzker Architecture Prize goes to Tadao Ando, a self-taught architect of concrete and light, including the Church of the Light.",
+   "wiki": "https://en.wikipedia.org/wiki/Tadao_Ando",
+   "image": null,
+   "imageCredit": null,
+   "place": "osaka",
+   "people": [
+    "Tadao_Ando"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
   },
   {
    "id": 2198,
@@ -31505,6 +31854,26 @@
    "form": "musical"
   },
   {
+   "id": 83296,
+   "year": 1996,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Moneo",
+   "body": "The 1996 Pritzker Architecture Prize goes to Rafael Moneo, for buildings including the National Museum of Roman Art in Mérida.",
+   "wiki": "https://en.wikipedia.org/wiki/Rafael_Moneo",
+   "image": null,
+   "imageCredit": null,
+   "place": "madrid",
+   "people": [
+    "Rafael_Moneo"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 2211,
    "year": 1996,
    "month": 7,
@@ -31945,6 +32314,26 @@
    ]
   },
   {
+   "id": 83297,
+   "year": 1997,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Fehn",
+   "body": "The 1997 Pritzker Architecture Prize goes to Sverre Fehn, for Nordic buildings rooted in landscape.",
+   "wiki": "https://en.wikipedia.org/wiki/Sverre_Fehn",
+   "image": null,
+   "imageCredit": null,
+   "place": "oslo",
+   "people": [
+    "Sverre_Fehn"
+   ],
+   "threads": [],
+   "aka": "pritzker architecture prize award"
+  },
+  {
    "id": 2224,
    "year": 1997,
    "month": 7,
@@ -32051,7 +32440,9 @@
    "people": [
     "Frank_Gehry"
    ],
-   "threads": []
+   "threads": [
+    83289
+   ]
   },
   {
    "id": 7126,
@@ -32411,6 +32802,28 @@
    "threads": [
     80095
    ]
+  },
+  {
+   "id": 83298,
+   "year": 1998,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Piano",
+   "body": "The 1998 Pritzker Architecture Prize goes to Renzo Piano, co-designer of the Pompidou Centre, later architect of the Shard.",
+   "wiki": "https://en.wikipedia.org/wiki/Renzo_Piano",
+   "image": null,
+   "imageCredit": null,
+   "place": "genoa",
+   "people": [
+    "Renzo_Piano"
+   ],
+   "threads": [
+    2098
+   ],
+   "aka": "pritzker architecture prize award"
   },
   {
    "id": 2234,
@@ -32922,6 +33335,28 @@
    ],
    "threads": [],
    "art": true
+  },
+  {
+   "id": 83299,
+   "year": 1999,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "A Pritzker for Foster",
+   "body": "The 1999 Pritzker Architecture Prize goes to Norman Foster, for high-tech buildings from Hong Kong to the Reichstag dome in Berlin.",
+   "wiki": "https://en.wikipedia.org/wiki/Norman_Foster",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [
+    "Norman_Foster"
+   ],
+   "threads": [
+    80098
+   ],
+   "aka": "pritzker architecture prize award"
   },
   {
    "id": 2252,
@@ -40133,6 +40568,96 @@
    "name": "Robert Mundell",
    "desc": "Economics Nobel laureate (1999)",
    "wiki": "https://en.wikipedia.org/wiki/Robert_Mundell"
+  },
+  "Philip_Johnson": {
+   "name": "Philip Johnson",
+   "desc": "Architect, Pritzker laureate (1979)",
+   "wiki": "https://en.wikipedia.org/wiki/Philip_Johnson"
+  },
+  "Luis_Barragán": {
+   "name": "Luis Barragán",
+   "desc": "Architect, Pritzker laureate (1980)",
+   "wiki": "https://en.wikipedia.org/wiki/Luis_Barrag%C3%A1n"
+  },
+  "James_Stirling_(architect)": {
+   "name": "James Stirling",
+   "desc": "Architect, Pritzker laureate (1981)",
+   "wiki": "https://en.wikipedia.org/wiki/James_Stirling_(architect)"
+  },
+  "Kevin_Roche": {
+   "name": "Kevin Roche",
+   "desc": "Architect, Pritzker laureate (1982)",
+   "wiki": "https://en.wikipedia.org/wiki/Kevin_Roche"
+  },
+  "Richard_Meier": {
+   "name": "Richard Meier",
+   "desc": "Architect, Pritzker laureate (1984)",
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Meier"
+  },
+  "Hans_Hollein": {
+   "name": "Hans Hollein",
+   "desc": "Architect, Pritzker laureate (1985)",
+   "wiki": "https://en.wikipedia.org/wiki/Hans_Hollein"
+  },
+  "Gottfried_Böhm": {
+   "name": "Gottfried Böhm",
+   "desc": "Architect, Pritzker laureate (1986)",
+   "wiki": "https://en.wikipedia.org/wiki/Gottfried_B%C3%B6hm"
+  },
+  "Kenzo_Tange": {
+   "name": "Kenzo Tange",
+   "desc": "Architect, Pritzker laureate (1987)",
+   "wiki": "https://en.wikipedia.org/wiki/Kenzo_Tange"
+  },
+  "Gordon_Bunshaft": {
+   "name": "Gordon Bunshaft",
+   "desc": "Architect, Pritzker laureate (1988)",
+   "wiki": "https://en.wikipedia.org/wiki/Gordon_Bunshaft"
+  },
+  "Aldo_Rossi": {
+   "name": "Aldo Rossi",
+   "desc": "Architect, Pritzker laureate (1990)",
+   "wiki": "https://en.wikipedia.org/wiki/Aldo_Rossi"
+  },
+  "Robert_Venturi": {
+   "name": "Robert Venturi",
+   "desc": "Architect, Pritzker laureate (1991)",
+   "wiki": "https://en.wikipedia.org/wiki/Robert_Venturi"
+  },
+  "Álvaro_Siza": {
+   "name": "Álvaro Siza",
+   "desc": "Architect, Pritzker laureate (1992)",
+   "wiki": "https://en.wikipedia.org/wiki/%C3%81lvaro_Siza"
+  },
+  "Fumihiko_Maki": {
+   "name": "Fumihiko Maki",
+   "desc": "Architect, Pritzker laureate (1993)",
+   "wiki": "https://en.wikipedia.org/wiki/Fumihiko_Maki"
+  },
+  "Christian_de_Portzamparc": {
+   "name": "Christian de Portzamparc",
+   "desc": "Architect, Pritzker laureate (1994)",
+   "wiki": "https://en.wikipedia.org/wiki/Christian_de_Portzamparc"
+  },
+  "Tadao_Ando": {
+   "name": "Tadao Ando",
+   "desc": "Architect, Pritzker laureate (1995)",
+   "wiki": "https://en.wikipedia.org/wiki/Tadao_Ando"
+  },
+  "Rafael_Moneo": {
+   "name": "Rafael Moneo",
+   "desc": "Architect, Pritzker laureate (1996)",
+   "wiki": "https://en.wikipedia.org/wiki/Rafael_Moneo"
+  },
+  "Sverre_Fehn": {
+   "name": "Sverre Fehn",
+   "desc": "Architect, Pritzker laureate (1997)",
+   "wiki": "https://en.wikipedia.org/wiki/Sverre_Fehn"
+  },
+  "Norman_Foster": {
+   "name": "Norman Foster",
+   "desc": "Architect, Pritzker laureate (1999)",
+   "wiki": "https://en.wikipedia.org/wiki/Norman_Foster"
   }
  },
  "places": {
@@ -42859,6 +43384,24 @@
    "country": "United States",
    "lat": 61.22,
    "lon": -149.9
+  },
+  "milan": {
+   "name": "Milan",
+   "country": "Italy",
+   "lat": 45.46,
+   "lon": 9.19
+  },
+  "porto": {
+   "name": "Porto",
+   "country": "Portugal",
+   "lat": 41.15,
+   "lon": -8.61
+  },
+  "genoa": {
+   "name": "Genoa",
+   "country": "Italy",
+   "lat": 44.41,
+   "lon": 8.93
   }
  }
 }
