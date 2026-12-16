@@ -6195,6 +6195,11 @@
 "diedPrec": 11,
 "julian": false
 },
+"Jim_Peebles": {
+"born": "1935-04-25",
+"bornPrec": 11,
+"julian": false
+},
 "Jimi_Hendrix": {
 "born": "1942-11-27",
 "bornPrec": 11,
@@ -6591,6 +6596,13 @@
 "John_M._Martinis": {
 "born": "1958-07-13",
 "bornPrec": 11,
+"julian": false
+},
+"John_Macleod_(physiologist)": {
+"born": "1876-09-06",
+"bornPrec": 11,
+"died": "1935-03-16",
+"diedPrec": 11,
 "julian": false
 },
 "John_Major": {
@@ -8470,6 +8482,11 @@
 "bornPrec": 11,
 "julian": false
 },
+"Michael_Levitt_(biophysicist)": {
+"born": "1947-05-09",
+"bornPrec": 11,
+"julian": false
+},
 "Michael_Phelps": {
 "born": "1985-06-30",
 "bornPrec": 11,
@@ -9056,6 +9073,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Nikolay_Basov": {
+"born": "1922-12-14",
+"bornPrec": 11,
+"died": "2001-07-01",
+"diedPrec": 11,
+"julian": false
+},
 "Nikolay_Semyonov": {
 "born": "1896-04-03",
 "bornPrec": 11,
@@ -9198,6 +9222,11 @@
 "bornPrec": 11,
 "died": "2020-05-21",
 "diedPrec": 11,
+"julian": false
+},
+"Oliver_Hart_(economist)": {
+"born": "1948-10-09",
+"bornPrec": 11,
 "julian": false
 },
 "Oliver_North": {
@@ -9628,6 +9657,13 @@
 "bornPrec": 11,
 "julian": false
 },
+"Paul_Sabatier_(chemist)": {
+"born": "1854-11-05",
+"bornPrec": 11,
+"died": "1941-08-14",
+"diedPrec": 11,
+"julian": false
+},
 "Paul_Samuelson": {
 "born": "1915-05-15",
 "bornPrec": 11,
@@ -9740,6 +9776,11 @@
 "bornPrec": 11,
 "died": "2024-04-08",
 "diedPrec": 11,
+"julian": false
+},
+"Peter_Howitt_(economist)": {
+"born": "1946-05-31",
+"bornPrec": 11,
 "julian": false
 },
 "Peter_J._Ratcliffe": {
@@ -10364,6 +10405,11 @@
 },
 "Richard_R._Schrock": {
 "born": "1945-01-04",
+"bornPrec": 11,
+"julian": false
+},
+"Richard_Robson_(chemist)": {
+"born": "1937-06-04",
 "bornPrec": 11,
 "julian": false
 },
@@ -12414,6 +12460,13 @@
 "Václav_Klaus": {
 "born": "1941-06-19",
 "bornPrec": 11,
+"julian": false
+},
+"W._Arthur_Lewis": {
+"born": "1915-01-23",
+"bornPrec": 11,
+"died": "1991-06-15",
+"diedPrec": 11,
 "julian": false
 },
 "W._B._Yeats": {
