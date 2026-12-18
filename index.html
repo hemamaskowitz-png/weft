@@ -177,6 +177,10 @@
   #helpBtn { width: 2.1rem; padding-left: 0; padding-right: 0; text-align: center; font-weight: 700; }
   #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: var(--bg); z-index: 20; font-family: 'Space Mono', monospace; letter-spacing: 0.15em; color: var(--bright); transition: opacity 0.4s; }
   #loading.off { opacity: 0; pointer-events: none; }
+.img-restricted { display: flex; flex-direction: column; gap: 0.45rem; align-items: flex-start; padding: 1.1rem 1.2rem; background: repeating-linear-gradient(135deg, #0b111d 0 10px, #0e1524 10px 20px); color: #a3b3cc; font-size: 0.8rem; line-height: 1.45; }
+  .img-restricted a { font-family: 'Space Mono', monospace; font-size: 0.7rem; color: #e8d9b0; text-decoration: none; border-bottom: 1px solid #e8d9b066; }
+  .img-restricted a:hover { border-color: #e8d9b0; }
+  #cImg .img-restricted { padding-right: 3.6rem; }
 </style>
 </head>
 <body>
@@ -558,6 +562,14 @@ window.WeftWho = (() => {
     return cv;
   }
 
+  // A panel in place of a picture that is under copyright, linking to it on Wikipedia.
+  function restrictedNote(href) {
+    const d = document.createElement('div'); d.className = 'img-restricted';
+    d.innerHTML = '<span>The picture for this moment is under copyright, so Weft can\u2019t show it here.</span>';
+    const a = document.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'See it on Wikipedia \u2192';
+    d.appendChild(a); return d;
+  }
+
   // ── Event pictures from Wikipedia ──
   // Uses Wikipedia's own "page image" for the article, at a standard size; falls back to the summary thumbnail as given.
   const imgCache = new Map();
@@ -574,6 +586,10 @@ window.WeftWho = (() => {
         if (pg && pg.thumbnail && pg.thumbnail.source) return {
           src: pg.thumbnail.source, credit: 'Image: Wikimedia Commons · author & licence',
           href: pg.pageimage ? 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(pg.pageimage) : null };
+        // No free picture: check whether the article's main picture exists but is under copyright (fair use on Wikipedia only).
+        const k = await getJSON(`https://en.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=name&pilicense=any&redirects=1&format=json&origin=*&titles=${encodeURIComponent(title)}`);
+        const pk = k.query && k.query.pages && Object.values(k.query.pages)[0];
+        if (pk && pk.pageimage) return { restricted: true, href: 'https://en.wikipedia.org/wiki/File:' + encodeURIComponent(pk.pageimage) };
       } catch (e) { /* offline or blocked */ }
       return null;
     })();
@@ -1160,7 +1176,7 @@ window.WeftWho = (() => {
   }
   function getLens() { return lensKey; }
 
-  return { share, shareButton, shareUrl, linkedEventId, onThisDay, openOnThisDay, mountOnThisDay, gensAll: gens, getGen, getGens, genSpan, genNote, genNotes, setGen, setGens, mountGen, inGen, spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, world, fmtEvDate, renderResponses, responseIds };
+  return { share, shareButton, shareUrl, linkedEventId, onThisDay, openOnThisDay, mountOnThisDay, gensAll: gens, getGen, getGens, genSpan, genNote, genNotes, setGen, setGens, mountGen, inGen, spans, futureEvents, openFuture, openFutureList, futureFor, futRow, threadInfo, threadLabel, openHoliday, holidaysFor, withLens, regionsOf, inLens, setLens, getLens, mountLens, lensLabel, renderSources, loadAll, search, mountSearch, init, renderChips, openPerson, openPlace, close, life, fmtDate, fmtPlace, image, restrictedNote, world, fmtEvDate, renderResponses, responseIds };
 })();
 </script>
 <!--/WEFT-WHO-->
@@ -1912,6 +1928,7 @@ function openCard(ev) {
   const im = document.getElementById('cImg'); im.innerHTML = ''; im.style.display = 'none';
   WeftWho.image(ev).then(pic => {
     if (!pic || currentFocusId !== ev.id) return;
+    if (pic.restricted) { im.appendChild(WeftWho.restrictedNote(pic.href)); im.style.display = 'block'; return; }
     const img = new Image(); img.alt = ev.title; img.src = pic.src;
     img.onload = () => { if (currentFocusId === ev.id) im.style.display = 'block'; };
     img.onerror = () => { im.style.display = 'none'; };
