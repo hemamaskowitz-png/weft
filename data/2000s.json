@@ -111,6 +111,44 @@
    "imageCredit": null
   },
   {
+   "id": 84700,
+   "year": 2000,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Montoya",
+   "body": "Juan Pablo Montoya wins the 2000 Indianapolis 500, as a rookie.",
+   "wiki": "https://en.wikipedia.org/wiki/2000_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Juan_Pablo_Montoya"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport triple crown"
+  },
+  {
+   "id": 84300,
+   "year": 2000,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Frank Biela, Tom Kristensen and Emanuele Pirro win the 2000 24 Hours of Le Mans for Audi, the start of Audi's era.",
+   "wiki": "https://en.wikipedia.org/wiki/2000_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "year": 2000,
    "month": 6,
    "day": 26,
@@ -176,6 +214,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84500,
+   "year": 2000,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "500cc champion: Roberts Jr.",
+   "body": "Kenny Roberts Jr. wins the 2000 500cc motorcycle world championship on a Suzuki.",
+   "wiki": "https://en.wikipedia.org/wiki/2000_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Kenny_Roberts_Jr."
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2000,
@@ -293,6 +351,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84100,
+   "year": 2000,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Schumacher",
+   "body": "Michael Schumacher wins the 2000 Formula One world championship with Ferrari, Ferrari's first drivers' title since Scheckter in 1979.",
+   "wiki": "https://en.wikipedia.org/wiki/2000_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "suzuka",
+   "people": [
+    "Michael_Schumacher"
+   ],
+   "threads": [
+    84079
+   ],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2000,
@@ -497,6 +577,28 @@
    "imageCredit": null
   },
   {
+   "id": 84831,
+   "year": 2001,
+   "month": 2,
+   "day": 18,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Dale Earnhardt Dies",
+   "body": "Seven-time NASCAR champion Dale Earnhardt is killed in a last-lap crash at the Daytona 500. NASCAR made head-and-neck restraints compulsory that year.",
+   "wiki": "https://en.wikipedia.org/wiki/Dale_Earnhardt",
+   "image": null,
+   "imageCredit": null,
+   "place": "daytona",
+   "people": [
+    "Dale_Earnhardt"
+   ],
+   "threads": [
+    84816
+   ],
+   "aka": "motor racing motorsport"
+  },
+  {
    "year": 2001,
    "month": 3,
    "day": 15,
@@ -531,6 +633,44 @@
    "imageCredit": null
   },
   {
+   "id": 84701,
+   "year": 2001,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Castroneves",
+   "body": "Hélio Castroneves wins the 2001 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2001_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Hélio_Castroneves"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84301,
+   "year": 2001,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Frank Biela, Tom Kristensen and Emanuele Pirro win the 2001 24 Hours of Le Mans for Audi.",
+   "wiki": "https://en.wikipedia.org/wiki/2001_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "id": 83301,
    "year": 2001,
    "month": 7,
@@ -552,6 +692,46 @@
     20005
    ],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84501,
+   "year": 2001,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "500cc champion: Rossi",
+   "body": "Valentino Rossi wins the 2001 500cc motorcycle world championship on a Honda: the last season of the 500cc two-strokes.",
+   "wiki": "https://en.wikipedia.org/wiki/2001_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Valentino_Rossi"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+  },
+  {
+   "id": 84101,
+   "year": 2001,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Schumacher",
+   "body": "Michael Schumacher wins the 2001 Formula One world championship with Ferrari, his fourth title.",
+   "wiki": "https://en.wikipedia.org/wiki/2001_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "budapest",
+   "people": [
+    "Michael_Schumacher"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2001,
@@ -591,7 +771,7 @@
    "wiki": "https://en.wikipedia.org/wiki/The_Falling_Man",
    "image": null,
    "imageCredit": null,
-   "place": "newyork",
+   "place": "nyc",
    "people": [],
    "threads": [
     20020
@@ -945,7 +1125,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Tribute_in_Light",
    "image": null,
    "imageCredit": null,
-   "place": "newyork",
+   "place": "nyc",
    "people": [],
    "threads": [
     20020
@@ -954,6 +1134,26 @@
    "respondsTo": [
     20020
    ]
+  },
+  {
+   "id": 84702,
+   "year": 2002,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Castroneves",
+   "body": "Hélio Castroneves wins the 2002 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2002_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Hélio_Castroneves"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "year": 2002,
@@ -990,6 +1190,24 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84302,
+   "year": 2002,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Frank Biela, Tom Kristensen and Emanuele Pirro win the 2002 24 Hours of Le Mans for Audi.",
+   "wiki": "https://en.wikipedia.org/wiki/2002_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 2002,
@@ -1049,6 +1267,26 @@
    "aka": "pritzker architecture prize award"
   },
   {
+   "id": 84502,
+   "year": 2002,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Rossi",
+   "body": "Valentino Rossi wins the 2002 MotoGP motorcycle world championship on a Honda: the first season of four-stroke MotoGP.",
+   "wiki": "https://en.wikipedia.org/wiki/2002_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Valentino_Rossi"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+  },
+  {
    "year": 2002,
    "month": 7,
    "day": 9,
@@ -1068,6 +1306,26 @@
    "imageCredit": null
   },
   {
+   "id": 84102,
+   "year": 2002,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Schumacher",
+   "body": "Michael Schumacher wins the 2002 Formula One world championship with Ferrari, with six races still to go.",
+   "wiki": "https://en.wikipedia.org/wiki/2002_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "magnycours",
+   "people": [
+    "Michael_Schumacher"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
+  },
+  {
    "id": 81015,
    "year": 2002,
    "month": 7,
@@ -1080,7 +1338,7 @@
    "wiki": "https://en.wikipedia.org/wiki/The_Rising_(album)",
    "image": null,
    "imageCredit": null,
-   "place": "newyork",
+   "place": "nyc",
    "people": [],
    "threads": [
     20020
@@ -1360,6 +1618,26 @@
    "imageCredit": null
   },
   {
+   "id": 84832,
+   "year": 2003,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The HANS Device",
+   "body": "The HANS head-and-neck restraint becomes compulsory in Formula One, part of a wider take-up across motor racing after Earnhardt's death.",
+   "wiki": "https://en.wikipedia.org/wiki/HANS_device",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [
+    84831
+   ],
+   "aka": "motor racing motorsport"
+  },
+  {
    "year": 2003,
    "month": 3,
    "day": 20,
@@ -1440,6 +1718,67 @@
    "imageCredit": null
   },
   {
+   "id": 84703,
+   "year": 2003,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Ferran",
+   "body": "Gil de Ferran wins the 2003 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2003_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84848,
+   "year": 2003,
+   "month": 6,
+   "day": 1,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Montoya Wins Monaco",
+   "body": "Juan Pablo Montoya wins the Monaco Grand Prix, three years after winning the Indianapolis 500 as a rookie, leaving only Le Mans between him and the Triple Crown.",
+   "wiki": "https://en.wikipedia.org/wiki/2003_Monaco_Grand_Prix",
+   "image": null,
+   "imageCredit": null,
+   "place": "monaco",
+   "people": [
+    "Juan_Pablo_Montoya"
+   ],
+   "threads": [
+    84700,
+    84847
+   ],
+   "aka": "triple crown monaco montoya"
+  },
+  {
+   "id": 84303,
+   "year": 2003,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Bentley wins",
+   "body": "Tom Kristensen, Rinaldo Capello and Guy Smith win the 2003 24 Hours of Le Mans for Bentley, Bentley's first win since 1930.",
+   "wiki": "https://en.wikipedia.org/wiki/2003_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [
+    84230
+   ],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "year": 2003,
    "month": 7,
    "day": 1,
@@ -1486,6 +1825,26 @@
     2058
    ],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84503,
+   "year": 2003,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Rossi",
+   "body": "Valentino Rossi wins the 2003 MotoGP motorcycle world championship on a Honda.",
+   "wiki": "https://en.wikipedia.org/wiki/2003_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Valentino_Rossi"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2003,
@@ -1542,6 +1901,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84103,
+   "year": 2003,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Schumacher",
+   "body": "Michael Schumacher wins the 2003 Formula One world championship with Ferrari, a sixth title, passing Fangio's record of five.",
+   "wiki": "https://en.wikipedia.org/wiki/2003_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "suzuka",
+   "people": [
+    "Michael_Schumacher"
+   ],
+   "threads": [
+    84057
+   ],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2003,
@@ -1803,6 +2184,24 @@
    "imageCredit": null
   },
   {
+   "id": 84833,
+   "year": 2004,
+   "month": 4,
+   "day": 4,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The First Bahrain Grand Prix",
+   "body": "Bahrain hosts the first Formula One race in Western Asia, the start of a shift of Grands Prix towards the Gulf and Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/2004_Bahrain_Grand_Prix",
+   "image": null,
+   "imageCredit": null,
+   "place": "sakhir",
+   "people": [],
+   "threads": [],
+   "aka": "motor racing motorsport"
+  },
+  {
    "year": 2004,
    "month": 4,
    "day": 28,
@@ -1854,12 +2253,48 @@
    "wiki": "https://en.wikipedia.org/wiki/The_Last_One_(Friends)",
    "image": null,
    "imageCredit": null,
-   "place": "newyork",
+   "place": "nyc",
    "people": [],
    "threads": [
     81001
    ],
    "aka": "tv television sitcom finale"
+  },
+  {
+   "id": 84704,
+   "year": 2004,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Rice",
+   "body": "Buddy Rice wins the 2004 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2004_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84304,
+   "year": 2004,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Seiji Ara, Rinaldo Capello and Tom Kristensen win the 2004 24 Hours of Le Mans for Audi.",
+   "wiki": "https://en.wikipedia.org/wiki/2004_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 2004,
@@ -1921,6 +2356,26 @@
    "aka": "pritzker architecture prize award"
   },
   {
+   "id": 84504,
+   "year": 2004,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Rossi",
+   "body": "Valentino Rossi wins the 2004 MotoGP motorcycle world championship on a Yamaha: Rossi wins after switching from Honda to a struggling Yamaha.",
+   "wiki": "https://en.wikipedia.org/wiki/2004_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Valentino_Rossi"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+  },
+  {
    "year": 2004,
    "month": 8,
    "day": 13,
@@ -1936,6 +2391,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84104,
+   "year": 2004,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Schumacher",
+   "body": "Michael Schumacher wins the 2004 Formula One world championship with Ferrari, a record seventh title.",
+   "wiki": "https://en.wikipedia.org/wiki/2004_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "spa",
+   "people": [
+    "Michael_Schumacher"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2004,
@@ -1997,6 +2472,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84834,
+   "year": 2004,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Red Bull Buys a Team",
+   "body": "The energy drinks company Red Bull buys the Jaguar Formula One team, creating Red Bull Racing.",
+   "wiki": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+   "image": null,
+   "imageCredit": null,
+   "place": "miltonkeynes",
+   "people": [],
+   "threads": [
+    1335
+   ],
+   "aka": "motor racing motorsport"
   },
   {
    "year": 2004,
@@ -2286,7 +2781,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Extremely_Loud_%26_Incredibly_Close",
    "image": null,
    "imageCredit": null,
-   "place": "newyork",
+   "place": "nyc",
    "people": [],
    "threads": [
     20020
@@ -2331,6 +2826,44 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84705,
+   "year": 2005,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Wheldon",
+   "body": "Dan Wheldon wins the 2005 Indianapolis 500, in the year Danica Patrick became the first woman to lead the race.",
+   "wiki": "https://en.wikipedia.org/wiki/2005_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Dan_Wheldon"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84305,
+   "year": 2005,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Tom Kristensen, JJ Lehto and Marco Werner win the 2005 24 Hours of Le Mans for Audi.",
+   "wiki": "https://en.wikipedia.org/wiki/2005_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 2005,
@@ -2397,6 +2930,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84505,
+   "year": 2005,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Rossi",
+   "body": "Valentino Rossi wins the 2005 MotoGP motorcycle world championship on a Yamaha.",
+   "wiki": "https://en.wikipedia.org/wiki/2005_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Valentino_Rossi"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2005,
@@ -2477,6 +3030,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84105,
+   "year": 2005,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Alonso",
+   "body": "Fernando Alonso wins the 2005 Formula One world championship with Renault, Spain's first champion and, at 24, the youngest yet.",
+   "wiki": "https://en.wikipedia.org/wiki/2005_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "saopaulo",
+   "people": [
+    "Fernando_Alonso"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2005,
@@ -2723,6 +3296,24 @@
    "imageCredit": null
   },
   {
+   "id": 84706,
+   "year": 2006,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Hornish Jr.",
+   "body": "Sam Hornish Jr. wins the 2006 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2006_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "id": 80112,
    "year": 2006,
    "month": 5,
@@ -2757,6 +3348,24 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84306,
+   "year": 2006,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Frank Biela, Emanuele Pirro and Marco Werner win the 2006 24 Hours of Le Mans for Audi, the first diesel-powered winner.",
+   "wiki": "https://en.wikipedia.org/wiki/2006_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 2006,
@@ -2827,6 +3436,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84506,
+   "year": 2006,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Hayden",
+   "body": "Nicky Hayden wins the 2006 MotoGP motorcycle world championship on a Honda.",
+   "wiki": "https://en.wikipedia.org/wiki/2006_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Nicky_Hayden"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2006,
@@ -2935,6 +3564,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84106,
+   "year": 2006,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Alonso",
+   "body": "Fernando Alonso wins the 2006 Formula One world championship with Renault, beating Schumacher in his last season before his first retirement.",
+   "wiki": "https://en.wikipedia.org/wiki/2006_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "saopaulo",
+   "people": [
+    "Fernando_Alonso"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2006,
@@ -3098,6 +3747,44 @@
    "imageCredit": null
   },
   {
+   "id": 84707,
+   "year": 2007,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Franchitti",
+   "body": "Dario Franchitti wins the 2007 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2007_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Dario_Franchitti"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84307,
+   "year": 2007,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Frank Biela, Emanuele Pirro and Marco Werner win the 2007 24 Hours of Le Mans for Audi.",
+   "wiki": "https://en.wikipedia.org/wiki/2007_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "year": 2007,
    "month": 7,
    "day": 1,
@@ -3165,6 +3852,26 @@
     80099
    ],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84507,
+   "year": 2007,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Stoner",
+   "body": "Casey Stoner wins the 2007 MotoGP motorcycle world championship on a Ducati: Ducati's first title.",
+   "wiki": "https://en.wikipedia.org/wiki/2007_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Casey_Stoner"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2007,
@@ -3239,6 +3946,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84107,
+   "year": 2007,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Räikkönen",
+   "body": "Kimi Räikkönen wins the 2007 Formula One world championship with Ferrari, by one point, coming from seventeen points behind with two races left.",
+   "wiki": "https://en.wikipedia.org/wiki/2007_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "saopaulo",
+   "people": [
+    "Kimi_Räikkönen"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "id": 82107,
@@ -3458,6 +4185,28 @@
    "imageCredit": null
   },
   {
+   "id": 84835,
+   "year": 2008,
+   "month": 4,
+   "day": 20,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Danica Patrick Wins",
+   "body": "Danica Patrick wins the Indy Japan 300 at Motegi, the first woman to win a top-level IndyCar race.",
+   "wiki": "https://en.wikipedia.org/wiki/2008_Indy_Japan_300",
+   "image": null,
+   "imageCredit": null,
+   "place": "motegi",
+   "people": [
+    "Danica_Patrick"
+   ],
+   "threads": [
+    84822
+   ],
+   "aka": "motor racing motorsport"
+  },
+  {
    "year": 2008,
    "month": 5,
    "day": 2,
@@ -3509,6 +4258,44 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84708,
+   "year": 2008,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Dixon",
+   "body": "Scott Dixon wins the 2008 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2008_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Scott_Dixon"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84308,
+   "year": 2008,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Rinaldo Capello, Tom Kristensen and Allan McNish win the 2008 24 Hours of Le Mans for Audi.",
+   "wiki": "https://en.wikipedia.org/wiki/2008_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 2008,
@@ -3615,6 +4402,26 @@
    "aka": "pritzker architecture prize award"
   },
   {
+   "id": 84508,
+   "year": 2008,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Rossi",
+   "body": "Valentino Rossi wins the 2008 MotoGP motorcycle world championship on a Yamaha.",
+   "wiki": "https://en.wikipedia.org/wiki/2008_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Valentino_Rossi"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+  },
+  {
    "year": 2008,
    "month": 8,
    "day": 8,
@@ -3706,6 +4513,24 @@
    ]
   },
   {
+   "id": 84836,
+   "year": 2008,
+   "month": 9,
+   "day": 28,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The First Night Race",
+   "body": "Singapore hosts Formula One's first night race. A year later it emerged that Nelson Piquet Jr. had crashed on purpose on team orders to help his teammate win.",
+   "wiki": "https://en.wikipedia.org/wiki/2008_Singapore_Grand_Prix",
+   "image": null,
+   "imageCredit": null,
+   "place": "singapore",
+   "people": [],
+   "threads": [],
+   "aka": "motor racing motorsport"
+  },
+  {
    "year": 2008,
    "month": 10,
    "day": 31,
@@ -3725,6 +4550,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84108,
+   "year": 2008,
+   "month": 11,
+   "day": 2,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Hamilton",
+   "body": "Lewis Hamilton wins the 2008 Formula One world championship with McLaren, the first Black world champion, decided by a pass at the last corner of the last lap in Brazil.",
+   "wiki": "https://en.wikipedia.org/wiki/2008_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "saopaulo",
+   "people": [
+    "Lewis_Hamilton"
+   ],
+   "threads": [
+    84817
+   ],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2008,
@@ -3952,6 +4799,26 @@
    "imageCredit": null
   },
   {
+   "id": 84709,
+   "year": 2009,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Castroneves",
+   "body": "Hélio Castroneves wins the 2009 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2009_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Hélio_Castroneves"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "year": 2009,
    "month": 5,
    "day": 17,
@@ -4041,6 +4908,24 @@
    "imageCredit": null
   },
   {
+   "id": 84309,
+   "year": 2009,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Peugeot wins",
+   "body": "David Brabham, Marc Gené and Alexander Wurz win the 2009 24 Hours of Le Mans for Peugeot.",
+   "wiki": "https://en.wikipedia.org/wiki/2009_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "year": 2009,
    "month": 6,
    "day": 25,
@@ -4078,6 +4963,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84509,
+   "year": 2009,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Rossi",
+   "body": "Valentino Rossi wins the 2009 MotoGP motorcycle world championship on a Yamaha.",
+   "wiki": "https://en.wikipedia.org/wiki/2009_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Valentino_Rossi"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2009,
@@ -4122,6 +5027,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84109,
+   "year": 2009,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Button",
+   "body": "Jenson Button wins the 2009 Formula One world championship with Brawn, for a team that had been rescued from closure months before the season.",
+   "wiki": "https://en.wikipedia.org/wiki/2009_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "saopaulo",
+   "people": [
+    "Jenson_Button"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2009,
@@ -4419,6 +5344,26 @@
    "imageCredit": null
   },
   {
+   "id": 84710,
+   "year": 2010,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Franchitti",
+   "body": "Dario Franchitti wins the 2010 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2010_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Dario_Franchitti"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "year": 2010,
    "month": 6,
    "day": 11,
@@ -4436,6 +5381,24 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84310,
+   "year": 2010,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Timo Bernhard, Romain Dumas and Mike Rockenfeller win the 2010 24 Hours of Le Mans for Audi.",
+   "wiki": "https://en.wikipedia.org/wiki/2010_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 80114,
@@ -4474,6 +5437,52 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84510,
+   "year": 2010,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Lorenzo",
+   "body": "Jorge Lorenzo wins the 2010 MotoGP motorcycle world championship on a Yamaha.",
+   "wiki": "https://en.wikipedia.org/wiki/2010_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Jorge_Lorenzo"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+  },
+  {
+   "id": 84837,
+   "year": 2010,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "film",
+   "position": "mid",
+   "title": "Senna",
+   "body": "Asif Kapadia's documentary tells Ayrton Senna's life using only archive footage.",
+   "wiki": "https://en.wikipedia.org/wiki/Senna_(film)",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Ayrton_Senna"
+   ],
+   "threads": [
+    2186
+   ],
+   "aka": "motor racing motorsport",
+   "art": true,
+   "respondsTo": [
+    2186
+   ]
   },
   {
    "year": 2010,
@@ -4531,6 +5540,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84110,
+   "year": 2010,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Vettel",
+   "body": "Sebastian Vettel wins the 2010 Formula One world championship with Red Bull, Red Bull's first title, and at 23 the youngest champion yet.",
+   "wiki": "https://en.wikipedia.org/wiki/2010_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "abudhabi",
+   "people": [
+    "Sebastian_Vettel"
+   ],
+   "threads": [
+    84834
+   ],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2010,
@@ -4812,6 +5843,44 @@
    "imageCredit": null
   },
   {
+   "id": 84711,
+   "year": 2011,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Wheldon",
+   "body": "Dan Wheldon wins the 2011 Indianapolis 500, on the last lap, after the leader crashed in the final corner.",
+   "wiki": "https://en.wikipedia.org/wiki/2011_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Dan_Wheldon"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84311,
+   "year": 2011,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Marcel Fässler, André Lotterer and Benoît Tréluyer win the 2011 24 Hours of Le Mans for Audi.",
+   "wiki": "https://en.wikipedia.org/wiki/2011_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "id": 83311,
    "year": 2011,
    "month": 7,
@@ -4830,6 +5899,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84511,
+   "year": 2011,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Stoner",
+   "body": "Casey Stoner wins the 2011 MotoGP motorcycle world championship on a Honda.",
+   "wiki": "https://en.wikipedia.org/wiki/2011_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Casey_Stoner"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2011,
@@ -4899,7 +5988,7 @@
    "wiki": "https://en.wikipedia.org/wiki/National_September_11_Memorial_%26_Museum",
    "image": null,
    "imageCredit": null,
-   "place": "newyork",
+   "place": "nyc",
    "people": [],
    "threads": [
     20020
@@ -4945,6 +6034,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84111,
+   "year": 2011,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Vettel",
+   "body": "Sebastian Vettel wins the 2011 Formula One world championship with Red Bull, his second title.",
+   "wiki": "https://en.wikipedia.org/wiki/2011_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "suzuka",
+   "people": [
+    "Sebastian_Vettel"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2011,
@@ -5234,6 +6343,44 @@
    ]
   },
   {
+   "id": 84712,
+   "year": 2012,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Franchitti",
+   "body": "Dario Franchitti wins the 2012 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2012_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Dario_Franchitti"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84312,
+   "year": 2012,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Marcel Fässler, André Lotterer and Benoît Tréluyer win the 2012 24 Hours of Le Mans for Audi, the first hybrid winner.",
+   "wiki": "https://en.wikipedia.org/wiki/2012_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "id": 83312,
    "year": 2012,
    "month": 7,
@@ -5252,6 +6399,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84512,
+   "year": 2012,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Lorenzo",
+   "body": "Jorge Lorenzo wins the 2012 MotoGP motorcycle world championship on a Yamaha.",
+   "wiki": "https://en.wikipedia.org/wiki/2012_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Jorge_Lorenzo"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2012,
@@ -5438,6 +6605,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84112,
+   "year": 2012,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Vettel",
+   "body": "Sebastian Vettel wins the 2012 Formula One world championship with Red Bull, his third title, by three points.",
+   "wiki": "https://en.wikipedia.org/wiki/2012_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "saopaulo",
+   "people": [
+    "Sebastian_Vettel"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "id": 82112,
@@ -5654,6 +6841,26 @@
    "imageCredit": null
   },
   {
+   "id": 84713,
+   "year": 2013,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Kanaan",
+   "body": "Tony Kanaan wins the 2013 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2013_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Tony_Kanaan"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "year": 2013,
    "month": 5,
    "day": 28,
@@ -5692,6 +6899,24 @@
    "imageCredit": null
   },
   {
+   "id": 84313,
+   "year": 2013,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Tom Kristensen, Loïc Duval and Allan McNish win the 2013 24 Hours of Le Mans for Audi, Kristensen's record ninth win.",
+   "wiki": "https://en.wikipedia.org/wiki/2013_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "id": 83313,
    "year": 2013,
    "month": 7,
@@ -5710,6 +6935,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84513,
+   "year": 2013,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Márquez",
+   "body": "Marc Márquez wins the 2013 MotoGP motorcycle world championship on a Honda: Márquez, the youngest premier-class champion, in his rookie season.",
+   "wiki": "https://en.wikipedia.org/wiki/2013_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Marc_Márquez"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2013,
@@ -5754,6 +6999,33 @@
    "imageCredit": null
   },
   {
+   "id": 84838,
+   "year": 2013,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "film",
+   "position": "mid",
+   "title": "Rush",
+   "body": "Ron Howard's film dramatises the 1976 title fight between James Hunt and Niki Lauda.",
+   "wiki": "https://en.wikipedia.org/wiki/Rush_(2013_film)",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Niki_Lauda",
+    "James_Hunt"
+   ],
+   "threads": [
+    84821
+   ],
+   "aka": "motor racing motorsport",
+   "art": true,
+   "respondsTo": [
+    84821
+   ]
+  },
+  {
    "year": 2013,
    "month": 9,
    "day": 21,
@@ -5794,6 +7066,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84113,
+   "year": 2013,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Vettel",
+   "body": "Sebastian Vettel wins the 2013 Formula One world championship with Red Bull, a fourth title, at the Indian Grand Prix.",
+   "wiki": "https://en.wikipedia.org/wiki/2013_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "delhi",
+   "people": [
+    "Sebastian_Vettel"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2013,
@@ -6017,6 +7309,24 @@
    "imageCredit": null
   },
   {
+   "id": 84839,
+   "year": 2014,
+   "month": 3,
+   "day": 16,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Turbo-Hybrid Era",
+   "body": "Formula One switches to 1.6-litre turbocharged engines with powerful hybrid systems that recover energy from braking and exhaust heat.",
+   "wiki": "https://en.wikipedia.org/wiki/Formula_One_engines",
+   "image": null,
+   "imageCredit": null,
+   "place": "melbourne",
+   "people": [],
+   "threads": [],
+   "aka": "motor racing motorsport"
+  },
+  {
    "year": 2014,
    "month": 3,
    "day": 18,
@@ -6075,6 +7385,24 @@
    "imageCredit": null
   },
   {
+   "id": 84714,
+   "year": 2014,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Hunter-Reay",
+   "body": "Ryan Hunter-Reay wins the 2014 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2014_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "year": 2014,
    "month": 5,
    "day": 26,
@@ -6092,6 +7420,24 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84314,
+   "year": 2014,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Audi wins",
+   "body": "Marcel Fässler, André Lotterer and Benoît Tréluyer win the 2014 24 Hours of Le Mans for Audi.",
+   "wiki": "https://en.wikipedia.org/wiki/2014_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 2014,
@@ -6155,6 +7501,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84514,
+   "year": 2014,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Márquez",
+   "body": "Marc Márquez wins the 2014 MotoGP motorcycle world championship on a Honda.",
+   "wiki": "https://en.wikipedia.org/wiki/2014_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Marc_Márquez"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2014,
@@ -6229,6 +7595,26 @@
    "imageCredit": null
   },
   {
+   "id": 84840,
+   "year": 2014,
+   "month": 9,
+   "day": 13,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The First Formula E Race",
+   "body": "The first race for the all-electric Formula E series is run on the streets of Beijing.",
+   "wiki": "https://en.wikipedia.org/wiki/2014_Beijing_ePrix",
+   "image": null,
+   "imageCredit": null,
+   "place": "beijing",
+   "people": [],
+   "threads": [
+    84839
+   ],
+   "aka": "motor racing motorsport"
+  },
+  {
    "year": 2014,
    "month": 9,
    "day": 18,
@@ -6285,6 +7671,26 @@
    "imageCredit": null
   },
   {
+   "id": 84841,
+   "year": 2014,
+   "month": 10,
+   "day": 5,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Bianchi's Crash",
+   "body": "Jules Bianchi's car slides off at Suzuka in the rain and hits a recovery vehicle. He died of his injuries in July 2015, the first Formula One driver to die from a race crash since Senna.",
+   "wiki": "https://en.wikipedia.org/wiki/Jules_Bianchi",
+   "image": null,
+   "imageCredit": null,
+   "place": "suzuka",
+   "people": [
+    "Jules_Bianchi"
+   ],
+   "threads": [],
+   "aka": "motor racing motorsport"
+  },
+  {
    "year": 2014,
    "month": 10,
    "day": 10,
@@ -6319,7 +7725,7 @@
    "wiki": "https://en.wikipedia.org/wiki/One_World_Trade_Center",
    "image": null,
    "imageCredit": null,
-   "place": "newyork",
+   "place": "nyc",
    "people": [],
    "threads": [
     2051,
@@ -6342,6 +7748,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84114,
+   "year": 2014,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Hamilton",
+   "body": "Lewis Hamilton wins the 2014 Formula One world championship with Mercedes, the first title of the turbo-hybrid era.",
+   "wiki": "https://en.wikipedia.org/wiki/2014_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "abudhabi",
+   "people": [
+    "Lewis_Hamilton"
+   ],
+   "threads": [
+    84839
+   ],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "id": 82114,
@@ -6526,6 +7954,44 @@
    "imageCredit": null
   },
   {
+   "id": 84715,
+   "year": 2015,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Montoya",
+   "body": "Juan Pablo Montoya wins the 2015 Indianapolis 500, fifteen years after his first win.",
+   "wiki": "https://en.wikipedia.org/wiki/2015_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Juan_Pablo_Montoya"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport triple crown"
+  },
+  {
+   "id": 84315,
+   "year": 2015,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Porsche wins",
+   "body": "Nico Hülkenberg, Nick Tandy and Earl Bamber win the 2015 24 Hours of Le Mans for Porsche, a serving F1 driver winning on his debut.",
+   "wiki": "https://en.wikipedia.org/wiki/2015_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "year": 2015,
    "month": 6,
    "day": 26,
@@ -6580,6 +8046,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84515,
+   "year": 2015,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Lorenzo",
+   "body": "Jorge Lorenzo wins the 2015 MotoGP motorcycle world championship on a Yamaha.",
+   "wiki": "https://en.wikipedia.org/wiki/2015_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Jorge_Lorenzo"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2015,
@@ -6756,6 +8242,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84115,
+   "year": 2015,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Hamilton",
+   "body": "Lewis Hamilton wins the 2015 Formula One world championship with Mercedes, his third title.",
+   "wiki": "https://en.wikipedia.org/wiki/2015_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "austin",
+   "people": [
+    "Lewis_Hamilton"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2015,
@@ -7013,6 +8519,26 @@
    "imageCredit": null
   },
   {
+   "id": 84716,
+   "year": 2016,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Rossi",
+   "body": "Alexander Rossi wins the 2016 Indianapolis 500, at the 100th race, as a rookie.",
+   "wiki": "https://en.wikipedia.org/wiki/2016_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Alexander_Rossi"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "year": 2016,
    "month": 6,
    "day": 3,
@@ -7030,6 +8556,24 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84316,
+   "year": 2016,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Porsche wins",
+   "body": "Romain Dumas, Neel Jani and Marc Lieb win the 2016 24 Hours of Le Mans for Porsche, after the leading Toyota stopped on the final lap.",
+   "wiki": "https://en.wikipedia.org/wiki/2016_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 2016,
@@ -7084,6 +8628,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84516,
+   "year": 2016,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Márquez",
+   "body": "Marc Márquez wins the 2016 MotoGP motorcycle world championship on a Honda.",
+   "wiki": "https://en.wikipedia.org/wiki/2016_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Marc_Márquez"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2016,
@@ -7238,6 +8802,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84116,
+   "year": 2016,
+   "month": 11,
+   "day": 27,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Rosberg",
+   "body": "Nico Rosberg wins the 2016 Formula One world championship with Mercedes, the son of 1982 champion Keke Rosberg; he retired five days later.",
+   "wiki": "https://en.wikipedia.org/wiki/2016_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "abudhabi",
+   "people": [
+    "Nico_Rosberg"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "id": 82116,
@@ -7425,6 +9009,48 @@
    "imageCredit": null
   },
   {
+   "id": 84717,
+   "year": 2017,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Sato",
+   "body": "Takuma Sato wins the 2017 Indianapolis 500, the first Japanese winner.",
+   "wiki": "https://en.wikipedia.org/wiki/2017_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Takuma_Sato"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84849,
+   "year": 2017,
+   "month": 5,
+   "day": 28,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Alonso Skips Monaco for Indianapolis",
+   "body": "Two-time Monaco winner Fernando Alonso misses the Monaco Grand Prix to race the Indianapolis 500 instead, chasing the Triple Crown. He leads laps on his debut until his engine fails.",
+   "wiki": "https://en.wikipedia.org/wiki/Fernando_Alonso",
+   "image": null,
+   "imageCredit": null,
+   "place": "indianapolis",
+   "people": [
+    "Fernando_Alonso"
+   ],
+   "threads": [
+    84847
+   ],
+   "aka": "triple crown alonso indy indianapolis 500"
+  },
+  {
    "year": 2017,
    "month": 6,
    "day": 14,
@@ -7440,6 +9066,24 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84317,
+   "year": 2017,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Porsche wins",
+   "body": "Timo Bernhard, Earl Bamber and Brendon Hartley win the 2017 24 Hours of Le Mans for Porsche.",
+   "wiki": "https://en.wikipedia.org/wiki/2017_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 83317,
@@ -7462,6 +9106,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84517,
+   "year": 2017,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Márquez",
+   "body": "Marc Márquez wins the 2017 MotoGP motorcycle world championship on a Honda.",
+   "wiki": "https://en.wikipedia.org/wiki/2017_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Marc_Márquez"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2017,
@@ -7572,6 +9236,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84117,
+   "year": 2017,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Hamilton",
+   "body": "Lewis Hamilton wins the 2017 Formula One world championship with Mercedes, his fourth title.",
+   "wiki": "https://en.wikipedia.org/wiki/2017_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "mexicocity",
+   "people": [
+    "Lewis_Hamilton"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "id": 80121,
@@ -7877,6 +9561,26 @@
    "imageCredit": null
   },
   {
+   "id": 84842,
+   "year": 2018,
+   "month": 3,
+   "day": 25,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Halo",
+   "body": "A titanium hoop called the halo becomes compulsory over Formula One cockpits. Many drivers and fans called it ugly at first.",
+   "wiki": "https://en.wikipedia.org/wiki/Halo_(safety_device)",
+   "image": null,
+   "imageCredit": null,
+   "place": "melbourne",
+   "people": [],
+   "threads": [
+    84841
+   ],
+   "aka": "halo formula one f1 safety"
+  },
+  {
    "year": 2018,
    "month": 3,
    "day": 26,
@@ -7894,6 +9598,47 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84718,
+   "year": 2018,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Power",
+   "body": "Will Power wins the 2018 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2018_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Will_Power"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84318,
+   "year": 2018,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Toyota wins",
+   "body": "Fernando Alonso, Sébastien Buemi and Kazuki Nakajima win the 2018 24 Hours of Le Mans for Toyota, Toyota's first win, at its twentieth attempt.",
+   "wiki": "https://en.wikipedia.org/wiki/2018_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [
+    84316,
+    84849
+   ],
+   "aka": "le mans 24 hours endurance motor racing motorsport triple crown"
   },
   {
    "id": 83318,
@@ -7916,6 +9661,26 @@
     80093
    ],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84518,
+   "year": 2018,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Márquez",
+   "body": "Marc Márquez wins the 2018 MotoGP motorcycle world championship on a Honda.",
+   "wiki": "https://en.wikipedia.org/wiki/2018_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Marc_Márquez"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2018,
@@ -8029,6 +9794,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84118,
+   "year": 2018,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Hamilton",
+   "body": "Lewis Hamilton wins the 2018 Formula One world championship with Mercedes, his fifth title, equalling Fangio.",
+   "wiki": "https://en.wikipedia.org/wiki/2018_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "mexicocity",
+   "people": [
+    "Lewis_Hamilton"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "id": 80122,
@@ -8254,6 +10039,24 @@
    "respondsTo": []
   },
   {
+   "id": 84843,
+   "year": 2019,
+   "month": 3,
+   "day": 8,
+   "precision": "day",
+   "domain": "film",
+   "position": "mid",
+   "title": "Drive to Survive",
+   "body": "Netflix releases a documentary series following Formula One teams behind the scenes. It drew a huge new audience to the sport, especially in the United States.",
+   "wiki": "https://en.wikipedia.org/wiki/Formula_1%3A_Drive_to_Survive",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "formula one f1 netflix drive to survive"
+  },
+  {
    "year": 2019,
    "month": 3,
    "day": 10,
@@ -8373,6 +10176,24 @@
    "imageCredit": null
   },
   {
+   "id": 84719,
+   "year": 2019,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Pagenaud",
+   "body": "Simon Pagenaud wins the 2019 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2019_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "year": 2019,
    "month": 5,
    "day": 20,
@@ -8409,6 +10230,24 @@
    "imageCredit": null
   },
   {
+   "id": 84319,
+   "year": 2019,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Toyota wins",
+   "body": "Fernando Alonso, Sébastien Buemi and Kazuki Nakajima win the 2019 24 Hours of Le Mans for Toyota.",
+   "wiki": "https://en.wikipedia.org/wiki/2019_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport triple crown"
+  },
+  {
    "id": 83319,
    "year": 2019,
    "month": 7,
@@ -8427,6 +10266,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84519,
+   "year": 2019,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Márquez",
+   "body": "Marc Márquez wins the 2019 MotoGP motorcycle world championship on a Honda.",
+   "wiki": "https://en.wikipedia.org/wiki/2019_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Marc_Márquez"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2019,
@@ -8543,6 +10402,50 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84119,
+   "year": 2019,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Hamilton",
+   "body": "Lewis Hamilton wins the 2019 Formula One world championship with Mercedes, his sixth title.",
+   "wiki": "https://en.wikipedia.org/wiki/2019_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "austin",
+   "people": [
+    "Lewis_Hamilton"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
+  },
+  {
+   "id": 84844,
+   "year": 2019,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "film",
+   "position": "mid",
+   "title": "Ford v Ferrari",
+   "body": "James Mangold's film dramatises Ford's campaign to beat Ferrari at Le Mans in 1966.",
+   "wiki": "https://en.wikipedia.org/wiki/Ford_v_Ferrari",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [
+    84266
+   ],
+   "aka": "motor racing motorsport",
+   "art": true,
+   "respondsTo": [
+    84266
+   ]
   },
   {
    "year": 2019,
@@ -8954,6 +10857,26 @@
    "aka": "pritzker architecture prize award"
   },
   {
+   "id": 84520,
+   "year": 2020,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Mir",
+   "body": "Joan Mir wins the 2020 MotoGP motorcycle world championship on a Suzuki.",
+   "wiki": "https://en.wikipedia.org/wiki/2020_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Joan_Mir"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+  },
+  {
    "year": 2020,
    "month": 8,
    "day": 4,
@@ -8969,6 +10892,44 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84720,
+   "year": 2020,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Sato",
+   "body": "Takuma Sato wins the 2020 Indianapolis 500, run in August without spectators because of the pandemic.",
+   "wiki": "https://en.wikipedia.org/wiki/2020_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Takuma_Sato"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84320,
+   "year": 2020,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Toyota wins",
+   "body": "Sébastien Buemi, Kazuki Nakajima and Brendon Hartley win the 2020 24 Hours of Le Mans for Toyota, run in September and without spectators because of the pandemic.",
+   "wiki": "https://en.wikipedia.org/wiki/2020_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 2020,
@@ -9027,6 +10988,50 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84120,
+   "year": 2020,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Hamilton",
+   "body": "Lewis Hamilton wins the 2020 Formula One world championship with Mercedes, a seventh title, equalling Schumacher's record, in a season reshaped by the pandemic.",
+   "wiki": "https://en.wikipedia.org/wiki/2020_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "istanbul",
+   "people": [
+    "Lewis_Hamilton"
+   ],
+   "threads": [
+    84104
+   ],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
+  },
+  {
+   "id": 84845,
+   "year": 2020,
+   "month": 11,
+   "day": 29,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Grosjean's Escape",
+   "body": "Romain Grosjean's car splits in two and bursts into flames after piercing a barrier in Bahrain. The halo shielded his head, and he climbed out of the fire with burns to his hands.",
+   "wiki": "https://en.wikipedia.org/wiki/2020_Bahrain_Grand_Prix",
+   "image": null,
+   "imageCredit": null,
+   "place": "sakhir",
+   "people": [
+    "Romain_Grosjean"
+   ],
+   "threads": [
+    84842
+   ],
+   "aka": "grosjean crash fire bahrain formula one f1 halo"
   },
   {
    "year": 2020,
@@ -9251,6 +11256,26 @@
    "imageCredit": null
   },
   {
+   "id": 84721,
+   "year": 2021,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Castroneves",
+   "body": "Hélio Castroneves wins the 2021 Indianapolis 500, equalling the record of four wins.",
+   "wiki": "https://en.wikipedia.org/wiki/2021_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Hélio_Castroneves"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "year": 2021,
    "month": 6,
    "day": 17,
@@ -9293,6 +11318,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84521,
+   "year": 2021,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Quartararo",
+   "body": "Fabio Quartararo wins the 2021 MotoGP motorcycle world championship on a Yamaha.",
+   "wiki": "https://en.wikipedia.org/wiki/2021_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Fabio_Quartararo"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2021,
@@ -9350,6 +11395,24 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84321,
+   "year": 2021,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Toyota wins",
+   "body": "Mike Conway, Kamui Kobayashi and José María López win the 2021 24 Hours of Le Mans for Toyota.",
+   "wiki": "https://en.wikipedia.org/wiki/2021_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 2021,
@@ -9464,6 +11527,28 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84121,
+   "year": 2021,
+   "month": 12,
+   "day": 12,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Verstappen",
+   "body": "Max Verstappen wins the 2021 Formula One world championship with Red Bull, on the last lap of the last race, after a disputed safety-car restart in Abu Dhabi.",
+   "wiki": "https://en.wikipedia.org/wiki/2021_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "abudhabi",
+   "people": [
+    "Max_Verstappen"
+   ],
+   "threads": [
+    84843
+   ],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "id": 82121,
@@ -9742,6 +11827,44 @@
    "imageCredit": null
   },
   {
+   "id": 84722,
+   "year": 2022,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Ericsson",
+   "body": "Marcus Ericsson wins the 2022 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2022_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Marcus_Ericsson"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84322,
+   "year": 2022,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Toyota wins",
+   "body": "Sébastien Buemi, Brendon Hartley and Ryo Hirakawa win the 2022 24 Hours of Le Mans for Toyota.",
+   "wiki": "https://en.wikipedia.org/wiki/2022_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "year": 2022,
    "month": 6,
    "day": 24,
@@ -9757,6 +11880,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84522,
+   "year": 2022,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Bagnaia",
+   "body": "Francesco Bagnaia wins the 2022 MotoGP motorcycle world championship on a Ducati.",
+   "wiki": "https://en.wikipedia.org/wiki/2022_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Francesco_Bagnaia"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2022,
@@ -9876,6 +12019,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84122,
+   "year": 2022,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Verstappen",
+   "body": "Max Verstappen wins the 2022 Formula One world championship with Red Bull, his second title.",
+   "wiki": "https://en.wikipedia.org/wiki/2022_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "suzuka",
+   "people": [
+    "Max_Verstappen"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2022,
@@ -10201,6 +12364,46 @@
    "imageCredit": null
   },
   {
+   "id": 84723,
+   "year": 2023,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Newgarden",
+   "body": "Josef Newgarden wins the 2023 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2023_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Josef_Newgarden"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 84323,
+   "year": 2023,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Ferrari wins",
+   "body": "Alessandro Pier Guidi, James Calado and Antonio Giovinazzi win the 2023 24 Hours of Le Mans for Ferrari, Ferrari's first win since 1965, at the centenary race.",
+   "wiki": "https://en.wikipedia.org/wiki/2023_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [
+    84265
+   ],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "year": 2023,
    "month": 6,
    "day": 18,
@@ -10258,6 +12461,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84523,
+   "year": 2023,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Bagnaia",
+   "body": "Francesco Bagnaia wins the 2023 MotoGP motorcycle world championship on a Ducati.",
+   "wiki": "https://en.wikipedia.org/wiki/2023_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Francesco_Bagnaia"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2023,
@@ -10440,6 +12663,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84123,
+   "year": 2023,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Verstappen",
+   "body": "Max Verstappen wins the 2023 Formula One world championship with Red Bull, a third title, in a season he won nineteen races.",
+   "wiki": "https://en.wikipedia.org/wiki/2023_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "doha",
+   "people": [
+    "Max_Verstappen"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2023,
@@ -10640,6 +12883,26 @@
    "imageCredit": null
   },
   {
+   "id": 84724,
+   "year": 2024,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Newgarden",
+   "body": "Josef Newgarden wins the 2024 Indianapolis 500.",
+   "wiki": "https://en.wikipedia.org/wiki/2024_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Josef_Newgarden"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "year": 2024,
    "month": 5,
    "day": 29,
@@ -10701,6 +12964,24 @@
    "imageCredit": null
   },
   {
+   "id": 84324,
+   "year": 2024,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Ferrari wins",
+   "body": "Antonio Fuoco, Miguel Molina and Nicklas Nielsen win the 2024 24 Hours of Le Mans for Ferrari.",
+   "wiki": "https://en.wikipedia.org/wiki/2024_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "year": 2024,
    "month": 6,
    "day": 25,
@@ -10736,6 +13017,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84524,
+   "year": 2024,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Martín",
+   "body": "Jorge Martín wins the 2024 MotoGP motorcycle world championship on a Ducati.",
+   "wiki": "https://en.wikipedia.org/wiki/2024_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Jorge_Martín"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2024,
@@ -10890,6 +13191,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84124,
+   "year": 2024,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Verstappen",
+   "body": "Max Verstappen wins the 2024 Formula One world championship with Red Bull, his fourth title.",
+   "wiki": "https://en.wikipedia.org/wiki/2024_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "lasvegas",
+   "people": [
+    "Max_Verstappen"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "year": 2024,
@@ -11174,6 +13495,26 @@
    "imageCredit": null
   },
   {
+   "id": 84725,
+   "year": 2025,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Palou",
+   "body": "Álex Palou wins the 2025 Indianapolis 500, the first Spanish winner.",
+   "wiki": "https://en.wikipedia.org/wiki/2025_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Álex_Palou"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "year": 2025,
    "month": 6,
    "day": 3,
@@ -11215,6 +13556,24 @@
    "imageCredit": null
   },
   {
+   "id": 84325,
+   "year": 2025,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Ferrari wins",
+   "body": "Robert Kubica, Yifei Ye and Phil Hanson win the 2025 24 Hours of Le Mans for Ferrari, a privately entered Ferrari; Kubica's win came fourteen years after a rally crash nearly ended his career.",
+   "wiki": "https://en.wikipedia.org/wiki/2025_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
    "id": 83325,
    "year": 2025,
    "month": 7,
@@ -11233,6 +13592,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84525,
+   "year": 2025,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Márquez",
+   "body": "Marc Márquez wins the 2025 MotoGP motorcycle world championship on a Ducati: Márquez's first title in six years, after injuries nearly ended his career.",
+   "wiki": "https://en.wikipedia.org/wiki/2025_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Marc_Márquez"
+   ],
+   "threads": [],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2025,
@@ -11326,6 +13705,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84125,
+   "year": 2025,
+   "month": 12,
+   "day": 7,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Norris",
+   "body": "Lando Norris wins the 2025 Formula One world championship with McLaren, by two points from Verstappen at the final race in Abu Dhabi.",
+   "wiki": "https://en.wikipedia.org/wiki/2025_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "abudhabi",
+   "people": [
+    "Lando_Norris"
+   ],
+   "threads": [],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "id": 82125,
@@ -11497,6 +13896,26 @@
    "imageCredit": null
   },
   {
+   "id": 84726,
+   "year": 2026,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Indy 500: Rosenqvist",
+   "body": "Felix Rosenqvist wins the 2026 Indianapolis 500, by 0.0233 seconds from David Malukas, the closest finish in the race's history.",
+   "wiki": "https://en.wikipedia.org/wiki/2026_Indianapolis_500",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Felix_Rosenqvist"
+   ],
+   "threads": [],
+   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
    "year": 2026,
    "month": 6,
    "day": 11,
@@ -11512,6 +13931,24 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 84326,
+   "year": 2026,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Le Mans: Toyota wins",
+   "body": "Kamui Kobayashi, Mike Conway and Nyck de Vries win the 2026 24 Hours of Le Mans for Toyota, Toyota's sixth win, by about ten seconds after 24 hours.",
+   "wiki": "https://en.wikipedia.org/wiki/2026_24_Hours_of_Le_Mans",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [],
+   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 83326,
@@ -11532,6 +13969,28 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 84526,
+   "year": 2026,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "sport",
+   "position": "mid",
+   "title": "MotoGP champion: Márquez",
+   "body": "Marc Márquez wins the 2026 MotoGP motorcycle world championship on a Ducati: Márquez's eighth premier-class title, equalling Agostini's record, after coming back from 102 points behind.",
+   "wiki": "https://en.wikipedia.org/wiki/2026_Grand_Prix_motorcycle_racing_season",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [
+    "Marc_Márquez"
+   ],
+   "threads": [
+    84475
+   ],
+   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 2026,
@@ -11575,6 +14034,28 @@
    "imageCredit": null,
    "people": [],
    "respondsTo": []
+  },
+  {
+   "id": 84126,
+   "year": 2026,
+   "month": 11,
+   "day": 1,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "F1 champion: Antonelli",
+   "body": "Andrea Kimi Antonelli wins the 2026 Formula One world championship with Mercedes, at 20 the youngest champion ever, and the first Italian champion since Ascari in 1953.",
+   "wiki": "https://en.wikipedia.org/wiki/2026_Formula_One_season",
+   "image": null,
+   "imageCredit": null,
+   "place": "mexicocity",
+   "people": [
+    "Andrea_Kimi_Antonelli"
+   ],
+   "threads": [
+    84053
+   ],
+   "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
    "id": 23001,
@@ -14475,6 +16956,206 @@
    "name": "Smiljan Radić",
    "desc": "Architect, Pritzker laureate (2026)",
    "wiki": "https://en.wikipedia.org/wiki/Smiljan_Radi%C4%87"
+  },
+  "Dale_Earnhardt": {
+   "name": "Dale Earnhardt",
+   "desc": "NASCAR driver, seven-time champion",
+   "wiki": "https://en.wikipedia.org/wiki/Dale_Earnhardt"
+  },
+  "Danica_Patrick": {
+   "name": "Danica Patrick",
+   "desc": "Racing driver",
+   "wiki": "https://en.wikipedia.org/wiki/Danica_Patrick"
+  },
+  "Ayrton_Senna": {
+   "name": "Ayrton Senna",
+   "desc": "Brazilian Formula 1 world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Ayrton_Senna"
+  },
+  "Niki_Lauda": {
+   "name": "Niki Lauda",
+   "desc": "",
+   "wiki": "https://en.wikipedia.org/wiki/Niki_Lauda"
+  },
+  "James_Hunt": {
+   "name": "James Hunt",
+   "desc": "",
+   "wiki": "https://en.wikipedia.org/wiki/James_Hunt"
+  },
+  "Jules_Bianchi": {
+   "name": "Jules Bianchi",
+   "desc": "Racing driver",
+   "wiki": "https://en.wikipedia.org/wiki/Jules_Bianchi"
+  },
+  "Romain_Grosjean": {
+   "name": "Romain Grosjean",
+   "desc": "Racing driver",
+   "wiki": "https://en.wikipedia.org/wiki/Romain_Grosjean"
+  },
+  "Michael_Schumacher": {
+   "name": "Michael Schumacher",
+   "desc": "Racing driver, Formula One world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Michael_Schumacher"
+  },
+  "Fernando_Alonso": {
+   "name": "Fernando Alonso",
+   "desc": "Racing driver, Formula One world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Fernando_Alonso"
+  },
+  "Kimi_Räikkönen": {
+   "name": "Kimi Räikkönen",
+   "desc": "Racing driver, Formula One world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Kimi_R%C3%A4ikk%C3%B6nen"
+  },
+  "Lewis_Hamilton": {
+   "name": "Lewis Hamilton",
+   "desc": "Racing driver, Formula One world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
+  },
+  "Jenson_Button": {
+   "name": "Jenson Button",
+   "desc": "Racing driver, Formula One world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Jenson_Button"
+  },
+  "Sebastian_Vettel": {
+   "name": "Sebastian Vettel",
+   "desc": "Racing driver, Formula One world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Sebastian_Vettel"
+  },
+  "Nico_Rosberg": {
+   "name": "Nico Rosberg",
+   "desc": "Racing driver, Formula One world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Nico_Rosberg"
+  },
+  "Max_Verstappen": {
+   "name": "Max Verstappen",
+   "desc": "Racing driver, Formula One world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Max_Verstappen"
+  },
+  "Lando_Norris": {
+   "name": "Lando Norris",
+   "desc": "Racing driver, Formula One world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Lando_Norris"
+  },
+  "Andrea_Kimi_Antonelli": {
+   "name": "Andrea Kimi Antonelli",
+   "desc": "Racing driver, Formula One world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Andrea_Kimi_Antonelli"
+  },
+  "Kenny_Roberts_Jr.": {
+   "name": "Kenny Roberts Jr.",
+   "desc": "Motorcycle racer, premier-class world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Kenny_Roberts_Jr."
+  },
+  "Valentino_Rossi": {
+   "name": "Valentino Rossi",
+   "desc": "Motorcycle racer, premier-class world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Valentino_Rossi"
+  },
+  "Nicky_Hayden": {
+   "name": "Nicky Hayden",
+   "desc": "Motorcycle racer, premier-class world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Nicky_Hayden"
+  },
+  "Casey_Stoner": {
+   "name": "Casey Stoner",
+   "desc": "Motorcycle racer, premier-class world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Casey_Stoner"
+  },
+  "Jorge_Lorenzo": {
+   "name": "Jorge Lorenzo",
+   "desc": "Motorcycle racer, premier-class world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Jorge_Lorenzo"
+  },
+  "Marc_Márquez": {
+   "name": "Marc Márquez",
+   "desc": "Motorcycle racer, premier-class world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Marc_M%C3%A1rquez"
+  },
+  "Joan_Mir": {
+   "name": "Joan Mir",
+   "desc": "Motorcycle racer, premier-class world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Joan_Mir"
+  },
+  "Fabio_Quartararo": {
+   "name": "Fabio Quartararo",
+   "desc": "Motorcycle racer, premier-class world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Fabio_Quartararo"
+  },
+  "Francesco_Bagnaia": {
+   "name": "Francesco Bagnaia",
+   "desc": "Motorcycle racer, premier-class world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Francesco_Bagnaia"
+  },
+  "Jorge_Martín": {
+   "name": "Jorge Martín",
+   "desc": "Motorcycle racer, premier-class world champion",
+   "wiki": "https://en.wikipedia.org/wiki/Jorge_Mart%C3%ADn"
+  },
+  "Juan_Pablo_Montoya": {
+   "name": "Juan Pablo Montoya",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Juan_Pablo_Montoya"
+  },
+  "Hélio_Castroneves": {
+   "name": "Hélio Castroneves",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/H%C3%A9lio_Castroneves"
+  },
+  "Dan_Wheldon": {
+   "name": "Dan Wheldon",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Dan_Wheldon"
+  },
+  "Dario_Franchitti": {
+   "name": "Dario Franchitti",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Dario_Franchitti"
+  },
+  "Scott_Dixon": {
+   "name": "Scott Dixon",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Scott_Dixon"
+  },
+  "Tony_Kanaan": {
+   "name": "Tony Kanaan",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Tony_Kanaan"
+  },
+  "Alexander_Rossi": {
+   "name": "Alexander Rossi",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Alexander_Rossi"
+  },
+  "Takuma_Sato": {
+   "name": "Takuma Sato",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Takuma_Sato"
+  },
+  "Will_Power": {
+   "name": "Will Power",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Will_Power"
+  },
+  "Marcus_Ericsson": {
+   "name": "Marcus Ericsson",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Marcus_Ericsson"
+  },
+  "Josef_Newgarden": {
+   "name": "Josef Newgarden",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Josef_Newgarden"
+  },
+  "Álex_Palou": {
+   "name": "Álex Palou",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/%C3%81lex_Palou"
+  },
+  "Felix_Rosenqvist": {
+   "name": "Felix Rosenqvist",
+   "desc": "Racing driver, Indianapolis 500 winner",
+   "wiki": "https://en.wikipedia.org/wiki/Felix_Rosenqvist"
   }
  },
  "places": {
@@ -15870,12 +18551,6 @@
    "lat": 40.41,
    "lon": 49.87
   },
-  "newyork": {
-   "name": "New York City",
-   "country": "United States",
-   "lat": 40.71,
-   "lon": -74.01
-  },
   "shanghai": {
    "name": "Shanghai",
    "country": "China",
@@ -15965,6 +18640,96 @@
    "country": "China",
    "lat": 30.57,
    "lon": 104.07
+  },
+  "daytona": {
+   "name": "Daytona Beach",
+   "country": "United States",
+   "lat": 29.21,
+   "lon": -81.02
+  },
+  "sakhir": {
+   "name": "Sakhir",
+   "country": "Bahrain",
+   "lat": 26.03,
+   "lon": 50.51
+  },
+  "miltonkeynes": {
+   "name": "Milton Keynes",
+   "country": "United Kingdom",
+   "lat": 52.04,
+   "lon": -0.76
+  },
+  "motegi": {
+   "name": "Motegi",
+   "country": "Japan",
+   "lat": 36.53,
+   "lon": 140.23
+  },
+  "melbourne": {
+   "name": "Melbourne",
+   "country": "Australia",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "suzuka": {
+   "name": "Suzuka",
+   "country": "Japan",
+   "lat": 34.84,
+   "lon": 136.54
+  },
+  "budapest": {
+   "name": "Budapest",
+   "country": "Hungary",
+   "lat": 47.5,
+   "lon": 19.04
+  },
+  "magnycours": {
+   "name": "Magny-Cours",
+   "country": "France",
+   "lat": 46.86,
+   "lon": 3.16
+  },
+  "spa": {
+   "name": "Spa-Francorchamps",
+   "country": "Belgium",
+   "lat": 50.44,
+   "lon": 5.97
+  },
+  "delhi": {
+   "name": "Delhi",
+   "country": "India",
+   "lat": 28.66,
+   "lon": 77.23
+  },
+  "austin": {
+   "name": "Austin",
+   "country": "United States",
+   "lat": 30.27,
+   "lon": -97.74
+  },
+  "doha": {
+   "name": "Doha",
+   "country": "Qatar",
+   "lat": 25.29,
+   "lon": 51.53
+  },
+  "lasvegas": {
+   "name": "Las Vegas",
+   "country": "United States",
+   "lat": 36.17,
+   "lon": -115.14
+  },
+  "monaco": {
+   "name": "Monaco",
+   "country": "Monaco",
+   "lat": 43.74,
+   "lon": 7.42
+  },
+  "indianapolis": {
+   "name": "Indianapolis",
+   "country": "United States",
+   "lat": 39.77,
+   "lon": -86.16
   }
  }
 }

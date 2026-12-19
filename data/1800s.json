@@ -10324,6 +10324,24 @@
    "threads": []
   },
   {
+   "id": 84800,
+   "year": 1894,
+   "month": 7,
+   "day": 22,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Paris–Rouen Run",
+   "body": "Motor cars race from Paris to Rouen in a trial organised by a newspaper, Le Petit Journal, often called the first motor race. A steam car arrives first, but the prize goes to petrol cars judged safer and easier to drive.",
+   "wiki": "https://en.wikipedia.org/wiki/Paris%E2%80%93Rouen_(motor_competition)",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [],
+   "aka": "motor racing motorsport"
+  },
+  {
    "year": 1894,
    "month": 7,
    "day": 25,

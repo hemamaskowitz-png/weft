@@ -14351,6 +14351,301 @@
 "from": 83304,
 "type": "L",
 "why": "Hadid died in 2016."
+},
+"84800-84801": {
+"from": 84800,
+"type": "L",
+"why": "City-to-city road races led to the first Grand Prix."
+},
+"84223-84801": {
+"from": 84801,
+"type": "L",
+"why": "The first Grand Prix was run near Le Mans; the 24-hour race followed there."
+},
+"84611-84804": {
+"from": 84804,
+"type": "L",
+"why": "The first Indianapolis 500 was run at the new speedway."
+},
+"84805-84806": {
+"from": 84805,
+"type": "L",
+"why": "The Automobile Club de Monaco, which ran the rally, created the Monaco Grand Prix."
+},
+"84808-84828": {
+"from": 84808,
+"type": "L",
+"why": "South Africa's Grand Prix, by then at Kyalami, became a target of the sports boycott."
+},
+"84050-84810": {
+"from": 84810,
+"type": "L",
+"why": "Farina won the first race and the first title."
+},
+"84255-84814": {
+"from": 84814,
+"type": "L",
+"why": "The race went on after the crash; Hawthorn and Bueb won it."
+},
+"84055-84814": {
+"from": 84814,
+"type": "L",
+"why": "Several Grands Prix were cancelled after the disaster, cutting the season short."
+},
+"84815-84820": {
+"from": 84815,
+"type": "E",
+"why": "The first woman to start a championship race, and the only one to score points."
+},
+"84076-84821": {
+"from": 84821,
+"type": "L",
+"why": "Lauda missed races after his crash and lost the title to Hunt by a point."
+},
+"84077-84821": {
+"from": 84821,
+"type": "L",
+"why": "Lauda came back to win the title a year later."
+},
+"84821-84838": {
+"from": 84821,
+"type": "A",
+"why": "Rush retells Lauda's crash and the 1976 season."
+},
+"2186-84837": {
+"from": 2186,
+"type": "A",
+"why": "Senna tells his life story up to Imola."
+},
+"84266-84844": {
+"from": 84266,
+"type": "A",
+"why": "Ford v Ferrari dramatises the 1966 race."
+},
+"84068-84819": {
+"from": 84819,
+"type": "L",
+"why": "Graham Hill won the 1968 title for the Lotus team that had lost Clark."
+},
+"84068-84818": {
+"from": 84818,
+"type": "M",
+"why": "The Cosworth DFV powered Hill's 1968 title."
+},
+"84083-84823": {
+"from": 84823,
+"type": "M",
+"why": "Renault's turbo started the era that produced the first turbo champion."
+},
+"84084-84825": {
+"from": 84825,
+"type": "M",
+"why": "McLaren's carbon-fibre cars carried Lauda to his third title."
+},
+"26-84828": {
+"from": 26,
+"type": "L",
+"why": "The State of Emergency led the French teams to stay away."
+},
+"5295-84828": {
+"from": 5295,
+"type": "E",
+"why": "Sporting isolation reached Formula One."
+},
+"84828-84829": {
+"from": 84828,
+"type": "L",
+"why": "Formula One stayed away from South Africa until apartheid was being dismantled."
+},
+"2149-84829": {
+"from": 2149,
+"type": "M",
+"why": "With apartheid's laws repealed, Formula One returned."
+},
+"2186-84830": {
+"from": 2186,
+"type": "L",
+"why": "After Imola, drivers revived their association to push for safety."
+},
+"2186-84094": {
+"from": 2186,
+"type": "E",
+"why": "The title was won in the season Senna died."
+},
+"84831-84832": {
+"from": 84831,
+"type": "L",
+"why": "Earnhardt's death pushed head-and-neck restraints into wide use."
+},
+"84816-84831": {
+"from": 84816,
+"type": "E",
+"why": "Earnhardt died on the last lap of the Daytona 500."
+},
+"84809-84816": {
+"from": 84809,
+"type": "L",
+"why": "NASCAR built its showpiece race at Daytona."
+},
+"84841-84842": {
+"from": 84841,
+"type": "L",
+"why": "Bianchi's crash sped up cockpit head protection."
+},
+"84842-84845": {
+"from": 84842,
+"type": "L",
+"why": "The halo shielded Grosjean's head as his car pierced the barrier."
+},
+"1335-84834": {
+"from": 1335,
+"type": "L",
+"why": "The drinks brand bought its own Formula One team."
+},
+"84110-84834": {
+"from": 84834,
+"type": "L",
+"why": "Red Bull Racing's first title."
+},
+"84114-84839": {
+"from": 84839,
+"type": "L",
+"why": "Mercedes mastered the new engines and won eight constructors' titles in a row."
+},
+"84839-84840": {
+"from": 84839,
+"type": "E",
+"why": "Electric power entered top-level racing."
+},
+"84822-84835": {
+"from": 84822,
+"type": "E",
+"why": "Women breaking through in American open-wheel racing."
+},
+"84108-84817": {
+"from": 84817,
+"type": "E",
+"why": "Breakthroughs for Black drivers at the top of motor racing."
+},
+"84058-84813": {
+"from": 84813,
+"type": "E",
+"why": "Moss lost the 1958 title to Hawthorn by a single point."
+},
+"84065-84665": {
+"from": 84665,
+"type": "E",
+"why": "Clark won the Indianapolis 500 and the world title in the same year."
+},
+"84062-84272": {
+"from": 84062,
+"type": "E",
+"why": "Le Mans completed Graham Hill's triple crown."
+},
+"84272-84666": {
+"from": 84666,
+"type": "E",
+"why": "Le Mans completed Graham Hill's triple crown."
+},
+"84053-84126": {
+"from": 84053,
+"type": "E",
+"why": "Italy's next world champion, 73 years later."
+},
+"84057-84103": {
+"from": 84057,
+"type": "E",
+"why": "Schumacher passed Fangio's record of five titles."
+},
+"84104-84120": {
+"from": 84104,
+"type": "E",
+"why": "Hamilton equalled Schumacher's record of seven titles."
+},
+"84079-84100": {
+"from": 84079,
+"type": "E",
+"why": "Ferrari's next drivers' title after Scheckter."
+},
+"84475-84526": {
+"from": 84475,
+"type": "E",
+"why": "Márquez equalled Agostini's record of eight premier-class titles."
+},
+"84316-84318": {
+"from": 84316,
+"type": "L",
+"why": "Two years after losing on the last lap, Toyota finally won."
+},
+"84230-84303": {
+"from": 84230,
+"type": "E",
+"why": "Bentley returned to win 73 years later."
+},
+"84265-84323": {
+"from": 84265,
+"type": "E",
+"why": "Ferrari's next overall win, 58 years later, at the centenary race."
+},
+"84121-84843": {
+"from": 84843,
+"type": "E",
+"why": "The series' new audience watched the 2021 title fight."
+},
+"84249-84807": {
+"from": 84807,
+"type": "L",
+"why": "Ferrari's first Le Mans win came in the first race after the war."
+},
+"84052-84807": {
+"from": 84807,
+"type": "L",
+"why": "Ferrari's first drivers' title."
+},
+"84449-84802": {
+"from": 84802,
+"type": "L",
+"why": "The TT was part of the first motorcycle world championship."
+},
+"84064-84456": {
+"from": 84456,
+"type": "E",
+"why": "Surtees became the only champion on two wheels and four."
+},
+"84846-84847": {
+"from": 84846,
+"type": "L",
+"why": "Hill's Monaco wins were the first leg of the Triple Crown."
+},
+"84666-84847": {
+"from": 84666,
+"type": "L",
+"why": "Hill's Indianapolis win as a rookie was the second leg."
+},
+"84272-84847": {
+"from": 84272,
+"type": "L",
+"why": "Le Mans completed the set."
+},
+"84847-84848": {
+"from": 84847,
+"type": "E",
+"why": "Montoya won two of the three legs."
+},
+"84700-84848": {
+"from": 84700,
+"type": "L",
+"why": "Montoya's Indianapolis win made Monaco his second leg."
+},
+"84847-84849": {
+"from": 84847,
+"type": "E",
+"why": "Alonso set out to become the second Triple Crown winner."
+},
+"84318-84849": {
+"from": 84849,
+"type": "E",
+"why": "Alonso won Le Mans the next year, leaving only Indianapolis between him and the Triple Crown."
 }
 }
 }

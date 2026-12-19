@@ -120,7 +120,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
    "image": null,
    "imageCredit": null,
-   "place": "riodejaneiro",
+   "place": "rio",
    "people": [],
    "threads": []
   },
@@ -5280,7 +5280,7 @@
    "wiki": "https://en.wikipedia.org/wiki/France_Antarctique",
    "image": null,
    "imageCredit": null,
-   "place": "riodejaneiro",
+   "place": "rio",
    "people": [],
    "threads": []
   },
@@ -6147,7 +6147,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1",
    "image": null,
    "imageCredit": null,
-   "place": "riodejaneiro",
+   "place": "rio",
    "people": [],
    "threads": [
     50554
@@ -9518,12 +9518,6 @@
    "lat": 18.49,
    "lon": -69.93
   },
-  "riodejaneiro": {
-   "name": "Rio de Janeiro",
-   "country": "Brazil",
-   "lat": -22.91,
-   "lon": -43.17
-  },
   "honduras": {
    "name": "Caribbean coast of Honduras",
    "country": "Honduras",
@@ -11167,6 +11161,12 @@
    "country": "Iran",
    "lat": 32.65,
    "lon": 51.67
+  },
+  "rio": {
+   "name": "Rio de Janeiro",
+   "country": "Brazil",
+   "lat": -22.91,
+   "lon": -43.17
   }
  }
 }
