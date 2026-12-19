@@ -4,6 +4,11 @@
 "bornPrec": 11,
 "julian": false
 },
+"A._J._Foyt": {
+"born": "1935-01-16",
+"bornPrec": 11,
+"julian": false
+},
 "Aage_Bohr": {
 "born": "1922-06-19",
 "bornPrec": 11,
@@ -262,8 +267,25 @@
 "bornPrec": 11,
 "julian": false
 },
+"Al_Unser": {
+"born": "1939-05-29",
+"bornPrec": 11,
+"died": "2021-12-09",
+"diedPrec": 11,
+"julian": false
+},
+"Al_Unser_Jr.": {
+"born": "1962-04-19",
+"bornPrec": 11,
+"julian": false
+},
 "Alain_Aspect": {
 "born": "1947-06-15",
+"bornPrec": 11,
+"julian": false
+},
+"Alain_Prost": {
+"born": "1955-02-24",
 "bornPrec": 11,
 "julian": false
 },
@@ -282,6 +304,13 @@
 "Alan_J._Heeger": {
 "born": "1936-01-22",
 "bornPrec": 11,
+"julian": false
+},
+"Alan_Jones_(racing_driver)": {
+"born": "1946-11-02",
+"bornPrec": 11,
+"died": "2026-11-05",
+"diedPrec": 11,
 "julian": false
 },
 "Alan_MacDiarmid": {
@@ -368,6 +397,13 @@
 "born": "1893-09-16",
 "bornPrec": 11,
 "died": "1986-10-22",
+"diedPrec": 11,
+"julian": false
+},
+"Alberto_Ascari": {
+"born": "1918-07-13",
+"bornPrec": 11,
+"died": "1955-05-26",
 "diedPrec": 11,
 "julian": false
 },
@@ -461,6 +497,11 @@
 "bornPrec": 11,
 "died": "2002-01-08",
 "diedPrec": 11,
+"julian": false
+},
+"Alexander_Rossi": {
+"born": "1991-09-25",
+"bornPrec": 11,
 "julian": false
 },
 "Alexander_von_Humboldt": {
@@ -1171,6 +1212,13 @@
 "bornPrec": 11,
 "julian": false
 },
+"Barry_Sheene": {
+"born": "1950-09-11",
+"bornPrec": 11,
+"died": "2003-03-10",
+"diedPrec": 11,
+"julian": false
+},
 "Baruch_Samuel_Blumberg": {
 "born": "1925-07-28",
 "bornPrec": 11,
@@ -1347,6 +1395,13 @@
 "bornPrec": 11,
 "julian": false
 },
+"Bill_France_Sr.": {
+"born": "1909-09-26",
+"bornPrec": 11,
+"died": "1992-06-07",
+"diedPrec": 11,
+"julian": false
+},
 "Bill_Gates": {
 "born": "1955-10-28",
 "bornPrec": 11,
@@ -1355,6 +1410,13 @@
 "Bill_Murray": {
 "born": "1950-09-21",
 "bornPrec": 11,
+"julian": false
+},
+"Bill_Vukovich": {
+"born": "1918-12-13",
+"bornPrec": 11,
+"died": "1955-05-30",
+"diedPrec": 11,
 "julian": false
 },
 "Billie_Holiday": {
@@ -1435,6 +1497,18 @@
 "born": "1943-03-09",
 "bornPrec": 11,
 "died": "2008-01-17",
+"diedPrec": 11,
+"julian": false
+},
+"Bobby_Rahal": {
+"born": "1953-01-10",
+"bornPrec": 11,
+"julian": false
+},
+"Bobby_Unser": {
+"born": "1934-02-20",
+"bornPrec": 11,
+"died": "2021-05-02",
 "diedPrec": 11,
 "julian": false
 },
@@ -1744,6 +1818,11 @@
 "bornPrec": 11,
 "died": "2016-12-27",
 "diedPrec": 11,
+"julian": false
+},
+"Casey_Stoner": {
+"born": "1985-10-16",
+"bornPrec": 11,
 "julian": false
 },
 "Caspar_David_Friedrich": {
@@ -2284,11 +2363,23 @@
 "diedPrec": 11,
 "julian": false
 },
+"Dale_Earnhardt": {
+"born": "1951-04-29",
+"bornPrec": 11,
+"died": "2001-02-18",
+"diedPrec": 11,
+"julian": false
+},
 "Dale_T._Mortensen": {
 "born": "1939-02-02",
 "bornPrec": 11,
 "died": "2014-01-09",
 "diedPrec": 11,
+"julian": false
+},
+"Damon_Hill": {
+"born": "1960-09-17",
+"bornPrec": 11,
 "julian": false
 },
 "Dan_Aykroyd": {
@@ -2298,6 +2389,18 @@
 },
 "Dan_Shechtman": {
 "born": "1941-01-24",
+"bornPrec": 11,
+"julian": false
+},
+"Dan_Wheldon": {
+"born": "1978-06-22",
+"bornPrec": 11,
+"died": "2011-10-16",
+"diedPrec": 11,
+"julian": false
+},
+"Danica_Patrick": {
+"born": "1982-03-25",
 "bornPrec": 11,
 "julian": false
 },
@@ -2356,11 +2459,21 @@
 "bornPrec": 11,
 "julian": false
 },
+"Danny_Sullivan": {
+"born": "1950-03-09",
+"bornPrec": 11,
+"julian": false
+},
 "Dario_Fo": {
 "born": "1926-03-24",
 "bornPrec": 11,
 "died": "2016-10-13",
 "diedPrec": 11,
+"julian": false
+},
+"Dario_Franchitti": {
+"born": "1973-05-19",
+"bornPrec": 11,
 "julian": false
 },
 "Daron_Acemoglu": {
@@ -2523,6 +2636,13 @@
 "Dennis_Taylor": {
 "born": "1949-01-19",
 "bornPrec": 11,
+"julian": false
+},
+"Denny_Hulme": {
+"born": "1936-06-18",
+"bornPrec": 11,
+"died": "1992-10-04",
+"diedPrec": 11,
 "julian": false
 },
 "Denzel_Washington": {
@@ -2772,6 +2892,11 @@
 "bornPrec": 11,
 "died": "1974-03-09",
 "diedPrec": 11,
+"julian": false
+},
+"Eddie_Lawson": {
+"born": "1958-03-11",
+"bornPrec": 11,
 "julian": false
 },
 "Eddie_Mabo": {
@@ -3083,6 +3208,11 @@
 "diedPrec": 11,
 "julian": false
 },
+"Emerson_Fittipaldi": {
+"born": "1946-12-12",
+"bornPrec": 11,
+"julian": false
+},
 "Emil_Theodor_Kocher": {
 "born": "1841-08-25",
 "bornPrec": 11,
@@ -3200,6 +3330,13 @@
 "born": "1901-09-29",
 "bornPrec": 11,
 "died": "1954-11-28",
+"diedPrec": 11,
+"julian": false
+},
+"Enzo_Ferrari": {
+"born": "1898-02-18",
+"bornPrec": 11,
+"died": "1988-08-12",
 "diedPrec": 11,
 "julian": false
 },
@@ -3440,6 +3577,11 @@
 "diedPrec": 11,
 "julian": true
 },
+"Fabio_Quartararo": {
+"born": "1999-04-20",
+"bornPrec": 11,
+"julian": false
+},
 "Faisal_of_Saudi_Arabia": {
 "born": "1906-04-14",
 "bornPrec": 11,
@@ -3471,6 +3613,11 @@
 "bornPrec": 11,
 "died": "1983-09-10",
 "diedPrec": 11,
+"julian": false
+},
+"Felix_Rosenqvist": {
+"born": "1991-11-07",
+"bornPrec": 11,
 "julian": false
 },
 "Feodor_Lynen": {
@@ -3513,11 +3660,23 @@
 "bornPrec": 11,
 "julian": false
 },
+"Ferenc_Szisz": {
+"born": "1873-09-20",
+"bornPrec": 11,
+"died": "1944-02-21",
+"diedPrec": 11,
+"julian": false
+},
 "Ferid_Murad": {
 "born": "1936-09-14",
 "bornPrec": 11,
 "died": "2023-09-04",
 "diedPrec": 11,
+"julian": false
+},
+"Fernando_Alonso": {
+"born": "1981-07-29",
+"bornPrec": 11,
 "julian": false
 },
 "Fernando_Botero": {
@@ -3548,6 +3707,11 @@
 },
 "Frances_Arnold": {
 "born": "1956-07-25",
+"bornPrec": 11,
+"julian": false
+},
+"Francesco_Bagnaia": {
+"born": "1997-01-14",
 "bornPrec": 11,
 "julian": false
 },
@@ -3625,6 +3789,11 @@
 "bornPrec": 11,
 "died": "2003-09-25",
 "diedPrec": 11,
+"julian": false
+},
+"Franco_Uncini": {
+"born": "1955-03-09",
+"bornPrec": 11,
 "julian": false
 },
 "Franjo_Tuđman": {
@@ -3738,6 +3907,11 @@
 "bornPrec": 11,
 "died": "1991-11-24",
 "diedPrec": 11,
+"julian": false
+},
+"Freddie_Spencer": {
+"born": "1961-12-20",
+"bornPrec": 11,
 "julian": false
 },
 "Frederick_Banting": {
@@ -3988,9 +4162,23 @@
 "diedPrec": 11,
 "julian": false
 },
+"Gary_Hocking": {
+"born": "1937-09-30",
+"bornPrec": 11,
+"died": "1962-12-21",
+"diedPrec": 11,
+"julian": false
+},
 "Gary_Ruvkun": {
 "born": "1952-03-26",
 "bornPrec": 11,
+"julian": false
+},
+"Gaston_Chevrolet": {
+"born": "1892-10-04",
+"bornPrec": 11,
+"died": "1920-11-25",
+"diedPrec": 11,
 "julian": false
 },
 "Gavrilo_Princip": {
@@ -4004,6 +4192,13 @@
 "born": "1916-06-04",
 "bornPrec": 11,
 "died": "2005-07-03",
+"diedPrec": 11,
+"julian": false
+},
+"Geoff_Duke": {
+"born": "1923-03-29",
+"bornPrec": 11,
+"died": "2015-05-01",
 "diedPrec": 11,
 "julian": false
 },
@@ -4352,10 +4547,22 @@
 "diedPrec": 11,
 "julian": false
 },
+"Giacomo_Agostini": {
+"born": "1942-06-16",
+"bornPrec": 11,
+"julian": false
+},
 "Gianni_Versace": {
 "born": "1946-12-02",
 "bornPrec": 11,
 "died": "1997-07-15",
+"diedPrec": 11,
+"julian": false
+},
+"Gilles_Villeneuve": {
+"born": "1950-01-18",
+"bornPrec": 11,
+"died": "1982-05-08",
 "diedPrec": 11,
 "julian": false
 },
@@ -4394,6 +4601,13 @@
 "born": "1903-02-26",
 "bornPrec": 11,
 "died": "1979-05-02",
+"diedPrec": 11,
+"julian": false
+},
+"Giuseppe_Farina": {
+"born": "1906-10-30",
+"bornPrec": 11,
+"died": "1966-06-30",
 "diedPrec": 11,
 "julian": false
 },
@@ -4497,6 +4711,13 @@
 "born": "1929-11-12",
 "bornPrec": 11,
 "died": "1982-09-14",
+"diedPrec": 11,
+"julian": false
+},
+"Graham_Hill": {
+"born": "1929-02-15",
+"bornPrec": 11,
+"died": "1975-11-29",
 "diedPrec": 11,
 "julian": false
 },
@@ -5302,6 +5523,11 @@
 "diedPrec": 11,
 "julian": false
 },
+"Hélio_Castroneves": {
+"born": "1975-05-10",
+"bornPrec": 11,
+"julian": false
+},
 "I._M._Pei": {
 "born": "1917-04-26",
 "bornPrec": 11,
@@ -5578,6 +5804,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Jack_Brabham": {
+"born": "1926-04-02",
+"bornPrec": 11,
+"died": "2014-05-19",
+"diedPrec": 11,
+"julian": false
+},
 "Jack_Dorsey": {
 "born": "1976-11-19",
 "bornPrec": 11,
@@ -5619,6 +5852,11 @@
 "bornPrec": 11,
 "died": "1972-10-24",
 "diedPrec": 11,
+"julian": false
+},
+"Jackie_Stewart": {
+"born": "1939-06-11",
+"bornPrec": 11,
 "julian": false
 },
 "Jackson_Pollock": {
@@ -5690,6 +5928,11 @@
 "bornPrec": 11,
 "died": "1976-05-31",
 "diedPrec": 11,
+"julian": false
+},
+"Jacques_Villeneuve": {
+"born": "1971-04-09",
+"bornPrec": 11,
 "julian": false
 },
 "Jahangir": {
@@ -5789,6 +6032,13 @@
 "James_Heckman": {
 "born": "1944-04-19",
 "bornPrec": 11,
+"julian": false
+},
+"James_Hunt": {
+"born": "1947-08-29",
+"bornPrec": 11,
+"died": "1993-06-15",
+"diedPrec": 11,
 "julian": false
 },
 "James_Hutton": {
@@ -5942,6 +6192,11 @@
 "bornPrec": 11,
 "died": "1817-07-18",
 "diedPrec": 11,
+"julian": false
+},
+"Janet_Guthrie": {
+"born": "1938-03-07",
+"bornPrec": 11,
 "julian": false
 },
 "Janusz_Waluś": {
@@ -6117,6 +6372,11 @@
 "diedPrec": 11,
 "julian": false
 },
+"Jenson_Button": {
+"born": "1980-01-19",
+"bornPrec": 11,
+"julian": false
+},
 "Jeongjo_of_Joseon": {
 "born": "1752-09-22",
 "bornPrec": 11,
@@ -6171,6 +6431,13 @@
 "born": "1926-08-17",
 "bornPrec": 11,
 "died": "2022-11-30",
+"diedPrec": 11,
+"julian": false
+},
+"Jim_Clark": {
+"born": "1936-03-04",
+"bornPrec": 11,
+"died": "1968-04-07",
 "diedPrec": 11,
 "julian": false
 },
@@ -6233,6 +6500,23 @@
 },
 "Joachim_Frank": {
 "born": "1940-09-12",
+"bornPrec": 11,
+"julian": false
+},
+"Joan_Mir": {
+"born": "1997-09-01",
+"bornPrec": 11,
+"julian": false
+},
+"Jochen_Rindt": {
+"born": "1942-04-18",
+"bornPrec": 11,
+"died": "1970-09-05",
+"diedPrec": 11,
+"julian": false
+},
+"Jody_Scheckter": {
+"born": "1950-01-29",
 "bornPrec": 11,
 "julian": false
 },
@@ -6681,6 +6965,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"John_Surtees": {
+"born": "1934-02-11",
+"bornPrec": 11,
+"died": "2017-03-10",
+"diedPrec": 11,
+"julian": false
+},
 "John_Travolta": {
 "born": "1954-02-18",
 "bornPrec": 11,
@@ -6773,11 +7064,26 @@
 "diedPrec": 11,
 "julian": false
 },
+"Jorge_Lorenzo": {
+"born": "1987-05-04",
+"bornPrec": 11,
+"julian": false
+},
+"Jorge_Martín": {
+"born": "1998-01-29",
+"bornPrec": 11,
+"julian": false
+},
 "Jorge_Rafael_Videla": {
 "born": "1925-08-02",
 "bornPrec": 11,
 "died": "2013-05-17",
 "diedPrec": 11,
+"julian": false
+},
+"Josef_Newgarden": {
+"born": "1990-12-22",
+"bornPrec": 11,
 "julian": false
 },
 "Joseph_Bazalgette": {
@@ -6964,8 +7270,20 @@
 "bornPrec": 11,
 "julian": false
 },
+"Juan_Manuel_Fangio": {
+"born": "1911-06-24",
+"bornPrec": 11,
+"died": "1995-07-17",
+"diedPrec": 11,
+"julian": false
+},
 "Juan_Manuel_Santos": {
 "born": "1951-08-10",
+"bornPrec": 11,
+"julian": false
+},
+"Juan_Pablo_Montoya": {
+"born": "1970-09-20",
 "bornPrec": 11,
 "julian": false
 },
@@ -6993,10 +7311,24 @@
 "bornPrec": 11,
 "julian": false
 },
+"Jules_Bianchi": {
+"born": "1989-08-03",
+"bornPrec": 11,
+"died": "2015-07-17",
+"diedPrec": 11,
+"julian": false
+},
 "Jules_Bordet": {
 "born": "1870-06-13",
 "bornPrec": 11,
 "died": "1961-04-06",
+"diedPrec": 11,
+"julian": false
+},
+"Jules_Goux": {
+"born": "1885-04-06",
+"bornPrec": 11,
+"died": "1965-03-06",
 "diedPrec": 11,
 "julian": false
 },
@@ -7188,6 +7520,11 @@
 "diedPrec": 9,
 "julian": false
 },
+"Keke_Rosberg": {
+"born": "1948-12-06",
+"bornPrec": 11,
+"julian": false
+},
 "Ken_Kutaragi": {
 "born": "1950-08-02",
 "bornPrec": 11,
@@ -7226,6 +7563,16 @@
 "diedPrec": 11,
 "julian": false
 },
+"Kenny_Roberts": {
+"born": "1951-12-31",
+"bornPrec": 11,
+"julian": false
+},
+"Kenny_Roberts_Jr.": {
+"born": "1973-07-25",
+"bornPrec": 11,
+"julian": false
+},
 "Kenzaburō_Ōe": {
 "born": "1935-01-31",
 "bornPrec": 11,
@@ -7252,6 +7599,11 @@
 "bornPrec": 11,
 "julian": false
 },
+"Kevin_Schwantz": {
+"born": "1964-06-19",
+"bornPrec": 11,
+"julian": false
+},
 "Khaled_Hosseini": {
 "born": "1965-03-04",
 "bornPrec": 11,
@@ -7269,6 +7621,11 @@
 "bornPrec": 11,
 "died": "1994-07-08",
 "diedPrec": 11,
+"julian": false
+},
+"Kimi_Räikkönen": {
+"born": "1979-10-17",
+"bornPrec": 11,
 "julian": false
 },
 "Kip_Thorne": {
@@ -7383,6 +7740,11 @@
 "diedPrec": 11,
 "julian": false
 },
+"Lando_Norris": {
+"born": "1999-11-13",
+"bornPrec": 11,
+"julian": false
+},
 "Langston_Hughes": {
 "born": "1902-02-01",
 "bornPrec": 11,
@@ -7450,6 +7812,13 @@
 "bornPrec": 11,
 "julian": false
 },
+"Lee_Petty": {
+"born": "1914-03-14",
+"bornPrec": 11,
+"died": "2000-04-05",
+"diedPrec": 11,
+"julian": false
+},
 "Lee_Sedol": {
 "born": "1983-00-00",
 "bornPrec": 9,
@@ -7458,6 +7827,13 @@
 "Leland_H._Hartwell": {
 "born": "1939-10-30",
 "bornPrec": 11,
+"julian": false
+},
+"Lella_Lombardi": {
+"born": "1941-03-26",
+"bornPrec": 11,
+"died": "1992-03-03",
+"diedPrec": 11,
 "julian": false
 },
 "Leo_Esaki": {
@@ -7575,9 +7951,21 @@
 "diedPrec": 11,
 "julian": false
 },
+"Lewis_Hamilton": {
+"born": "1985-01-07",
+"bornPrec": 11,
+"julian": false
+},
 "Leymah_Gbowee": {
 "born": "1972-02-01",
 "bornPrec": 11,
+"julian": false
+},
+"Libero_Liberati": {
+"born": "1926-09-20",
+"bornPrec": 11,
+"died": "1962-03-05",
+"diedPrec": 11,
 "julian": false
 },
 "Liliʻuokalani": {
@@ -7699,6 +8087,13 @@
 "Louis_Ignarro": {
 "born": "1941-05-31",
 "bornPrec": 11,
+"julian": false
+},
+"Louis_Meyer": {
+"born": "1904-07-21",
+"bornPrec": 11,
+"died": "1995-10-07",
+"diedPrec": 11,
 "julian": false
 },
 "Louis_Néel": {
@@ -7943,6 +8338,11 @@
 "diedPrec": 11,
 "julian": false
 },
+"Marc_Márquez": {
+"born": "1993-02-17",
+"bornPrec": 11,
+"julian": false
+},
 "Marcel_Duchamp": {
 "born": "1887-07-28",
 "bornPrec": 11,
@@ -7955,6 +8355,16 @@
 "bornPrec": 11,
 "died": "1922-11-18",
 "diedPrec": 11,
+"julian": false
+},
+"Marco_Lucchinelli": {
+"born": "1954-06-26",
+"bornPrec": 11,
+"julian": false
+},
+"Marcus_Ericsson": {
+"born": "1990-09-02",
+"bornPrec": 11,
 "julian": false
 },
 "Margaret_Atwood": {
@@ -7979,6 +8389,13 @@
 "Maria_Ressa": {
 "born": "1963-10-02",
 "bornPrec": 11,
+"julian": false
+},
+"Maria_Teresa_de_Filippis": {
+"born": "1926-11-11",
+"bornPrec": 11,
+"died": "2016-01-08",
+"diedPrec": 11,
 "julian": false
 },
 "Marie_Antoinette": {
@@ -8014,6 +8431,11 @@
 "bornPrec": 11,
 "julian": false
 },
+"Mario_Andretti": {
+"born": "1940-02-28",
+"bornPrec": 11,
+"julian": false
+},
 "Mario_Capecchi": {
 "born": "1937-10-06",
 "bornPrec": 11,
@@ -8041,6 +8463,13 @@
 "Mark_David_Chapman": {
 "born": "1955-05-10",
 "bornPrec": 11,
+"julian": false
+},
+"Mark_Donohue": {
+"born": "1937-03-18",
+"bornPrec": 11,
+"died": "1975-08-19",
+"diedPrec": 11,
 "julian": false
 },
 "Mark_Hamill": {
@@ -8259,6 +8688,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Mauri_Rose": {
+"born": "1906-05-26",
+"bornPrec": 11,
+"died": "1981-01-01",
+"diedPrec": 11,
+"julian": false
+},
 "Maurice_Allais": {
 "born": "1911-05-31",
 "bornPrec": 11,
@@ -8313,6 +8749,11 @@
 "bornPrec": 11,
 "died": "1972-08-11",
 "diedPrec": 11,
+"julian": false
+},
+"Max_Verstappen": {
+"born": "1997-09-30",
+"bornPrec": 11,
 "julian": false
 },
 "Max_von_Laue": {
@@ -8497,6 +8938,11 @@
 "bornPrec": 11,
 "julian": false
 },
+"Michael_Schumacher": {
+"born": "1969-01-03",
+"bornPrec": 11,
+"julian": false
+},
 "Michael_Smith_(chemist)": {
 "born": "1932-04-26",
 "bornPrec": 11,
@@ -8534,6 +8980,11 @@
 "bornPrec": 11,
 "julian": false
 },
+"Mick_Doohan": {
+"born": "1965-06-04",
+"bornPrec": 11,
+"julian": false
+},
 "Midge_Ure": {
 "born": "1953-10-10",
 "bornPrec": 11,
@@ -8557,6 +9008,25 @@
 "born": "1899-10-19",
 "bornPrec": 11,
 "died": "1974-06-09",
+"diedPrec": 11,
+"julian": false
+},
+"Mika_Häkkinen": {
+"born": "1968-09-28",
+"bornPrec": 11,
+"julian": false
+},
+"Mike_Hailwood": {
+"born": "1940-04-02",
+"bornPrec": 11,
+"died": "1981-03-23",
+"diedPrec": 11,
+"julian": false
+},
+"Mike_Hawthorn": {
+"born": "1929-04-10",
+"bornPrec": 11,
+"died": "1959-01-22",
 "diedPrec": 11,
 "julian": false
 },
@@ -8970,6 +9440,11 @@
 "diedPrec": 11,
 "julian": false
 },
+"Nelson_Piquet": {
+"born": "1952-08-17",
+"bornPrec": 11,
+"julian": false
+},
 "Neville_Chamberlain": {
 "born": "1869-03-18",
 "bornPrec": 11,
@@ -9007,6 +9482,18 @@
 },
 "Nick_Ut": {
 "born": "1951-03-29",
+"bornPrec": 11,
+"julian": false
+},
+"Nicky_Hayden": {
+"born": "1981-07-30",
+"bornPrec": 11,
+"died": "2017-05-22",
+"diedPrec": 11,
+"julian": false
+},
+"Nico_Rosberg": {
+"born": "1985-06-27",
 "bornPrec": 11,
 "julian": false
 },
@@ -9056,6 +9543,18 @@
 "born": "1860-12-15",
 "bornPrec": 11,
 "died": "1904-09-24",
+"diedPrec": 11,
+"julian": false
+},
+"Nigel_Mansell": {
+"born": "1953-08-08",
+"bornPrec": 11,
+"julian": false
+},
+"Niki_Lauda": {
+"born": "1949-02-22",
+"bornPrec": 11,
+"died": "2019-05-20",
 "diedPrec": 11,
 "julian": false
 },
@@ -9460,6 +9959,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Parnelli_Jones": {
+"born": "1933-08-12",
+"bornPrec": 11,
+"died": "2024-06-04",
+"diedPrec": 11,
+"julian": false
+},
 "Patrice_Lumumba": {
 "born": "1925-07-02",
 "bornPrec": 11,
@@ -9814,6 +10320,20 @@
 "diedPrec": 11,
 "julian": true
 },
+"Phil_Hill": {
+"born": "1927-04-20",
+"bornPrec": 11,
+"died": "2008-08-28",
+"diedPrec": 11,
+"julian": false
+},
+"Phil_Read": {
+"born": "1939-01-01",
+"bornPrec": 11,
+"died": "2022-10-06",
+"diedPrec": 11,
+"julian": false
+},
 "Philip_Gourevitch": {
 "born": "1961-01-01",
 "bornPrec": 9,
@@ -10147,6 +10667,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Ralph_DePalma": {
+"born": "1882-12-19",
+"bornPrec": 11,
+"died": "1956-03-31",
+"diedPrec": 11,
+"julian": false
+},
 "Ralph_M._Steinman": {
 "born": "1943-01-14",
 "bornPrec": 11,
@@ -10196,6 +10723,13 @@
 "born": "1943-03-12",
 "bornPrec": 11,
 "died": "2026-08-27",
+"diedPrec": 11,
+"julian": false
+},
+"Ray_Harroun": {
+"born": "1879-01-12",
+"bornPrec": 11,
+"died": "1968-01-19",
 "diedPrec": 11,
 "julian": false
 },
@@ -10396,6 +10930,11 @@
 "diedPrec": 11,
 "julian": false
 },
+"Richard_Petty": {
+"born": "1937-07-02",
+"bornPrec": 11,
+"julian": false
+},
 "Richard_R._Ernst": {
 "born": "1933-08-14",
 "bornPrec": 11,
@@ -10469,6 +11008,11 @@
 },
 "Rick_Astley": {
 "born": "1966-02-06",
+"bornPrec": 11,
+"julian": false
+},
+"Rick_Mears": {
+"born": "1951-12-03",
 "bornPrec": 11,
 "julian": false
 },
@@ -10840,6 +11384,11 @@
 "bornPrec": 11,
 "julian": false
 },
+"Romain_Grosjean": {
+"born": "1986-04-17",
+"bornPrec": 11,
+"julian": false
+},
 "Romain_Rolland": {
 "born": "1866-01-29",
 "bornPrec": 11,
@@ -11193,6 +11742,11 @@
 "bornPrec": 11,
 "julian": false
 },
+"Scott_Dixon": {
+"born": "1980-07-22",
+"bornPrec": 11,
+"julian": false
+},
 "Scott_Joplin": {
 "born": "1868-03-31",
 "bornPrec": 11,
@@ -11205,6 +11759,11 @@
 "bornPrec": 11,
 "died": "2013-08-30",
 "diedPrec": 11,
+"julian": false
+},
+"Sebastian_Vettel": {
+"born": "1987-07-03",
+"bornPrec": 11,
 "julian": false
 },
 "Selma_Lagerlöf": {
@@ -11630,6 +12189,13 @@
 "bornPrec": 11,
 "julian": false
 },
+"Stirling_Moss": {
+"born": "1929-09-17",
+"bornPrec": 11,
+"died": "2020-04-12",
+"diedPrec": 11,
+"julian": false
+},
 "Subrahmanyan_Chandrasekhar": {
 "born": "1910-10-19",
 "bornPrec": 11,
@@ -11775,6 +12341,11 @@
 "diedPrec": 11,
 "julian": false
 },
+"Takuma_Sato": {
+"born": "1977-01-28",
+"bornPrec": 11,
+"julian": false
+},
 "Tarana_Burke": {
 "born": "1973-09-12",
 "bornPrec": 11,
@@ -11831,7 +12402,7 @@
 "julian": false
 },
 "Terry_Fox": {
-"born": "1958-07-28",
+"born": "2026-07-28",
 "bornPrec": 11,
 "died": "1981-06-28",
 "diedPrec": 11,
@@ -12145,6 +12716,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Tommy_Milton": {
+"born": "1893-11-14",
+"bornPrec": 11,
+"died": "1962-07-10",
+"diedPrec": 11,
+"julian": false
+},
 "Toni_Morrison": {
 "born": "1931-02-18",
 "bornPrec": 11,
@@ -12162,6 +12740,11 @@
 "bornPrec": 11,
 "died": "1916-10-12",
 "diedPrec": 11,
+"julian": false
+},
+"Tony_Kanaan": {
+"born": "1974-12-31",
+"bornPrec": 11,
 "julian": false
 },
 "Torsten_Wiesel": {
@@ -12247,6 +12830,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Umberto_Masetti": {
+"born": "1926-05-04",
+"bornPrec": 11,
+"died": "2006-05-28",
+"diedPrec": 11,
+"julian": false
+},
 "Umm_Kulthum": {
 "born": "1898-12-31",
 "bornPrec": 11,
@@ -12289,6 +12879,11 @@
 },
 "Valentina_Tereshkova": {
 "born": "1937-03-06",
+"bornPrec": 11,
+"julian": false
+},
+"Valentino_Rossi": {
+"born": "1979-02-16",
 "bornPrec": 11,
 "julian": false
 },
@@ -12535,10 +13130,27 @@
 "diedPrec": 11,
 "julian": false
 },
+"Wayne_Gardner": {
+"born": "1959-10-11",
+"bornPrec": 11,
+"julian": false
+},
+"Wayne_Rainey": {
+"born": "1960-10-23",
+"bornPrec": 11,
+"julian": false
+},
 "Wendell_Meredith_Stanley": {
 "born": "1904-08-16",
 "bornPrec": 11,
 "died": "1971-06-15",
+"diedPrec": 11,
+"julian": false
+},
+"Wendell_Scott": {
+"born": "1921-08-29",
+"bornPrec": 11,
+"died": "1990-12-23",
 "diedPrec": 11,
 "julian": false
 },
@@ -12564,6 +13176,13 @@
 "Whoopi_Goldberg": {
 "born": "1955-11-13",
 "bornPrec": 11,
+"julian": false
+},
+"Wilbur_Shaw": {
+"born": "1902-10-31",
+"bornPrec": 11,
+"died": "1954-11-30",
+"diedPrec": 11,
 "julian": false
 },
 "Wilfred_Owen": {
@@ -12606,6 +13225,11 @@
 "bornPrec": 11,
 "died": "1928-08-30",
 "diedPrec": 11,
+"julian": false
+},
+"Will_Power": {
+"born": "1981-03-01",
+"bornPrec": 11,
 "julian": false
 },
 "Willard_Boyle": {
@@ -12695,6 +13319,13 @@
 "born": "1911-09-19",
 "bornPrec": 11,
 "died": "1993-06-19",
+"diedPrec": 11,
+"julian": false
+},
+"William_Grover-Williams": {
+"born": "1903-01-16",
+"bornPrec": 11,
+"died": "1945-03-18",
 "diedPrec": 11,
 "julian": false
 },
@@ -13105,6 +13736,16 @@
 "bornPrec": 9,
 "died": "1848-00-00",
 "diedPrec": 9,
+"julian": false
+},
+"Àlex_Crivillé": {
+"born": "1970-03-04",
+"bornPrec": 11,
+"julian": false
+},
+"Álex_Palou": {
+"born": "1997-04-01",
+"bornPrec": 11,
 "julian": false
 },
 "Édouard_Manet": {
