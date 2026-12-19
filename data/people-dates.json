@@ -407,6 +407,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Albertus_Magnus": {
+"born": "1193-01-01",
+"bornPrec": 9,
+"died": "1280-00-00",
+"diedPrec": 9,
+"julian": true
+},
 "Albrecht_Kossel": {
 "born": "1853-09-16",
 "bornPrec": 11,
@@ -492,6 +499,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Alexander_Nevsky": {
+"born": "1220-05-13",
+"bornPrec": 11,
+"died": "1263-11-14",
+"diedPrec": 11,
+"julian": true
+},
 "Alexander_Prokhorov": {
 "born": "1916-07-11",
 "bornPrec": 11,
@@ -541,6 +555,13 @@
 "died": "1991-09-02",
 "diedPrec": 11,
 "julian": false
+},
+"Alfonso_X_of_Castile": {
+"born": "1221-11-23",
+"bornPrec": 11,
+"died": "1284-04-04",
+"diedPrec": 11,
+"julian": true
 },
 "Alfred,_Lord_Tennyson": {
 "born": "1809-08-06",
@@ -1242,6 +1263,20 @@
 "born": "1931-10-04",
 "bornPrec": 11,
 "died": "2011-11-19",
+"diedPrec": 11,
+"julian": false
+},
+"Batu_Khan": {
+"born": "1205-01-01",
+"bornPrec": 9,
+"died": "1255-01-01",
+"diedPrec": 9,
+"julian": false
+},
+"Baybars": {
+"born": "1223-07-19",
+"bornPrec": 11,
+"died": "1277-07-01",
 "diedPrec": 11,
 "julian": false
 },
@@ -2186,12 +2221,26 @@
 "diedPrec": 11,
 "julian": true
 },
+"Cimabue": {
+"born": "1240-00-00",
+"bornPrec": 9,
+"died": "1302-00-00",
+"diedPrec": 9,
+"julian": true
+},
 "Clara_Peller": {
 "born": "1902-08-04",
 "bornPrec": 11,
 "died": "1987-08-11",
 "diedPrec": 11,
 "julian": false
+},
+"Clare_of_Assisi": {
+"born": "1194-07-16",
+"bornPrec": 11,
+"died": "1253-08-11",
+"diedPrec": 11,
+"julian": true
 },
 "Claude-Michel_Schönberg": {
 "born": "1944-07-06",
@@ -2463,6 +2512,13 @@
 "born": "1950-03-09",
 "bornPrec": 11,
 "julian": false
+},
+"Dante_Alighieri": {
+"born": "1265-05-30",
+"bornPrec": 11,
+"died": "1321-09-13",
+"diedPrec": 11,
+"julian": true
 },
 "Dario_Fo": {
 "born": "1926-03-24",
@@ -2861,6 +2917,13 @@
 "bornPrec": 11,
 "julian": false
 },
+"Duccio": {
+"born": "1255-00-00",
+"bornPrec": 9,
+"died": "1319-00-00",
+"diedPrec": 9,
+"julian": true
+},
 "Dudley_R._Herschbach": {
 "born": "1932-06-18",
 "bornPrec": 11,
@@ -2872,6 +2935,13 @@
 "died": "1969-03-28",
 "diedPrec": 11,
 "julian": false
+},
+"Dōgen": {
+"born": "1200-01-19",
+"bornPrec": 11,
+"died": "1253-09-29",
+"diedPrec": 11,
+"julian": true
 },
 "E._Donnall_Thomas": {
 "born": "1920-03-15",
@@ -3082,6 +3152,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Eisai": {
+"born": "1141-05-27",
+"bornPrec": 11,
+"died": "1215-08-01",
+"diedPrec": 11,
+"julian": true
+},
 "Eisaku_Satō": {
 "born": "1901-03-27",
 "bornPrec": 11,
@@ -3100,6 +3177,13 @@
 "died": "1962-11-07",
 "diedPrec": 11,
 "julian": false
+},
+"Eleanor_of_Aquitaine": {
+"born": "1124-00-00",
+"bornPrec": 9,
+"died": "1204-04-01",
+"diedPrec": 11,
+"julian": true
 },
 "Elena_Ceaușescu": {
 "born": "1919-01-07",
@@ -3686,6 +3770,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Fibonacci": {
+"born": "1170-00-00",
+"bornPrec": 9,
+"died": "1240-00-00",
+"diedPrec": 7,
+"julian": true
+},
 "Fidel_Castro": {
 "born": "1926-08-13",
 "bornPrec": 11,
@@ -3762,6 +3853,13 @@
 "died": "1945-11-20",
 "diedPrec": 11,
 "julian": false
+},
+"Francis_of_Assisi": {
+"born": "1182-06-24",
+"bornPrec": 11,
+"died": "1226-10-03",
+"diedPrec": 11,
+"julian": true
 },
 "Francisco_Franco": {
 "born": "1892-12-04",
@@ -3941,6 +4039,13 @@
 "died": "1947-05-16",
 "diedPrec": 11,
 "julian": false
+},
+"Frederick_II,_Holy_Roman_Emperor": {
+"born": "1194-12-26",
+"bornPrec": 11,
+"died": "1250-12-13",
+"diedPrec": 11,
+"julian": true
 },
 "Frederick_Lugard,_1st_Baron_Lugard": {
 "born": "1858-01-22",
@@ -4194,6 +4299,13 @@
 "died": "2005-07-03",
 "diedPrec": 11,
 "julian": false
+},
+"Genghis_Khan": {
+"born": "1162-05-31",
+"bornPrec": 11,
+"died": "1227-08-25",
+"diedPrec": 11,
+"julian": true
 },
 "Geoff_Duke": {
 "born": "1923-03-29",
@@ -4596,6 +4708,13 @@
 "died": "1907-02-08",
 "diedPrec": 11,
 "julian": false
+},
+"Giotto": {
+"born": "1267-01-01",
+"bornPrec": 9,
+"died": "1337-01-08",
+"diedPrec": 11,
+"julian": true
 },
 "Giulio_Natta": {
 "born": "1903-02-26",
@@ -5600,6 +5719,13 @@
 "died": "1971-04-12",
 "diedPrec": 11,
 "julian": false
+},
+"Iltutmish": {
+"born": "1192-00-00",
+"bornPrec": 9,
+"died": "1236-04-28",
+"diedPrec": 11,
+"julian": true
 },
 "Ilya_Frank": {
 "born": "1908-10-10",
@@ -6630,6 +6756,13 @@
 "died": "1675-12-15",
 "diedPrec": 11,
 "julian": false
+},
+"John,_King_of_England": {
+"born": "1166-12-24",
+"bornPrec": 11,
+"died": "1216-10-19",
+"diedPrec": 11,
+"julian": true
 },
 "John_A._Logan": {
 "born": "1826-02-09",
@@ -7700,6 +7833,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Kublai_Khan": {
+"born": "1215-00-00",
+"bornPrec": 9,
+"died": "1294-00-00",
+"diedPrec": 9,
+"julian": true
+},
 "Kurt_Alder": {
 "born": "1902-07-10",
 "bornPrec": 11,
@@ -8091,6 +8231,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Louis_IX_of_France": {
+"born": "1214-04-25",
+"bornPrec": 11,
+"died": "1270-08-25",
+"diedPrec": 11,
+"julian": true
+},
 "Louis_Ignarro": {
 "born": "1941-05-31",
 "bornPrec": 11,
@@ -8289,6 +8436,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Maimonides": {
+"born": "1138-03-30",
+"bornPrec": 11,
+"died": "1204-12-13",
+"diedPrec": 11,
+"julian": true
+},
 "Makhanda_(prophet)": {
 "died": "1820-12-25",
 "diedPrec": 11
@@ -8368,6 +8522,13 @@
 "born": "1954-06-26",
 "bornPrec": 11,
 "julian": false
+},
+"Marco_Polo": {
+"born": "1254-09-15",
+"bornPrec": 11,
+"died": "1324-01-08",
+"diedPrec": 11,
+"julian": true
 },
 "Marcus_Ericsson": {
 "born": "1990-09-02",
@@ -9376,6 +9537,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Nasir_al-Din_al-Tusi": {
+"born": "1201-00-00",
+"bornPrec": 9,
+"died": "1273-00-00",
+"diedPrec": 9,
+"julian": true
+},
 "Nat_Turner": {
 "born": "1800-10-01",
 "bornPrec": 11,
@@ -9465,6 +9633,13 @@
 "died": "2025-05-28",
 "diedPrec": 11,
 "julian": false
+},
+"Nichiren": {
+"born": "1222-03-30",
+"bornPrec": 11,
+"died": "1282-11-14",
+"diedPrec": 11,
+"julian": true
 },
 "Nicholas_II": {
 "born": "1868-05-06",
@@ -10610,6 +10785,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Qutb_ud-Din_Aibak": {
+"born": "1150-00-00",
+"bornPrec": 9,
+"died": "1210-11-04",
+"diedPrec": 11,
+"julian": true
+},
 "Rabindranath_Tagore": {
 "born": "1861-05-07",
 "bornPrec": 11,
@@ -11319,6 +11501,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Roger_Bacon": {
+"born": "1220-00-00",
+"bornPrec": 9,
+"died": "1292-00-00",
+"diedPrec": 9,
+"julian": true
+},
 "Roger_Bannister": {
 "born": "1929-03-23",
 "bornPrec": 11,
@@ -11515,6 +11704,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Rumi": {
+"born": "1207-09-30",
+"bornPrec": 11,
+"died": "1273-12-17",
+"diedPrec": 11,
+"julian": false
+},
 "Rupert_Murdoch": {
 "born": "1931-03-11",
 "bornPrec": 11,
@@ -11555,6 +11751,13 @@
 "died": "1927-08-23",
 "diedPrec": 11,
 "julian": false
+},
+"Saadi_Shirazi": {
+"born": "1210-00-00",
+"bornPrec": 9,
+"died": "1291-00-00",
+"diedPrec": 9,
+"julian": true
 },
 "Sacagawea": {
 "born": "1788-05-16",
@@ -11832,6 +12035,10 @@
 "diedPrec": 11,
 "julian": false
 },
+"Shajar_al-Durr": {
+"died": "1257-04-28",
+"diedPrec": 11
+},
 "Shaka": {
 "born": "1787-07-00",
 "bornPrec": 10,
@@ -11984,6 +12191,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Simon_de_Montfort,_6th_Earl_of_Leicester": {
+"born": "1208-05-23",
+"bornPrec": 11,
+"died": "1265-08-04",
+"diedPrec": 11,
+"julian": true
+},
 "Simon_van_der_Meer": {
 "born": "1925-11-24",
 "bornPrec": 11,
@@ -12049,6 +12263,13 @@
 "died": "2006-03-11",
 "diedPrec": 11,
 "julian": false
+},
+"Snorri_Sturluson": {
+"born": "1179-00-00",
+"bornPrec": 9,
+"died": "1241-09-23",
+"diedPrec": 11,
+"julian": true
 },
 "Sol_Plaatje": {
 "born": "1876-10-09",
@@ -12234,6 +12455,13 @@
 "bornPrec": 11,
 "died": "1925-03-12",
 "diedPrec": 11,
+"julian": false
+},
+"Sundiata_Keita": {
+"born": "1190-08-20",
+"bornPrec": 11,
+"died": "1255-00-00",
+"diedPrec": 9,
 "julian": false
 },
 "Sune_Bergström": {
@@ -12504,6 +12732,13 @@
 "died": "2018-10-09",
 "diedPrec": 11,
 "julian": false
+},
+"Thomas_Aquinas": {
+"born": "1225-01-25",
+"bornPrec": 11,
+"died": "1274-03-07",
+"diedPrec": 11,
+"julian": true
 },
 "Thomas_Babington_Macaulay": {
 "born": "1800-10-25",
@@ -12848,6 +13083,13 @@
 "born": "1898-12-31",
 "bornPrec": 11,
 "died": "1975-02-03",
+"diedPrec": 11,
+"julian": false
+},
+"Unkei": {
+"born": "1151-01-01",
+"bornPrec": 9,
+"died": "1224-01-03",
 "diedPrec": 11,
 "julian": false
 },
@@ -13451,6 +13693,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"William_Wallace": {
+"born": "1270-00-00",
+"bornPrec": 9,
+"died": "1305-08-23",
+"diedPrec": 11,
+"julian": true
+},
 "William_Wilberforce": {
 "born": "1759-08-24",
 "bornPrec": 11,
@@ -13787,5 +14036,12 @@
 "born": "1941-09-13",
 "bornPrec": 11,
 "julian": false
+},
+"Ögedei_Khan": {
+"born": "1186-11-07",
+"bornPrec": 11,
+"died": "1241-12-11",
+"diedPrec": 11,
+"julian": true
 }
 }
