@@ -2271,7 +2271,9 @@
    "people": [
     "Jacob_Roggeveen"
    ],
-   "threads": [],
+   "threads": [
+    90504
+   ],
    "regions": [
     "polynesia",
     "south-america"
@@ -9708,7 +9710,8 @@
     "James_Madison"
    ],
    "threads": [
-    12056
+    12056,
+    90150
    ],
    "id": 12057,
    "position": "mid",

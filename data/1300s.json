@@ -33,7 +33,9 @@
    "imageCredit": null,
    "place": "florence",
    "people": [],
-   "threads": []
+   "threads": [
+    90652
+   ]
   },
   {
    "id": 70002,
@@ -50,7 +52,9 @@
    "imageCredit": null,
    "place": "sogut",
    "people": [],
-   "threads": []
+   "threads": [
+    90990
+   ]
   },
   {
    "id": 70003,
@@ -67,7 +71,9 @@
    "imageCredit": null,
    "place": "greatzimbabwe",
    "people": [],
-   "threads": []
+   "threads": [
+    90000
+   ]
   },
   {
    "id": 70004,
@@ -84,7 +90,9 @@
    "imageCredit": null,
    "place": "niani",
    "people": [],
-   "threads": []
+   "threads": [
+    90350
+   ]
   },
   {
    "id": 70010,
@@ -259,7 +267,8 @@
    "place": "rome",
    "people": [],
    "threads": [
-    70012
+    70012,
+    90964
    ]
   },
   {
@@ -329,7 +338,8 @@
    "place": "damascus",
    "people": [],
    "threads": [
-    70023
+    70023,
+    90501
    ]
   },
   {
@@ -400,7 +410,9 @@
    "imageCredit": null,
    "place": "padua",
    "people": [],
-   "threads": []
+   "threads": [
+    90670
+   ]
   },
   {
    "id": 70040,
@@ -526,7 +538,8 @@
    "place": "london",
    "people": [],
    "threads": [
-    70042
+    70042,
+    90970
    ]
   },
   {
@@ -614,7 +627,9 @@
    "imageCredit": null,
    "place": "paris",
    "people": [],
-   "threads": []
+   "threads": [
+    90900
+   ]
   },
   {
    "id": 70072,
@@ -652,7 +667,8 @@
    "people": [],
    "threads": [
     70001,
-    70022
+    70022,
+    90933
    ]
   },
   {
@@ -706,7 +722,9 @@
    "imageCredit": null,
    "place": "paris",
    "people": [],
-   "threads": []
+   "threads": [
+    90852
+   ]
   },
   {
    "id": 70083,
@@ -828,7 +846,8 @@
    "place": "malbork",
    "people": [],
    "threads": [
-    70081
+    70081,
+    90302
    ]
   },
   {
@@ -1418,7 +1437,8 @@
    "place": "morgarten",
    "people": [],
    "threads": [
-    70074
+    70074,
+    90911
    ]
   },
   {
@@ -1834,7 +1854,9 @@
    "imageCredit": null,
    "place": "toulouse",
    "people": [],
-   "threads": []
+   "threads": [
+    90512
+   ]
   },
   {
    "id": 70203,
@@ -1851,7 +1873,9 @@
    "imageCredit": null,
    "place": "delhi",
    "people": [],
-   "threads": []
+   "threads": [
+    90903
+   ]
   },
   {
    "id": 70204,
@@ -1869,7 +1893,8 @@
    "place": "ravenna",
    "people": [],
    "threads": [
-    70073
+    70073,
+    90250
    ]
   },
   {
@@ -2067,7 +2092,9 @@
    "imageCredit": null,
    "place": "avignon",
    "people": [],
-   "threads": []
+   "threads": [
+    90654
+   ]
   },
   {
    "id": 70231,
@@ -2156,7 +2183,9 @@
    "imageCredit": null,
    "place": "venice",
    "people": [],
-   "threads": []
+   "threads": [
+    90981
+   ]
   },
   {
    "id": 70242,
@@ -2264,7 +2293,9 @@
    "imageCredit": null,
    "place": "tenochtitlan",
    "people": [],
-   "threads": []
+   "threads": [
+    90506
+   ]
   },
   {
    "id": 70252,
@@ -3017,7 +3048,8 @@
    "place": "kamakura",
    "people": [],
    "threads": [
-    70311
+    70311,
+    90810
    ]
   },
   {
@@ -3343,7 +3375,8 @@
    "people": [],
    "threads": [
     70280,
-    70300
+    70300,
+    90942
    ]
   },
   {
@@ -4551,7 +4584,9 @@
    "imageCredit": null,
    "place": "granada",
    "people": [],
-   "threads": []
+   "threads": [
+    90382
+   ]
   },
   {
    "id": 70504,
@@ -5053,7 +5088,9 @@
    "imageCredit": null,
    "place": "lubeck",
    "people": [],
-   "threads": []
+   "threads": [
+    90263
+   ]
   },
   {
    "id": 70564,
@@ -5899,7 +5936,8 @@
    "place": "florence",
    "people": [],
    "threads": [
-    70340
+    70340,
+    90963
    ]
   },
   {
@@ -5918,7 +5956,8 @@
    "place": "trowulan",
    "people": [],
    "threads": [
-    70651
+    70651,
+    90930
    ]
   },
   {
@@ -6136,7 +6175,8 @@
    "place": "nanjing",
    "people": [],
    "threads": [
-    70631
+    70631,
+    90711
    ]
   },
   {
@@ -6871,7 +6911,9 @@
    "imageCredit": null,
    "place": "westminster",
    "people": [],
-   "threads": []
+   "threads": [
+    90950
+   ]
   },
   {
    "id": 70760,
@@ -7032,7 +7074,9 @@
    "imageCredit": null,
    "place": "cheongju",
    "people": [],
-   "threads": []
+   "threads": [
+    90342
+   ]
   },
   {
    "id": 70782,
@@ -7285,7 +7329,8 @@
    "place": "kulikovo",
    "people": [],
    "threads": [
-    70784
+    70784,
+    90423
    ]
   },
   {

@@ -1936,7 +1936,8 @@
    "threads": [
     60010,
     60182,
-    70653
+    70653,
+    90963
    ]
   },
   {
@@ -3521,7 +3522,9 @@
    "imageCredit": null,
    "place": "cusco",
    "people": [],
-   "threads": []
+   "threads": [
+    90005
+   ]
   },
   {
    "id": 60383,
@@ -3700,7 +3703,9 @@
     60363,
     60391,
     70774,
-    70984
+    70984,
+    90342,
+    90760
    ]
   },
   {
@@ -4899,7 +4904,9 @@
    "people": [],
    "threads": [
     60481,
-    60522
+    60522,
+    90610,
+    90990
    ]
   },
   {
@@ -6498,7 +6505,8 @@
    "place": "chanchan",
    "people": [],
    "threads": [
-    60380
+    60380,
+    90505
    ]
   },
   {
@@ -8507,7 +8515,9 @@
     "Ferdinand_II_of_Aragon"
    ],
    "threads": [
-    60910
+    60910,
+    90382,
+    90480
    ]
   },
   {
@@ -8546,7 +8556,8 @@
     "Ferdinand_II_of_Aragon"
    ],
    "threads": [
-    60812
+    60812,
+    90900
    ]
   },
   {
@@ -8655,7 +8666,8 @@
    "imageCredit": "Sebastiano del Piombo / Wikimedia Commons",
    "threads": [
     404,
-    60920
+    60920,
+    90981
    ],
    "place": "palos",
    "people": [
