@@ -1,9 +1,107 @@
 # Broken Wikipedia links
 
-Checked 7623 links on 2026-12-21.
+Checked 8528 links on 2026-12-22.
 
-## Page does not exist (0)
+## Page does not exist (39)
 
+- `Abd Allah ibn Buluggin`: event 92901 (1090) The Almoravids Take Granada
+  - try: Buluggin ibn Ziri | Abdallah ibn Buluggin | Zirid dynasty | Badis ibn Habus
+- `Auspicious Cranes`: event 91120 (1112) Auspicious Cranes
+  - try: Red-crowned crane | Chinese auspicious ornaments in textile and clothing | Cranes in Chinese mythology | Vase with Cranes and Clouds
+- `Bahram-Shah of Ghazni`: event 91174 (1117) Bahram Shah
+  - try: Ghazni Minarets | Ghazni | Ghaznavid campaigns in India | Bahram-Shah of Ghazna
+- `Battle of Haoshuichuan`: event 92413 (1041) The Battle of Haoshuichuan
+  - try: Han Qi (Song dynasty) | Song–Xia wars | Western Xia
+- `Battle of Larissa (1083)`: event 92834 (1083) The Battle of Larissa
+  - try: Battle of Larissa | Feigned retreat | Battle of Dyrrhachium (1081) | Byzantine–Norman wars
+- `Battle of Như Nguyệt River`: event 92763 (1076) The Song Invade Đại Việt
+  - try: Battle of Như Nguyệt River (1077) | Song–Đại Việt war | List of battles by casualties | History of Vietnam
+- `Battle of Salnitsa`: event 91112 (1111) The Battle of Salnitsa
+  - try: Battle of the Salnitsa river | 1111 | Battle of the Sula river | Davyd Sviatoslavich
+- `Battle of Yongle`: event 92821 (1082) The Battle of Yongle
+  - try: Yongle Tongbao | Yongle Emperor | Yongle era | Yongle Emperor's campaigns against the Mongols
+- `Battle of the Alta River (1068)`: event 92684 (1068) The Battle of the Alta
+  - try: Battle of the Alta River | 1068 | Alta (river) | Battle of Snovsk
+- `Coronation of Edward the Confessor`: event 92430 (1043) Edward Crowned
+  - try: Coronation Chair | Saint Edward | King & Conqueror | Edward the Confessor
+- `Du Chong`: event 91283 (1128) The Yellow River Diverted
+  - try: Rae Dawn Chong | Tu Tsung-ming | Changes in the course of the Yellow River | Grand Canal (China)
+- `Düsum Khyenpa, 1st Karmapa`: event 91101 (1110) The First Karmapa
+  - try: 1st Karmapa, Düsum Khyenpa | Karmapa | Karma Kagyu | Litang County
+- `Imperial coronation in Rome`: event 92274 (1027) Conrad II Crowned
+  - try: Werner I (bishop of Strasbourg) | Coronation of the Holy Roman Emperor | Gesta Berengarii imperatoris | Imperial Coronation (Fabergé egg)
+- `Kievan Cave Paterikon`: event 92824 (1082) The Kyiv Caves Paterikon
+  - try: Kyiv Caves Patericon | Patericon | Mark of the Caves | Sylvester Kosiv
+- `Lin Lingsu`: event 91173 (1117) The Daoist Emperor
+  - try: Rage and Passion | Wenzhou | Religion in the Song dynasty | Clans of Intrigue
+- `Oath of Salisbury`: event 92863 (1086) The Oath of Salisbury
+  - try: 1086 | Old Sarum | Richard Neville, 5th Earl of Salisbury | 1080s
+- `Pingzhou Table Talk`: event 91192 (1119) A Compass at Sea
+  - try: Timeline of Chinese history | Shen Kuo | History of Beijing | 1973
+- `Polish–German war (1109)`: event 91094 (1109) The Defence of Głogów
+  - try: Henry V's expedition to Poland | German–Polish War | List of wars involving Poland | List of wars involving Germany
+- `Pravda Yaroslavichey`: event 92503 (1050) The Rus' Law
+  - try: Russkaya Pravda
+- `Saint Sophia Cathedral, Veliky Novgorod`: event 92454 (1045) Novgorod St Sophia
+  - try: Cathedral of Saint Sophia, Novgorod | Veliky Novgorod | Saint Nicholas Cathedral, Novgorod | Novgorod Oblast
+- `Siege of Châlus-Chabrol`: event 91990 (1199) Richard the Lionheart Dies
+  - try: Châlus | Pierre Basile | Haute-Vienne | History of Limousin
+- `Siege of Damascus (1154)`: event 91543 (1154) Nur ad-Din Takes Damascus
+  - try: Siege of Damascus (1148) | Citadel of Damascus | Damascus | Crusade of 1129
+- `Siege of Milan (1162)`: event 91622 (1162) Milan Destroyed
+  - try: Siege of Milan | Siege of Crema | Milan | Maritime republics
+- `Siege of Rome (1081–1084)`: event 92823 (1082) Henry IV Besieges Rome
+  - try: List of sieges | Battle of Dyrrhachium (1081) | 1080s | List of Roman emperors
+- `Siege of Tripoli (1102–1109)`: event 91090 (1109) Tripoli Falls
+  - try: Siege of Tripoli | County of Tripoli | Siege of Tripoli (disambiguation) | Citadel of Tripoli
+- `South-pointing fish`: event 92444 (1044) The Compass Needle
+  - try: History of the compass | Fish Point | Compass | Wujing Zongyao
+- `St. Juliana's flood`: event 91641 (1164) St Juliana's Flood
+  - try: List of deadliest floods | Storm tides of the North Sea | St Julian's, Norwich | Saint Martin (island)
+- `Tarikh al-Hind`: event 92301 (1030) Al-Biruni's India
+  - try: India (Al-Biruni) | Al-Biruni | Hind bint Utba | Tarikh
+- `Treatise on Demonstration of Problems of Algebra`: event 92700 (1070) Omar Khayyam’s Algebra
+  - try: Timeline of algebra | Mathematics in the medieval Islamic world | Timeline of mathematics | Al-Khwarizmi
+- `Treaty of Longxing`: event 91642 (1164) The Treaty of Longxing
+  - try: Timeline of Chinese history | History of the Song dynasty | Jin dynasty (1115–1234) | Golden ages of China
+- `Treaty of Melfi (1059)`: event 92591 (1059) The Treaty of Melfi
+  - try: Treaty of Melfi | Treaties of the Holy See | Robert Guiscard | Norman conquest of southern Italy
+- `Treaty of Qingli`: event 92442 (1044) Peace with the Xia
+  - try: Fan Zhongyan | History of the Song dynasty | List of Chinese monarchs | Timeline of Chinese history
+- `Verdun Altar`: event 91810 (1181) The Verdun Altar
+  - try: Nicholas of Verdun | Klosterneuburg Abbey | Triptych | Verdun Cathedral
+- `Wang Shao`: event 92734 (1073) The Song Retake Land from the Xia
+  - try: Sam Wang (actor) | Jinji Kikko | Wang Shao-an | Lao Ai
+- `Xin Yixiang Fayao`: event 92922 (1092) The Cosmic Engine
+  - try: Chinese culture | Henan delegation to the National People's Congress
+- `York pogrom`: event 91901 (1190) The York Massacre
+  - try: Pogrom | Kishinev pogrom | Pogroms in the Russian Empire | Josce of York
+- `Yue Jiajun`: event 91341 (1134) Yue Fei Retakes Xiangyang
+  - try: State of Divinity (2000 TV series) | Love in the Clouds | Paulyn Sun | List of The Smiling, Proud Wanderer characters
+- `Zheng Xia`: event 92742 (1074) Paintings of the Starving
+  - try: Ming treasure voyages | Dou Jiande | Zheng He Xia Xiyang (TV series) | Zheng He
+- `Zhou Qufei`: event 91781 (1178) Notes from beyond the Passes
+  - try: Lingwai Daida | Zhao Rukuo | Zhu Fan Zhi | Lambri
 
-## Disambiguation page (0)
+## Disambiguation page (10)
 
+- `Arkona`: event 91680 (1168) The Fall of Arkona
+  - try: Cape Arkona | Arkona | Arkona (band) | ARKONA
+- `Ayla`: event 91162 (1116) Baldwin at the Red Sea
+  - try: Ayla | Daihatsu Ayla | Ayla: The Daughter of War | Ayla Aksu
+- `Battle of Philomelion`: event 91160 (1116) The Battle of Philomelion
+  - try: Battle of Philomelion (1190) | Battle of Philomelion (1116) | Battle of Philomelion | List of battles by casualties
+- `Constance, Queen of Sicily`: event 91862 (1186) Constance Marries Henry
+  - try: Constance of Sicily | Constance II of Sicily | Constance of Aragon, Queen of Sicily | Constance I of Sicily
+- `Govindachandra`: event 91093 (1109) Govindachandra
+  - try: Govindachandra (Gahadavala dynasty) | Govindachandra | Gahadavala dynasty | Govindachandra (Chandra dynasty)
+- `Huizi`: event 91600 (1160) The Huizi
+  - try: Huizi (currency) | Huizi | Hui Shi | Sun Huizi
+- `Ingeborg of Denmark`: event 91931 (1193) Philip Rejects Ingeborg
+  - try: Princess Ingeborg of Denmark | Ingeborg of Denmark, Queen of France | Ingeborg of Denmark | Ingeborg
+- `Saxon Rebellion`: event 92732 (1073) The Saxon Rebellion
+  - try: Saxon war | Henry IV, Holy Roman Emperor | Anglo-Saxon settlement of Britain | List of sieges
+- `Shōfuku-ji`: event 91952 (1195) The First Zen Temple
+  - try: Shōfuku-ji | Shōfuku-ji (Higashimurayama) | Shōfuku-ji (Fukuoka) | Shōfuku-ji (Nagasaki)
+- `Wang Weiyi`: event 92263 (1026) Bronze Acupuncture Figures
+  - try: Wang Weiyi | Wang Weiyi (physician) | Wang Weiyi (biathlete) | Wang Weiyi (sport shooter)
