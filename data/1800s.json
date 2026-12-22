@@ -364,6 +364,25 @@
    "threads": []
   },
   {
+   "id": 85033,
+   "year": 1803,
+   "month": 11,
+   "day": 30,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Balmis Expedition",
+   "body": "Spain sends a ship to its American and Asian colonies carrying smallpox vaccine alive in 22 orphan boys, passed from arm to arm.",
+   "wiki": "https://en.wikipedia.org/wiki/Balmis_Expedition",
+   "image": null,
+   "imageCredit": null,
+   "place": "corunna",
+   "people": [],
+   "threads": [
+    12163
+   ]
+  },
+  {
    "year": 1804,
    "month": 1,
    "day": 1,
@@ -478,6 +497,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85034,
+   "year": 1804,
+   "month": 10,
+   "day": 13,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Surgery under Anaesthesia",
+   "body": "In Japan, Hanaoka Seishū removes a breast tumour under general anaesthesia, using a herbal drink.",
+   "wiki": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB",
+   "image": null,
+   "imageCredit": null,
+   "place": "wakayama",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1804,
@@ -3405,6 +3441,25 @@
    "threads": []
   },
   {
+   "id": 85036,
+   "year": 1832,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Cholera Reaches Europe and America",
+   "body": "The second cholera pandemic reaches Britain, France and North America, killing tens of thousands.",
+   "wiki": "https://en.wikipedia.org/wiki/Second_cholera_pandemic",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    11908
+   ]
+  },
+  {
    "id": 42331,
    "year": 1833,
    "month": 7,
@@ -4370,6 +4425,25 @@
    "imageCredit": null
   },
   {
+   "id": 85037,
+   "year": 1842,
+   "month": 3,
+   "day": 30,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Crawford Long",
+   "body": "In Georgia, Crawford Long removes a tumour from a patient under ether, but does not publish for years.",
+   "wiki": "https://en.wikipedia.org/wiki/Crawford_Long",
+   "image": null,
+   "imageCredit": null,
+   "place": "jefferson_ga",
+   "people": [],
+   "threads": [
+    85034
+   ]
+  },
+  {
    "year": 1842,
    "month": 6,
    "day": 17,
@@ -4772,7 +4846,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Ether_Dome",
    "place": "boston",
    "people": [],
-   "threads": [],
+   "threads": [
+    85037
+   ],
    "id": 10086,
    "position": "mid",
    "image": null,
@@ -4885,6 +4961,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85039,
+   "year": 1847,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Chloroform",
+   "body": "James Young Simpson in Edinburgh discovers that chloroform works as an anaesthetic.",
+   "wiki": "https://en.wikipedia.org/wiki/James_Young_Simpson",
+   "image": null,
+   "imageCredit": null,
+   "place": "edinburgh",
+   "people": [],
+   "threads": [
+    10086
+   ]
   },
   {
    "year": 1848,
@@ -5042,6 +5137,42 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85040,
+   "year": 1848,
+   "month": 8,
+   "day": 31,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Public Health Act",
+   "body": "Britain passes its first Public Health Act, setting up boards of health to deal with sewers and clean water.",
+   "wiki": "https://en.wikipedia.org/wiki/Public_Health_Act_1848",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    85036
+   ]
+  },
+  {
+   "id": 85041,
+   "year": 1849,
+   "month": 1,
+   "day": 23,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Elizabeth Blackwell",
+   "body": "Elizabeth Blackwell graduates from medical school in New York state, the first woman to earn a medical degree in the United States.",
+   "wiki": "https://en.wikipedia.org/wiki/Elizabeth_Blackwell",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva_ny",
+   "people": [],
+   "threads": []
   },
   {
    "id": 42490,
@@ -5477,7 +5608,9 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": []
+   "threads": [
+    85033
+   ]
   },
   {
    "year": 1853,
@@ -5529,7 +5662,9 @@
     "John_Snow"
    ],
    "threads": [
-    11908
+    11908,
+    85024,
+    85040
    ],
    "id": 10101,
    "position": "mid",
@@ -5567,7 +5702,8 @@
     "Florence_Nightingale"
    ],
    "threads": [
-    10102
+    10102,
+    85041
    ],
    "id": 10104,
    "position": "mid",
@@ -5711,6 +5847,25 @@
    "place": "bordeaux",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 85042,
+   "year": 1855,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Third Plague Pandemic",
+   "body": "Plague breaks out in Yunnan in China, the start of a pandemic that will spread around the world through its ports.",
+   "wiki": "https://en.wikipedia.org/wiki/Third_plague_pandemic",
+   "image": null,
+   "imageCredit": null,
+   "place": "kunming",
+   "people": [],
+   "threads": [
+    41200
+   ]
   },
   {
    "id": 42551,
@@ -6027,6 +6182,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85043,
+   "year": 1858,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Cellular Pathology",
+   "body": "Rudolf Virchow argues that disease starts in the body's cells, and that every cell comes from another cell.",
+   "wiki": "https://en.wikipedia.org/wiki/Rudolf_Virchow",
+   "image": null,
+   "imageCredit": null,
+   "place": "berlin",
+   "people": [],
+   "threads": [
+    85028
+   ]
   },
   {
    "id": 42580,
@@ -6487,6 +6661,25 @@
    "imageCredit": null
   },
   {
+   "id": 85044,
+   "year": 1862,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Germ Theory",
+   "body": "Louis Pasteur's swan-necked flasks show that microbes come from other microbes, not from the air itself.",
+   "wiki": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    30087
+   ]
+  },
+  {
    "year": 1862,
    "month": 7,
    "day": 28,
@@ -6574,6 +6767,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85045,
+   "year": 1863,
+   "month": 2,
+   "day": 17,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Red Cross",
+   "body": "Henri Dunant and others found the committee in Geneva that becomes the International Committee of the Red Cross.",
+   "wiki": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva",
+   "people": [],
+   "threads": [
+    10104
+   ]
   },
   {
    "year": 1863,
@@ -6749,7 +6961,8 @@
    ],
    "threads": [
     5005,
-    42592
+    42592,
+    85045
    ],
    "id": 10129,
    "position": "mid",
@@ -7166,7 +7379,8 @@
     "Joseph_Lister"
    ],
    "threads": [
-    10087
+    10087,
+    85044
    ],
    "id": 10136,
    "position": "mid",
@@ -8231,6 +8445,25 @@
    ]
   },
   {
+   "id": 85047,
+   "year": 1876,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Koch and Anthrax",
+   "body": "Robert Koch shows that a particular bacterium causes anthrax, the first proof that a germ causes a disease.",
+   "wiki": "https://en.wikipedia.org/wiki/Robert_Koch",
+   "image": null,
+   "imageCredit": null,
+   "place": "wollstein",
+   "people": [],
+   "threads": [
+    85044
+   ]
+  },
+  {
    "year": 1876,
    "month": 8,
    "day": 13,
@@ -8732,6 +8965,26 @@
    ]
   },
   {
+   "id": 85048,
+   "year": 1880,
+   "month": 11,
+   "day": 6,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Malaria Parasite",
+   "body": "Alphonse Laveran, an army doctor in Algeria, sees the parasite that causes malaria in a patient's blood.",
+   "wiki": "https://en.wikipedia.org/wiki/Charles_Louis_Alphonse_Laveran",
+   "image": null,
+   "imageCredit": null,
+   "place": "constantine_dz",
+   "people": [],
+   "threads": [
+    10033,
+    85023
+   ]
+  },
+  {
    "id": 11807,
    "year": 1880,
    "month": 11,
@@ -8942,7 +9195,8 @@
    ],
    "threads": [
     10136,
-    11831
+    11831,
+    85047
    ],
    "id": 10176,
    "position": "mid",
@@ -9063,6 +9317,25 @@
    "place": "moscow",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 85049,
+   "year": 1883,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Cholera Germ",
+   "body": "Robert Koch identifies the bacterium that causes cholera, in Egypt and India.",
+   "wiki": "https://en.wikipedia.org/wiki/Vibrio_cholerae",
+   "image": null,
+   "imageCredit": null,
+   "place": "kolkata",
+   "people": [],
+   "threads": [
+    10101
+   ]
   },
   {
    "year": 1883,
@@ -9347,7 +9620,8 @@
     "Louis_Pasteur"
    ],
    "threads": [
-    10136
+    10136,
+    85044
    ],
    "id": 10182,
    "position": "mid",
@@ -9816,6 +10090,23 @@
    "art": true
   },
   {
+   "id": 85050,
+   "year": 1889,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Russian Flu",
+   "body": "A pandemic, probably of influenza, spreads from Central Asia across the world in a few months, killing about a million people (an estimate).",
+   "wiki": "https://en.wikipedia.org/wiki/1889%E2%80%931890_pandemic",
+   "image": null,
+   "imageCredit": null,
+   "place": "stpetersburg",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1889,
    "month": 7,
    "day": 14,
@@ -9943,6 +10234,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85051,
+   "year": 1890,
+   "month": 12,
+   "day": 4,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Antitoxin",
+   "body": "Emil von Behring and Kitasato Shibasaburō show that blood serum from immune animals can treat diphtheria and tetanus.",
+   "wiki": "https://en.wikipedia.org/wiki/Diphtheria_antitoxin",
+   "image": null,
+   "imageCredit": null,
+   "place": "berlin",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1890,
@@ -10248,6 +10556,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85053,
+   "year": 1894,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Plague Germ",
+   "body": "In Hong Kong, Alexandre Yersin identifies the bacterium that causes plague.",
+   "wiki": "https://en.wikipedia.org/wiki/Alexandre_Yersin",
+   "image": null,
+   "imageCredit": null,
+   "place": "hongkong",
+   "people": [],
+   "threads": [
+    85042
+   ]
   },
   {
    "year": 1894,
@@ -10697,7 +11024,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Third_plague_pandemic",
    "place": "mumbai",
    "people": [],
-   "threads": [],
+   "threads": [
+    85042
+   ],
    "id": 11085,
    "position": "mid",
    "image": null,
@@ -10721,6 +11050,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85054,
+   "year": 1897,
+   "month": 1,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Haffkine's Plague Vaccine",
+   "body": "In Bombay, Waldemar Haffkine tests a plague vaccine on himself, then on thousands of others.",
+   "wiki": "https://en.wikipedia.org/wiki/Waldemar_Haffkine",
+   "image": null,
+   "imageCredit": null,
+   "place": "mumbai",
+   "people": [],
+   "threads": [
+    11085,
+    85053
+   ]
   },
   {
    "year": 1897,
@@ -10799,6 +11148,26 @@
    ],
    "threads": [],
    "art": true
+  },
+  {
+   "id": 85055,
+   "year": 1897,
+   "month": 8,
+   "day": 20,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Mosquito and Malaria",
+   "body": "In India, Ronald Ross finds the malaria parasite in a mosquito, proving how the disease spreads.",
+   "wiki": "https://en.wikipedia.org/wiki/Mosquito_Day",
+   "image": null,
+   "imageCredit": null,
+   "place": "secunderabad",
+   "people": [],
+   "threads": [
+    85048
+   ],
+   "aka": "malaria mosquito"
   },
   {
    "year": 1897,
@@ -10907,6 +11276,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85056,
+   "year": 1898,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Virus",
+   "body": "Martinus Beijerinck calls the invisible infectious agent a virus.",
+   "wiki": "https://en.wikipedia.org/wiki/Martinus_Beijerinck",
+   "image": null,
+   "imageCredit": null,
+   "place": "delft",
+   "people": [],
+   "threads": [
+    42922
+   ]
   },
   {
    "year": 1898,
@@ -11048,7 +11436,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Aspirin",
    "place": "elberfeld",
    "people": [],
-   "threads": [],
+   "threads": [
+    41853
+   ],
    "id": 10225,
    "position": "mid",
    "image": null,
@@ -14368,6 +14758,66 @@
    "country": "United Kingdom",
    "lat": 55.99,
    "lon": -3.39
+  },
+  "corunna": {
+   "name": "A Coruña",
+   "country": "Spain",
+   "lat": 43.36,
+   "lon": -8.41
+  },
+  "wakayama": {
+   "name": "Wakayama",
+   "country": "Japan",
+   "lat": 34.23,
+   "lon": 135.17
+  },
+  "jefferson_ga": {
+   "name": "Jefferson, Georgia",
+   "country": "United States",
+   "lat": 34.12,
+   "lon": -83.57
+  },
+  "geneva_ny": {
+   "name": "Geneva, New York",
+   "country": "United States",
+   "lat": 42.87,
+   "lon": -76.98
+  },
+  "kunming": {
+   "name": "Kunming",
+   "country": "China",
+   "lat": 25.04,
+   "lon": 102.71
+  },
+  "wollstein": {
+   "name": "Wolsztyn",
+   "country": "Poland",
+   "lat": 52.12,
+   "lon": 16.11
+  },
+  "constantine_dz": {
+   "name": "Constantine",
+   "country": "Algeria",
+   "lat": 36.37,
+   "lon": 6.61
+  },
+  "hongkong": {
+   "name": "Hong Kong",
+   "country": "China",
+   "lat": 22.32,
+   "lon": 114.17
+  },
+  "secunderabad": {
+   "name": "Secunderabad",
+   "country": "India",
+   "lat": 17.44,
+   "lon": 78.5
+  },
+  "delft": {
+   "name": "Delft",
+   "country": "Netherlands",
+   "lat": 52.01,
+   "lon": 4.36
   }
  }
 }

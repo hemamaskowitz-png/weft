@@ -269,7 +269,8 @@
     "Nelson_Mandela"
    ],
    "threads": [
-    106
+    106,
+    85104
    ],
    "id": 20008,
    "position": "mid",
@@ -1091,6 +1092,25 @@
    "people": [],
    "threads": [
     20020
+   ]
+  },
+  {
+   "id": 85106,
+   "year": 2002,
+   "month": 1,
+   "day": 15,
+   "precision": "month",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Global Fund",
+   "body": "The Global Fund to Fight AIDS, Tuberculosis and Malaria is set up in Geneva.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Global_Fund_to_Fight_AIDS,_Tuberculosis_and_Malaria",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva",
+   "people": [],
+   "threads": [
+    20008
    ]
   },
   {
@@ -3172,7 +3192,9 @@
     "Barry_Marshall",
     "J._Robin_Warren"
    ],
-   "threads": [],
+   "threads": [
+    85099
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -4694,6 +4716,7 @@
     "Luc_Montagnier"
    ],
    "threads": [
+    106,
     1073
    ],
    "aka": "nobel prize laureate"
@@ -4882,7 +4905,9 @@
    "wiki": "https://en.wikipedia.org/wiki/2009_swine_flu_pandemic",
    "place": "geneva",
    "people": [],
-   "threads": [],
+   "threads": [
+    85094
+   ],
    "id": 20113,
    "position": "mid",
    "image": null,
@@ -5229,6 +5254,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85108,
+   "year": 2010,
+   "month": 2,
+   "day": 2,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Lancet Retracts",
+   "body": "The Lancet withdraws the 1998 MMR paper. Its lead author is struck off.",
+   "wiki": "https://en.wikipedia.org/wiki/Andrew_Wakefield",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    85105
+   ]
   },
   {
    "year": 2010,
@@ -6533,6 +6577,25 @@
    "imageCredit": null
   },
   {
+   "id": 85109,
+   "year": 2012,
+   "month": 9,
+   "day": 15,
+   "precision": "month",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "MERS",
+   "body": "A new coronavirus is identified in Saudi Arabia, spread to people from camels.",
+   "wiki": "https://en.wikipedia.org/wiki/Middle_East_respiratory_syndrome",
+   "image": null,
+   "imageCredit": null,
+   "place": "jeddah",
+   "people": [],
+   "threads": [
+    20037
+   ]
+  },
+  {
    "year": 2012,
    "month": 10,
    "day": 9,
@@ -7569,7 +7632,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Western_African_Ebola_virus_epidemic",
    "place": "conakry",
    "people": [],
-   "threads": [],
+   "threads": [
+    85096
+   ],
    "id": 20174,
    "position": "mid",
    "image": null,
@@ -8196,7 +8261,9 @@
    "people": [
     "Tu_Youyou"
    ],
-   "threads": [],
+   "threads": [
+    85077
+   ],
    "id": 20192,
    "position": "mid",
    "image": null,
@@ -8430,7 +8497,9 @@
    "wiki": "https://en.wikipedia.org/wiki/2015%E2%80%932016_Zika_virus_epidemic",
    "place": "recife",
    "people": [],
-   "threads": [],
+   "threads": [
+    20174
+   ],
    "id": 20198,
    "position": "mid",
    "image": null,
@@ -10627,7 +10696,8 @@
    ],
    "threads": [
     20113,
-    20244
+    20244,
+    85109
    ],
    "id": 20246,
    "position": "mid",
@@ -10914,6 +10984,25 @@
    "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
+   "id": 85111,
+   "year": 2020,
+   "month": 8,
+   "day": 25,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Africa Free of Wild Polio",
+   "body": "Africa is certified free of wild poliovirus.",
+   "wiki": "https://en.wikipedia.org/wiki/Poliomyelitis_eradication",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva",
+   "people": [],
+   "threads": [
+    85101
+   ]
+  },
+  {
    "id": 84320,
    "year": 2020,
    "month": 9,
@@ -11114,7 +11203,9 @@
     "Michael_Houghton",
     "Charles_M._Rice"
    ],
-   "threads": [],
+   "threads": [
+    85102
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -11451,6 +11542,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85112,
+   "year": 2021,
+   "month": 10,
+   "day": 6,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The First Malaria Vaccine",
+   "body": "The WHO recommends the RTS,S malaria vaccine for children in Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/RTS,S",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva",
+   "people": [],
+   "threads": [
+    20192
+   ]
   },
   {
    "year": 2021,
@@ -11940,6 +12050,25 @@
    "imageCredit": null
   },
   {
+   "id": 85113,
+   "year": 2022,
+   "month": 7,
+   "day": 23,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Mpox",
+   "body": "The WHO declares mpox, spreading outside Africa, a global emergency.",
+   "wiki": "https://en.wikipedia.org/wiki/2022%E2%80%932023_mpox_outbreak",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva",
+   "people": [],
+   "threads": [
+    20198
+   ]
+  },
+  {
    "year": 2022,
    "month": 8,
    "day": 15,
@@ -12343,6 +12472,25 @@
    "imageCredit": null
   },
   {
+   "id": 85114,
+   "year": 2023,
+   "month": 5,
+   "day": 5,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The COVID Emergency Ends",
+   "body": "The WHO declares that COVID-19 is no longer a global health emergency.",
+   "wiki": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva",
+   "people": [],
+   "threads": [
+    20258
+   ]
+  },
+  {
    "year": 2023,
    "month": 5,
    "day": 6,
@@ -12644,6 +12792,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85115,
+   "year": 2023,
+   "month": 10,
+   "day": 2,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "A Second Malaria Vaccine",
+   "body": "The WHO recommends R21, a cheaper malaria vaccine developed at Oxford.",
+   "wiki": "https://en.wikipedia.org/wiki/R21%2FMatrix-M",
+   "image": null,
+   "imageCredit": null,
+   "place": "oxford",
+   "people": [],
+   "threads": [
+    85112
+   ]
   },
   {
    "year": 2023,
@@ -12980,6 +13147,25 @@
    "people": [],
    "threads": [],
    "aka": "le mans 24 hours endurance motor racing motorsport"
+  },
+  {
+   "id": 85116,
+   "year": 2024,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Lenacapavir",
+   "body": "A trial in South Africa and Uganda finds that an injection twice a year gives women complete protection against HIV.",
+   "wiki": "https://en.wikipedia.org/wiki/Lenacapavir",
+   "image": null,
+   "imageCredit": null,
+   "place": "capetown",
+   "people": [],
+   "threads": [
+    85106
+   ]
   },
   {
    "year": 2024,
@@ -13513,6 +13699,25 @@
    ],
    "threads": [],
    "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 85117,
+   "year": 2025,
+   "month": 5,
+   "day": 20,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Pandemic Agreement",
+   "body": "The World Health Assembly adopts an agreement on preparing for and responding to pandemics.",
+   "wiki": "https://en.wikipedia.org/wiki/WHO_Pandemic_Agreement",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva",
+   "people": [],
+   "threads": [
+    20246
+   ]
   },
   {
    "year": 2025,
@@ -18730,6 +18935,18 @@
    "country": "United States",
    "lat": 39.77,
    "lon": -86.16
+  },
+  "jeddah": {
+   "name": "Jeddah",
+   "country": "Saudi Arabia",
+   "lat": 21.49,
+   "lon": 39.19
+  },
+  "oxford": {
+   "name": "Oxford",
+   "country": "United Kingdom",
+   "lat": 51.75,
+   "lon": -1.26
   }
  }
 }

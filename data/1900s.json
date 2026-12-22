@@ -91,6 +91,26 @@
    "imageCredit": null
   },
   {
+   "id": 85058,
+   "year": 1900,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Yellow Fever and Mosquitoes",
+   "body": "In Cuba, Walter Reed's team, building on Carlos Finlay's idea, proves that mosquitoes spread yellow fever. Some volunteers die.",
+   "wiki": "https://en.wikipedia.org/wiki/Walter_Reed",
+   "image": null,
+   "imageCredit": null,
+   "place": "havana",
+   "people": [],
+   "threads": [
+    85031,
+    85055
+   ]
+  },
+  {
    "id": 7200,
    "year": 1900,
    "month": 7,
@@ -142,6 +162,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85059,
+   "year": 1901,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Blood Groups",
+   "body": "Karl Landsteiner discovers the A, B and O blood groups, making safe transfusions possible.",
+   "wiki": "https://en.wikipedia.org/wiki/ABO_blood_group_system",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": [
+    40479
+   ]
   },
   {
    "id": 7202,
@@ -261,7 +300,8 @@
     "Emil_von_Behring"
    ],
    "threads": [
-    5005
+    5005,
+    85051
    ],
    "aka": "nobel prize laureate"
   },
@@ -482,7 +522,9 @@
    "people": [
     "Ronald_Ross"
    ],
-   "threads": [],
+   "threads": [
+    85055
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -829,6 +871,25 @@
    "place": "nyc",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 85060,
+   "year": 1904,
+   "month": 11,
+   "day": 10,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Vaccine Revolt",
+   "body": "Riots break out in Rio de Janeiro against compulsory smallpox vaccination.",
+   "wiki": "https://en.wikipedia.org/wiki/Vaccine_Revolt",
+   "image": null,
+   "imageCredit": null,
+   "place": "rio",
+   "people": [],
+   "threads": [
+    42531
+   ]
   },
   {
    "id": 82004,
@@ -1246,6 +1307,23 @@
    ]
   },
   {
+   "id": 85061,
+   "year": 1906,
+   "month": 11,
+   "day": 3,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Alzheimer",
+   "body": "Alois Alzheimer describes the brain of a woman who lost her memory, the disease later named after him.",
+   "wiki": "https://en.wikipedia.org/wiki/Alois_Alzheimer",
+   "image": null,
+   "imageCredit": null,
+   "place": "tubingen",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 82006,
    "year": 1906,
    "month": 12,
@@ -1456,6 +1534,23 @@
    "threads": []
   },
   {
+   "id": 85062,
+   "year": 1907,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Typhoid Mary",
+   "body": "Mary Mallon, a New York cook, is found to be a healthy carrier of typhoid, and is isolated.",
+   "wiki": "https://en.wikipedia.org/wiki/Mary_Mallon",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 7209,
    "year": 1907,
    "month": 8,
@@ -1529,7 +1624,9 @@
    "people": [
     "Charles_Louis_Alphonse_Laveran"
    ],
-   "threads": [],
+   "threads": [
+    85048
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -1859,6 +1956,42 @@
    "threads": []
   },
   {
+   "id": 85063,
+   "year": 1909,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Chagas Disease",
+   "body": "Carlos Chagas in Brazil describes a new disease, its parasite and the insect that spreads it.",
+   "wiki": "https://en.wikipedia.org/wiki/Carlos_Chagas",
+   "image": null,
+   "imageCredit": null,
+   "place": "lassance",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 85064,
+   "year": 1909,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Lice and Typhus",
+   "body": "Charles Nicolle in Tunis shows that body lice spread typhus.",
+   "wiki": "https://en.wikipedia.org/wiki/Charles_Nicolle",
+   "image": null,
+   "imageCredit": null,
+   "place": "tunis",
+   "people": [],
+   "threads": [
+    85063
+   ]
+  },
+  {
    "id": 7211,
    "year": 1909,
    "month": 7,
@@ -2075,6 +2208,26 @@
    "imageCredit": null
   },
   {
+   "id": 85065,
+   "year": 1910,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Magic Bullet",
+   "body": "Paul Ehrlich's Salvarsan, the first modern drug designed to kill a germ, is used against syphilis.",
+   "wiki": "https://en.wikipedia.org/wiki/Arsphenamine",
+   "image": null,
+   "imageCredit": null,
+   "place": "frankfurt",
+   "people": [],
+   "threads": [
+    60950,
+    82408
+   ]
+  },
+  {
    "year": 1910,
    "month": 8,
    "day": 29,
@@ -2110,6 +2263,25 @@
    "place": "lisbon",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 85066,
+   "year": 1910,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Manchurian Plague",
+   "body": "Pneumonic plague kills some 60,000 people in Manchuria. Wu Lien-teh's team stops it with masks and quarantine.",
+   "wiki": "https://en.wikipedia.org/wiki/Manchurian_plague",
+   "image": null,
+   "imageCredit": null,
+   "place": "harbin",
+   "people": [],
+   "threads": [
+    85042
+   ]
   },
   {
    "year": 1910,
@@ -2610,6 +2782,25 @@
    "place": "mysore",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 85067,
+   "year": 1912,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Vitamins",
+   "body": "Casimir Funk proposes that some diseases are caused by a lack of substances in food, which he calls vitamines.",
+   "wiki": "https://en.wikipedia.org/wiki/Casimir_Funk",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41470
+   ]
   },
   {
    "id": 82012,
@@ -4257,7 +4448,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Spanish_flu",
    "place": "world",
    "people": [],
-   "threads": [],
+   "threads": [
+    85050
+   ],
    "id": 5048,
    "position": "mid",
    "image": null,
@@ -5029,6 +5222,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85069,
+   "year": 1921,
+   "month": 7,
+   "day": 18,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The BCG Vaccine",
+   "body": "The BCG vaccine against tuberculosis is first given to a baby in Paris.",
+   "wiki": "https://en.wikipedia.org/wiki/BCG_vaccine",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1921,
@@ -6792,6 +7002,23 @@
    "imageCredit": null
   },
   {
+   "id": 85070,
+   "year": 1928,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Iron Lung",
+   "body": "Philip Drinker and Louis Agassiz Shaw build the iron lung to keep polio patients breathing.",
+   "wiki": "https://en.wikipedia.org/wiki/Iron_lung",
+   "image": null,
+   "imageCredit": null,
+   "place": "boston",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1928,
    "month": 8,
    "day": 15,
@@ -6964,7 +7191,9 @@
    "people": [
     "Charles_Nicolle"
    ],
-   "threads": [],
+   "threads": [
+    85064
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -7232,7 +7461,9 @@
     "Christiaan_Eijkman",
     "Frederick_Gowland_Hopkins"
    ],
-   "threads": [],
+   "threads": [
+    85067
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -7528,7 +7759,9 @@
    "people": [
     "Karl_Landsteiner"
    ],
-   "threads": [],
+   "threads": [
+    85059
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -7955,6 +8188,24 @@
    "place": "london",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 85071,
+   "year": 1932,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Tuskegee Study",
+   "body": "The US Public Health Service begins studying untreated syphilis in hundreds of Black men in Alabama, without telling them or treating them. It runs until 1972.",
+   "wiki": "https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study",
+   "image": null,
+   "imageCredit": null,
+   "place": "tuskegee",
+   "people": [],
+   "threads": [],
+   "aka": "medical ethics syphilis"
   },
   {
    "year": 1932,
@@ -8621,6 +8872,23 @@
    "art": true
   },
   {
+   "id": 85072,
+   "year": 1935,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Prontosil",
+   "body": "Gerhard Domagk shows that a red dye, Prontosil, cures infections, the first sulfa drug.",
+   "wiki": "https://en.wikipedia.org/wiki/Prontosil",
+   "image": null,
+   "imageCredit": null,
+   "place": "wuppertal",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1935,
    "month": 9,
    "day": 15,
@@ -8680,6 +8948,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85073,
+   "year": 1935,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The First Lobotomy",
+   "body": "In Lisbon, Egas Moniz performs the first lobotomy. The operation is later widely condemned.",
+   "wiki": "https://en.wikipedia.org/wiki/Lobotomy",
+   "image": null,
+   "imageCredit": null,
+   "place": "lisbon",
+   "people": [],
+   "threads": [
+    85032
+   ]
   },
   {
    "id": 82035,
@@ -9191,6 +9478,25 @@
    "place": "millrun",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 85074,
+   "year": 1937,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Yellow Fever Vaccine",
+   "body": "Max Theiler develops the 17D vaccine against yellow fever, still in use.",
+   "wiki": "https://en.wikipedia.org/wiki/Yellow_fever_vaccine",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    85058
+   ]
   },
   {
    "year": 1937,
@@ -9915,7 +10221,9 @@
    "people": [
     "Gerhard_Domagk"
    ],
-   "threads": [],
+   "threads": [
+    85072
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -10066,6 +10374,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85075,
+   "year": 1941,
+   "month": 2,
+   "day": 12,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The First Penicillin Patient",
+   "body": "Albert Alexander, a policeman in Oxford, is treated with penicillin. He improves, but the supply runs out and he dies.",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_penicillin",
+   "image": null,
+   "imageCredit": null,
+   "place": "oxford",
+   "people": [],
+   "threads": [
+    5094
+   ]
   },
   {
    "year": 1941,
@@ -10477,6 +10804,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85076,
+   "year": 1943,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Streptomycin",
+   "body": "Albert Schatz in Selman Waksman's lab discovers streptomycin, the first drug that works against tuberculosis.",
+   "wiki": "https://en.wikipedia.org/wiki/Streptomycin",
+   "image": null,
+   "imageCredit": null,
+   "place": "new_brunswick_nj",
+   "people": [],
+   "threads": [
+    85069
+   ]
   },
   {
    "id": 7228,
@@ -11131,7 +11477,8 @@
     "Howard_Florey"
    ],
    "threads": [
-    5094
+    5094,
+    85075
    ],
    "aka": "nobel prize laureate"
   },
@@ -11284,6 +11631,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85077,
+   "year": 1946,
+   "month": 7,
+   "day": 1,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The CDC",
+   "body": "The Communicable Disease Center, later the Centers for Disease Control, opens in Atlanta to fight malaria.",
+   "wiki": "https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention",
+   "image": null,
+   "imageCredit": null,
+   "place": "atlanta",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1946,
@@ -11655,6 +12019,25 @@
    ]
   },
   {
+   "id": 85078,
+   "year": 1947,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Nuremberg Code",
+   "body": "After the trial of Nazi doctors, judges set out rules for medical experiments, starting with voluntary consent.",
+   "wiki": "https://en.wikipedia.org/wiki/Nuremberg_Code",
+   "image": null,
+   "imageCredit": null,
+   "place": "nuremberg",
+   "people": [],
+   "threads": [
+    85071
+   ]
+  },
+  {
    "year": 1947,
    "month": 10,
    "day": 10,
@@ -11887,6 +12270,26 @@
    "imageCredit": null
   },
   {
+   "id": 85079,
+   "year": 1948,
+   "month": 4,
+   "day": 7,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The World Health Organization",
+   "body": "The WHO is founded. 7 April becomes World Health Day.",
+   "wiki": "https://en.wikipedia.org/wiki/World_Health_Organization",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva",
+   "people": [],
+   "threads": [
+    85045
+   ],
+   "aka": "WHO world health"
+  },
+  {
    "year": 1948,
    "month": 4,
    "day": 9,
@@ -12065,6 +12468,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85081,
+   "year": 1948,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The First Randomised Trial",
+   "body": "Britain's Medical Research Council publishes a trial of streptomycin in which patients were assigned treatment at random, a model for testing medicines.",
+   "wiki": "https://en.wikipedia.org/wiki/Randomized_controlled_trial",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    85076
+   ]
   },
   {
    "year": 1948,
@@ -12456,7 +12878,9 @@
     "Walter_Rudolf_Hess",
     "António_Egas_Moniz"
    ],
-   "threads": [],
+   "threads": [
+    85073
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -12758,6 +13182,26 @@
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
+   "id": 85082,
+   "year": 1950,
+   "month": 9,
+   "day": 30,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Smoking and Lung Cancer",
+   "body": "Richard Doll and Austin Bradford Hill publish evidence that smoking causes lung cancer.",
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Doll",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    85024,
+    85029
+   ]
+  },
+  {
    "id": 7231,
    "year": 1950,
    "month": 10,
@@ -13032,7 +13476,9 @@
    "wiki": "https://en.wikipedia.org/wiki/HeLa",
    "place": null,
    "people": [],
-   "threads": [],
+   "threads": [
+    85071
+   ],
    "id": 5205,
    "position": "mid",
    "image": null,
@@ -13243,7 +13689,9 @@
    "people": [
     "Max_Theiler"
    ],
-   "threads": [],
+   "threads": [
+    85074
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -13477,6 +13925,25 @@
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
+   "id": 85084,
+   "year": 1952,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Intensive Care",
+   "body": "During a polio epidemic in Copenhagen, Bjørn Ibsen has students hand-pump air into patients' lungs for weeks, the birth of intensive care.",
+   "wiki": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_Aage_Ibsen",
+   "image": null,
+   "imageCredit": null,
+   "place": "copenhagen",
+   "people": [],
+   "threads": [
+    85070
+   ]
+  },
+  {
    "year": 1952,
    "month": 7,
    "day": 23,
@@ -13656,7 +14123,9 @@
    "people": [
     "Selman_Waksman"
    ],
-   "threads": [],
+   "threads": [
+    85076
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -14357,7 +14826,9 @@
     "Thomas_Huckle_Weller",
     "Frederick_Chapman_Robbins"
    ],
-   "threads": [],
+   "threads": [
+    85070
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -14399,6 +14870,23 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 85085,
+   "year": 1954,
+   "month": 12,
+   "day": 23,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The First Kidney Transplant",
+   "body": "In Boston, Joseph Murray's team transplants a kidney between identical twins.",
+   "wiki": "https://en.wikipedia.org/wiki/Kidney_transplantation",
+   "image": null,
+   "imageCredit": null,
+   "place": "boston",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1955,
    "month": 2,
    "day": 9,
@@ -14431,7 +14919,9 @@
    "people": [
     "Jonas_Salk"
    ],
-   "threads": [],
+   "threads": [
+    82454
+   ],
    "id": 5220,
    "position": "mid",
    "image": null,
@@ -15218,6 +15708,25 @@
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
+   "id": 85086,
+   "year": 1957,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The 1957 Flu Pandemic",
+   "body": "A new influenza virus spreads from East Asia, killing one to two million people (an estimate).",
+   "wiki": "https://en.wikipedia.org/wiki/1957%E2%80%931958_influenza_pandemic",
+   "image": null,
+   "imageCredit": null,
+   "place": null,
+   "people": [],
+   "threads": [
+    5048
+   ]
+  },
+  {
    "id": 84057,
    "year": 1957,
    "month": 8,
@@ -15481,6 +15990,23 @@
    "people": [],
    "threads": [],
    "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 85087,
+   "year": 1958,
+   "month": 6,
+   "day": 7,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Ultrasound",
+   "body": "Ian Donald in Glasgow publishes on using ultrasound to see inside the body, soon used to watch babies in the womb.",
+   "wiki": "https://en.wikipedia.org/wiki/Ian_Donald",
+   "image": null,
+   "imageCredit": null,
+   "place": "glasgow",
+   "people": [],
+   "threads": []
   },
   {
    "id": 84258,
@@ -16740,6 +17266,25 @@
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
+   "id": 85090,
+   "year": 1961,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Seventh Cholera Pandemic",
+   "body": "A new cholera pandemic begins in Indonesia. It is still going.",
+   "wiki": "https://en.wikipedia.org/wiki/Seventh_cholera_pandemic",
+   "image": null,
+   "imageCredit": null,
+   "place": "makassar",
+   "people": [],
+   "threads": [
+    85049
+   ]
+  },
+  {
    "id": 7020,
    "year": 1961,
    "month": 8,
@@ -16802,6 +17347,25 @@
    ],
    "threads": [],
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
+  },
+  {
+   "id": 85089,
+   "year": 1961,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Thalidomide",
+   "body": "Thalidomide, given to pregnant women for morning sickness, is withdrawn after it is linked to thousands of babies born with missing limbs.",
+   "wiki": "https://en.wikipedia.org/wiki/Thalidomide_scandal",
+   "image": null,
+   "imageCredit": null,
+   "place": "stolberg",
+   "people": [],
+   "threads": [
+    85078
+   ]
   },
   {
    "year": 1961,
@@ -17766,6 +18330,25 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 85091,
+   "year": 1964,
+   "month": 1,
+   "day": 11,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Surgeon General on Smoking",
+   "body": "The US Surgeon General's report declares that smoking causes lung cancer.",
+   "wiki": "https://en.wikipedia.org/wiki/Smoking_and_Health%3A_Report_of_the_Advisory_Committee_to_the_Surgeon_General_of_the_United_States",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    85082
+   ]
+  },
+  {
    "year": 1964,
    "month": 2,
    "day": 25,
@@ -18266,6 +18849,23 @@
    ],
    "threads": [],
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+  },
+  {
+   "id": 85092,
+   "year": 1965,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Hepatitis B",
+   "body": "Baruch Blumberg finds the 'Australia antigen', leading to a test and a vaccine for hepatitis B.",
+   "wiki": "https://en.wikipedia.org/wiki/Hepatitis_B",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": []
   },
   {
    "id": 84065,
@@ -18927,6 +19527,25 @@
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
+   "id": 85093,
+   "year": 1967,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Modern Hospice",
+   "body": "Cicely Saunders opens St Christopher's Hospice in London, the beginning of modern palliative care.",
+   "wiki": "https://en.wikipedia.org/wiki/Cicely_Saunders",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    85061
+   ]
+  },
+  {
    "year": 1967,
    "month": 10,
    "day": 9,
@@ -18980,7 +19599,9 @@
    "people": [
     "Christiaan_Barnard"
    ],
-   "threads": [],
+   "threads": [
+    85085
+   ],
    "id": 5286,
    "position": "mid",
    "image": null,
@@ -19285,6 +19906,25 @@
    ],
    "threads": [],
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+  },
+  {
+   "id": 85094,
+   "year": 1968,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "The Hong Kong Flu",
+   "body": "A new influenza pandemic spreads from Hong Kong.",
+   "wiki": "https://en.wikipedia.org/wiki/Hong_Kong_flu",
+   "image": null,
+   "imageCredit": null,
+   "place": "hongkong",
+   "people": [],
+   "threads": [
+    85086
+   ]
   },
   {
    "year": 1968,
@@ -20718,6 +21358,26 @@
     "Roy_O._Disney"
    ],
    "threads": []
+  },
+  {
+   "id": 85095,
+   "year": 1971,
+   "month": 10,
+   "day": 1,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The CT Scanner",
+   "body": "The first patient is scanned with Godfrey Hounsfield's CT scanner in London.",
+   "wiki": "https://en.wikipedia.org/wiki/CT_scan",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    10209,
+    85087
+   ]
   },
   {
    "id": 2027,
@@ -23388,6 +24048,23 @@
    "aka": "lauda crash nurburgring formula one f1"
   },
   {
+   "id": 85096,
+   "year": 1976,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Ebola",
+   "body": "A new virus kills hundreds in Yambuku in Zaire and in southern Sudan. It is named after the Ebola River.",
+   "wiki": "https://en.wikipedia.org/wiki/Ebola",
+   "image": null,
+   "imageCredit": null,
+   "place": "yambuku",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 2094,
    "year": 1976,
    "month": 9,
@@ -23541,7 +24218,9 @@
     "Baruch_Samuel_Blumberg",
     "Daniel_Carleton_Gajdusek"
    ],
-   "threads": [],
+   "threads": [
+    85092
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -24440,6 +25119,26 @@
    ]
   },
   {
+   "id": 85098,
+   "year": 1978,
+   "month": 9,
+   "day": 12,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "Health for All",
+   "body": "The Alma-Ata Declaration calls primary health care the key to health for all.",
+   "wiki": "https://en.wikipedia.org/wiki/Alma-Ata_Declaration",
+   "image": null,
+   "imageCredit": null,
+   "place": "almaty",
+   "people": [],
+   "threads": [
+    5193,
+    85079
+   ]
+  },
+  {
    "id": 2118,
    "year": 1978,
    "month": 9,
@@ -25176,7 +25875,9 @@
     "Allan_McLeod_Cormack",
     "Godfrey_Hounsfield"
    ],
-   "threads": [],
+   "threads": [
+    85095
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -25439,7 +26140,10 @@
    "imageCredit": null,
    "place": "geneva",
    "people": [],
-   "threads": []
+   "threads": [
+    85060,
+    85079
+   ]
   },
   {
    "id": 84680,
@@ -28673,6 +29377,23 @@
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
+   "id": 85099,
+   "year": 1984,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Ulcer Bug",
+   "body": "Barry Marshall drinks a culture of Helicobacter pylori to prove that bacteria, not stress, cause stomach ulcers.",
+   "wiki": "https://en.wikipedia.org/wiki/Helicobacter_pylori",
+   "image": null,
+   "imageCredit": null,
+   "place": "perth",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 84827,
    "year": 1984,
    "month": 7,
@@ -30957,6 +31678,25 @@
    "threads": []
   },
   {
+   "id": 85100,
+   "year": 1987,
+   "month": 3,
+   "day": 20,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "AZT",
+   "body": "The US approves AZT, the first drug against HIV.",
+   "wiki": "https://en.wikipedia.org/wiki/Zidovudine",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    1031
+   ]
+  },
+  {
    "id": 1091,
    "year": 1987,
    "month": 3,
@@ -31882,6 +32622,25 @@
    ],
    "threads": [],
    "aka": "indy indianapolis 500 indycar motor racing motorsport"
+  },
+  {
+   "id": 85101,
+   "year": 1988,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "society",
+   "position": "mid",
+   "title": "The Polio Eradication Initiative",
+   "body": "The World Health Assembly sets out to wipe out polio. Cases then number about 350,000 a year (an estimate).",
+   "wiki": "https://en.wikipedia.org/wiki/Global_Polio_Eradication_Initiative",
+   "image": null,
+   "imageCredit": null,
+   "place": "geneva",
+   "people": [],
+   "threads": [
+    5220
+   ]
   },
   {
    "id": 1114,
@@ -32945,6 +33704,23 @@
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
+   "id": 85102,
+   "year": 1989,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Hepatitis C",
+   "body": "Scientists identify the hepatitis C virus.",
+   "wiki": "https://en.wikipedia.org/wiki/Hepatitis_C",
+   "image": null,
+   "imageCredit": null,
+   "place": "emeryville",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 1144,
    "year": 1989,
    "month": 8,
@@ -33801,7 +34577,9 @@
     "Joseph_Murray",
     "E._Donnall_Thomas"
    ],
-   "threads": [],
+   "threads": [
+    85085
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -36973,6 +37751,23 @@
    "threads": []
   },
   {
+   "id": 85103,
+   "year": 1996,
+   "month": 3,
+   "day": 20,
+   "precision": "day",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Mad Cow Disease and People",
+   "body": "The British government says a new human brain disease, vCJD, is probably linked to eating beef from cattle with BSE.",
+   "wiki": "https://en.wikipedia.org/wiki/Variant_Creutzfeldt%E2%80%93Jakob_disease",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 2210,
    "year": 1996,
    "month": 4,
@@ -37139,6 +37934,25 @@
    "place": "london",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 85104,
+   "year": 1996,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Triple Therapy",
+   "body": "At the AIDS conference in Vancouver, results show that combinations of drugs can hold HIV down.",
+   "wiki": "https://en.wikipedia.org/wiki/Management_of_HIV%2FAIDS",
+   "image": null,
+   "imageCredit": null,
+   "place": "vancouver",
+   "people": [],
+   "threads": [
+    85100
+   ]
   },
   {
    "id": 2213,
@@ -37868,7 +38682,9 @@
    "people": [
     "Stanley_B._Prusiner"
    ],
-   "threads": [],
+   "threads": [
+    85103
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -37971,6 +38787,23 @@
    ],
    "threads": [],
    "art": true
+  },
+  {
+   "id": 85105,
+   "year": 1998,
+   "month": 2,
+   "day": 28,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The MMR Scare",
+   "body": "A paper in The Lancet falsely suggests a link between the MMR vaccine and autism. It is later shown to be fraudulent.",
+   "wiki": "https://en.wikipedia.org/wiki/Lancet_MMR_autism_fraud",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
   },
   {
    "id": 2232,
@@ -49418,6 +50251,90 @@
    "country": "France",
    "lat": 48.0,
    "lon": 0.2
+  },
+  "tubingen": {
+   "name": "Tübingen",
+   "country": "Germany",
+   "lat": 48.52,
+   "lon": 9.06
+  },
+  "lassance": {
+   "name": "Lassance",
+   "country": "Brazil",
+   "lat": -17.89,
+   "lon": -44.58
+  },
+  "tunis": {
+   "name": "Tunis",
+   "country": "Tunisia",
+   "lat": 36.81,
+   "lon": 10.18
+  },
+  "harbin": {
+   "name": "Harbin",
+   "country": "China",
+   "lat": 45.75,
+   "lon": 126.65
+  },
+  "tuskegee": {
+   "name": "Tuskegee, Alabama",
+   "country": "United States",
+   "lat": 32.42,
+   "lon": -85.69
+  },
+  "wuppertal": {
+   "name": "Wuppertal",
+   "country": "Germany",
+   "lat": 51.26,
+   "lon": 7.15
+  },
+  "new_brunswick_nj": {
+   "name": "New Brunswick, New Jersey",
+   "country": "United States",
+   "lat": 40.49,
+   "lon": -74.45
+  },
+  "copenhagen": {
+   "name": "Copenhagen",
+   "country": "Denmark",
+   "lat": 55.68,
+   "lon": 12.57
+  },
+  "glasgow": {
+   "name": "Glasgow",
+   "country": "United Kingdom",
+   "lat": 55.86,
+   "lon": -4.25
+  },
+  "stolberg": {
+   "name": "Stolberg",
+   "country": "Germany",
+   "lat": 50.77,
+   "lon": 6.23
+  },
+  "makassar": {
+   "name": "Makassar",
+   "country": "Indonesia",
+   "lat": -5.15,
+   "lon": 119.43
+  },
+  "yambuku": {
+   "name": "Yambuku",
+   "country": "DR Congo",
+   "lat": 2.82,
+   "lon": 22.22
+  },
+  "almaty": {
+   "name": "Almaty",
+   "country": "Kazakhstan",
+   "lat": 43.24,
+   "lon": 76.89
+  },
+  "perth": {
+   "name": "Perth",
+   "country": "United Kingdom",
+   "lat": 56.4,
+   "lon": -3.43
   }
  }
 }

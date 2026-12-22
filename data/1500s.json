@@ -1735,7 +1735,9 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": []
+   "threads": [
+    90312
+   ]
   },
   {
    "id": 50184,
@@ -1942,6 +1944,23 @@
    "threads": [
     50191
    ]
+  },
+  {
+   "id": 85014,
+   "year": 1520,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Smallpox in Mexico",
+   "body": "Smallpox, brought by the Spanish, kills a large part of the population of Tenochtitlan, including the emperor Cuitláhuac.",
+   "wiki": "https://en.wikipedia.org/wiki/History_of_smallpox",
+   "image": null,
+   "imageCredit": null,
+   "place": "tenochtitlan",
+   "people": [],
+   "threads": []
   },
   {
    "id": 50200,
@@ -4125,7 +4144,9 @@
    "imageCredit": null,
    "place": "basel",
    "people": [],
-   "threads": []
+   "threads": [
+    70162
+   ]
   },
   {
    "id": 50434,
@@ -4319,6 +4340,23 @@
    "threads": [
     50210
    ]
+  },
+  {
+   "id": 85017,
+   "year": 1545,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Ambroise Paré",
+   "body": "The army surgeon Ambroise Paré publishes his gentler method of treating gunshot wounds, without boiling oil.",
+   "wiki": "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
   },
   {
    "id": 50452,
@@ -4720,6 +4758,26 @@
    "threads": []
   },
   {
+   "id": 85019,
+   "year": 1549,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Variolation in China",
+   "body": "Around this time Chinese doctors record variolation: protecting people against smallpox by giving them a mild dose of it.",
+   "wiki": "https://en.wikipedia.org/wiki/Variolation",
+   "image": null,
+   "imageCredit": null,
+   "place": "beijing",
+   "people": [],
+   "threads": [
+    85014
+   ],
+   "aka": "smallpox inoculation"
+  },
+  {
    "id": 50492,
    "year": 1549,
    "month": 7,
@@ -5104,7 +5162,8 @@
    "place": "geneva",
    "people": [],
    "threads": [
-    50410
+    50410,
+    90421
    ]
   },
   {

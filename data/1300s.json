@@ -5734,7 +5734,9 @@
    "imageCredit": null,
    "place": "montpellier",
    "people": [],
-   "threads": []
+   "threads": [
+    70480
+   ]
   },
   {
    "id": 70633,
@@ -7077,6 +7079,26 @@
    "threads": [
     90342
    ]
+  },
+  {
+   "id": 85009,
+   "year": 1377,
+   "month": 7,
+   "day": 27,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The First Quarantine",
+   "body": "Ragusa (Dubrovnik) orders travellers from plague areas to wait 30 days before entering, the first known quarantine law.",
+   "wiki": "https://en.wikipedia.org/wiki/Quarantine",
+   "image": null,
+   "imageCredit": null,
+   "place": "dubrovnik",
+   "people": [],
+   "threads": [
+    70480
+   ],
+   "aka": "quarantine plague dubrovnik"
   },
   {
    "id": 70782,

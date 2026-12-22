@@ -3764,8 +3764,8 @@
 },
 "10087-10136": {
 "from": 10087,
-"type": "E",
-"why": "Semmelweis's handwashing and Lister's antiseptics both fought infection, before germs were understood."
+"type": "L",
+"why": "Semmelweis's handwashing was ignored; Lister's antisepsis was not."
 },
 "10089-10090": {
 "from": 10089,
@@ -5165,7 +5165,7 @@
 "20113-20246": {
 "from": 20113,
 "type": "E",
-"why": "Two pandemics a decade apart."
+"why": "From influenza to a coronavirus."
 },
 "20114-20281": {
 "from": 20114,
@@ -7245,7 +7245,7 @@
 "30039-40479": {
 "from": 30039,
 "type": "L",
-"why": "Knowing that blood circulates made transfusion thinkable."
+"why": "Once blood was known to circulate, doctors tried transfusing it."
 },
 "30080-40451": {
 "from": 40451,
@@ -14115,12 +14115,12 @@
 "10176-82405": {
 "from": 10176,
 "type": "L",
-"why": "Koch was honoured for his work on tuberculosis."
+"why": "Koch won the Nobel for his work on tuberculosis."
 },
 "5064-82423": {
 "from": 5064,
 "type": "L",
-"why": "Insulin was honoured two years after its discovery."
+"why": "Banting and Macleod won the Nobel within two years."
 },
 "5094-82445": {
 "from": 5094,
@@ -14140,12 +14140,12 @@
 "2116-82510": {
 "from": 2116,
 "type": "L",
-"why": "IVF was honoured 32 years after the first IVF baby."
+"why": "Robert Edwards won the Nobel for IVF."
 },
 "20258-82523": {
 "from": 20258,
 "type": "L",
-"why": "The science behind mRNA vaccines was honoured."
+"why": "Karikó and Weissman won the Nobel for the mRNA work behind the vaccines."
 },
 "7-82295": {
 "from": 7,
@@ -17186,6 +17186,596 @@
 "from": 91580,
 "type": "E",
 "why": "Henry the Lion fell 22 years after founding Munich."
+},
+"85001-92251": {
+"from": 92251,
+"type": "E",
+"why": "Ibn Sina's Canon was read in Salerno's Latin translations."
+},
+"85001-85002": {
+"from": 85001,
+"type": "L",
+"why": "The Trotula came out of the Salerno school."
+},
+"50431-70162": {
+"from": 70162,
+"type": "L",
+"why": "Vesalius replaced Mondino's textbook with what he saw for himself."
+},
+"50532-90421": {
+"from": 90421,
+"type": "E",
+"why": "Servetus described the lungs' circulation three centuries after Ibn al-Nafis."
+},
+"30039-50532": {
+"from": 50532,
+"type": "L",
+"why": "Harvey completed the picture of circulation."
+},
+"40479-85059": {
+"from": 40479,
+"type": "L",
+"why": "Transfusion only became safe once blood groups were known."
+},
+"82430-85059": {
+"from": 85059,
+"type": "L",
+"why": "Landsteiner won the Nobel for blood groups."
+},
+"50431-85028": {
+"from": 50431,
+"type": "L",
+"why": "From anatomy to the study of diseased organs."
+},
+"85028-85043": {
+"from": 85028,
+"type": "L",
+"why": "Virchow took pathology down to the cell."
+},
+"50182-90312": {
+"from": 90312,
+"type": "E",
+"why": "Rules on who may practise medicine."
+},
+"85006-90421": {
+"from": 90421,
+"type": "E",
+"why": "Medicine and forensics in the 1240s, in China and Egypt."
+},
+"70480-85009": {
+"from": 70480,
+"type": "L",
+"why": "The Black Death led Ragusa to invent quarantine."
+},
+"85009-85010": {
+"from": 85009,
+"type": "L",
+"why": "Venice built an island hospital for the plague."
+},
+"30077-85010": {
+"from": 85010,
+"type": "E",
+"why": "Plague kept returning for three centuries."
+},
+"30077-85024": {
+"from": 85024,
+"type": "E",
+"why": "Graunt's counts of the dead came just before the Great Plague."
+},
+"41200-85042": {
+"from": 41200,
+"type": "E",
+"why": "The last great plague in Western Europe, and then a new pandemic in China."
+},
+"85042-85053": {
+"from": 85042,
+"type": "L",
+"why": "The pandemic reached Hong Kong, where Yersin found the germ."
+},
+"11085-85042": {
+"from": 85042,
+"type": "L",
+"why": "The pandemic reached Bombay."
+},
+"85053-85054": {
+"from": 85053,
+"type": "L",
+"why": "Haffkine made a vaccine against the newly identified germ."
+},
+"11085-85054": {
+"from": 11085,
+"type": "L",
+"why": "Haffkine's vaccine was tested in plague-struck Bombay."
+},
+"85042-85066": {
+"from": 85042,
+"type": "L",
+"why": "The Manchurian outbreak was part of the same pandemic."
+},
+"85014-85019": {
+"from": 85014,
+"type": "E",
+"why": "Smallpox devastated the Americas as China was learning to prevent it."
+},
+"41171-85019": {
+"from": 85019,
+"type": "L",
+"why": "Inoculation travelled from Asia to Istanbul and on to Britain."
+},
+"12163-85033": {
+"from": 12163,
+"type": "L",
+"why": "The vaccine was carried across the world."
+},
+"42531-85033": {
+"from": 85033,
+"type": "L",
+"why": "Vaccination spread, then became compulsory."
+},
+"42531-85060": {
+"from": 42531,
+"type": "E",
+"why": "Compulsory vaccination met resistance."
+},
+"1008-85060": {
+"from": 85060,
+"type": "L",
+"why": "Vaccination finally ended smallpox."
+},
+"30087-50461": {
+"from": 50461,
+"type": "L",
+"why": "Fracastoro guessed at 'seeds' of disease; Leeuwenhoek saw microbes."
+},
+"30087-85044": {
+"from": 30087,
+"type": "L",
+"why": "Pasteur showed microbes cause decay and disease."
+},
+"10136-85044": {
+"from": 85044,
+"type": "L",
+"why": "Lister applied Pasteur's germ theory to surgery."
+},
+"85044-85047": {
+"from": 85044,
+"type": "L",
+"why": "Koch proved a germ causes a disease."
+},
+"10176-85047": {
+"from": 85047,
+"type": "L",
+"why": "Koch went on to find the tuberculosis germ."
+},
+"10182-85044": {
+"from": 85044,
+"type": "L",
+"why": "Pasteur made the rabies vaccine."
+},
+"42922-85056": {
+"from": 42922,
+"type": "L",
+"why": "Ivanovsky found something smaller than bacteria; Beijerinck named it."
+},
+"11908-85036": {
+"from": 11908,
+"type": "L",
+"why": "The first pandemic was followed by a second."
+},
+"85036-85040": {
+"from": 85036,
+"type": "L",
+"why": "Cholera pushed Britain into its first public health law."
+},
+"10101-85040": {
+"from": 85040,
+"type": "L",
+"why": "Snow's study followed Britain's public health reforms."
+},
+"10101-85049": {
+"from": 10101,
+"type": "L",
+"why": "Koch found the germ Snow could not see."
+},
+"85049-85090": {
+"from": 85049,
+"type": "L",
+"why": "Cholera returned in a seventh pandemic."
+},
+"10101-85024": {
+"from": 85024,
+"type": "E",
+"why": "Counting deaths became the science of epidemiology."
+},
+"85024-85082": {
+"from": 85024,
+"type": "E",
+"why": "From counting the dead to proving what kills."
+},
+"85023-85048": {
+"from": 85023,
+"type": "L",
+"why": "Quinine treated malaria for 250 years before its cause was seen."
+},
+"82407-85048": {
+"from": 85048,
+"type": "L",
+"why": "Laveran won the Nobel for finding the malaria parasite."
+},
+"85048-85055": {
+"from": 85048,
+"type": "L",
+"why": "Ross found how the parasite spreads."
+},
+"82402-85055": {
+"from": 85055,
+"type": "L",
+"why": "Ross won the second Nobel Prize in Medicine."
+},
+"85055-85058": {
+"from": 85055,
+"type": "L",
+"why": "After malaria, mosquitoes were shown to spread yellow fever."
+},
+"85031-85058": {
+"from": 85031,
+"type": "L",
+"why": "A century after Philadelphia, the cause of yellow fever was found."
+},
+"85058-85074": {
+"from": 85058,
+"type": "L",
+"why": "Theiler made the vaccine."
+},
+"82451-85074": {
+"from": 85074,
+"type": "L",
+"why": "Theiler won the Nobel for the yellow fever vaccine."
+},
+"82428-85064": {
+"from": 85064,
+"type": "L",
+"why": "Nicolle won the Nobel for the typhus work."
+},
+"85063-85064": {
+"from": 85063,
+"type": "E",
+"why": "Insects and lice spread disease: discoveries of 1909."
+},
+"20192-85077": {
+"from": 85077,
+"type": "E",
+"why": "The fight against malaria, from the CDC's founding to artemisinin."
+},
+"20192-85112": {
+"from": 20192,
+"type": "L",
+"why": "After new drugs, the first malaria vaccine."
+},
+"85112-85115": {
+"from": 85112,
+"type": "L",
+"why": "A second, cheaper vaccine followed."
+},
+"85034-85037": {
+"from": 85034,
+"type": "E",
+"why": "General anaesthesia was found independently in Japan and America."
+},
+"10086-85037": {
+"from": 85037,
+"type": "L",
+"why": "Long's unpublished operations came before Ether Day."
+},
+"10086-85039": {
+"from": 10086,
+"type": "L",
+"why": "Chloroform followed ether within a year."
+},
+"82401-85051": {
+"from": 85051,
+"type": "L",
+"why": "Behring won the first Nobel Prize in Medicine."
+},
+"82408-85065": {
+"from": 82408,
+"type": "L",
+"why": "Ehrlich shared the 1908 Nobel."
+},
+"60950-85065": {
+"from": 60950,
+"type": "L",
+"why": "Four centuries after syphilis appeared, a drug could cure it."
+},
+"82439-85072": {
+"from": 85072,
+"type": "L",
+"why": "Domagk won the Nobel for Prontosil."
+},
+"5094-85075": {
+"from": 5094,
+"type": "L",
+"why": "Penicillin was first used on a patient in 1941."
+},
+"82445-85075": {
+"from": 85075,
+"type": "L",
+"why": "Fleming, Chain and Florey shared the Nobel."
+},
+"82452-85076": {
+"from": 85076,
+"type": "L",
+"why": "Waksman won the Nobel for streptomycin."
+},
+"85076-85081": {
+"from": 85076,
+"type": "L",
+"why": "Streptomycin was tested in the first randomised trial."
+},
+"85069-85076": {
+"from": 85069,
+"type": "E",
+"why": "First a vaccine against tuberculosis, then a drug."
+},
+"82429-85067": {
+"from": 85067,
+"type": "L",
+"why": "The 1929 Nobel honoured the discovery of vitamins."
+},
+"41470-85067": {
+"from": 41470,
+"type": "L",
+"why": "Lind cured scurvy without knowing why; Funk proposed vitamins."
+},
+"82449-85073": {
+"from": 85073,
+"type": "L",
+"why": "Moniz won the Nobel for the lobotomy, a decision much criticised since."
+},
+"85032-85073": {
+"from": 85032,
+"type": "E",
+"why": "Two very different approaches to mental illness."
+},
+"10225-41853": {
+"from": 41853,
+"type": "E",
+"why": "Medicines from plants: foxglove and willow bark."
+},
+"85070-85084": {
+"from": 85070,
+"type": "L",
+"why": "Intensive care grew out of polio wards."
+},
+"82454-85070": {
+"from": 85070,
+"type": "L",
+"why": "The Nobel went for growing poliovirus in the lab."
+},
+"5220-82454": {
+"from": 82454,
+"type": "L",
+"why": "Growing the virus made the vaccine possible."
+},
+"5220-85101": {
+"from": 5220,
+"type": "L",
+"why": "The vaccine made eradication possible."
+},
+"85101-85111": {
+"from": 85101,
+"type": "L",
+"why": "Africa was certified free of wild polio."
+},
+"82490-85085": {
+"from": 85085,
+"type": "L",
+"why": "Murray won the Nobel for organ transplants."
+},
+"5286-85085": {
+"from": 85085,
+"type": "L",
+"why": "After kidneys, the heart."
+},
+"82479-85095": {
+"from": 85095,
+"type": "L",
+"why": "Hounsfield and Cormack won the Nobel for the CT scanner."
+},
+"10209-85095": {
+"from": 10209,
+"type": "L",
+"why": "From X-ray photographs to slices through the body."
+},
+"85087-85095": {
+"from": 85087,
+"type": "E",
+"why": "New ways to see inside the body."
+},
+"82476-85092": {
+"from": 85092,
+"type": "L",
+"why": "Blumberg won the Nobel for hepatitis B."
+},
+"82520-85102": {
+"from": 85102,
+"type": "L",
+"why": "The 2020 Nobel was for discovering hepatitis C."
+},
+"82505-85099": {
+"from": 85099,
+"type": "L",
+"why": "Marshall and Warren won the Nobel."
+},
+"82497-85103": {
+"from": 85103,
+"type": "E",
+"why": "Prusiner's prions explained mad cow disease."
+},
+"5048-85050": {
+"from": 85050,
+"type": "L",
+"why": "Thirty years after the Russian flu came the worst pandemic of modern times."
+},
+"5048-85086": {
+"from": 5048,
+"type": "L",
+"why": "The next influenza pandemic."
+},
+"85086-85094": {
+"from": 85086,
+"type": "L",
+"why": "And the next."
+},
+"20113-85094": {
+"from": 85094,
+"type": "L",
+"why": "And the next."
+},
+"20037-85109": {
+"from": 20037,
+"type": "L",
+"why": "A second new coronavirus."
+},
+"20246-85109": {
+"from": 85109,
+"type": "L",
+"why": "Then a third."
+},
+"20258-85114": {
+"from": 20258,
+"type": "L",
+"why": "The emergency ended two and a half years after the first jab."
+},
+"20246-85117": {
+"from": 20246,
+"type": "L",
+"why": "The pandemic led to a global pandemic agreement."
+},
+"1031-85100": {
+"from": 1031,
+"type": "L",
+"why": "Six years after the first report, the first drug."
+},
+"106-82508": {
+"from": 106,
+"type": "L",
+"why": "Barré-Sinoussi and Montagnier won the Nobel for finding HIV."
+},
+"85100-85104": {
+"from": 85100,
+"type": "L",
+"why": "Combinations of drugs worked where one did not."
+},
+"20008-85104": {
+"from": 85104,
+"type": "L",
+"why": "The drugs worked; the fight was to get them to Africa."
+},
+"20008-85106": {
+"from": 20008,
+"type": "L",
+"why": "The Global Fund was set up two years after Durban."
+},
+"85106-85116": {
+"from": 85106,
+"type": "E",
+"why": "From treating HIV to preventing it with a twice-yearly jab."
+},
+"20174-85096": {
+"from": 85096,
+"type": "L",
+"why": "Ebola returned on a vast scale in West Africa."
+},
+"20174-20198": {
+"from": 20174,
+"type": "L",
+"why": "Two years later, another emergency."
+},
+"20198-85113": {
+"from": 20198,
+"type": "E",
+"why": "Global emergencies declared by the WHO."
+},
+"10129-85045": {
+"from": 85045,
+"type": "L",
+"why": "The Red Cross's founders drafted the first Geneva Convention."
+},
+"10104-85045": {
+"from": 10104,
+"type": "E",
+"why": "Care for wounded soldiers: Nightingale and Dunant."
+},
+"85045-85079": {
+"from": 85045,
+"type": "E",
+"why": "Geneva became the home of global health."
+},
+"85079-85098": {
+"from": 85079,
+"type": "L",
+"why": "The WHO set its goal of health for all."
+},
+"1008-85079": {
+"from": 85079,
+"type": "L",
+"why": "The WHO led the eradication of smallpox."
+},
+"5193-85098": {
+"from": 5193,
+"type": "E",
+"why": "Health care for everyone."
+},
+"85071-85078": {
+"from": 85071,
+"type": "E",
+"why": "The Tuskegee study ran for 25 years after the Nuremberg Code."
+},
+"5205-85071": {
+"from": 85071,
+"type": "E",
+"why": "Black Americans used in research without consent."
+},
+"85078-85089": {
+"from": 85078,
+"type": "E",
+"why": "Thalidomide led to far stricter testing of medicines."
+},
+"85105-85108": {
+"from": 85105,
+"type": "L",
+"why": "The paper was retracted 12 years later."
+},
+"85082-85091": {
+"from": 85082,
+"type": "L",
+"why": "The US report confirmed Doll and Hill's findings."
+},
+"85029-85082": {
+"from": 85029,
+"type": "E",
+"why": "Linking cancer to what people breathe in."
+},
+"10104-85041": {
+"from": 85041,
+"type": "E",
+"why": "Women entering medicine in the 1850s."
+},
+"10033-85048": {
+"from": 10033,
+"type": "E",
+"why": "The doctor's tools: stethoscope and microscope."
+},
+"70480-70632": {
+"from": 70480,
+"type": "E",
+"why": "Chauliac survived the plague and wrote about it."
+},
+"85061-85093": {
+"from": 85061,
+"type": "E",
+"why": "Care for the dying and the forgetting."
 }
 }
 }

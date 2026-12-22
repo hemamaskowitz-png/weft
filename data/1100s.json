@@ -4641,6 +4641,25 @@
    "threads": []
   },
   {
+   "id": 85002,
+   "year": 1150,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Trotula",
+   "body": "Around this time texts on women's medicine linked to Trota of Salerno are gathered into the Trotula, read across Europe for centuries.",
+   "wiki": "https://en.wikipedia.org/wiki/Trotula",
+   "image": null,
+   "imageCredit": null,
+   "place": "salerno",
+   "people": [],
+   "threads": [
+    85001
+   ]
+  },
+  {
    "id": 91501,
    "year": 1150,
    "month": 7,
@@ -5771,6 +5790,23 @@
    "threads": [
     91552
    ]
+  },
+  {
+   "id": 85003,
+   "year": 1162,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Ibn Zuhr Dies",
+   "body": "Ibn Zuhr of Seville, a physician who tested treatments on animals before using them on patients, dies.",
+   "wiki": "https://en.wikipedia.org/wiki/Ibn_Zuhr",
+   "image": null,
+   "imageCredit": null,
+   "place": "seville",
+   "people": [],
+   "threads": []
   },
   {
    "id": 91621,
@@ -10948,6 +10984,12 @@
    "country": "France",
    "lat": 45.65,
    "lon": 0.98
+  },
+  "salerno": {
+   "name": "Salerno",
+   "country": "Italy",
+   "lat": 40.68,
+   "lon": 14.77
   }
  }
 }

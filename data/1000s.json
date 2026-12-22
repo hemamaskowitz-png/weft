@@ -4595,6 +4595,25 @@
    "threads": []
   },
   {
+   "id": 85001,
+   "year": 1050,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The School of Salerno",
+   "body": "Around this time the medical school at Salerno becomes the most famous in Europe, mixing Greek, Arabic, Jewish and Latin learning.",
+   "wiki": "https://en.wikipedia.org/wiki/Schola_Medica_Salernitana",
+   "image": null,
+   "imageCredit": null,
+   "place": "salerno",
+   "people": [],
+   "threads": [
+    92251
+   ]
+  },
+  {
    "id": 92500,
    "year": 1050,
    "month": 7,

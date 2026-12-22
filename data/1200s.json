@@ -4659,6 +4659,25 @@
    "threads": []
   },
   {
+   "id": 85006,
+   "year": 1247,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "The First Forensic Handbook",
+   "body": "Song Ci writes Collected Cases of Injustice Rectified, a guide to examining bodies in murder cases.",
+   "wiki": "https://en.wikipedia.org/wiki/Song_Ci",
+   "image": null,
+   "imageCredit": null,
+   "place": "hangzhou",
+   "people": [],
+   "threads": [
+    90421
+   ]
+  },
+  {
    "id": 90470,
    "year": 1247,
    "month": 7,

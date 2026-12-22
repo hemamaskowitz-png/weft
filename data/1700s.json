@@ -1744,7 +1744,9 @@
    "imageCredit": null,
    "place": "istanbul",
    "people": [],
-   "threads": []
+   "threads": [
+    85019
+   ]
   },
   {
    "id": 41172,
@@ -6336,6 +6338,25 @@
    "threads": []
   },
   {
+   "id": 85028,
+   "year": 1761,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Seats of Disease",
+   "body": "Giovanni Morgagni links symptoms in life to what he finds after death in some 700 cases, founding pathology.",
+   "wiki": "https://en.wikipedia.org/wiki/Giovanni_Battista_Morgagni",
+   "image": null,
+   "imageCredit": null,
+   "place": "padua",
+   "people": [],
+   "threads": [
+    50431
+   ]
+  },
+  {
    "year": 1761,
    "month": 7,
    "day": 17,
@@ -7836,6 +7857,23 @@
     12052,
     41751
    ]
+  },
+  {
+   "id": 85029,
+   "year": 1775,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Chimney Sweeps' Cancer",
+   "body": "Percivall Pott links cancer in chimney sweeps to soot, the first cancer tied to the work people did.",
+   "wiki": "https://en.wikipedia.org/wiki/Percivall_Pott",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
   },
   {
    "id": 41753,
@@ -9899,6 +9937,23 @@
    "art": true
   },
   {
+   "id": 85032,
+   "year": 1793,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Freeing the Insane",
+   "body": "Around this time Philippe Pinel argues for humane treatment of the mentally ill in Paris, and patients are freed from chains.",
+   "wiki": "https://en.wikipedia.org/wiki/Philippe_Pinel",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1793,
    "month": 8,
    "day": 10,
@@ -9916,6 +9971,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 85031,
+   "year": 1793,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "disasters",
+   "position": "mid",
+   "title": "Yellow Fever in Philadelphia",
+   "body": "Yellow fever kills about a tenth of Philadelphia, then the capital of the United States.",
+   "wiki": "https://en.wikipedia.org/wiki/1793_Philadelphia_yellow_fever_epidemic",
+   "image": null,
+   "imageCredit": null,
+   "place": "philadelphia",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1793,
@@ -13318,6 +13390,12 @@
    "country": "India",
    "lat": 26.92,
    "lon": 75.82
+  },
+  "padua": {
+   "name": "Padua",
+   "country": "Italy",
+   "lat": 45.41,
+   "lon": 11.88
   }
  }
 }

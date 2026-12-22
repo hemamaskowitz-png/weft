@@ -2189,6 +2189,25 @@
    "threads": []
   },
   {
+   "id": 85010,
+   "year": 1423,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "architecture",
+   "position": "mid",
+   "title": "The First Plague Hospital",
+   "body": "Venice opens a plague hospital on an island in the lagoon, the Lazzaretto Vecchio.",
+   "wiki": "https://en.wikipedia.org/wiki/Lazzaretto_Vecchio",
+   "image": null,
+   "imageCredit": null,
+   "place": "venice",
+   "people": [],
+   "threads": [
+    85009
+   ]
+  },
+  {
    "id": 60232,
    "year": 1423,
    "month": 7,
