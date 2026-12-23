@@ -59,6 +59,23 @@
    "threads": []
   },
   {
+   "id": 88204,
+   "year": 1600,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Japanese Clocks",
+   "body": "Around this time Japanese craftsmen adapt European clocks to keep temporal hours that change length with the seasons.",
+   "wiki": "https://en.wikipedia.org/wiki/Japanese_clock",
+   "image": null,
+   "imageCredit": null,
+   "place": "kyoto",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 30002,
    "year": 1600,
    "month": 10,
@@ -267,6 +284,47 @@
    "place": "naples",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 88409,
+   "year": 1602,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Ricci's Map of the World",
+   "body": "Matteo Ricci and Chinese scholars print a world map in Chinese with China at the centre.",
+   "wiki": "https://en.wikipedia.org/wiki/Kunyu_Wanguo_Quantu",
+   "image": null,
+   "imageCredit": null,
+   "place": "beijing",
+   "people": [],
+   "threads": [
+    88406
+   ],
+   "aka": "china world map"
+  },
+  {
+   "id": 88608,
+   "year": 1602,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The First Stock Exchange",
+   "body": "Shares in the Dutch East India Company are traded in Amsterdam, the beginning of the modern stock market.",
+   "wiki": "https://en.wikipedia.org/wiki/Amsterdam_Stock_Exchange",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": [
+    30005,
+    88606,
+    88607
+   ]
   },
   {
    "id": 40005,
@@ -890,7 +948,9 @@
    "imageCredit": null,
    "place": "amsterdam",
    "people": [],
-   "threads": []
+   "threads": [
+    88608
+   ]
   },
   {
    "id": 30019,
@@ -1803,6 +1863,23 @@
    "image": null,
    "imageCredit": null,
    "place": "tokyo",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 88410,
+   "year": 1617,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Triangulation",
+   "body": "Willebrord Snellius measures the Earth by triangulation across the Netherlands, the method of all later surveys.",
+   "wiki": "https://en.wikipedia.org/wiki/Willebrord_Snellius",
+   "image": null,
+   "imageCredit": null,
+   "place": "leiden",
    "people": [],
    "threads": []
   },
@@ -3827,7 +3904,8 @@
    "place": "amsterdam",
    "people": [],
    "threads": [
-    30005
+    30005,
+    88608
    ]
   },
   {
@@ -6613,7 +6691,8 @@
    "place": "mauritius",
    "people": [],
    "threads": [
-    40112
+    40112,
+    88001
    ]
   },
   {
@@ -6652,6 +6731,25 @@
    "place": "london",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 88411,
+   "year": 1662,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Atlas Maior",
+   "body": "Joan Blaeu publishes the Atlas Maior in 11 volumes, the most expensive book of its century.",
+   "wiki": "https://en.wikipedia.org/wiki/Atlas_Maior",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": [
+    50701
+   ]
   },
   {
    "id": 40465,
@@ -7969,7 +8067,8 @@
    "place": "paris",
    "people": [],
    "threads": [
-    30065
+    30065,
+    88204
    ]
   },
   {

@@ -77,6 +77,25 @@
    "imageCredit": null
   },
   {
+   "id": 88426,
+   "year": 2000,
+   "month": 5,
+   "day": 2,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "GPS for Everyone",
+   "body": "The US switches off the deliberate error in civilian GPS, making it accurate to a few metres.",
+   "wiki": "https://en.wikipedia.org/wiki/Global_Positioning_System",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    2110
+   ]
+  },
+  {
    "year": 2000,
    "month": 5,
    "day": 4,
@@ -1731,6 +1750,42 @@
    "aka": "pritzker architecture prize award"
   },
   {
+   "id": 88823,
+   "year": 2003,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "Tifinagh in Schools",
+   "body": "Morocco adopts the Tifinagh script for teaching the Amazigh (Berber) language.",
+   "wiki": "https://en.wikipedia.org/wiki/Tifinagh",
+   "image": null,
+   "imageCredit": null,
+   "place": "rabat",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 88023,
+   "year": 2003,
+   "month": 7,
+   "day": 30,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Back for Seven Minutes",
+   "body": "A clone of the Pyrenean ibex, extinct since 2000, is born but dies minutes later: the first 'de-extinction'.",
+   "wiki": "https://en.wikipedia.org/wiki/Pyrenean_ibex",
+   "image": null,
+   "imageCredit": null,
+   "place": "zaragoza",
+   "people": [],
+   "threads": [
+    2211
+   ]
+  },
+  {
    "year": 2003,
    "month": 8,
    "day": 11,
@@ -2242,6 +2297,23 @@
    "aka": "pritzker architecture prize award"
   },
   {
+   "id": 88424,
+   "year": 2004,
+   "month": 8,
+   "day": 9,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "OpenStreetMap",
+   "body": "Steve Coast starts OpenStreetMap, a free map of the world made by volunteers.",
+   "wiki": "https://en.wikipedia.org/wiki/OpenStreetMap",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 2004,
    "month": 8,
    "day": 13,
@@ -2580,6 +2652,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88425,
+   "year": 2005,
+   "month": 2,
+   "day": 8,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Google Maps",
+   "body": "Google launches Google Maps, and later that year Google Earth.",
+   "wiki": "https://en.wikipedia.org/wiki/Google_Maps",
+   "image": null,
+   "imageCredit": null,
+   "place": "paloalto",
+   "people": [],
+   "threads": [
+    88424,
+    88426
+   ]
   },
   {
    "year": 2005,
@@ -3347,7 +3439,9 @@
    "people": [
     "Muhammad_Yunus"
    ],
-   "threads": [],
+   "threads": [
+    88620
+   ],
    "id": 20083,
    "position": "mid",
    "image": null,
@@ -3493,6 +3587,23 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 88024,
+   "year": 2006,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Baiji",
+   "body": "A survey of the Yangtze finds no baiji, the river dolphin, which is declared functionally extinct.",
+   "wiki": "https://en.wikipedia.org/wiki/Baiji",
+   "image": null,
+   "imageCredit": null,
+   "place": "wuhan",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 2006,
    "month": 12,
    "day": 30,
@@ -3533,6 +3644,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88623,
+   "year": 2007,
+   "month": 3,
+   "day": 6,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "M-Pesa",
+   "body": "Safaricom launches M-Pesa in Kenya, letting people send money by text message; it spreads across Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/M-Pesa",
+   "image": null,
+   "imageCredit": null,
+   "place": "nairobi",
+   "people": [],
+   "threads": [
+    88618
+   ],
+   "aka": "mobile money kenya"
   },
   {
    "id": 87077,
@@ -4219,6 +4350,7 @@
    "place": "nyc",
    "people": [],
    "threads": [
+    2224,
     20089
    ],
    "id": 20103,
@@ -4486,6 +4618,25 @@
    ],
    "threads": [],
    "aka": "nobel prize laureate"
+  },
+  {
+   "id": 88624,
+   "year": 2009,
+   "month": 1,
+   "day": 3,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The First Bitcoin",
+   "body": "The first block of the Bitcoin blockchain is mined.",
+   "wiki": "https://en.wikipedia.org/wiki/Bitcoin",
+   "image": null,
+   "imageCredit": null,
+   "place": "world",
+   "people": [],
+   "threads": [
+    20104
+   ]
   },
   {
    "year": 2009,
@@ -5071,6 +5222,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88625,
+   "year": 2010,
+   "month": 5,
+   "day": 2,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Greek Bailout",
+   "body": "Greece gets its first bailout from the eurozone and IMF, beginning years of austerity.",
+   "wiki": "https://en.wikipedia.org/wiki/Greek_government-debt_crisis",
+   "image": null,
+   "imageCredit": null,
+   "place": "athens",
+   "people": [],
+   "threads": [
+    2244,
+    20103
+   ]
   },
   {
    "year": 2010,
@@ -5950,6 +6121,25 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 88220,
+   "year": 2011,
+   "month": 12,
+   "day": 29,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "Samoa Skips a Day",
+   "body": "Samoa jumps across the date line to align with Australia and New Zealand, skipping 30 December entirely.",
+   "wiki": "https://en.wikipedia.org/wiki/Time_in_Samoa",
+   "image": null,
+   "imageCredit": null,
+   "place": "apia",
+   "people": [],
+   "threads": [
+    42841
+   ]
+  },
+  {
    "year": 2012,
    "month": 2,
    "day": 21,
@@ -6027,6 +6217,25 @@
    "people": [],
    "threads": [
     83304
+   ]
+  },
+  {
+   "id": 88025,
+   "year": 2012,
+   "month": 6,
+   "day": 24,
+   "precision": "day",
+   "domain": "earth",
+   "position": "mid",
+   "title": "Lonesome George",
+   "body": "Lonesome George, the last Pinta Island tortoise, dies in the Galápagos.",
+   "wiki": "https://en.wikipedia.org/wiki/Lonesome_George",
+   "image": null,
+   "imageCredit": null,
+   "place": "galapagos",
+   "people": [],
+   "threads": [
+    11047
    ]
   },
   {
@@ -8129,6 +8338,25 @@
    "imageCredit": null
   },
   {
+   "id": 88626,
+   "year": 2016,
+   "month": 4,
+   "day": 11,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "UPI",
+   "body": "India launches the Unified Payments Interface; within years it handles billions of instant payments a month.",
+   "wiki": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+   "image": null,
+   "imageCredit": null,
+   "place": "mumbai",
+   "people": [],
+   "threads": [
+    88623
+   ]
+  },
+  {
    "year": 2016,
    "month": 6,
    "day": 3,
@@ -8789,6 +9017,25 @@
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
+   "id": 88824,
+   "year": 2017,
+   "month": 10,
+   "day": 26,
+   "precision": "day",
+   "domain": "language",
+   "position": "mid",
+   "title": "Kazakh Goes Latin",
+   "body": "Kazakhstan decides to move the Kazakh language from Cyrillic to the Latin alphabet.",
+   "wiki": "https://en.wikipedia.org/wiki/Kazakh_alphabets",
+   "image": null,
+   "imageCredit": null,
+   "place": "astana",
+   "people": [],
+   "threads": [
+    7002
+   ]
+  },
+  {
    "id": 80121,
    "year": 2017,
    "month": 11,
@@ -9107,6 +9354,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88026,
+   "year": 2018,
+   "month": 3,
+   "day": 19,
+   "precision": "day",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Last Male Northern White Rhino",
+   "body": "Sudan, the last male northern white rhino, dies in Kenya; two females remain.",
+   "wiki": "https://en.wikipedia.org/wiki/Northern_white_rhinoceros",
+   "image": null,
+   "imageCredit": null,
+   "place": "olpejeta",
+   "people": [],
+   "threads": []
   },
   {
    "id": 84842,
@@ -9681,6 +9945,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88027,
+   "year": 2019,
+   "month": 5,
+   "day": 6,
+   "precision": "day",
+   "domain": "earth",
+   "position": "mid",
+   "title": "A Million Species",
+   "body": "A UN report warns that around a million animal and plant species are threatened with extinction.",
+   "wiki": "https://en.wikipedia.org/wiki/Global_Assessment_Report_on_Biodiversity_and_Ecosystem_Services",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    88021
+   ]
   },
   {
    "year": 2019,
@@ -10346,6 +10629,25 @@
    "aka": "pritzker architecture prize award"
   },
   {
+   "id": 88427,
+   "year": 2020,
+   "month": 7,
+   "day": 31,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "BeiDou",
+   "body": "China's BeiDou satellite navigation system begins global service.",
+   "wiki": "https://en.wikipedia.org/wiki/BeiDou",
+   "image": null,
+   "imageCredit": null,
+   "place": "beijing",
+   "people": [],
+   "threads": [
+    88426
+   ]
+  },
+  {
    "year": 2020,
    "month": 8,
    "day": 4,
@@ -10840,7 +11142,8 @@
    "place": "sansalvador",
    "people": [],
    "threads": [
-    20104
+    20104,
+    88624
    ],
    "id": 20266,
    "position": "mid",
@@ -11496,6 +11799,25 @@
    "imageCredit": null
   },
   {
+   "id": 88221,
+   "year": 2022,
+   "month": 11,
+   "day": 18,
+   "precision": "day",
+   "domain": "physics",
+   "position": "mid",
+   "title": "Leap Seconds to End",
+   "body": "The world's timekeepers vote to stop adding leap seconds by 2035.",
+   "wiki": "https://en.wikipedia.org/wiki/Leap_second",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    88219
+   ]
+  },
+  {
    "year": 2022,
    "month": 11,
    "day": 30,
@@ -11679,6 +12001,25 @@
    "imageCredit": null
   },
   {
+   "id": 88028,
+   "year": 2022,
+   "month": 12,
+   "day": 19,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "30 by 30",
+   "body": "Nearly 200 countries agree in Montreal to protect 30% of the planet's land and sea by 2030.",
+   "wiki": "https://en.wikipedia.org/wiki/Kunming-Montreal_Global_Biodiversity_Framework",
+   "image": null,
+   "imageCredit": null,
+   "place": "montreal",
+   "people": [],
+   "threads": [
+    88027
+   ]
+  },
+  {
    "year": 2023,
    "month": 2,
    "day": 6,
@@ -11696,6 +12037,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88627,
+   "year": 2023,
+   "month": 3,
+   "day": 10,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Silicon Valley Bank Fails",
+   "body": "Silicon Valley Bank collapses in the largest US bank failure since 2008.",
+   "wiki": "https://en.wikipedia.org/wiki/Collapse_of_Silicon_Valley_Bank",
+   "image": null,
+   "imageCredit": null,
+   "place": "sanfrancisco",
+   "people": [],
+   "threads": [
+    20103
+   ]
   },
   {
    "id": 23000,
@@ -12838,6 +13198,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88029,
+   "year": 2025,
+   "month": 4,
+   "day": 7,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "'Dire Wolves'",
+   "body": "Colossal Biosciences announces gene-edited wolf pups it calls dire wolves; many scientists dispute that they are.",
+   "wiki": "https://en.wikipedia.org/wiki/Colossal_Biosciences",
+   "image": null,
+   "imageCredit": null,
+   "place": "dallas",
+   "people": [],
+   "threads": [
+    88023
+   ]
   },
   {
    "year": 2025,
@@ -18145,6 +18524,54 @@
    "country": "New Zealand",
    "lat": -36.85,
    "lon": 174.76
+  },
+  "zaragoza": {
+   "name": "Zaragoza",
+   "country": "Spain",
+   "lat": 41.65,
+   "lon": -0.88
+  },
+  "galapagos": {
+   "name": "Galápagos Islands",
+   "country": "Ecuador",
+   "lat": -0.95,
+   "lon": -90.97
+  },
+  "olpejeta": {
+   "name": "Ol Pejeta",
+   "country": "Kenya",
+   "lat": 0.02,
+   "lon": 36.9
+  },
+  "montreal": {
+   "name": "Montreal",
+   "country": "Canada",
+   "lat": 45.5,
+   "lon": -73.57
+  },
+  "dallas": {
+   "name": "Dallas",
+   "country": "United States",
+   "lat": 32.78,
+   "lon": -96.8
+  },
+  "apia": {
+   "name": "Apia",
+   "country": "Samoa",
+   "lat": -13.83,
+   "lon": -171.76
+  },
+  "rabat": {
+   "name": "Rabat",
+   "country": "Morocco",
+   "lat": 34.02,
+   "lon": -6.84
+  },
+  "astana": {
+   "name": "Astana",
+   "country": "Kazakhstan",
+   "lat": 51.17,
+   "lon": 71.43
   }
  }
 }

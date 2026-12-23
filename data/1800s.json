@@ -55,6 +55,23 @@
    "threads": []
   },
   {
+   "id": 88418,
+   "year": 1800,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Ino Tadataka",
+   "body": "Ino Tadataka begins walking Japan's coasts to make the first accurate map of Japan, a 17-year task.",
+   "wiki": "https://en.wikipedia.org/wiki/In%C5%8D_Tadataka",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 42001,
    "year": 1800,
    "month": 8,
@@ -215,6 +232,26 @@
    "people": [],
    "threads": [
     42000
+   ]
+  },
+  {
+   "id": 88417,
+   "year": 1802,
+   "month": 4,
+   "day": 10,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Great Trigonometrical Survey",
+   "body": "The survey of India begins at Madras; it will measure the height of Everest.",
+   "wiki": "https://en.wikipedia.org/wiki/Great_Trigonometrical_Survey",
+   "image": null,
+   "imageCredit": null,
+   "place": "chennai",
+   "people": [],
+   "threads": [
+    88416,
+    88418
    ]
   },
   {
@@ -2253,6 +2290,23 @@
    "art": true
   },
   {
+   "id": 88808,
+   "year": 1821,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "Sequoyah's Syllabary",
+   "body": "Sequoyah, who could not read English, finishes a syllabary for Cherokee; within a few years most Cherokee can read.",
+   "wiki": "https://en.wikipedia.org/wiki/Cherokee_syllabary",
+   "image": null,
+   "imageCredit": null,
+   "place": "cherokee",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 42210,
    "year": 1821,
    "month": 9,
@@ -2554,6 +2608,23 @@
    "title": "Animal Welfare",
    "body": "The Society for the Prevention of Cruelty to Animals is founded in London.",
    "wiki": "https://en.wikipedia.org/wiki/RSPCA",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 88008,
+   "year": 1824,
+   "month": 6,
+   "day": 16,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "The RSPCA",
+   "body": "The world's first animal welfare charity is founded in a London coffee house.",
+   "wiki": "https://en.wikipedia.org/wiki/Royal_Society_for_the_Prevention_of_Cruelty_to_Animals",
    "image": null,
    "imageCredit": null,
    "place": "london",
@@ -2868,6 +2939,25 @@
    "place": null,
    "people": [],
    "threads": []
+  },
+  {
+   "id": 88009,
+   "year": 1828,
+   "month": 4,
+   "day": 27,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "London Zoo",
+   "body": "London Zoo opens, the world's first scientific zoo; it later opens the first reptile house, aquarium and insect house.",
+   "wiki": "https://en.wikipedia.org/wiki/London_Zoo",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    88005
+   ]
   },
   {
    "id": 11800,
@@ -3460,6 +3550,25 @@
    ]
   },
   {
+   "id": 88810,
+   "year": 1833,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "The Vai Script",
+   "body": "Around this time Momolu Duwalu Bukele creates the Vai syllabary in Liberia, one of the earliest African scripts invented in modern times.",
+   "wiki": "https://en.wikipedia.org/wiki/Vai_syllabary",
+   "image": null,
+   "imageCredit": null,
+   "place": "monrovia",
+   "people": [],
+   "threads": [
+    88808
+   ]
+  },
+  {
    "id": 42331,
    "year": 1833,
    "month": 7,
@@ -4049,6 +4158,25 @@
    ]
   },
   {
+   "id": 88809,
+   "year": 1838,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Morse Code",
+   "body": "Samuel Morse and Alfred Vail develop the code of dots and dashes for the telegraph.",
+   "wiki": "https://en.wikipedia.org/wiki/Morse_code",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    10056
+   ]
+  },
+  {
    "id": 11805,
    "year": 1838,
    "month": 9,
@@ -4283,6 +4411,25 @@
    "imageCredit": null
   },
   {
+   "id": 88811,
+   "year": 1840,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "Cree Syllabics",
+   "body": "The missionary James Evans creates syllabics for Cree; they are later used for Inuktitut.",
+   "wiki": "https://en.wikipedia.org/wiki/Canadian_Aboriginal_syllabics",
+   "image": null,
+   "imageCredit": null,
+   "place": "hudsonbay",
+   "people": [],
+   "threads": [
+    88808
+   ]
+  },
+  {
    "id": 42400,
    "year": 1840,
    "month": 7,
@@ -4296,6 +4443,23 @@
    "image": null,
    "imageCredit": null,
    "place": "beirut",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 88208,
+   "year": 1840,
+   "month": 11,
+   "day": 15,
+   "precision": "month",
+   "domain": "transport",
+   "position": "mid",
+   "title": "Railway Time",
+   "body": "The Great Western Railway runs all its trains on London time; soon all Britain follows.",
+   "wiki": "https://en.wikipedia.org/wiki/Railway_time",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
    "people": [],
    "threads": []
   },
@@ -4667,6 +4831,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88010,
+   "year": 1844,
+   "month": 6,
+   "day": 3,
+   "precision": "day",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Last Great Auks",
+   "body": "The last known pair of great auks is killed on Eldey island off Iceland for a collector.",
+   "wiki": "https://en.wikipedia.org/wiki/Great_auk",
+   "image": null,
+   "imageCredit": null,
+   "place": "westman",
+   "people": [],
+   "threads": [
+    88004
+   ]
   },
   {
    "id": 42440,
@@ -6274,7 +6457,9 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": []
+   "threads": [
+    88208
+   ]
   },
   {
    "id": 42592,
@@ -6362,7 +6547,8 @@
     "Charles_Darwin"
    ],
    "threads": [
-    10066
+    10066,
+    88007
    ],
    "id": 10116,
    "position": "mid",
@@ -7932,6 +8118,25 @@
    "imageCredit": null
   },
   {
+   "id": 88612,
+   "year": 1871,
+   "month": 6,
+   "day": 27,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Yen",
+   "body": "Japan adopts the yen as its currency.",
+   "wiki": "https://en.wikipedia.org/wiki/Japanese_yen",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [],
+   "threads": [
+    88606
+   ]
+  },
+  {
    "year": 1871,
    "month": 7,
    "day": 15,
@@ -8080,6 +8285,25 @@
    "place": null,
    "people": [],
    "threads": []
+  },
+  {
+   "id": 88209,
+   "year": 1873,
+   "month": 1,
+   "day": 1,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "Japan Adopts the Western Calendar",
+   "body": "Japan switches to the Gregorian calendar as part of its modernisation.",
+   "wiki": "https://en.wikipedia.org/wiki/Japanese_calendar",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [],
+   "threads": [
+    41520
+   ]
   },
   {
    "year": 1873,
@@ -9428,6 +9652,25 @@
    "threads": []
   },
   {
+   "id": 88011,
+   "year": 1883,
+   "month": 8,
+   "day": 12,
+   "precision": "day",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Last Quagga",
+   "body": "The last quagga, a half-striped zebra of the South African plains, dies in Amsterdam zoo.",
+   "wiki": "https://en.wikipedia.org/wiki/Quagga",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": [
+    88010
+   ]
+  },
+  {
    "year": 1883,
    "month": 8,
    "day": 27,
@@ -9481,6 +9724,25 @@
    "place": "london",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 88210,
+   "year": 1883,
+   "month": 11,
+   "day": 18,
+   "precision": "day",
+   "domain": "transport",
+   "position": "mid",
+   "title": "Time Zones in America",
+   "body": "The US and Canadian railways replace dozens of local times with four time zones, 'the day of two noons'.",
+   "wiki": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
+   "image": null,
+   "imageCredit": null,
+   "place": "chicago",
+   "people": [],
+   "threads": [
+    88208
+   ]
   },
   {
    "id": 11804,
@@ -9555,7 +9817,10 @@
    "imageCredit": null,
    "place": "washington",
    "people": [],
-   "threads": []
+   "threads": [
+    30086,
+    88210
+   ]
   },
   {
    "year": 1884,
@@ -9983,6 +10248,23 @@
    "imageCredit": null
   },
   {
+   "id": 88613,
+   "year": 1887,
+   "month": 11,
+   "day": 8,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Johannesburg Stock Exchange",
+   "body": "The Johannesburg Stock Exchange opens a year after gold is found on the Witwatersrand.",
+   "wiki": "https://en.wikipedia.org/wiki/JSE_Limited",
+   "image": null,
+   "imageCredit": null,
+   "place": "johannesburg",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1887,
    "month": 11,
    "day": 15,
@@ -10195,6 +10477,25 @@
    "place": "stpetersburg",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 88012,
+   "year": 1889,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Bison Nearly Gone",
+   "body": "A count finds only about 541 wild bison left in the United States, from tens of millions a century earlier.",
+   "wiki": "https://en.wikipedia.org/wiki/American_bison",
+   "image": null,
+   "imageCredit": null,
+   "place": "yellowstone",
+   "people": [],
+   "threads": [
+    10154
+   ]
   },
   {
    "year": 1889,
@@ -11104,6 +11405,25 @@
    "imageCredit": null
   },
   {
+   "id": 88812,
+   "year": 1896,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "The Bamum Script",
+   "body": "Around this time King Njoya of Bamum in Cameroon invents a script for his people's language.",
+   "wiki": "https://en.wikipedia.org/wiki/Bamum_script",
+   "image": null,
+   "imageCredit": null,
+   "place": "foumban",
+   "people": [],
+   "threads": [
+    88810
+   ]
+  },
+  {
    "year": 1896,
    "month": 9,
    "day": 15,
@@ -11343,6 +11663,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88013,
+   "year": 1898,
+   "month": 3,
+   "day": 26,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Sabi Game Reserve",
+   "body": "The Transvaal sets aside the Sabi Game Reserve, which becomes the Kruger National Park.",
+   "wiki": "https://en.wikipedia.org/wiki/Kruger_National_Park",
+   "image": null,
+   "imageCredit": null,
+   "place": "mpumalanga",
+   "people": [],
+   "threads": [
+    10154,
+    88011
+   ]
   },
   {
    "year": 1898,
@@ -14920,6 +15260,30 @@
    "country": "United States",
    "lat": 39.09,
    "lon": -94.42
+  },
+  "westman": {
+   "name": "Vestmannaeyjar",
+   "country": "Iceland",
+   "lat": 63.44,
+   "lon": -20.27
+  },
+  "mpumalanga": {
+   "name": "Skukuza",
+   "country": "South Africa",
+   "lat": -24.99,
+   "lon": 31.59
+  },
+  "hudsonbay": {
+   "name": "Hudson Bay",
+   "country": "Canada",
+   "lat": 60.0,
+   "lon": -85.0
+  },
+  "foumban": {
+   "name": "Foumban",
+   "country": "Cameroon",
+   "lat": 5.73,
+   "lon": 10.9
   }
  }
 }

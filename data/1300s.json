@@ -2733,7 +2733,9 @@
    "imageCredit": null,
    "place": "milan",
    "people": [],
-   "threads": []
+   "threads": [
+    88201
+   ]
   },
   {
    "id": 70302,
@@ -4100,7 +4102,9 @@
    "place": "florence",
    "people": [],
    "threads": [
-    70430
+    70430,
+    88601,
+    90520
    ]
   },
   {
@@ -5508,6 +5512,25 @@
    "threads": []
   },
   {
+   "id": 88405,
+   "year": 1360,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Gough Map",
+   "body": "Around this time the Gough Map shows Britain's roads and towns with surprising accuracy.",
+   "wiki": "https://en.wikipedia.org/wiki/Gough_Map",
+   "image": null,
+   "imageCredit": null,
+   "place": "oxford",
+   "people": [],
+   "threads": [
+    88403
+   ]
+  },
+  {
    "id": 70601,
    "year": 1360,
    "month": 12,
@@ -5884,6 +5907,25 @@
    "place": "reims",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 88202,
+   "year": 1364,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "space",
+   "position": "mid",
+   "title": "De Dondi's Astrarium",
+   "body": "Giovanni de Dondi completes the Astrarium, a clock showing the movements of the Sun, Moon and planets.",
+   "wiki": "https://en.wikipedia.org/wiki/Astrarium",
+   "image": null,
+   "imageCredit": null,
+   "place": "padua",
+   "people": [],
+   "threads": [
+    70301
+   ]
   },
   {
    "id": 70651,
@@ -6629,6 +6671,25 @@
    ]
   },
   {
+   "id": 88804,
+   "year": 1372,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "The Old Permic Script",
+   "body": "The missionary Stephen of Perm creates an alphabet for the Komi language.",
+   "wiki": "https://en.wikipedia.org/wiki/Old_Permic_script",
+   "image": null,
+   "imageCredit": null,
+   "place": "perm",
+   "people": [],
+   "threads": [
+    93004
+   ]
+  },
+  {
    "id": 70731,
    "year": 1373,
    "month": 6,
@@ -6825,7 +6886,8 @@
    "place": "palma",
    "people": [],
    "threads": [
-    70123
+    70123,
+    88404
    ]
   },
   {
@@ -7893,6 +7955,25 @@
    ]
   },
   {
+   "id": 88203,
+   "year": 1386,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Salisbury Clock",
+   "body": "Around this time Salisbury Cathedral gets its clock, which has no face and strikes the hours; it still runs.",
+   "wiki": "https://en.wikipedia.org/wiki/Salisbury_Cathedral_clock",
+   "image": null,
+   "imageCredit": null,
+   "place": "salisbury",
+   "people": [],
+   "threads": [
+    70301
+   ]
+  },
+  {
    "id": 70860,
    "year": 1386,
    "month": 7,
@@ -8872,7 +8953,9 @@
    "imageCredit": null,
    "place": "florence",
    "people": [],
-   "threads": []
+   "threads": [
+    70451
+   ]
   },
   {
    "id": 70972,
@@ -10614,6 +10697,18 @@
    "country": "United Kingdom",
    "lat": 52.64,
    "lon": -1.13
+  },
+  "salisbury": {
+   "name": "Salisbury",
+   "country": "United Kingdom",
+   "lat": 51.07,
+   "lon": -1.8
+  },
+  "perm": {
+   "name": "Perm",
+   "country": "Russia",
+   "lat": 58.01,
+   "lon": 56.23
   }
  }
 }

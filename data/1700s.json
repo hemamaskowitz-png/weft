@@ -1786,6 +1786,25 @@
    "imageCredit": null
   },
   {
+   "id": 88610,
+   "year": 1717,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Gold Standard",
+   "body": "Master of the Mint Isaac Newton sets a gold price that puts Britain on the gold standard in practice.",
+   "wiki": "https://en.wikipedia.org/wiki/Gold_standard",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    30106
+   ]
+  },
+  {
    "id": 41170,
    "year": 1717,
    "month": 7,
@@ -2139,7 +2158,8 @@
    "people": [],
    "threads": [
     5098,
-    12114
+    12114,
+    30046
    ],
    "id": 12116,
    "position": "mid",
@@ -3260,7 +3280,9 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": []
+   "threads": [
+    88408
+   ]
   },
   {
    "id": 41312,
@@ -4613,6 +4635,25 @@
    "threads": []
   },
   {
+   "id": 88413,
+   "year": 1744,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Map of France",
+   "body": "The Cassinis complete the triangulation of France; their detailed map of the whole country, the first of its kind, follows.",
+   "wiki": "https://en.wikipedia.org/wiki/Carte_de_Cassini",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    88410
+   ]
+  },
+  {
    "id": 41441,
    "year": 1744,
    "month": 7,
@@ -5388,6 +5429,23 @@
    "threads": []
   },
   {
+   "id": 88005,
+   "year": 1752,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Oldest Zoo",
+   "body": "The menagerie at Schönbrunn Palace in Vienna opens; it is now the oldest zoo still running.",
+   "wiki": "https://en.wikipedia.org/wiki/Tiergarten_Sch%C3%B6nbrunn",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 41521,
    "year": 1752,
    "month": 8,
@@ -5419,7 +5477,9 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": []
+   "threads": [
+    50820
+   ]
   },
   {
    "id": 41523,
@@ -5916,6 +5976,25 @@
    "imageCredit": null
   },
   {
+   "id": 88414,
+   "year": 1757,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Sextant",
+   "body": "John Campbell extends the octant into the sextant, the navigator's tool until satellites.",
+   "wiki": "https://en.wikipedia.org/wiki/Sextant",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    41311
+   ]
+  },
+  {
    "id": 41572,
    "year": 1757,
    "month": 8,
@@ -5965,6 +6044,23 @@
    "image": null,
    "imageCredit": null,
    "place": "versailles",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 88006,
+   "year": 1758,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Systema Naturae",
+   "body": "The 10th edition of Linnaeus's Systema Naturae gives animals two-part Latin names, the starting point of zoological naming.",
+   "wiki": "https://en.wikipedia.org/wiki/Systema_Naturae",
+   "image": null,
+   "imageCredit": null,
+   "place": "uppsala",
    "people": [],
    "threads": []
   },
@@ -7029,6 +7125,25 @@
    "art": true
   },
   {
+   "id": 88415,
+   "year": 1767,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Nautical Almanac",
+   "body": "Nevil Maskelyne publishes the first Nautical Almanac, tables that let sailors find longitude from the Moon.",
+   "wiki": "https://en.wikipedia.org/wiki/Nautical_almanac",
+   "image": null,
+   "imageCredit": null,
+   "place": "greenwich",
+   "people": [],
+   "threads": [
+    88414
+   ]
+  },
+  {
    "year": 1768,
    "month": 7,
    "day": 1,
@@ -7080,6 +7195,23 @@
    "image": null,
    "imageCredit": null,
    "place": null,
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 88004,
+   "year": 1768,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "Steller's Sea Cow",
+   "body": "The last Steller's sea cow, a 9-metre relative of the manatee, is killed in the Bering Sea, just 27 years after Europeans first saw one.",
+   "wiki": "https://en.wikipedia.org/wiki/Steller's_sea_cow",
+   "image": null,
+   "imageCredit": null,
+   "place": "beringstrait",
    "people": [],
    "threads": []
   },
@@ -7507,6 +7639,25 @@
    "people": [],
    "threads": [
     12098,
+    12134
+   ]
+  },
+  {
+   "id": 88206,
+   "year": 1772,
+   "month": 7,
+   "day": 13,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Cook Takes the K1",
+   "body": "Captain Cook sails with Larcum Kendall's copy of Harrison's watch and finds it keeps longitude superbly.",
+   "wiki": "https://en.wikipedia.org/wiki/Larcum_Kendall",
+   "image": null,
+   "imageCredit": null,
+   "place": "plymouth",
+   "people": [],
+   "threads": [
     12134
    ]
   },
@@ -9636,6 +9787,25 @@
    "imageCredit": null
   },
   {
+   "id": 88416,
+   "year": 1791,
+   "month": 6,
+   "day": 21,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Ordnance Survey",
+   "body": "Britain's Ordnance Survey begins, first to map the south coast against French invasion.",
+   "wiki": "https://en.wikipedia.org/wiki/Ordnance_Survey",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    88413
+   ]
+  },
+  {
    "year": 1791,
    "month": 7,
    "day": 1,
@@ -9834,6 +10004,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88611,
+   "year": 1792,
+   "month": 5,
+   "day": 17,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Buttonwood Agreement",
+   "body": "24 brokers agree terms under a buttonwood tree on Wall Street, the beginning of the New York Stock Exchange.",
+   "wiki": "https://en.wikipedia.org/wiki/Buttonwood_Agreement",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": []
   },
   {
    "id": 41921,
@@ -10047,6 +10234,23 @@
    "image": null,
    "imageCredit": null,
    "place": "washington",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 88207,
+   "year": 1793,
+   "month": 10,
+   "day": 24,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Revolutionary Calendar",
+   "body": "France adopts a calendar with 12 months of 30 days, ten-day weeks and, briefly, decimal time of 10 hours a day.",
+   "wiki": "https://en.wikipedia.org/wiki/French_Republican_calendar",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
    "people": [],
    "threads": []
   },
@@ -10326,6 +10530,27 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 88007,
+   "year": 1796,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "Extinction Proved",
+   "body": "Georges Cuvier shows that mammoths and mastodons are different from living elephants, proving that species can die out.",
+   "wiki": "https://en.wikipedia.org/wiki/Georges_Cuvier",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    30072,
+    40112,
+    88006
+   ]
   },
   {
    "year": 1796,
@@ -13396,6 +13621,12 @@
    "country": "Italy",
    "lat": 45.41,
    "lon": 11.88
+  },
+  "greenwich": {
+   "name": "Greenwich",
+   "country": "United Kingdom",
+   "lat": 51.48,
+   "lon": 0.0
   }
  }
 }

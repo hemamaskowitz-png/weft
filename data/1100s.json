@@ -1833,6 +1833,26 @@
    "threads": []
   },
   {
+   "id": 88801,
+   "year": 1119,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "The Jurchen Script",
+   "body": "The Jin dynasty creates a script for the Jurchen language, based on Khitan and Chinese.",
+   "wiki": "https://en.wikipedia.org/wiki/Jurchen_script",
+   "image": null,
+   "imageCredit": null,
+   "place": "harbin",
+   "people": [],
+   "threads": [
+    92360,
+    93200
+   ]
+  },
+  {
    "id": 91192,
    "year": 1119,
    "month": 7,
@@ -3453,6 +3473,23 @@
    ]
   },
   {
+   "id": 88402,
+   "year": 1136,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Map of the Tracks of Yu",
+   "body": "A map of China is carved in stone on a precise grid, each square 100 li.",
+   "wiki": "https://en.wikipedia.org/wiki/Yu_Ji_Tu",
+   "image": null,
+   "imageCredit": null,
+   "place": "xian",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 91360,
    "year": 1136,
    "month": 7,
@@ -4813,6 +4850,23 @@
    ]
   },
   {
+   "id": 88601,
+   "year": 1150,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Templar Banking",
+   "body": "Around this time the Knights Templar let pilgrims deposit money in Europe and draw it in the Holy Land, an early banking network.",
+   "wiki": "https://en.wikipedia.org/wiki/Knights_Templar",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 91501,
    "year": 1150,
    "month": 7,
@@ -5286,7 +5340,9 @@
    "people": [
     "Roger_II_of_Sicily"
    ],
-   "threads": []
+   "threads": [
+    88402
+   ]
   },
   {
    "id": 94814,
@@ -11451,6 +11507,12 @@
    "country": "Spain",
    "lat": 42.88,
    "lon": -8.54
+  },
+  "xian": {
+   "name": "Xi'an",
+   "country": "China",
+   "lat": 34.34,
+   "lon": 108.94
   }
  }
 }

@@ -59,6 +59,24 @@
    "threads": []
   },
   {
+   "id": 88001,
+   "year": 1400,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Moa Vanish",
+   "body": "Around this time the moa, giant flightless birds up to 3.6 m tall, are hunted to extinction within about 150 years of people reaching New Zealand.",
+   "wiki": "https://en.wikipedia.org/wiki/Moa",
+   "image": null,
+   "imageCredit": null,
+   "place": "aotearoa_south",
+   "people": [],
+   "threads": [],
+   "aka": "extinct bird new zealand"
+  },
+  {
    "id": 60001,
    "year": 1400,
    "month": 9,
@@ -2412,6 +2430,25 @@
    "threads": []
   },
   {
+   "id": 88406,
+   "year": 1425,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Mao Kun Map",
+   "body": "Around this time charts are drawn of Zheng He's voyages, later printed as the Mao Kun map, with sailing directions to Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/Mao_Kun_map",
+   "image": null,
+   "imageCredit": null,
+   "place": "nanjing",
+   "people": [],
+   "threads": [
+    88401
+   ]
+  },
+  {
    "id": 60263,
    "year": 1426,
    "month": 6,
@@ -4042,7 +4079,8 @@
    "place": "seoul",
    "people": [],
    "threads": [
-    60183
+    60183,
+    88803
    ]
   },
   {
@@ -8857,7 +8895,8 @@
    "people": [],
    "threads": [
     60824,
-    60890
+    60890,
+    70971
    ]
   },
   {
@@ -9158,6 +9197,23 @@
    "threads": [
     60850
    ]
+  },
+  {
+   "id": 88606,
+   "year": 1497,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Piece of Eight",
+   "body": "Spain introduces the silver real de a ocho, the Spanish dollar, which becomes the first global currency.",
+   "wiki": "https://en.wikipedia.org/wiki/Spanish_dollar",
+   "image": null,
+   "imageCredit": null,
+   "place": "seville",
+   "people": [],
+   "threads": []
   },
   {
    "id": 60971,
@@ -10939,6 +10995,12 @@
    "country": "Peru",
    "lat": -13.16,
    "lon": -72.55
+  },
+  "aotearoa_south": {
+   "name": "Golden Bay, South Island",
+   "country": "New Zealand",
+   "lat": -40.8,
+   "lon": 172.8
   }
  }
 }

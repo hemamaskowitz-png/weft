@@ -7740,7 +7740,7 @@
 "30065-40531": {
 "from": 30065,
 "type": "L",
-"why": "After the pendulum clock, the balance-spring watch."
+"why": "After the pendulum clock, the balance spring made watches accurate."
 },
 "40311-40520": {
 "from": 40311,
@@ -18791,6 +18791,651 @@
 "from": 87048,
 "type": "L",
 "why": "The Winter Games moved to a new cycle."
+},
+"40112-88007": {
+"from": 40112,
+"type": "E",
+"why": "The aurochs was among the first extinctions on record."
+},
+"30072-88007": {
+"from": 30072,
+"type": "L",
+"why": "The dodo became the emblem of extinction once Cuvier proved it was possible."
+},
+"10116-88007": {
+"from": 88007,
+"type": "L",
+"why": "Extinction was a key piece of Darwin's evidence."
+},
+"88006-88007": {
+"from": 88006,
+"type": "L",
+"why": "Linnaeus named the species; Cuvier showed they could vanish."
+},
+"88010-88011": {
+"from": 88010,
+"type": "E",
+"why": "Extinctions of the 19th century."
+},
+"88011-88013": {
+"from": 88011,
+"type": "L",
+"why": "After the quagga, the Transvaal began protecting game."
+},
+"10154-88013": {
+"from": 10154,
+"type": "E",
+"why": "National parks spread from Yellowstone to Africa."
+},
+"10154-88012": {
+"from": 10154,
+"type": "E",
+"why": "Yellowstone held the last wild bison herd."
+},
+"1316-88014": {
+"from": 1316,
+"type": "L",
+"why": "The parakeet died in the same cage four years later."
+},
+"88014-88015": {
+"from": 88014,
+"type": "E",
+"why": "Extinctions witnessed in zoos."
+},
+"10116-88016": {
+"from": 10116,
+"type": "E",
+"why": "A 'living fossil' from the age before dinosaurs."
+},
+"88017-88018": {
+"from": 88017,
+"type": "L",
+"why": "Conservation began counting what was at risk."
+},
+"2049-88018": {
+"from": 88018,
+"type": "L",
+"why": "The Red List fed into the trade convention."
+},
+"2049-88022": {
+"from": 2049,
+"type": "L",
+"why": "CITES banned the ivory trade."
+},
+"2049-88019": {
+"from": 2049,
+"type": "E",
+"why": "1973 laws to protect endangered species."
+},
+"2211-88023": {
+"from": 2211,
+"type": "L",
+"why": "Cloning was tried on an extinct animal."
+},
+"88023-88029": {
+"from": 88023,
+"type": "L",
+"why": "De-extinction claims returned with gene editing."
+},
+"11047-88025": {
+"from": 11047,
+"type": "L",
+"why": "The Galápagos tortoises Darwin saw lost a species."
+},
+"88027-88028": {
+"from": 88027,
+"type": "L",
+"why": "The warning led to a global target."
+},
+"30072-88001": {
+"from": 88001,
+"type": "E",
+"why": "Island birds wiped out after people arrived."
+},
+"88004-88010": {
+"from": 88004,
+"type": "E",
+"why": "Hunted to extinction in the north."
+},
+"88005-88009": {
+"from": 88005,
+"type": "E",
+"why": "The first zoos."
+},
+"88008-88017": {
+"from": 88008,
+"type": "E",
+"why": "From animal welfare to conservation."
+},
+"88020-88022": {
+"from": 88020,
+"type": "E",
+"why": "Bans on hunting the largest animals."
+},
+"88021-88027": {
+"from": 88021,
+"type": "L",
+"why": "Extinctions linked to climate change mounted."
+},
+"41520-50820": {
+"from": 50820,
+"type": "L",
+"why": "The Gregorian calendar spread country by country."
+},
+"41520-88209": {
+"from": 41520,
+"type": "L",
+"why": "The Gregorian calendar spread country by country."
+},
+"88209-88213": {
+"from": 88209,
+"type": "L",
+"why": "The Gregorian calendar spread country by country."
+},
+"88201-92884": {
+"from": 92884,
+"type": "E",
+"why": "Great water clocks of China and the Islamic world."
+},
+"70301-88201": {
+"from": 88201,
+"type": "L",
+"why": "Water clocks gave way to mechanical clocks."
+},
+"70301-88203": {
+"from": 70301,
+"type": "L",
+"why": "Cathedral clocks rang the hours."
+},
+"70301-88202": {
+"from": 70301,
+"type": "L",
+"why": "Clocks grew to model the heavens."
+},
+"12134-88206": {
+"from": 12134,
+"type": "L",
+"why": "Cook proved Harrison's design at sea."
+},
+"30086-42841": {
+"from": 30086,
+"type": "L",
+"why": "Greenwich became the prime meridian."
+},
+"88208-88210": {
+"from": 88208,
+"type": "L",
+"why": "Railways forced standard time."
+},
+"42841-88210": {
+"from": 88210,
+"type": "L",
+"why": "A year later the world agreed on Greenwich."
+},
+"42590-88208": {
+"from": 88208,
+"type": "E",
+"why": "Britain ran on Greenwich time."
+},
+"88214-92790": {
+"from": 92790,
+"type": "L",
+"why": "Iran's modern calendar is based on the Jalali calendar."
+},
+"88207-88213": {
+"from": 88207,
+"type": "E",
+"why": "Revolutions that changed the calendar."
+},
+"88215-88216": {
+"from": 88215,
+"type": "L",
+"why": "Quartz gave way to atomic clocks."
+},
+"88216-88217": {
+"from": 88216,
+"type": "L",
+"why": "Atomic clocks redefined the second."
+},
+"88217-88219": {
+"from": 88217,
+"type": "L",
+"why": "Atomic time needed leap seconds to match the Earth."
+},
+"88219-88221": {
+"from": 88219,
+"type": "L",
+"why": "Leap seconds are being phased out."
+},
+"88215-88218": {
+"from": 88215,
+"type": "L",
+"why": "Quartz moved to the wrist."
+},
+"1326-88218": {
+"from": 88218,
+"type": "L",
+"why": "The Swatch was the Swiss answer to quartz."
+},
+"42841-88220": {
+"from": 42841,
+"type": "E",
+"why": "Where the date line falls."
+},
+"42841-88212": {
+"from": 42841,
+"type": "E",
+"why": "Governments took control of the clock."
+},
+"40531-88204": {
+"from": 88204,
+"type": "E",
+"why": "Different ways to divide the day."
+},
+"88404-92444": {
+"from": 92444,
+"type": "L",
+"why": "The compass made sea charts possible."
+},
+"70750-88404": {
+"from": 88404,
+"type": "L",
+"why": "Sea charts grew into the Catalan Atlas."
+},
+"50070-60063": {
+"from": 60063,
+"type": "L",
+"why": "Waldseemüller built on Ptolemy."
+},
+"50070-50134": {
+"from": 50070,
+"type": "E",
+"why": "The New World appears on maps."
+},
+"50070-50690": {
+"from": 50070,
+"type": "L",
+"why": "Mercator also named America on his maps."
+},
+"50701-88411": {
+"from": 50701,
+"type": "L",
+"why": "Atlases grew into the Atlas Maior."
+},
+"50690-88423": {
+"from": 50690,
+"type": "L",
+"why": "Peters challenged Mercator's picture of the world."
+},
+"41311-88408": {
+"from": 88408,
+"type": "L",
+"why": "Better instruments for finding latitude."
+},
+"41311-88414": {
+"from": 41311,
+"type": "L",
+"why": "The octant became the sextant."
+},
+"88414-88415": {
+"from": 88414,
+"type": "L",
+"why": "With the sextant and the almanac, sailors could find longitude by the Moon."
+},
+"88410-88413": {
+"from": 88410,
+"type": "L",
+"why": "Triangulation mapped a whole country."
+},
+"88413-88416": {
+"from": 88413,
+"type": "L",
+"why": "Britain followed with the Ordnance Survey."
+},
+"88416-88417": {
+"from": 88416,
+"type": "L",
+"why": "The method went to India."
+},
+"5212-88417": {
+"from": 88417,
+"type": "L",
+"why": "The survey measured Everest."
+},
+"88417-88418": {
+"from": 88418,
+"type": "E",
+"why": "Mapping whole countries on foot, at the same time."
+},
+"88420-88421": {
+"from": 88420,
+"type": "L",
+"why": "Radio navigation moved into space."
+},
+"2110-88421": {
+"from": 88421,
+"type": "L",
+"why": "Transit led to GPS."
+},
+"2110-88426": {
+"from": 2110,
+"type": "L",
+"why": "GPS opened fully to the public."
+},
+"88425-88426": {
+"from": 88426,
+"type": "L",
+"why": "Accurate GPS made phone maps possible."
+},
+"88424-88425": {
+"from": 88424,
+"type": "E",
+"why": "Maps for everyone, free and commercial."
+},
+"88426-88427": {
+"from": 88426,
+"type": "E",
+"why": "Rival satellite systems."
+},
+"88402-91540": {
+"from": 88402,
+"type": "E",
+"why": "Great maps of the 12th century, in China and Sicily."
+},
+"88406-88409": {
+"from": 88406,
+"type": "E",
+"why": "Chinese maps of the world."
+},
+"88401-88406": {
+"from": 88401,
+"type": "E",
+"why": "Great navigators without European instruments."
+},
+"88403-88405": {
+"from": 88403,
+"type": "L",
+"why": "Mapping Britain."
+},
+"88604-92231": {
+"from": 92231,
+"type": "L",
+"why": "Persia tried to copy Chinese paper money and failed."
+},
+"88603-90520": {
+"from": 90520,
+"type": "L",
+"why": "Venice answered Florence's gold coin."
+},
+"70451-90520": {
+"from": 90520,
+"type": "L",
+"why": "Florence's banking boom ended in collapse."
+},
+"70451-70971": {
+"from": 70451,
+"type": "L",
+"why": "The Medici rose after the Bardi fell."
+},
+"60943-70971": {
+"from": 70971,
+"type": "E",
+"why": "Italian banking and bookkeeping."
+},
+"70451-88601": {
+"from": 88601,
+"type": "E",
+"why": "Medieval bankers to kings."
+},
+"88607-88608": {
+"from": 88607,
+"type": "L",
+"why": "Amsterdam followed Antwerp."
+},
+"30005-88608": {
+"from": 30005,
+"type": "L",
+"why": "VOC shares created the stock market."
+},
+"40030-88608": {
+"from": 88608,
+"type": "E",
+"why": "Amsterdam's bank and exchange."
+},
+"30046-88608": {
+"from": 88608,
+"type": "L",
+"why": "Speculation spread to tulips."
+},
+"12116-30046": {
+"from": 30046,
+"type": "E",
+"why": "Two famous bubbles."
+},
+"30106-88610": {
+"from": 30106,
+"type": "L",
+"why": "Britain's money became tied to gold."
+},
+"88610-88615": {
+"from": 88610,
+"type": "L",
+"why": "Britain left gold in the Depression."
+},
+"5098-88615": {
+"from": 5098,
+"type": "L",
+"why": "The crash led to leaving gold."
+},
+"5158-88615": {
+"from": 88615,
+"type": "L",
+"why": "After the war, Bretton Woods tied currencies to the dollar and gold."
+},
+"2024-5158": {
+"from": 5158,
+"type": "L",
+"why": "Nixon ended the system."
+},
+"5098-88611": {
+"from": 88611,
+"type": "L",
+"why": "Wall Street's crash."
+},
+"1105-5098": {
+"from": 5098,
+"type": "E",
+"why": "The two great crashes of Wall Street."
+},
+"88613-88617": {
+"from": 88613,
+"type": "E",
+"why": "South African money and markets."
+},
+"5098-88614": {
+"from": 88614,
+"type": "E",
+"why": "The young Federal Reserve failed to stop the Depression."
+},
+"88616-88618": {
+"from": 88616,
+"type": "L",
+"why": "New ways to pay."
+},
+"88618-88623": {
+"from": 88618,
+"type": "L",
+"why": "Money moved to the phone."
+},
+"88623-88626": {
+"from": 88623,
+"type": "L",
+"why": "Mobile payments spread."
+},
+"20083-88620": {
+"from": 88620,
+"type": "L",
+"why": "Yunus won the Nobel Peace Prize."
+},
+"2224-20103": {
+"from": 2224,
+"type": "E",
+"why": "Financial crises."
+},
+"20103-88625": {
+"from": 20103,
+"type": "L",
+"why": "The crisis spread to European government debt."
+},
+"2244-88625": {
+"from": 2244,
+"type": "L",
+"why": "The single currency faced its first crisis."
+},
+"20104-88624": {
+"from": 20104,
+"type": "L",
+"why": "The white paper became a working system."
+},
+"20266-88624": {
+"from": 88624,
+"type": "L",
+"why": "El Salvador made it legal tender."
+},
+"20103-88627": {
+"from": 20103,
+"type": "E",
+"why": "Bank failures."
+},
+"88606-88612": {
+"from": 88606,
+"type": "E",
+"why": "Currencies that shaped trade."
+},
+"88606-88608": {
+"from": 88606,
+"type": "E",
+"why": "Silver and shares: the money of the Dutch Golden Age."
+},
+"88801-93200": {
+"from": 93200,
+"type": "L",
+"why": "The Jurchen script grew from the Khitan."
+},
+"88801-92360": {
+"from": 92360,
+"type": "E",
+"why": "Scripts of China's northern empires."
+},
+"88802-90691": {
+"from": 88802,
+"type": "L",
+"why": "Kublai replaced the Mongolian script with Phagpa, which did not last."
+},
+"88802-88807": {
+"from": 88802,
+"type": "L",
+"why": "The Manchu script was adapted from the Mongolian."
+},
+"88804-93004": {
+"from": 93004,
+"type": "E",
+"why": "Missionary alphabets for Slavic and Finnic peoples."
+},
+"88803-88813": {
+"from": 88803,
+"type": "L",
+"why": "Vietnamese moved from chữ Nôm to the Latin alphabet."
+},
+"60430-88803": {
+"from": 88803,
+"type": "E",
+"why": "Scripts made for local languages in the Chinese world."
+},
+"88808-88810": {
+"from": 88808,
+"type": "E",
+"why": "Invented scripts of the 1820s and 30s."
+},
+"88810-88812": {
+"from": 88810,
+"type": "L",
+"why": "More African scripts were invented."
+},
+"88812-88814": {
+"from": 88812,
+"type": "L",
+"why": "N'Ko followed."
+},
+"88814-88820": {
+"from": 88814,
+"type": "L",
+"why": "And Adlam."
+},
+"88808-88811": {
+"from": 88808,
+"type": "E",
+"why": "Syllabaries for North American languages."
+},
+"10046-88815": {
+"from": 10046,
+"type": "L",
+"why": "Another ancient script deciphered."
+},
+"88815-88818": {
+"from": 88815,
+"type": "L",
+"why": "Then Maya writing began to give up its secrets."
+},
+"7003-88817": {
+"from": 7003,
+"type": "L",
+"why": "China reformed its writing for literacy."
+},
+"7002-88824": {
+"from": 7002,
+"type": "E",
+"why": "Turkic languages moving to the Latin alphabet."
+},
+"88809-88819": {
+"from": 88809,
+"type": "E",
+"why": "Codes for sending letters by machine."
+},
+"88819-88821": {
+"from": 88819,
+"type": "L",
+"why": "Unicode extended ASCII to all the world's scripts."
+},
+"88821-88822": {
+"from": 88821,
+"type": "L",
+"why": "Emoji were later added to Unicode."
+},
+"88820-88821": {
+"from": 88820,
+"type": "E",
+"why": "Adlam was added to Unicode in 2016."
+},
+"42740-88819": {
+"from": 42740,
+"type": "E",
+"why": "Writing by machine."
+},
+"10056-88809": {
+"from": 10056,
+"type": "E",
+"why": "New codes for writing in the 19th century."
+},
+"88805-88806": {
+"from": 88805,
+"type": "E",
+"why": "Record-keeping in the Americas and Asia before European printing."
+},
+"60400-88806": {
+"from": 60400,
+"type": "E",
+"why": "Printing reached the Philippines."
 }
 }
 }

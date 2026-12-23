@@ -91,6 +91,23 @@
    "threads": []
   },
   {
+   "id": 88805,
+   "year": 1500,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "Khipu",
+   "body": "Around this time the Inca empire keeps records of census and tribute on khipu, knotted cords, which are still not fully understood.",
+   "wiki": "https://en.wikipedia.org/wiki/Quipu",
+   "image": null,
+   "imageCredit": null,
+   "place": "cusco",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 50012,
    "year": 1501,
    "month": 5,
@@ -648,7 +665,8 @@
    "place": "saintdie",
    "people": [],
    "threads": [
-    50014
+    50014,
+    60063
    ]
   },
   {
@@ -1238,7 +1256,9 @@
    "imageCredit": null,
    "place": "istanbul",
    "people": [],
-   "threads": []
+   "threads": [
+    50070
+   ]
   },
   {
    "id": 50132,
@@ -2988,6 +3008,23 @@
    "threads": [
     50300
    ]
+  },
+  {
+   "id": 88607,
+   "year": 1531,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Antwerp Bourse",
+   "body": "Antwerp opens a purpose-built exchange for merchants, a model for those in London and Amsterdam.",
+   "wiki": "https://en.wikipedia.org/wiki/Antwerp_Bourse",
+   "image": null,
+   "imageCredit": null,
+   "place": "antwerp",
+   "people": [],
+   "threads": []
   },
   {
    "id": 50311,
@@ -6616,7 +6653,9 @@
    "imageCredit": null,
    "place": "duisburg",
    "people": [],
-   "threads": []
+   "threads": [
+    50070
+   ]
   },
   {
    "id": 50691,
@@ -8899,6 +8938,26 @@
    "threads": []
   },
   {
+   "id": 88806,
+   "year": 1593,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "Baybayin in Print",
+   "body": "The Doctrina Christiana, printed in Manila, shows the Baybayin script of the Philippines.",
+   "wiki": "https://en.wikipedia.org/wiki/Baybayin",
+   "image": null,
+   "imageCredit": null,
+   "place": "manila",
+   "people": [],
+   "threads": [
+    60400,
+    88805
+   ]
+  },
+  {
    "id": 50930,
    "year": 1593,
    "month": 7,
@@ -9003,6 +9062,23 @@
    "image": null,
    "imageCredit": null,
    "place": "novayazemlya",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 88408,
+   "year": 1594,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Backstaff",
+   "body": "John Davis invents the backstaff, letting sailors measure the Sun's height without looking at it.",
+   "wiki": "https://en.wikipedia.org/wiki/Backstaff",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
    "people": [],
    "threads": []
   },
@@ -9512,6 +9588,25 @@
    "people": [],
    "threads": [
     50985
+   ]
+  },
+  {
+   "id": 88807,
+   "year": 1599,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "The Manchu Script",
+   "body": "Nurhaci has the Mongolian script adapted to write Manchu, later the script of the Qing court.",
+   "wiki": "https://en.wikipedia.org/wiki/Manchu_alphabet",
+   "image": null,
+   "imageCredit": null,
+   "place": "shenyang",
+   "people": [],
+   "threads": [
+    88802
    ]
   }
  ],
@@ -11226,6 +11321,12 @@
    "country": "Brazil",
    "lat": -22.91,
    "lon": -43.17
+  },
+  "shenyang": {
+   "name": "Shenyang",
+   "country": "China",
+   "lat": 41.81,
+   "lon": 123.43
   }
  }
 }

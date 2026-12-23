@@ -514,6 +514,23 @@
    ]
   },
   {
+   "id": 88802,
+   "year": 1204,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "The Mongolian Script",
+   "body": "Genghis Khan has the Uyghur script adapted to write Mongolian; it is still used in Inner Mongolia.",
+   "wiki": "https://en.wikipedia.org/wiki/Mongolian_script",
+   "image": null,
+   "imageCredit": null,
+   "place": "karakorum",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 90042,
    "year": 1204,
    "month": 7,
@@ -701,6 +718,25 @@
    "place": "jhelum",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 88201,
+   "year": 1206,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Al-Jazari's Elephant Clock",
+   "body": "Al-Jazari describes his water clocks, including the elephant clock with a mechanical scribe and cymbal-striking figures.",
+   "wiki": "https://en.wikipedia.org/wiki/Al-Jazari",
+   "image": null,
+   "imageCredit": null,
+   "place": "diyarbakir",
+   "people": [],
+   "threads": [
+    92884
+   ]
   },
   {
    "id": 90060,
@@ -4975,6 +5011,23 @@
    ]
   },
   {
+   "id": 88403,
+   "year": 1250,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Matthew Paris's Maps",
+   "body": "Around this time the monk Matthew Paris draws some of the earliest maps of Britain, and a route map for pilgrims to Jerusalem.",
+   "wiki": "https://en.wikipedia.org/wiki/Matthew_Paris",
+   "image": null,
+   "imageCredit": null,
+   "place": "stalbans",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 90501,
    "year": 1250,
    "month": 7,
@@ -6940,7 +6993,9 @@
    "imageCredit": null,
    "place": "beijing",
    "people": [],
-   "threads": []
+   "threads": [
+    88802
+   ]
   },
   {
    "id": 90693,
@@ -7493,6 +7548,25 @@
     90682
    ],
    "aka": "mongol invasion japan kamikaze"
+  },
+  {
+   "id": 88404,
+   "year": 1275,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Carta Pisana",
+   "body": "Around this time the Carta Pisana, the oldest surviving sea chart of the Mediterranean, is drawn, criss-crossed with compass lines.",
+   "wiki": "https://en.wikipedia.org/wiki/Carta_Pisana",
+   "image": null,
+   "imageCredit": null,
+   "place": "genoa",
+   "people": [],
+   "threads": [
+    92444
+   ]
   },
   {
    "id": 90750,
@@ -8151,6 +8225,23 @@
    "threads": []
   },
   {
+   "id": 88803,
+   "year": 1282,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "language",
+   "position": "mid",
+   "title": "Chữ Nôm",
+   "body": "Around this time Vietnamese writers use chữ Nôm, Chinese-based characters for Vietnamese words, for literature.",
+   "wiki": "https://en.wikipedia.org/wiki/Ch%E1%BB%AF_N%C3%B4m",
+   "image": null,
+   "imageCredit": null,
+   "place": "hanoi",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 90822,
    "year": 1282,
    "month": 7,
@@ -8369,6 +8460,25 @@
    "place": "hamelin",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 88603,
+   "year": 1284,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Venetian Ducat",
+   "body": "Venice mints the gold ducat, which keeps its weight and purity for 500 years.",
+   "wiki": "https://en.wikipedia.org/wiki/Ducat",
+   "image": null,
+   "imageCredit": null,
+   "place": "venice",
+   "people": [],
+   "threads": [
+    90520
+   ]
   },
   {
    "id": 90843,
@@ -9345,6 +9455,25 @@
    "people": [],
    "threads": [
     90670
+   ]
+  },
+  {
+   "id": 88604,
+   "year": 1294,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Paper Money Fails in Persia",
+   "body": "The Ilkhan Gaykhatu copies Yuan paper money in Tabriz; traders refuse it and the bazaar shuts down.",
+   "wiki": "https://en.wikipedia.org/wiki/Gaykhatu",
+   "image": null,
+   "imageCredit": null,
+   "place": "tabriz",
+   "people": [],
+   "threads": [
+    92231
    ]
   },
   {
@@ -11798,6 +11927,12 @@
    "country": "United Kingdom",
    "lat": 56.4,
    "lon": -3.43
+  },
+  "stalbans": {
+   "name": "St Albans",
+   "country": "United Kingdom",
+   "lat": 51.75,
+   "lon": -0.34
   }
  }
 }

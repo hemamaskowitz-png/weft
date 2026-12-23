@@ -19,6 +19,23 @@
    "threads": []
   },
   {
+   "id": 88401,
+   "year": 1000,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Polynesian Wayfinding",
+   "body": "Around this time Polynesian navigators, reading stars, swells and birds, reach Hawaii and later New Zealand and Rapa Nui.",
+   "wiki": "https://en.wikipedia.org/wiki/Polynesian_navigation",
+   "image": null,
+   "imageCredit": null,
+   "place": "honolulu",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 92000,
    "year": 1000,
    "month": 7,
@@ -11358,6 +11375,12 @@
    "country": "Spain",
    "lat": 42.88,
    "lon": -8.54
+  },
+  "honolulu": {
+   "name": "Honolulu",
+   "country": "United States",
+   "lat": 21.31,
+   "lon": -157.86
   }
  }
 }
