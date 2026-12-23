@@ -17776,6 +17776,146 @@
 "from": 85061,
 "type": "E",
 "why": "Care for the dying and the forgetting."
+},
+"86001-86003": {
+"from": 86001,
+"type": "L",
+"why": "OPEC began setting the price itself."
+},
+"86002-86003": {
+"from": 86002,
+"type": "E",
+"why": "Producers taking control of their oil."
+},
+"2056-86003": {
+"from": 2056,
+"type": "L",
+"why": "The war set off the price rise."
+},
+"2057-86003": {
+"from": 86003,
+"type": "L",
+"why": "A day later, Arab producers cut supply to Israel's backers."
+},
+"2057-86004": {
+"from": 2057,
+"type": "L",
+"why": "Europe saved fuel with car-free Sundays."
+},
+"2057-86005": {
+"from": 2057,
+"type": "L",
+"why": "South Africa cut speed limits and petrol hours."
+},
+"2057-86006": {
+"from": 2057,
+"type": "L",
+"why": "The oil shock and a coal dispute led to the three-day week."
+},
+"2057-86007": {
+"from": 2057,
+"type": "L",
+"why": "The US cut its speed limit to 55 mph."
+},
+"2057-86008": {
+"from": 2057,
+"type": "L",
+"why": "The embargo lasted five months."
+},
+"86008-86009": {
+"from": 86008,
+"type": "L",
+"why": "Importers banded together."
+},
+"86005-86010": {
+"from": 86005,
+"type": "L",
+"why": "South Africa turned to making fuel from coal."
+},
+"1013-86010": {
+"from": 86010,
+"type": "L",
+"why": "MK targeted the coal-to-fuel plants."
+},
+"2057-86011": {
+"from": 2057,
+"type": "L",
+"why": "High prices made North Sea oil worth extracting."
+},
+"2057-86012": {
+"from": 2057,
+"type": "L",
+"why": "Brazil turned to sugar-cane fuel."
+},
+"86009-86013": {
+"from": 86009,
+"type": "E",
+"why": "Emergency stocks against another embargo."
+},
+"2057-86014": {
+"from": 2057,
+"type": "L",
+"why": "The crisis pushed the Alaska pipeline through Congress."
+},
+"86013-86015": {
+"from": 86013,
+"type": "L",
+"why": "Energy got its own department."
+},
+"3102-86015": {
+"from": 3102,
+"type": "E",
+"why": "Small Is Beautiful came out as the age of cheap oil ended."
+},
+"2122-86016": {
+"from": 2122,
+"type": "L",
+"why": "The revolution cut Iran's oil output."
+},
+"86016-86017": {
+"from": 86016,
+"type": "L",
+"why": "The second shock hit South Africa too."
+},
+"86016-86018": {
+"from": 86016,
+"type": "L",
+"why": "The petrol queues led to Carter's speech."
+},
+"2123-86016": {
+"from": 2123,
+"type": "E",
+"why": "The same spring, the Three Mile Island accident shook faith in nuclear power."
+},
+"1200-86016": {
+"from": 86016,
+"type": "L",
+"why": "War between Iran and Iraq cut supply again."
+},
+"1024-86018": {
+"from": 86018,
+"type": "E",
+"why": "Energy and the hostage crisis cost Carter re-election."
+},
+"86011-86019": {
+"from": 86011,
+"type": "L",
+"why": "New oil from outside OPEC helped create the glut."
+},
+"86014-86019": {
+"from": 86014,
+"type": "L",
+"why": "Alaskan oil added to the glut."
+},
+"1136-86014": {
+"from": 86014,
+"type": "L",
+"why": "Tankers carried the pipeline's oil from Valdez."
+},
+"1117-86011": {
+"from": 86011,
+"type": "E",
+"why": "Piper Alpha, the North Sea's worst disaster."
 }
 }
 }

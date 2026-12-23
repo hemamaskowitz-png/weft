@@ -16986,6 +16986,23 @@
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
+   "id": 86001,
+   "year": 1960,
+   "month": 9,
+   "day": 14,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "OPEC Founded",
+   "body": "Iran, Iraq, Kuwait, Saudi Arabia and Venezuela found the Organization of the Petroleum Exporting Countries in Baghdad, to take back control of oil prices from Western companies.",
+   "wiki": "https://en.wikipedia.org/wiki/OPEC",
+   "image": null,
+   "imageCredit": null,
+   "place": "baghdad",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 82060,
    "year": 1960,
    "month": 12,
@@ -21731,6 +21748,23 @@
    "threads": []
   },
   {
+   "id": 86002,
+   "year": 1972,
+   "month": 6,
+   "day": 1,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "Iraq Nationalises Its Oil",
+   "body": "Iraq takes over the foreign-owned Iraq Petroleum Company, part of a wave of oil nationalisations across producing countries.",
+   "wiki": "https://en.wikipedia.org/wiki/Iraq_Petroleum_Company",
+   "image": null,
+   "imageCredit": null,
+   "place": "baghdad",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 2036,
    "year": 1972,
    "month": 6,
@@ -22472,6 +22506,28 @@
    ]
   },
   {
+   "id": 86003,
+   "year": 1973,
+   "month": 10,
+   "day": 16,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "OPEC Raises the Price",
+   "body": "Gulf members of OPEC meeting in Kuwait raise the posted price of oil by 70%, setting prices themselves for the first time.",
+   "wiki": "https://en.wikipedia.org/wiki/1973_oil_crisis",
+   "image": null,
+   "imageCredit": null,
+   "place": "kuwait",
+   "people": [],
+   "threads": [
+    2056,
+    86001,
+    86002
+   ],
+   "aka": "oil crisis 1973 energy crisis petrol"
+  },
+  {
    "id": 2057,
    "year": 1973,
    "month": 10,
@@ -22487,7 +22543,9 @@
    "people": [
     "Faisal_of_Saudi_Arabia"
    ],
-   "threads": []
+   "threads": [
+    86003
+   ]
   },
   {
    "id": 2058,
@@ -22507,6 +22565,45 @@
     "Elizabeth_II"
    ],
    "threads": []
+  },
+  {
+   "id": 86004,
+   "year": 1973,
+   "month": 11,
+   "day": 4,
+   "precision": "day",
+   "domain": "society",
+   "position": "mid",
+   "title": "Car-Free Sundays",
+   "body": "The Netherlands bans private driving on Sundays to save fuel. People walk, cycle and skate on empty motorways; other European countries follow.",
+   "wiki": "https://en.wikipedia.org/wiki/Car-free_days",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": [
+    2057
+   ]
+  },
+  {
+   "id": 86005,
+   "year": 1973,
+   "month": 11,
+   "day": 15,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "80 km/h in South Africa",
+   "body": "South Africa cuts the open-road speed limit from 120 to 80 km/h and restricts petrol sales at night and over weekends. Sasol's coal-to-fuel plants become a strategic priority.",
+   "wiki": "https://en.wikipedia.org/wiki/Speed_limits_in_South_Africa",
+   "image": null,
+   "imageCredit": null,
+   "place": "pretoria",
+   "people": [],
+   "threads": [
+    2057
+   ],
+   "aka": "oil crisis south africa petrol"
   },
   {
    "id": 3103,
@@ -22677,6 +22774,45 @@
    "threads": []
   },
   {
+   "id": 86006,
+   "year": 1974,
+   "month": 1,
+   "day": 1,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Three-Day Week",
+   "body": "With coal miners working to rule and oil scarce, Britain limits businesses to three days' electricity a week. TV goes off at 10.30 pm.",
+   "wiki": "https://en.wikipedia.org/wiki/Three-Day_Week",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    2057
+   ],
+   "aka": "three day week power cuts"
+  },
+  {
+   "id": 86007,
+   "year": 1974,
+   "month": 1,
+   "day": 2,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The 55 mph Limit",
+   "body": "President Nixon signs a law setting a national speed limit of 55 mph across the United States to save fuel.",
+   "wiki": "https://en.wikipedia.org/wiki/National_Maximum_Speed_Law",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    2057
+   ]
+  },
+  {
    "id": 2060,
    "year": 1974,
    "month": 2,
@@ -22693,6 +22829,25 @@
     "Aleksandr_Solzhenitsyn"
    ],
    "threads": []
+  },
+  {
+   "id": 86008,
+   "year": 1974,
+   "month": 3,
+   "day": 18,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Embargo Ends",
+   "body": "Arab producers lift the embargo on the United States. Oil now costs about four times what it did before the crisis.",
+   "wiki": "https://en.wikipedia.org/wiki/1973%E2%80%931974_oil_embargo",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": [
+    2057
+   ]
   },
   {
    "id": 2061,
@@ -22900,6 +23055,25 @@
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
+   "id": 86010,
+   "year": 1974,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Sasol Two",
+   "body": "South Africa approves Sasol Two, a huge plant at Secunda to turn coal into petrol and diesel, to cut its reliance on imported oil under sanctions.",
+   "wiki": "https://en.wikipedia.org/wiki/Sasol",
+   "image": null,
+   "imageCredit": null,
+   "place": "secunda",
+   "people": [],
+   "threads": [
+    86005
+   ]
+  },
+  {
    "id": 2064,
    "year": 1974,
    "month": 7,
@@ -23013,6 +23187,25 @@
     "Carl_Sagan"
    ],
    "threads": []
+  },
+  {
+   "id": 86009,
+   "year": 1974,
+   "month": 11,
+   "day": 18,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The International Energy Agency",
+   "body": "Oil-importing countries set up the International Energy Agency in Paris to share supplies in an emergency and hold stocks.",
+   "wiki": "https://en.wikipedia.org/wiki/International_Energy_Agency",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [
+    86008
+   ]
   },
   {
    "id": 2069,
@@ -23337,6 +23530,25 @@
    "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
+   "id": 86011,
+   "year": 1975,
+   "month": 6,
+   "day": 18,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "North Sea Oil Comes Ashore",
+   "body": "The first oil from the British North Sea is brought ashore, from the Argyll field. By 1980 Britain is self-sufficient in oil.",
+   "wiki": "https://en.wikipedia.org/wiki/North_Sea_oil",
+   "image": null,
+   "imageCredit": null,
+   "place": "aberdeen",
+   "people": [],
+   "threads": [
+    2057
+   ]
+  },
+  {
    "id": 2075,
    "year": 1975,
    "month": 6,
@@ -23569,6 +23781,25 @@
    "threads": []
   },
   {
+   "id": 86012,
+   "year": 1975,
+   "month": 11,
+   "day": 14,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "Brazil Fuels Cars with Sugar",
+   "body": "Brazil launches Proálcool, a programme to run cars on ethanol made from sugar cane.",
+   "wiki": "https://en.wikipedia.org/wiki/Pro%C3%A1lcool",
+   "image": null,
+   "imageCredit": null,
+   "place": "brasilia",
+   "people": [],
+   "threads": [
+    2057
+   ]
+  },
+  {
    "id": 2083,
    "year": 1975,
    "month": 11,
@@ -23712,6 +23943,25 @@
    ],
    "threads": [],
    "aka": "nobel prize laureate"
+  },
+  {
+   "id": 86013,
+   "year": 1975,
+   "month": 12,
+   "day": 22,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Strategic Petroleum Reserve",
+   "body": "The US creates an emergency oil store in salt caverns along the Gulf coast, and sets the first fuel-economy standards for cars.",
+   "wiki": "https://en.wikipedia.org/wiki/Strategic_Petroleum_Reserve_(United_States)",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    86009
+   ]
   },
   {
    "id": 2084,
@@ -24443,6 +24693,25 @@
    "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
+   "id": 86014,
+   "year": 1977,
+   "month": 6,
+   "day": 20,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Alaska Pipeline",
+   "body": "Oil begins flowing through the 1,287 km Trans-Alaska Pipeline from Prudhoe Bay to Valdez.",
+   "wiki": "https://en.wikipedia.org/wiki/Trans-Alaska_Pipeline_System",
+   "image": null,
+   "imageCredit": null,
+   "place": "valdez",
+   "people": [],
+   "threads": [
+    2057
+   ]
+  },
+  {
    "id": 3106,
    "year": 1977,
    "month": 7,
@@ -24521,6 +24790,26 @@
    "people": [],
    "threads": [],
    "aka": "motor racing motorsport"
+  },
+  {
+   "id": 86015,
+   "year": 1977,
+   "month": 8,
+   "day": 4,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Department of Energy",
+   "body": "The United States creates a Department of Energy.",
+   "wiki": "https://en.wikipedia.org/wiki/United_States_Department_of_Energy",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    3102,
+    86013
+   ]
   },
   {
    "id": 2103,
@@ -25475,6 +25764,27 @@
    ]
   },
   {
+   "id": 86016,
+   "year": 1979,
+   "month": 5,
+   "day": 9,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Second Oil Shock",
+   "body": "With Iran's oil output collapsing after the revolution, prices more than double. California brings in odd-even petrol rationing, and queues return across the US.",
+   "wiki": "https://en.wikipedia.org/wiki/1979_oil_crisis",
+   "image": null,
+   "imageCredit": null,
+   "place": "la",
+   "people": [],
+   "threads": [
+    2122,
+    2123
+   ],
+   "aka": "oil crisis 1979 energy crisis"
+  },
+  {
    "id": 84679,
    "year": 1979,
    "month": 5,
@@ -25512,6 +25822,25 @@
     "Sigourney_Weaver"
    ],
    "threads": []
+  },
+  {
+   "id": 86017,
+   "year": 1979,
+   "month": 6,
+   "day": 9,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "South Africa Closes Its Garages",
+   "body": "South Africa shuts petrol stations for a day to save reserves after steep price rises, and a 70 km/h limit is imposed in the Transvaal.",
+   "wiki": "https://en.wikipedia.org/wiki/1979_oil_crisis",
+   "image": null,
+   "imageCredit": null,
+   "place": "johannesburg",
+   "people": [],
+   "threads": [
+    86016
+   ]
   },
   {
    "id": 84279,
@@ -25672,6 +26001,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 86018,
+   "year": 1979,
+   "month": 7,
+   "day": 15,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Crisis of Confidence",
+   "body": "Jimmy Carter's televised speech on energy becomes a speech about what he calls a 'crisis of confidence' in America.",
+   "wiki": "https://en.wikipedia.org/wiki/Malaise_speech",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    86016
+   ]
   },
   {
    "id": 2128,
@@ -26266,7 +26614,8 @@
    "image": null,
    "imageCredit": null,
    "threads": [
-    1072
+    1072,
+    86010
    ],
    "place": "secunda",
    "people": []
@@ -26505,7 +26854,8 @@
    "imageCredit": null,
    "threads": [
     1094,
-    1119
+    1119,
+    86016
    ],
    "place": "khorramshahr",
    "people": [
@@ -26744,7 +27094,9 @@
     "Ronald_Reagan",
     "Jimmy_Carter"
    ],
-   "threads": []
+   "threads": [
+    86018
+   ]
   },
   {
    "id": 1025,
@@ -31197,6 +31549,26 @@
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
+   "id": 86019,
+   "year": 1986,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The Oil Glut",
+   "body": "With new oil from the North Sea, Alaska and Mexico, and demand down, Saudi Arabia floods the market and prices collapse to around $10 a barrel.",
+   "wiki": "https://en.wikipedia.org/wiki/1980s_oil_glut",
+   "image": null,
+   "imageCredit": null,
+   "place": "riyadh",
+   "people": [],
+   "threads": [
+    86011,
+    86014
+   ]
+  },
+  {
    "id": 220,
    "year": 1986,
    "month": 7,
@@ -32857,7 +33229,9 @@
    "imageCredit": null,
    "place": "piperalpha",
    "people": [],
-   "threads": []
+   "threads": [
+    86011
+   ]
   },
   {
    "id": 1118,
@@ -33379,7 +33753,9 @@
    "imageCredit": null,
    "place": "valdez",
    "people": [],
-   "threads": []
+   "threads": [
+    86014
+   ]
   },
   {
    "id": 1137,
@@ -50335,6 +50711,18 @@
    "country": "United Kingdom",
    "lat": 56.4,
    "lon": -3.43
+  },
+  "aberdeen": {
+   "name": "Aberdeen",
+   "country": "United Kingdom",
+   "lat": 57.15,
+   "lon": -2.1
+  },
+  "riyadh": {
+   "name": "Riyadh",
+   "country": "Saudi Arabia",
+   "lat": 24.71,
+   "lon": 46.68
   }
  }
 }
