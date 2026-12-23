@@ -5266,9 +5266,7 @@
    "people": [
     "Coco_Chanel"
    ],
-   "threads": [
-    5087
-   ]
+   "threads": []
   },
   {
    "year": 1921,
@@ -5995,7 +5993,6 @@
     "Joseph_Stalin"
    ],
    "threads": [
-    5046,
     86117
    ],
    "id": 5078,
@@ -9914,9 +9911,7 @@
    "people": [
     "Frida_Kahlo"
    ],
-   "threads": [
-    5110
-   ],
+   "threads": [],
    "art": true
   },
   {
@@ -12628,7 +12623,6 @@
     "Chiang_Kai-shek"
    ],
    "threads": [
-    2094,
     5116
    ],
    "id": 5201,
@@ -13512,9 +13506,7 @@
    "people": [
     "Elizabeth_II"
    ],
-   "threads": [
-    20280
-   ],
+   "threads": [],
    "id": 5206,
    "position": "mid",
    "image": null,
@@ -13769,9 +13761,7 @@
    "people": [
     "Agatha_Christie"
    ],
-   "threads": [
-    7006
-   ]
+   "threads": []
   },
   {
    "year": 1952,
@@ -13927,9 +13917,7 @@
     "Joseph_Stalin",
     "Nikita_Khrushchev"
    ],
-   "threads": [
-    5078
-   ],
+   "threads": [],
    "id": 5210,
    "position": "mid",
    "image": null,
@@ -19162,10 +19150,7 @@
    "people": [
     "Martin_Luther_King_Jr."
    ],
-   "threads": [
-    5266,
-    5274
-   ],
+   "threads": [],
    "id": 5290,
    "position": "mid",
    "image": null,
@@ -19699,8 +19684,7 @@
     "Muammar_Gaddafi"
    ],
    "threads": [
-    7239,
-    20139
+    7239
    ],
    "id": 6007,
    "position": "mid",
@@ -24339,9 +24323,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
    "image": null,
    "imageCredit": null,
-   "threads": [
-    1301
-   ],
+   "threads": [],
    "place": "geneva",
    "people": [
     "Charlie_Chaplin"
@@ -25562,9 +25544,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Terry_Fox",
    "image": null,
    "imageCredit": null,
-   "threads": [
-    1034
-   ],
+   "threads": [],
    "place": "stjohns",
    "people": [
     "Terry_Fox"
@@ -26312,9 +26292,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Cats_(musical)",
    "image": null,
    "imageCredit": null,
-   "threads": [
-    216
-   ],
+   "threads": [],
    "place": "london",
    "people": [
     "Andrew_Lloyd_Webber"
@@ -26573,9 +26551,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Wedding_of_Prince_Charles_and_Lady_Diana_Spencer",
    "image": null,
    "imageCredit": null,
-   "threads": [
-    2227
-   ],
+   "threads": [],
    "place": "london",
    "people": [
     "Charles_III",
@@ -30738,9 +30714,7 @@
    "people": [
     "Wole_Soyinka"
    ],
-   "threads": [
-    3100
-   ],
+   "threads": [],
    "aka": "nobel prize laureate"
   },
   {
@@ -30958,9 +30932,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales",
    "image": null,
    "imageCredit": null,
-   "threads": [
-    2227
-   ],
+   "threads": [],
    "place": "london",
    "people": [
     "Diana,_Princess_of_Wales"
@@ -34266,9 +34238,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Nevermind",
    "image": null,
    "imageCredit": null,
-   "threads": [
-    2183
-   ],
+   "threads": [],
    "place": "seattle",
    "people": [
     "Kurt_Cobain"
@@ -34344,9 +34314,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Freddie_Mercury",
    "image": null,
    "imageCredit": null,
-   "threads": [
-    16
-   ],
+   "threads": [],
    "place": "london",
    "people": [
     "Freddie_Mercury"
@@ -37563,9 +37531,7 @@
    "people": [
     "Mother_Teresa"
    ],
-   "threads": [
-    82879
-   ]
+   "threads": []
   },
   {
    "id": 2229,
@@ -37925,8 +37891,7 @@
     3018
    ],
    "threads": [
-    2240,
-    3018
+    2240
    ]
   },
   {

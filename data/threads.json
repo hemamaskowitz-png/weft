@@ -42,11 +42,6 @@
 "type": "L",
 "why": "The record led to the concert."
 },
-"16-2157": {
-"from": 16,
-"type": "E",
-"why": "Queen's set at Live Aid; Mercury died six years later."
-},
 "16-20067": {
 "from": 16,
 "type": "L",
@@ -212,11 +207,6 @@
 "type": "L",
 "why": "Reykjavik led to the INF Treaty."
 },
-"216-1323": {
-"from": 1323,
-"type": "E",
-"why": "Two of Andrew Lloyd Webber's longest-running musicals."
-},
 "220-1114": {
 "from": 220,
 "type": "E",
@@ -292,11 +282,6 @@
 "type": "L",
 "why": "AC/DC recorded Back in Black as a tribute to Bon Scott."
 },
-"1004-1034": {
-"from": 1004,
-"type": "L",
-"why": "Fox's run ended when his cancer spread; he died the next year."
-},
 "1005-2133": {
 "from": 2133,
 "type": "L",
@@ -371,11 +356,6 @@
 "from": 1031,
 "type": "L",
 "why": "After the first cases, scientists searched for the cause."
-},
-"1037-2227": {
-"from": 1037,
-"type": "L",
-"why": "Diana died a year after her divorce from Charles."
 },
 "1041-2119": {
 "from": 2119,
@@ -466,11 +446,6 @@
 "from": 2050,
 "type": "L",
 "why": "Ten years from the first call to the first phone on sale."
-},
-"1092-2227": {
-"from": 1092,
-"type": "E",
-"why": "Diana's work on AIDS; she died ten years later."
 },
 "1093-1152": {
 "from": 1093,
@@ -711,11 +686,6 @@
 "from": 5292,
 "type": "L",
 "why": "Czechoslovakia, crushed in 1968, freed itself in 1989."
-},
-"1301-2109": {
-"from": 1301,
-"type": "L",
-"why": "Chaplin's Tramp made him one of the most famous people in the world."
 },
 "1304-1307": {
 "from": 1304,
@@ -1127,11 +1097,6 @@
 "type": "A",
 "why": "Jung Chang's family history ends after Mao."
 },
-"2094-5201": {
-"from": 5201,
-"type": "L",
-"why": "Mao founded the People's Republic and ruled it until his death."
-},
 "2094-5280": {
 "from": 5280,
 "type": "L",
@@ -1327,11 +1292,6 @@
 "type": "A",
 "why": "Crowds pulled down the statue of the secret police's founder."
 },
-"2156-2183": {
-"from": 2156,
-"type": "L",
-"why": "Cobain died three years after Nevermind made him famous."
-},
 "2157-3044": {
 "from": 3044,
 "type": "E",
@@ -1417,11 +1377,6 @@
 "type": "L",
 "why": "The peace process collapsed into the Second Intifada."
 },
-"2179-20060": {
-"from": 2179,
-"type": "L",
-"why": "Arafat led the Palestinians from Oslo until his death."
-},
 "2181-2185": {
 "from": 2181,
 "type": "E",
@@ -1492,11 +1447,6 @@
 "type": "L",
 "why": "Mandela helped win the bid for the World Cup."
 },
-"2188-20164": {
-"from": 2188,
-"type": "L",
-"why": "Mandela died in 2013."
-},
 "2190-2206": {
 "from": 2190,
 "type": "L",
@@ -1546,11 +1496,6 @@
 "from": 2210,
 "type": "A",
 "why": "Antjie Krog's book on reporting the TRC hearings."
-},
-"2210-20273": {
-"from": 2210,
-"type": "E",
-"why": "Tutu, who chaired the TRC, died in 2021."
 },
 "2211-2217": {
 "from": 2211,
@@ -1647,11 +1592,6 @@
 "type": "E",
 "why": "Napster and the iPod both changed how people got music."
 },
-"2251-20164": {
-"from": 2251,
-"type": "L",
-"why": "Mandela lived fourteen years after leaving office."
-},
 "2256-6027": {
 "from": 6027,
 "type": "L",
@@ -1681,11 +1621,6 @@
 "from": 3011,
 "type": "E",
 "why": "Both mourn the disappeared of South America's dictatorships."
-},
-"3018-3059": {
-"from": 3018,
-"type": "E",
-"why": "Two works by Sue Williamson on the struggle against apartheid."
 },
 "3019-3117": {
 "from": 3019,
@@ -1771,11 +1706,6 @@
 "from": 5003,
 "type": "L",
 "why": "The 1901 constitution left Aboriginal people out of the census; the 1967 referendum changed that."
-},
-"5004-10071": {
-"from": 10071,
-"type": "L",
-"why": "The beginning and end of Victoria's 63-year reign."
 },
 "5005-10129": {
 "from": 10129,
@@ -2057,11 +1987,6 @@
 "type": "L",
 "why": "The Bolsheviks founded the Soviet Union after winning the civil war."
 },
-"5046-5078": {
-"from": 5046,
-"type": "L",
-"why": "Lenin led the revolution and died seven years later."
-},
 "5046-5172": {
 "from": 5046,
 "type": "A",
@@ -2206,11 +2131,6 @@
 "from": 5076,
 "type": "L",
 "why": "After the failed putsch, Hitler chose to take power through elections."
-},
-"5078-5210": {
-"from": 5078,
-"type": "L",
-"why": "Stalin took power after Lenin's death and kept it until his own."
 },
 "5080-5120": {
 "from": 5080,
@@ -2767,11 +2687,6 @@
 "type": "L",
 "why": "Classified Coloured, D'Oliveira could not play for South Africa and left for England."
 },
-"5206-20280": {
-"from": 5206,
-"type": "L",
-"why": "The beginning and end of a reign of seventy years."
-},
 "5207-5222": {
 "from": 5207,
 "type": "L",
@@ -3037,11 +2952,6 @@
 "type": "L",
 "why": "The march helped push through the Civil Rights Act."
 },
-"5266-5290": {
-"from": 5266,
-"type": "L",
-"why": "King was killed five years after his speech."
-},
 "5266-5305": {
 "from": 5266,
 "type": "A",
@@ -3056,11 +2966,6 @@
 "from": 5270,
 "type": "L",
 "why": "The Civil Rights Act did not protect voting; Selma did."
-},
-"5274-5290": {
-"from": 5274,
-"type": "E",
-"why": "From Selma to King's death three years later."
 },
 "5275-5288": {
 "from": 5275,
@@ -3161,11 +3066,6 @@
 "from": 11002,
 "type": "L",
 "why": "French rule spread from Algeria to Tunisia and Morocco, which won independence in 1956."
-},
-"6007-20139": {
-"from": 6007,
-"type": "L",
-"why": "Gaddafi ruled for 42 years until he was killed in the 2011 uprising."
 },
 "6008-6077": {
 "from": 6008,
@@ -3466,11 +3366,6 @@
 "from": 12154,
 "type": "M",
 "why": "Lavoisier's elements were what Dalton explained as atoms."
-},
-"10018-10048": {
-"from": 10018,
-"type": "E",
-"why": "Beethoven's two most famous symphonies."
 },
 "10018-12166": {
 "from": 12166,
@@ -4111,11 +4006,6 @@
 "from": 10166,
 "type": "L",
 "why": "The Transvaal fought to undo the annexation, winning at Majuba."
-},
-"10169-10171": {
-"from": 10169,
-"type": "E",
-"why": "Edison's two great inventions of the late 1870s."
 },
 "10171-10178": {
 "from": 10171,
@@ -5082,11 +4972,6 @@
 "type": "L",
 "why": "Instagram was built for the iPhone."
 },
-"20087-20138": {
-"from": 20087,
-"type": "L",
-"why": "Jobs died four years after launching the iPhone."
-},
 "20088-20344": {
 "from": 20088,
 "type": "L",
@@ -5106,11 +4991,6 @@
 "from": 20090,
 "type": "L",
 "why": "The pressure on the junta helped lead to elections."
-},
-"20096-20208": {
-"from": 20096,
-"type": "L",
-"why": "Castro died eight years after stepping down."
 },
 "20099-20117": {
 "from": 20099,
@@ -5266,11 +5146,6 @@
 "from": 20153,
 "type": "E",
 "why": "Korean pop culture's worldwide hits."
-},
-"20154-20322": {
-"from": 20154,
-"type": "L",
-"why": "Francis was pope for twelve years."
 },
 "20156-20169": {
 "from": 20156,
@@ -5797,11 +5672,6 @@
 "type": "L",
 "why": "Tolkien's publisher asked for a sequel to The Hobbit; it grew into The Lord of the Rings."
 },
-"7006-7015": {
-"from": 7006,
-"type": "E",
-"why": "Christie's first novel and, three decades later, her play that never closed."
-},
 "7016-7022": {
 "from": 7016,
 "type": "L",
@@ -5826,11 +5696,6 @@
 "from": 7014,
 "type": "E",
 "why": "Two Japanese creations of the early 1950s, a robot boy and a monster, that went round the world."
-},
-"5087-7007": {
-"from": 7007,
-"type": "E",
-"why": "Two Chanel designs that are still copied: a perfume and a little black dress."
 },
 "5302-7024": {
 "from": 5302,
@@ -5867,11 +5732,6 @@
 "type": "M",
 "why": "Van Gogh collected and copied Hiroshige's prints, and Japanese art shaped his colour and line."
 },
-"10192-11829": {
-"from": 10192,
-"type": "E",
-"why": "Two of Van Gogh's best-known paintings, a year apart."
-},
 "5041-7101": {
 "from": 7101,
 "type": "E",
@@ -5881,11 +5741,6 @@
 "from": 5098,
 "type": "E",
 "why": "Painted as the Depression began, it was read as a portrait of rural America's grit."
-},
-"5110-7108": {
-"from": 5110,
-"type": "E",
-"why": "Kahlo painted The Two Fridas the year she and Rivera divorced."
 },
 "5148-7109": {
 "from": 5148,
@@ -5926,11 +5781,6 @@
 "from": 5225,
 "type": "E",
 "why": "King Kong celebrated Sophiatown while the township was being torn down."
-},
-"7123-20364": {
-"from": 7123,
-"type": "L",
-"why": "King Kong launched Makeba's international career."
 },
 "5275-7124": {
 "from": 5275,
@@ -6312,11 +6162,6 @@
 "type": "L",
 "why": "The quarrel in Prague became thirty years of war, ended at Westphalia."
 },
-"30009-30027": {
-"from": 30009,
-"type": "E",
-"why": "Cervantes died within days of Shakespeare."
-},
 "30027-30034": {
 "from": 30027,
 "type": "L",
@@ -6361,16 +6206,6 @@
 "from": 30108,
 "type": "L",
 "why": "What Peter learned abroad shaped the western-facing capital he built."
-},
-"12108-30096": {
-"from": 30096,
-"type": "E",
-"why": "Newton's two great books, on motion and on light."
-},
-"12025-30067": {
-"from": 30067,
-"type": "L",
-"why": "Aurangzeb ruled from 1658 until his death in 1707."
 },
 "12077-30040": {
 "from": 30040,
@@ -6467,11 +6302,6 @@
 "type": "L",
 "why": "The truce ended and war resumed."
 },
-"40017-40079": {
-"from": 40017,
-"type": "E",
-"why": "Bacon's two books on how to gain knowledge."
-},
 "30070-40079": {
 "from": 40079,
 "type": "M",
@@ -6481,11 +6311,6 @@
 "from": 40074,
 "type": "M",
 "why": "Newton explained Kepler's laws with gravity."
-},
-"40011-40074": {
-"from": 40011,
-"type": "E",
-"why": "Kepler studied the new star before finding his third law."
 },
 "40001-40111": {
 "from": 40001,
@@ -6547,11 +6372,6 @@
 "type": "E",
 "why": "Tobacco and slavery grew together in Virginia."
 },
-"30075-40089": {
-"from": 40089,
-"type": "L",
-"why": "Molière grew up to write Tartuffe."
-},
 "40103-40122": {
 "from": 40103,
 "type": "L",
@@ -6576,11 +6396,6 @@
 "from": 40119,
 "type": "L",
 "why": "Li Zicheng's rebels took Beijing in 1644."
-},
-"30028-40109": {
-"from": 30028,
-"type": "E",
-"why": "Nurhaci's first defeat, ten years after founding his state."
 },
 "30028-40071": {
 "from": 30028,
@@ -6607,21 +6422,6 @@
 "type": "E",
 "why": "The crown against French Protestants: La Rochelle, then the Edict's repeal."
 },
-"40009-40124": {
-"from": 40009,
-"type": "E",
-"why": "Shah Abbas's wars and his death."
-},
-"30065-40123": {
-"from": 40123,
-"type": "L",
-"why": "Huygens grew up to build the pendulum clock."
-},
-"30063-40095": {
-"from": 40095,
-"type": "L",
-"why": "Pascal grew up to found probability theory with Fermat."
-},
 "40002-40023": {
 "from": 40002,
 "type": "L",
@@ -6631,16 +6431,6 @@
 "from": 40046,
 "type": "E",
 "why": "The Globe burned; ten years later the First Folio saved the plays."
-},
-"30083-40027": {
-"from": 40027,
-"type": "L",
-"why": "Milton grew up to write Paradise Lost."
-},
-"30053-40022": {
-"from": 40022,
-"type": "L",
-"why": "Rembrandt grew up to paint The Night Watch."
 },
 "30055-40060": {
 "from": 40060,
@@ -6877,16 +6667,6 @@
 "type": "L",
 "why": "The war with Spain brought victory at Rocroi."
 },
-"30096-40316": {
-"from": 40316,
-"type": "L",
-"why": "Newton grew up to write the Principia."
-},
-"30094-40330": {
-"from": 40330,
-"type": "L",
-"why": "Leibniz grew up to publish calculus."
-},
 "40097-40311": {
 "from": 40097,
 "type": "E",
@@ -6942,11 +6722,6 @@
 "type": "E",
 "why": "Russia's push into the far east of Asia."
 },
-"30043-40345": {
-"from": 30043,
-"type": "E",
-"why": "Shah Jahan's great buildings."
-},
 "40301-40335": {
 "from": 40301,
 "type": "E",
@@ -6957,25 +6732,10 @@
 "type": "E",
 "why": "Catalonia and Portugal both rose against Spain in 1640."
 },
-"30047-40322": {
-"from": 30047,
-"type": "E",
-"why": "Descartes's books on method and on nature."
-},
-"30047-40305": {
-"from": 30047,
-"type": "E",
-"why": "Descartes's philosophy of doubt."
-},
 "30071-40214": {
 "from": 40214,
 "type": "E",
 "why": "The Zheng family's battles with the Dutch."
-},
-"30047-40401": {
-"from": 30047,
-"type": "E",
-"why": "Descartes's method and his death in Stockholm."
 },
 "30059-40402": {
 "from": 30059,
@@ -7147,11 +6907,6 @@
 "type": "L",
 "why": "Molière's first success led to his greatest plays."
 },
-"30075-40475": {
-"from": 30075,
-"type": "E",
-"why": "Molière's great comedies of the 1660s."
-},
 "40457-40461": {
 "from": 40457,
 "type": "E",
@@ -7192,11 +6947,6 @@
 "type": "E",
 "why": "Boyle's chemistry and his law of gases."
 },
-"30096-40482": {
-"from": 40482,
-"type": "E",
-"why": "Newton's telescope and his Principia."
-},
 "30087-40485": {
 "from": 40485,
 "type": "E",
@@ -7236,11 +6986,6 @@
 "from": 40472,
 "type": "L",
 "why": "Shivaji's raids built the power he was crowned with."
-},
-"30067-40492": {
-"from": 30067,
-"type": "E",
-"why": "Aurangzeb's religious policy."
 },
 "30039-40479": {
 "from": 30039,
@@ -7356,11 +7101,6 @@
 "from": 40539,
 "type": "L",
 "why": "Mary's marriage to William put them on the throne in 1688."
-},
-"30108-40514": {
-"from": 40514,
-"type": "L",
-"why": "Peter grew up to travel Europe."
 },
 "40561-40626": {
 "from": 40561,
@@ -7612,11 +7352,6 @@
 "type": "L",
 "why": "The persecution of Huguenots helped unite Protestant Europe against Louis XIV."
 },
-"30095-40576": {
-"from": 40576,
-"type": "E",
-"why": "Louis XIV's laws of 1685."
-},
 "30075-40552": {
 "from": 30075,
 "type": "E",
@@ -7637,11 +7372,6 @@
 "type": "E",
 "why": "Racine's work and death."
 },
-"30098-40540": {
-"from": 40540,
-"type": "E",
-"why": "Aphra Behn's plays and novel."
-},
 "30102-40583": {
 "from": 40583,
 "type": "E",
@@ -7657,21 +7387,6 @@
 "type": "E",
 "why": "Bach and Handel were born weeks apart in 1685."
 },
-"30103-40605": {
-"from": 30103,
-"type": "E",
-"why": "Purcell's stage music."
-},
-"40605-40611": {
-"from": 40605,
-"type": "E",
-"why": "Purcell's semi-operas."
-},
-"30103-40625": {
-"from": 30103,
-"type": "E",
-"why": "Purcell's death and his Dido."
-},
 "40530-40640": {
 "from": 40530,
 "type": "L",
@@ -7681,11 +7396,6 @@
 "from": 30067,
 "type": "E",
 "why": "Aurangzeb's religious policy."
-},
-"30067-40588": {
-"from": 30067,
-"type": "E",
-"why": "Aurangzeb's Deccan wars."
 },
 "30067-40623": {
 "from": 30067,
@@ -7746,11 +7456,6 @@
 "from": 40311,
 "type": "E",
 "why": "Leibniz improved on Pascal's adding machine."
-},
-"30094-40520": {
-"from": 40520,
-"type": "E",
-"why": "Leibniz's mathematics."
 },
 "30094-40630": {
 "from": 30094,
@@ -7992,20 +7697,10 @@
 "type": "E",
 "why": "Bach's training and mastery at the keyboard."
 },
-"41222-41230": {
-"from": 41222,
-"type": "E",
-"why": "Bach's move from Köthen to Leipzig."
-},
 "41230-41241": {
 "from": 41230,
 "type": "L",
 "why": "Bach's first great Leipzig Passion."
-},
-"41241-41291": {
-"from": 41241,
-"type": "E",
-"why": "Bach's two great Passions."
 },
 "41070-41191": {
 "from": 41070,
@@ -8332,11 +8027,6 @@
 "type": "E",
 "why": "Richardson's novels in letters."
 },
-"305-41430": {
-"from": 41430,
-"type": "L",
-"why": "Jefferson grew up to draft the Declaration."
-},
 "12045-41510": {
 "from": 41510,
 "type": "L",
@@ -8437,11 +8127,6 @@
 "type": "L",
 "why": "Smith's first book came seventeen years before The Wealth of Nations."
 },
-"41232-41593": {
-"from": 41232,
-"type": "L",
-"why": "Adam Smith grew up to write moral philosophy."
-},
 "302-41583": {
 "from": 41583,
 "type": "M",
@@ -8451,11 +8136,6 @@
 "from": 41323,
 "type": "E",
 "why": "Haydn and Mozart, friends and the great composers of Vienna."
-},
-"301-41374": {
-"from": 41374,
-"type": "L",
-"why": "Paine grew up to write Common Sense."
 },
 "41322-41540": {
 "from": 41322,
@@ -8481,11 +8161,6 @@
 "from": 41243,
 "type": "E",
 "why": "Russia's first academy and university."
-},
-"12145-41490": {
-"from": 41490,
-"type": "L",
-"why": "Goethe grew up to write Werther."
 },
 "12028-41421": {
 "from": 41421,
@@ -10177,11 +9852,6 @@
 "type": "E",
 "why": "The French in Brazil were driven out and Rio founded."
 },
-"30013-50674": {
-"from": 50674,
-"type": "L",
-"why": "Monteverdi grew up to write Orfeo."
-},
 "50662-50700": {
 "from": 50662,
 "type": "E",
@@ -10266,11 +9936,6 @@
 "from": 50751,
 "type": "L",
 "why": "Akbar's debates led to his own faith."
-},
-"30010-50814": {
-"from": 50814,
-"type": "E",
-"why": "Akbar's reign."
 },
 "50740-50752": {
 "from": 50740,
@@ -10427,11 +10092,6 @@
 "type": "E",
 "why": "Philip II's Escorial."
 },
-"50275-50982": {
-"from": 50275,
-"type": "E",
-"why": "Philip II's life."
-},
 "50720-50881": {
 "from": 50720,
 "type": "E",
@@ -10457,11 +10117,6 @@
 "type": "L",
 "why": "Henry IV ended the wars with the Edict of Nantes."
 },
-"40032-50980": {
-"from": 50980,
-"type": "E",
-"why": "Henry IV's reign."
-},
 "50761-50940": {
 "from": 50761,
 "type": "E",
@@ -10476,16 +10131,6 @@
 "from": 50990,
 "type": "L",
 "why": "Julius Caesar opened at the Globe."
-},
-"50644-50823": {
-"from": 50644,
-"type": "E",
-"why": "Shakespeare's life."
-},
-"50872-50931": {
-"from": 50872,
-"type": "E",
-"why": "Marlowe's life."
 },
 "50922-50933": {
 "from": 50922,
@@ -10536,11 +10181,6 @@
 "from": 50902,
 "type": "L",
 "why": "Dutch lens makers went on to the telescope."
-},
-"30020-50832": {
-"from": 50832,
-"type": "E",
-"why": "Galileo's life."
 },
 "40003-50822": {
 "from": 50822,
@@ -10662,11 +10302,6 @@
 "type": "L",
 "why": "The new emperor ordered the encyclopedia."
 },
-"60081-60102": {
-"from": 60081,
-"type": "E",
-"why": "Rublev's work."
-},
 "60061-60201": {
 "from": 60061,
 "type": "L",
@@ -10776,11 +10411,6 @@
 "from": 60203,
 "type": "E",
 "why": "Žižka's Hussite army."
-},
-"60223-60243": {
-"from": 60223,
-"type": "E",
-"why": "Žižka's life."
 },
 "60090-60140": {
 "from": 60090,
@@ -10927,11 +10557,6 @@
 "type": "L",
 "why": "Joan broke the siege."
 },
-"60120-60290": {
-"from": 60120,
-"type": "E",
-"why": "Joan of Arc's life."
-},
 "60290-60292": {
 "from": 60290,
 "type": "L",
@@ -11002,11 +10627,6 @@
 "type": "L",
 "why": "The dome was finished."
 },
-"60360-60461": {
-"from": 60360,
-"type": "E",
-"why": "Brunelleschi's life."
-},
 "60251-60351": {
 "from": 60251,
 "type": "L",
@@ -11031,11 +10651,6 @@
 "from": 60320,
 "type": "L",
 "why": "Van Eyck's portraits."
-},
-"60343-60411": {
-"from": 60343,
-"type": "E",
-"why": "Jan van Eyck's life."
 },
 "60274-60352": {
 "from": 60274,
@@ -11207,11 +10822,6 @@
 "type": "L",
 "why": "The observatory produced a star catalogue."
 },
-"60373-60491": {
-"from": 60373,
-"type": "E",
-"why": "Ulugh Beg's life."
-},
 "60472-60491": {
 "from": 60472,
 "type": "L",
@@ -11246,11 +10856,6 @@
 "from": 60380,
 "type": "L",
 "why": "Pachacuti rebuilt his capital."
-},
-"60244-60370": {
-"from": 60244,
-"type": "E",
-"why": "James I's life."
 },
 "60494-60500": {
 "from": 60494,
@@ -11387,11 +10992,6 @@
 "type": "E",
 "why": "Gutenberg's press."
 },
-"60540-60680": {
-"from": 60540,
-"type": "E",
-"why": "Gutenberg's life."
-},
 "60621-60650": {
 "from": 60621,
 "type": "L",
@@ -11502,20 +11102,10 @@
 "type": "L",
 "why": "Edward finished the Lancastrians."
 },
-"60341-60640": {
-"from": 60341,
-"type": "E",
-"why": "Cosimo's life."
-},
 "60640-60691": {
 "from": 60640,
 "type": "L",
 "why": "Cosimo's grandson took over."
-},
-"60492-60691": {
-"from": 60492,
-"type": "E",
-"why": "Lorenzo's life."
 },
 "60443-60622": {
 "from": 60443,
@@ -11526,16 +11116,6 @@
 "from": 60442,
 "type": "L",
 "why": "The palace chapel was painted."
-},
-"60160-60661": {
-"from": 60160,
-"type": "E",
-"why": "Donatello's life."
-},
-"60352-60644": {
-"from": 60352,
-"type": "E",
-"why": "Rogier's life."
 },
 "60520-60662": {
 "from": 60520,
@@ -11632,11 +11212,6 @@
 "type": "L",
 "why": "The new pope rebuilt Rome."
 },
-"50430-60730": {
-"from": 60730,
-"type": "E",
-"why": "Copernicus's life."
-},
 "60744-60760": {
 "from": 60744,
 "type": "L",
@@ -11712,11 +11287,6 @@
 "type": "L",
 "why": "Malory's book was printed."
 },
-"60623-60763": {
-"from": 60623,
-"type": "E",
-"why": "Vlad's life."
-},
 "60691-60780": {
 "from": 60691,
 "type": "L",
@@ -11746,11 +11316,6 @@
 "from": 60892,
 "type": "E",
 "why": "Savonarola's rise."
-},
-"60452-60892": {
-"from": 60452,
-"type": "E",
-"why": "Savonarola's life."
 },
 "60774-60803": {
 "from": 60774,
@@ -11972,11 +11537,6 @@
 "type": "L",
 "why": "The Ottoman–Venetian war ended."
 },
-"60641-60830": {
-"from": 60641,
-"type": "E",
-"why": "Edward IV's reign."
-},
 "60830-60831": {
 "from": 60830,
 "type": "L",
@@ -11996,16 +11556,6 @@
 "from": 60862,
 "type": "L",
 "why": "The last Yorkist rising failed at Stoke."
-},
-"60574-60850": {
-"from": 60574,
-"type": "E",
-"why": "Henry Tudor's life."
-},
-"60862-60911": {
-"from": 60862,
-"type": "L",
-"why": "Their son Henry was born."
 },
 "60662-60823": {
 "from": 60662,
@@ -12162,11 +11712,6 @@
 "type": "L",
 "why": "The Order of Christ was approved."
 },
-"70061-70142": {
-"from": 70061,
-"type": "E",
-"why": "Philip IV's reign."
-},
 "70142-70164": {
 "from": 70142,
 "type": "L",
@@ -12226,11 +11771,6 @@
 "from": 70101,
 "type": "L",
 "why": "Henry VII went to Rome."
-},
-"70122-70130": {
-"from": 70122,
-"type": "E",
-"why": "Henry VII's reign."
 },
 "70020-70041": {
 "from": 70020,
@@ -12522,11 +12062,6 @@
 "type": "L",
 "why": "Scotland's independence was recognised."
 },
-"70281-70290": {
-"from": 70281,
-"type": "E",
-"why": "Robert the Bruce's reign."
-},
 "70290-70320": {
 "from": 70290,
 "type": "L",
@@ -12592,11 +12127,6 @@
 "type": "E",
 "why": "The war of the two courts."
 },
-"70052-70371": {
-"from": 70052,
-"type": "E",
-"why": "Giotto's life."
-},
 "70340-70371": {
 "from": 70340,
 "type": "L",
@@ -12631,11 +12161,6 @@
 "from": 70363,
 "type": "L",
 "why": "Petrarch was crowned poet."
-},
-"70040-70272": {
-"from": 70040,
-"type": "E",
-"why": "Petrarch's life."
 },
 "70313-70463": {
 "from": 70313,
@@ -12692,21 +12217,6 @@
 "type": "E",
 "why": "The plague moves north."
 },
-"70131-70481": {
-"from": 70131,
-"type": "E",
-"why": "Boccaccio's life."
-},
-"60000-70402": {
-"from": 70402,
-"type": "E",
-"why": "Chaucer's life."
-},
-"60011-70362": {
-"from": 70362,
-"type": "L",
-"why": "Timur's life."
-},
 "70413-70430": {
 "from": 70413,
 "type": "E",
@@ -12721,11 +12231,6 @@
 "from": 70364,
 "type": "L",
 "why": "The wool embargo pushed Flanders to England."
-},
-"70372-70452": {
-"from": 70372,
-"type": "E",
-"why": "Van Artevelde's life."
 },
 "70314-70462": {
 "from": 70314,
@@ -12862,26 +12367,6 @@
 "type": "E",
 "why": "Boccaccio and Petrarch."
 },
-"70530-70733": {
-"from": 70530,
-"type": "E",
-"why": "Boccaccio's life."
-},
-"70410-70504": {
-"from": 70410,
-"type": "E",
-"why": "Petrarch's life."
-},
-"70504-70663": {
-"from": 70504,
-"type": "E",
-"why": "Petrarch's life."
-},
-"70663-70740": {
-"from": 70663,
-"type": "E",
-"why": "Petrarch's life."
-},
 "70272-70663": {
 "from": 70272,
 "type": "L",
@@ -12896,16 +12381,6 @@
 "from": 70693,
 "type": "L",
 "why": "Chaucer went to Italy."
-},
-"70722-70743": {
-"from": 70722,
-"type": "E",
-"why": "Chaucer's life."
-},
-"60000-70743": {
-"from": 70743,
-"type": "E",
-"why": "Chaucer's life."
 },
 "70210-70733": {
 "from": 70210,
@@ -12962,11 +12437,6 @@
 "type": "E",
 "why": "Serbia divided."
 },
-"70590-70652": {
-"from": 70590,
-"type": "E",
-"why": "Murad I's reign."
-},
 "70313-70510": {
 "from": 70313,
 "type": "E",
@@ -13022,11 +12492,6 @@
 "type": "E",
 "why": "The early Ming."
 },
-"60050-70712": {
-"from": 70712,
-"type": "L",
-"why": "Zheng He grew up to command the fleets."
-},
 "70634-70692": {
 "from": 70634,
 "type": "L",
@@ -13061,11 +12526,6 @@
 "from": 70333,
 "type": "L",
 "why": "Casimir founded a university."
-},
-"70642-70703": {
-"from": 70642,
-"type": "E",
-"why": "Casimir's reign."
 },
 "70703-70742": {
 "from": 70703,
@@ -13172,11 +12632,6 @@
 "type": "L",
 "why": "Bayezid met Timur at Ankara."
 },
-"60002-70674": {
-"from": 70674,
-"type": "E",
-"why": "Richard II's life."
-},
 "60042-70682": {
 "from": 70682,
 "type": "E",
@@ -13187,11 +12642,6 @@
 "type": "L",
 "why": "Mansa Musa's gold put him on the map."
 },
-"70733-70751": {
-"from": 70733,
-"type": "E",
-"why": "Boccaccio's life."
-},
 "70450-70760": {
 "from": 70450,
 "type": "E",
@@ -13201,11 +12651,6 @@
 "from": 70760,
 "type": "L",
 "why": "The Black Prince's son became king."
-},
-"70674-70771": {
-"from": 70674,
-"type": "E",
-"why": "Richard II's life."
 },
 "70762-70770": {
 "from": 70762,
@@ -13282,11 +12727,6 @@
 "type": "E",
 "why": "Wage laws and the revolt."
 },
-"70771-70874": {
-"from": 70771,
-"type": "E",
-"why": "Richard II's reign."
-},
 "70874-70881": {
 "from": 70874,
 "type": "L",
@@ -13322,11 +12762,6 @@
 "type": "E",
 "why": "Henry IV's troubled reign."
 },
-"60010-70773": {
-"from": 70773,
-"type": "E",
-"why": "Brunelleschi's life."
-},
 "60032-70774": {
 "from": 70774,
 "type": "E",
@@ -13336,11 +12771,6 @@
 "from": 70774,
 "type": "E",
 "why": "Printing with metal type."
-},
-"60400-70984": {
-"from": 70984,
-"type": "L",
-"why": "Gutenberg grew up to build the press."
 },
 "70782-70791": {
 "from": 70782,
@@ -13602,11 +13032,6 @@
 "type": "E",
 "why": "Hongwu's rule."
 },
-"70954-70981": {
-"from": 70954,
-"type": "E",
-"why": "Hongwu's reign."
-},
 "70981-70994": {
 "from": 70981,
 "type": "L",
@@ -13686,16 +13111,6 @@
 "from": 70854,
 "type": "L",
 "why": "Chaucer began the Tales."
-},
-"70870-70912": {
-"from": 70870,
-"type": "E",
-"why": "Chaucer's life."
-},
-"60000-70912": {
-"from": 70912,
-"type": "E",
-"why": "Chaucer's life."
 },
 "60030-70880": {
 "from": 70880,
@@ -14162,11 +13577,6 @@
 "type": "L",
 "why": "The laureate went on to publish The Gulag Archipelago."
 },
-"3100-82686": {
-"from": 3100,
-"type": "E",
-"why": "Soyinka's prison memoir and his Nobel."
-},
 "3110-82691": {
 "from": 3110,
 "type": "L",
@@ -14176,11 +13586,6 @@
 "from": 3111,
 "type": "L",
 "why": "Coetzee was honoured."
-},
-"20360-82693": {
-"from": 82693,
-"type": "L",
-"why": "The first Black woman to win died in 2019."
 },
 "5059-82819": {
 "from": 82819,
@@ -14231,11 +13636,6 @@
 "from": 5241,
 "type": "L",
 "why": "Thirty years after fleeing Tibet, the Dalai Lama was honoured."
-},
-"2228-82879": {
-"from": 82879,
-"type": "L",
-"why": "The laureate died in 1997."
 },
 "20207-82916": {
 "from": 20207,
@@ -14346,11 +13746,6 @@
 "from": 83304,
 "type": "L",
 "why": "Hadid went on to design the Heydar Aliyev Center."
-},
-"20346-83304": {
-"from": 83304,
-"type": "L",
-"why": "Hadid died in 2016."
 },
 "84800-84801": {
 "from": 84800,
@@ -14687,16 +14082,6 @@
 "type": "L",
 "why": "The war on the Jin ended in the burning of their capital."
 },
-"90061-90101": {
-"from": 90061,
-"type": "E",
-"why": "The first Sultan of Delhi died four years after founding the sultanate."
-},
-"90120-90144": {
-"from": 90120,
-"type": "E",
-"why": "The victor of Las Navas died two years later."
-},
 "90140-90150": {
 "from": 90140,
 "type": "L",
@@ -14781,11 +14166,6 @@
 "from": 90233,
 "type": "L",
 "why": "Dōgen brought Sōtō Zen back from China."
-},
-"90240-90264": {
-"from": 90240,
-"type": "E",
-"why": "Francis died two years after receiving the stigmata."
 },
 "90264-90281": {
 "from": 90264,
@@ -14917,11 +14297,6 @@
 "type": "L",
 "why": "Mali's founders agreed the Manden Charter."
 },
-"90063-90231": {
-"from": 90063,
-"type": "E",
-"why": "Francis staged the first nativity scene."
-},
 "90202-90241": {
 "from": 90202,
 "type": "L",
@@ -15047,40 +14422,10 @@
 "type": "L",
 "why": "The carving begun in 1237 was finished."
 },
-"90223-90531": {
-"from": 90223,
-"type": "E",
-"why": "Nichiren began preaching at 31."
-},
-"90434-90443": {
-"from": 90434,
-"type": "E",
-"why": "Dōgen wrote the Shōbōgenzō as he founded Eihei-ji."
-},
-"90572-90582": {
-"from": 90572,
-"type": "E",
-"why": "Saadi's two great books appeared a year apart."
-},
 "90350-90404": {
 "from": 90350,
 "type": "L",
 "why": "Sundiata's Mali swallowed what was left of Ghana."
-},
-"90350-90552": {
-"from": 90350,
-"type": "E",
-"why": "Sundiata died about 20 years after Kirina."
-},
-"90070-90584": {
-"from": 90070,
-"type": "L",
-"why": "Rumi began his great poem in his fifties."
-},
-"90202-90507": {
-"from": 90202,
-"type": "E",
-"why": "Frederick II died 30 years after his coronation."
 },
 "90202-90450": {
 "from": 90202,
@@ -15251,16 +14596,6 @@
 "from": 90383,
 "type": "L",
 "why": "Ram Khamhaeng took Sukhothai to its height."
-},
-"90584-90731": {
-"from": 90584,
-"type": "L",
-"why": "Rumi's followers formed the Mevlevi order."
-},
-"90654-90742": {
-"from": 90654,
-"type": "E",
-"why": "Aquinas died with the Summa unfinished."
 },
 "90501-90600": {
 "from": 90501,
@@ -15451,16 +14786,6 @@
 "from": 90020,
 "type": "E",
 "why": "A century after Fibonacci, Florence still distrusted the new numbers in its account books."
-},
-"90711-90940": {
-"from": 90711,
-"type": "E",
-"why": "Kublai died 23 years after founding the Yuan dynasty."
-},
-"90153-90940": {
-"from": 90153,
-"type": "E",
-"why": "Kublai died at about 78."
 },
 "90740-90810": {
 "from": 90740,
@@ -15717,16 +15042,6 @@
 "type": "L",
 "why": "Muhammad I began the Alhambra."
 },
-"90251-90454": {
-"from": 90251,
-"type": "L",
-"why": "Aquinas studied under Albertus Magnus."
-},
-"90251-90593": {
-"from": 90251,
-"type": "L",
-"why": "Aquinas began the Summa against the Gentiles."
-},
 "90613-90641": {
 "from": 90613,
 "type": "L",
@@ -15742,25 +15057,10 @@
 "type": "L",
 "why": "Edward returned from crusade to be crowned."
 },
-"90251-90654": {
-"from": 90251,
-"type": "L",
-"why": "Aquinas began his great Summa."
-},
 "90930-90931": {
 "from": 90931,
 "type": "L",
 "why": "Raden Wijaya used the Mongols, then drove them out."
-},
-"90652-90891": {
-"from": 90652,
-"type": "E",
-"why": "The young Dante fought at Campaldino."
-},
-"90652-90933": {
-"from": 90652,
-"type": "L",
-"why": "Dante wrote La Vita Nuova in his late twenties."
 },
 "90852-90964": {
 "from": 90852,
@@ -15907,11 +15207,6 @@
 "type": "E",
 "why": "Two great works by women of the Heian court."
 },
-"92101-92201": {
-"from": 92101,
-"type": "E",
-"why": "Ferdowsi died a decade after finishing the Shahnameh."
-},
 "92032-92100": {
 "from": 92032,
 "type": "L",
@@ -15956,11 +15251,6 @@
 "from": 92112,
 "type": "L",
 "why": "Ibn al-Haytham finished his Book of Optics."
-},
-"92251-92370": {
-"from": 92251,
-"type": "E",
-"why": "Ibn Sina died 12 years after the Canon."
 },
 "92092-92102": {
 "from": 92092,
@@ -16016,11 +15306,6 @@
 "from": 92272,
 "type": "L",
 "why": "The Truce spread across Burgundy."
-},
-"92281-92351": {
-"from": 92281,
-"type": "L",
-"why": "William became duke at seven."
 },
 "92351-92470": {
 "from": 92351,
@@ -16111,11 +15396,6 @@
 "from": 92294,
 "type": "L",
 "why": "The Seljuks took Merv."
-},
-"92002-92381": {
-"from": 92002,
-"type": "E",
-"why": "Stephen died after 38 years as king."
 },
 "92001-92034": {
 "from": 92001,
@@ -16382,11 +15662,6 @@
 "type": "L",
 "why": "El Cid took Valencia."
 },
-"92940-92992": {
-"from": 92940,
-"type": "E",
-"why": "El Cid ruled Valencia until his death."
-},
 "92882-92950": {
 "from": 92882,
 "type": "L",
@@ -16562,11 +15837,6 @@
 "type": "L",
 "why": "With Henry's son drowned, the succession fell into dispute."
 },
-"91140-91282": {
-"from": 91140,
-"type": "E",
-"why": "Widowed, Matilda married Geoffrey of Anjou."
-},
 "91350-91392": {
 "from": 91350,
 "type": "L",
@@ -16581,11 +15851,6 @@
 "from": 91410,
 "type": "L",
 "why": "The war turned against Matilda."
-},
-"91282-91330": {
-"from": 91282,
-"type": "L",
-"why": "Matilda and Geoffrey's son Henry was born."
 },
 "91180-91290": {
 "from": 91180,
@@ -17107,16 +16372,6 @@
 "type": "L",
 "why": "Reynald's raids provoked Saladin's war."
 },
-"91960-91990": {
-"from": 91960,
-"type": "E",
-"why": "Richard died before Château Gaillard was tested."
-},
-"91572-91890": {
-"from": 91572,
-"type": "L",
-"why": "Richard became king in 1189."
-},
 "91533-91610": {
 "from": 91533,
 "type": "E",
@@ -17156,11 +16411,6 @@
 "from": 91580,
 "type": "L",
 "why": "Munich was founded on the salt road."
-},
-"91580-91801": {
-"from": 91580,
-"type": "E",
-"why": "Henry the Lion fell 22 years after founding Munich."
 },
 "85001-92251": {
 "from": 92251,
@@ -18012,11 +17262,6 @@
 "type": "L",
 "why": "Æthelflæd fortified Mercia."
 },
-"93113-93180": {
-"from": 93113,
-"type": "E",
-"why": "Æthelflæd led Mercia until her death."
-},
 "93060-93071": {
 "from": 93060,
 "type": "L",
@@ -18107,11 +17352,6 @@
 "type": "L",
 "why": "Simeon crushed the Byzantines."
 },
-"93170-93272": {
-"from": 93170,
-"type": "E",
-"why": "Simeon's wars ended with his death."
-},
 "93352-93394": {
 "from": 93352,
 "type": "L",
@@ -18141,11 +17381,6 @@
 "from": 93393,
 "type": "L",
 "why": "His death led to anarchy."
-},
-"93103-93250": {
-"from": 93103,
-"type": "E",
-"why": "Al-Razi died 15 years later."
 },
 "93182-93310": {
 "from": 93182,
@@ -18246,11 +17481,6 @@
 "from": 93360,
 "type": "L",
 "why": "The king crowned at Aachen became emperor."
-},
-"93620-93731": {
-"from": 93620,
-"type": "E",
-"why": "Otto died 11 years after his imperial coronation."
 },
 "93721-93842": {
 "from": 93721,

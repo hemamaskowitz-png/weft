@@ -2589,7 +2589,6 @@
     "Ludwig_van_Beethoven"
    ],
    "threads": [
-    10018,
     42051
    ],
    "id": 10048,
@@ -4024,9 +4023,7 @@
    "people": [
     "Queen_Victoria"
    ],
-   "threads": [
-    5004
-   ],
+   "threads": [],
    "id": 10071,
    "position": "mid",
    "image": null,
@@ -9177,9 +9174,7 @@
     "Thomas_Edison",
     "Joseph_Swan"
    ],
-   "threads": [
-    10169
-   ],
+   "threads": [],
    "id": 10171,
    "position": "mid",
    "image": null,
@@ -10456,7 +10451,6 @@
     "Vincent_van_Gogh"
    ],
    "threads": [
-    10192,
     11824
    ],
    "art": true

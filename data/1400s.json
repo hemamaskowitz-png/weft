@@ -17,7 +17,6 @@
    "place": "pontefract",
    "people": [],
    "threads": [
-    70674,
     70990
    ]
   },
@@ -108,11 +107,7 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": [
-    70402,
-    70743,
-    70912
-   ]
+   "threads": []
   },
   {
    "id": 60011,
@@ -130,8 +125,7 @@
    "place": "damascus",
    "people": [],
    "threads": [
-    60003,
-    70362
+    60003
    ]
   },
   {
@@ -150,7 +144,6 @@
    "place": "florence",
    "people": [],
    "threads": [
-    70773,
     70962
    ]
   },
@@ -580,8 +573,7 @@
    "place": "nanjing",
    "people": [],
    "threads": [
-    60021,
-    70712
+    60021
    ]
   },
   {
@@ -970,9 +962,7 @@
    "imageCredit": null,
    "place": "sergievposad",
    "people": [],
-   "threads": [
-    60081
-   ]
+   "threads": []
   },
   {
    "id": 60104,
@@ -2336,9 +2326,7 @@
    "imageCredit": null,
    "place": "pribyslav",
    "people": [],
-   "threads": [
-    60223
-   ]
+   "threads": []
   },
   {
    "id": 60253,
@@ -2734,7 +2722,6 @@
    "place": "orleans",
    "people": [],
    "threads": [
-    60120,
     60281
    ]
   },
@@ -3468,9 +3455,7 @@
    "imageCredit": null,
    "place": "perth",
    "people": [],
-   "threads": [
-    60244
-   ]
+   "threads": []
   },
   {
    "id": 60372,
@@ -3759,7 +3744,6 @@
     60363,
     60391,
     70774,
-    70984,
     90342,
     90760
    ]
@@ -3904,9 +3888,7 @@
    "imageCredit": null,
    "place": "bruges",
    "people": [],
-   "threads": [
-    60343
-   ]
+   "threads": []
   },
   {
    "id": 60422,
@@ -4281,9 +4263,7 @@
    "imageCredit": null,
    "place": "florence",
    "people": [],
-   "threads": [
-    60360
-   ]
+   "threads": []
   },
   {
    "id": 60462,
@@ -4641,7 +4621,6 @@
    "place": "samarkand",
    "people": [],
    "threads": [
-    60373,
     60472
    ]
   },
@@ -6015,9 +5994,7 @@
    "imageCredit": null,
    "place": "brussels",
    "people": [],
-   "threads": [
-    60352
-   ]
+   "threads": []
   },
   {
    "id": 60640,
@@ -6034,9 +6011,7 @@
    "imageCredit": null,
    "place": "florence",
    "people": [],
-   "threads": [
-    60341
-   ]
+   "threads": []
   },
   {
    "id": 60650,
@@ -6216,9 +6191,7 @@
    "imageCredit": null,
    "place": "florence",
    "people": [],
-   "threads": [
-    60160
-   ]
+   "threads": []
   },
   {
    "id": 60671,
@@ -6322,9 +6295,7 @@
    "imageCredit": null,
    "place": "mainz",
    "people": [],
-   "threads": [
-    60540
-   ]
+   "threads": []
   },
   {
    "id": 60682,
@@ -6490,7 +6461,6 @@
    "place": "florence",
    "people": [],
    "threads": [
-    60492,
     60640
    ]
   },
@@ -7130,9 +7100,7 @@
    "imageCredit": null,
    "place": "bucharest",
    "people": [],
-   "threads": [
-    60623
-   ]
+   "threads": []
   },
   {
    "id": 60764,
@@ -7732,9 +7700,7 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": [
-    60641
-   ]
+   "threads": []
   },
   {
    "id": 60831,
@@ -7986,7 +7952,6 @@
    "place": "bosworth",
    "people": [],
    "threads": [
-    60574,
     60831
    ]
   },
@@ -8315,9 +8280,7 @@
    "imageCredit": null,
    "place": "florence",
    "people": [],
-   "threads": [
-    60452
-   ]
+   "threads": []
   },
   {
    "id": 60893,
@@ -8478,9 +8441,7 @@
    "imageCredit": null,
    "place": "greenwich",
    "people": [],
-   "threads": [
-    60862
-   ]
+   "threads": []
   },
   {
    "id": 60910,

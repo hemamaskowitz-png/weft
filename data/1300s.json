@@ -1254,8 +1254,7 @@
    "place": "buonconvento",
    "people": [],
    "threads": [
-    70101,
-    70122
+    70101
    ]
   },
   {
@@ -1345,9 +1344,7 @@
    "imageCredit": null,
    "place": "fontainebleau",
    "people": [],
-   "threads": [
-    70061
-   ]
+   "threads": []
   },
   {
    "id": 70152,
@@ -2474,9 +2471,7 @@
    "imageCredit": null,
    "place": "avignon",
    "people": [],
-   "threads": [
-    70040
-   ]
+   "threads": []
   },
   {
    "id": 70273,
@@ -2640,9 +2635,7 @@
    "imageCredit": null,
    "place": "dunfermline",
    "people": [],
-   "threads": [
-    70281
-   ]
+   "threads": []
   },
   {
    "id": 70291,
@@ -3356,7 +3349,6 @@
    "place": "florence",
    "people": [],
    "threads": [
-    70052,
     70340
    ]
   },
@@ -4158,9 +4150,7 @@
    "imageCredit": null,
    "place": "ghent",
    "people": [],
-   "threads": [
-    70372
-   ]
+   "threads": []
   },
   {
    "id": 70462,
@@ -4404,7 +4394,6 @@
    "place": "fiesole",
    "people": [],
    "threads": [
-    70131,
     70480
    ]
   },
@@ -4607,9 +4596,7 @@
    "imageCredit": null,
    "place": "florence",
    "people": [],
-   "threads": [
-    70410
-   ]
+   "threads": []
   },
   {
    "id": 70501,
@@ -5960,7 +5947,6 @@
    "place": "edirne",
    "people": [],
    "threads": [
-    70590,
     70612
    ]
   },
@@ -6092,8 +6078,7 @@
    "place": "padua",
    "people": [],
    "threads": [
-    70272,
-    70504
+    70272
    ]
   },
   {
@@ -6463,9 +6448,7 @@
    "imageCredit": null,
    "place": "krakow",
    "people": [],
-   "threads": [
-    70642
-   ]
+   "threads": []
   },
   {
    "id": 70704,
@@ -6756,8 +6739,7 @@
    "place": "florence",
    "people": [],
    "threads": [
-    70210,
-    70530
+    70210
    ]
   },
   {
@@ -6828,9 +6810,7 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": [
-    70722
-   ]
+   "threads": []
   },
   {
    "id": 70744,
@@ -6866,9 +6846,7 @@
    "imageCredit": null,
    "place": "arqua",
    "people": [],
-   "threads": [
-    70663
-   ]
+   "threads": []
   },
   {
    "id": 70750,
@@ -6956,9 +6934,7 @@
    "imageCredit": null,
    "place": "certaldo",
    "people": [],
-   "threads": [
-    70733
-   ]
+   "threads": []
   },
   {
    "id": 70761,
@@ -7085,7 +7061,6 @@
    "place": "sheen",
    "people": [],
    "threads": [
-    70674,
     70760
    ]
   },
@@ -8101,9 +8076,7 @@
    "imageCredit": null,
    "place": "radcot",
    "people": [],
-   "threads": [
-    70771
-   ]
+   "threads": []
   },
   {
    "id": 70881,
@@ -8427,9 +8400,7 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": [
-    70870
-   ]
+   "threads": []
   },
   {
    "id": 70913,
@@ -9028,9 +8999,7 @@
    "imageCredit": null,
    "place": "nanjing",
    "people": [],
-   "threads": [
-    70954
-   ]
+   "threads": []
   },
   {
    "id": 70982,

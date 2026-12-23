@@ -4162,8 +4162,7 @@
    "place": "frombork",
    "people": [],
    "threads": [
-    50144,
-    60730
+    50144
    ]
   },
   {
@@ -7957,9 +7956,7 @@
    "imageCredit": null,
    "place": "stratford",
    "people": [],
-   "threads": [
-    50644
-   ]
+   "threads": []
   },
   {
    "id": 50833,
@@ -8880,9 +8877,7 @@
    "imageCredit": null,
    "place": "deptford",
    "people": [],
-   "threads": [
-    50872
-   ]
+   "threads": []
   },
   {
    "id": 50932,
@@ -9458,7 +9453,6 @@
    "place": "escorial",
    "people": [],
    "threads": [
-    50275,
     50631
    ]
   },

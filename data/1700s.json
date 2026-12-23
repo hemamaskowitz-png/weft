@@ -450,9 +450,7 @@
    "people": [
     "Isaac_Newton"
    ],
-   "threads": [
-    30096
-   ],
+   "threads": [],
    "id": 12108,
    "position": "mid",
    "image": null,
@@ -756,9 +754,7 @@
    "people": [
     "Aurangzeb"
    ],
-   "threads": [
-    30067
-   ],
+   "threads": [],
    "id": 12025,
    "position": "mid",
    "image": null,
@@ -2433,9 +2429,7 @@
    "people": [
     "Johann_Sebastian_Bach"
    ],
-   "threads": [
-    41222
-   ]
+   "threads": []
   },
   {
    "id": 41232,
@@ -3038,9 +3032,7 @@
    "people": [
     "Johann_Sebastian_Bach"
    ],
-   "threads": [
-    41241
-   ]
+   "threads": []
   },
   {
    "year": 1729,
@@ -6201,9 +6193,7 @@
    "imageCredit": null,
    "place": "edinburgh",
    "people": [],
-   "threads": [
-    41232
-   ]
+   "threads": []
   },
   {
    "id": 80045,
@@ -7876,9 +7866,7 @@
    "people": [
     "Johann_Wolfgang_von_Goethe"
    ],
-   "threads": [
-    41490
-   ],
+   "threads": [],
    "id": 12145,
    "position": "mid",
    "image": null,
@@ -8056,8 +8044,7 @@
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Common_Sense_1776_Cover_Page.jpg/800px-Common_Sense_1776_Cover_Page.jpg",
    "imageCredit": "Wikimedia Commons",
    "threads": [
-    305,
-    41374
+    305
    ],
    "place": "philadelphia",
    "people": [
@@ -8187,7 +8174,6 @@
    ],
    "threads": [
     12052,
-    41430,
     41541
    ],
    "sources": [

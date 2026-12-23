@@ -619,9 +619,7 @@
    "people": [
     "Akbar"
    ],
-   "threads": [
-    50814
-   ]
+   "threads": []
   },
   {
    "id": 30011,
@@ -768,7 +766,6 @@
     "Claudio_Monteverdi"
    ],
    "threads": [
-    50674,
     50971
    ]
   },
@@ -1078,8 +1075,7 @@
     "Galileo_Galilei"
    ],
    "threads": [
-    30016,
-    50832
+    30016
    ]
   },
   {
@@ -1097,9 +1093,7 @@
    "imageCredit": null,
    "place": "paris",
    "people": [],
-   "threads": [
-    50980
-   ]
+   "threads": []
   },
   {
    "id": 30021,
@@ -1718,9 +1712,7 @@
     "William_Shakespeare",
     "Miguel_de_Cervantes"
    ],
-   "threads": [
-    30009
-   ]
+   "threads": []
   },
   {
    "id": 40062,
@@ -2027,9 +2019,7 @@
    "people": [
     "Johannes_Kepler"
    ],
-   "threads": [
-    40011
-   ]
+   "threads": []
   },
   {
    "id": 40075,
@@ -2105,9 +2095,7 @@
    "people": [
     "Francis_Bacon"
    ],
-   "threads": [
-    40017
-   ]
+   "threads": []
   },
   {
    "id": 40080,
@@ -2712,9 +2700,7 @@
    "people": [
     "Nurhaci"
    ],
-   "threads": [
-    30028
-   ]
+   "threads": []
   },
   {
    "id": 40108,
@@ -3005,9 +2991,7 @@
    "people": [
     "Abbas_the_Great"
    ],
-   "threads": [
-    40009
-   ]
+   "threads": []
   },
   {
    "id": 40120,
@@ -4313,9 +4297,7 @@
    "people": [
     "René_Descartes"
    ],
-   "threads": [
-    30047
-   ]
+   "threads": []
   },
   {
    "id": 40308,
@@ -4425,9 +4407,7 @@
    "people": [
     "Rembrandt"
    ],
-   "threads": [
-    40022
-   ]
+   "threads": []
   },
   {
    "id": 40311,
@@ -4673,9 +4653,7 @@
    "people": [
     "René_Descartes"
    ],
-   "threads": [
-    30047
-   ]
+   "threads": []
   },
   {
    "id": 40319,
@@ -5109,9 +5087,7 @@
    "people": [
     "Shah_Jahan"
    ],
-   "threads": [
-    30043
-   ]
+   "threads": []
   },
   {
    "id": 40341,
@@ -5300,9 +5276,7 @@
    "people": [
     "René_Descartes"
    ],
-   "threads": [
-    30047
-   ]
+   "threads": []
   },
   {
    "id": 40400,
@@ -5755,9 +5729,7 @@
    "imageCredit": null,
    "place": "paris",
    "people": [],
-   "threads": [
-    40095
-   ]
+   "threads": []
   },
   {
    "id": 40424,
@@ -6056,9 +6028,7 @@
    "imageCredit": null,
    "place": "hague",
    "people": [],
-   "threads": [
-    40123
-   ]
+   "threads": []
   },
   {
    "id": 40436,
@@ -6894,7 +6864,6 @@
     "Molière"
    ],
    "threads": [
-    40089,
     40449
    ]
   },
@@ -7071,9 +7040,7 @@
    "people": [
     "Molière"
    ],
-   "threads": [
-    30075
-   ]
+   "threads": []
   },
   {
    "id": 30082,
@@ -7278,9 +7245,7 @@
    "people": [
     "John_Milton"
    ],
-   "threads": [
-    40027
-   ]
+   "threads": []
   },
   {
    "id": 40483,
@@ -7445,9 +7410,7 @@
    "people": [
     "Aurangzeb"
    ],
-   "threads": [
-    30067
-   ]
+   "threads": []
   },
   {
    "id": 40493,
@@ -9032,10 +8995,7 @@
    "people": [
     "Gottfried_Wilhelm_Leibniz"
    ],
-   "threads": [
-    40330,
-    40520
-   ]
+   "threads": []
   },
   {
    "id": 40572,
@@ -9168,8 +9128,7 @@
    ],
    "threads": [
     40114,
-    40430,
-    40576
+    40430
    ]
   },
   {
@@ -9323,9 +9282,7 @@
     30070,
     40074,
     40237,
-    40316,
     40474,
-    40482,
     40550,
     40570
    ]
@@ -9366,9 +9323,7 @@
    "people": [
     "Aurangzeb"
    ],
-   "threads": [
-    30067
-   ]
+   "threads": []
   },
   {
    "id": 40585,
@@ -9445,9 +9400,7 @@
    "people": [
     "Aphra_Behn"
    ],
-   "threads": [
-    40540
-   ]
+   "threads": []
   },
   {
    "id": 40591,
@@ -9774,9 +9727,7 @@
    "people": [
     "Henry_Purcell"
    ],
-   "threads": [
-    30103
-   ]
+   "threads": []
   },
   {
    "id": 40602,
@@ -9884,9 +9835,7 @@
    "people": [
     "Henry_Purcell"
    ],
-   "threads": [
-    40605
-   ]
+   "threads": []
   },
   {
    "id": 40610,
@@ -10242,9 +10191,7 @@
    "people": [
     "Henry_Purcell"
    ],
-   "threads": [
-    30103
-   ]
+   "threads": []
   },
   {
    "id": 40629,
@@ -10396,7 +10343,6 @@
     "Peter_the_Great"
    ],
    "threads": [
-    40514,
     40626
    ]
   },
