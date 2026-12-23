@@ -629,6 +629,9 @@ window.WeftWho = (() => {
   const imgCache = new Map();
   function image(ev) {
     if (ev.image) return Promise.resolve({ src: ev.image, credit: ev.imageCredit });
+    // A chosen Wikimedia Commons file (always freely licensed) for events whose article has no free picture.
+    if (ev.imageFile) return Promise.resolve({ src: 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(ev.imageFile) + '?width=960',
+      credit: 'Image: Wikimedia Commons · author & licence', href: 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(ev.imageFile.replace(/ /g, '_')) });
     const m = (ev.wiki || '').match(/\/wiki\/([^#?]+)/); if (!m) return Promise.resolve(null);
     let title; try { title = decodeURIComponent(m[1]).replace(/_/g, ' '); } catch (e) { title = m[1].replace(/_/g, ' '); }
     if (imgCache.has(title)) return imgCache.get(title);

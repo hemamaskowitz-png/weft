@@ -46,7 +46,7 @@
    "domain": "disasters",
    "title": "Mozambique Floods",
    "body": "Weeks of rain and a cyclone flood southern Mozambique. Hundreds die and hundreds of thousands lose their homes; one woman gives birth in a tree while waiting for rescue.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=2000%20Mozambique%20flood",
+   "wiki": "https://en.wikipedia.org/wiki/2000_Mozambique_flood",
    "place": "maputo",
    "people": [],
    "threads": [],
@@ -262,7 +262,7 @@
    "domain": "biology",
    "title": "The Durban AIDS Conference",
    "body": "The International AIDS Conference meets in Africa for the first time. Amid South African government doubts about the cause of AIDS, scientists, activists and Nelson Mandela call for treatment for all.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=XIII%20International%20AIDS%20Conference%20Durban%202000",
+   "wiki": "https://en.wikipedia.org/wiki/XIII_International_AIDS_Conference,_2000",
    "place": "durban",
    "people": [
     "Thabo_Mbeki",
@@ -902,7 +902,7 @@
    "domain": "economics",
    "title": "China Joins the WTO",
    "body": "China becomes a member of the World Trade Organization, opening the way for its rise as the workshop of the world.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=China%20accession%20World%20Trade%20Organization%202001",
+   "wiki": "https://en.wikipedia.org/wiki/China_and_the_World_Trade_Organization",
    "place": "beijing",
    "people": [],
    "threads": [],
@@ -2893,7 +2893,7 @@
    "domain": "visualart",
    "title": "Botero's Abu Ghraib",
    "body": "Colombian painter Fernando Botero, known for his round, gentle figures, paints a series of large works on the abuse of prisoners at Abu Ghraib, and refuses to sell them.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Fernando%20Botero%20Abu%20Ghraib%20series",
+   "wiki": "https://en.wikipedia.org/wiki/Abu_Ghraib_(Botero_series)",
    "place": null,
    "people": [
     "Fernando_Botero"
@@ -3017,7 +3017,7 @@
    "domain": "visualart",
    "title": "Banksy Paints the West Bank Wall",
    "body": "Banksy paints scenes on the Israeli barrier around Bethlehem — children with buckets and spades, a ladder over the wall, a window onto a beach.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Banksy%20West%20Bank%20barrier%202005",
+   "wiki": "https://en.wikipedia.org/wiki/Banksy",
    "place": "bethlehem",
    "people": [
     "Banksy"
@@ -3850,7 +3850,8 @@
     "El_Anatsui"
    ],
    "threads": [],
-   "art": true
+   "art": true,
+   "imageFile": "El Anatsui at US Embassy Ghana (cropped).jpg"
   },
   {
    "id": 83307,
@@ -5036,7 +5037,7 @@
    "domain": "visualart",
    "title": "Ai Weiwei's Remembering",
    "body": "Ai Weiwei covers the front of Munich's Haus der Kunst with 9,000 children's backpacks spelling a grieving mother's words, in memory of the schoolchildren killed in the Sichuan earthquake.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Ai%20Weiwei%20Remembering%20Haus%20der%20Kunst",
+   "wiki": "https://en.wikipedia.org/wiki/Ai_Weiwei",
    "place": "munich",
    "people": [
     "Ai_Weiwei"
@@ -6145,7 +6146,7 @@
    "domain": "visualart",
    "title": "The Murals of Mohamed Mahmoud Street",
    "body": "Near Tahrir Square, artists cover the walls of Mohamed Mahmoud Street with portraits of the protesters killed in Egypt's revolution and the clashes that followed.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Mohamed%20Mahmoud%20Street%20graffiti%20Cairo",
+   "wiki": "https://en.wikipedia.org/wiki/Mohamed_Mahmoud_graffiti",
    "place": "cairo",
    "people": [],
    "threads": [
@@ -6358,7 +6359,7 @@
    "domain": "theatre",
    "title": "Globe to Globe",
    "body": "London's Globe Theatre stages all 37 of Shakespeare's plays in 37 languages, from a Shona Two Gentlemen of Verona to a Māori Troilus and Cressida.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Globe%20to%20Globe%20Festival%202012",
+   "wiki": "https://en.wikipedia.org/wiki/Globe_to_Globe_Festival",
    "place": "london",
    "people": [],
    "threads": [],
@@ -6512,7 +6513,7 @@
    "domain": "religion",
    "title": "Timbuktu's Shrines Destroyed",
    "body": "Islamist fighters who have seized northern Mali smash centuries-old Sufi shrines in Timbuktu, a World Heritage Site.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=destruction%20of%20Timbuktu%20shrines%202012",
+   "wiki": "https://en.wikipedia.org/wiki/Timbuktu",
    "place": "timbuktu",
    "people": [],
    "threads": [
@@ -7086,7 +7087,8 @@
    "art": true,
    "respondsTo": [
     84821
-   ]
+   ],
+   "imageFile": "Daniel Brühl, Niki Lauda and Peter Morgan.jpg"
   },
   {
    "year": 2013,
@@ -7436,7 +7438,7 @@
    "domain": "fashion",
    "title": "Fashion Revolution Day",
    "body": "On the first anniversary of Rana Plaza, people around the world turn their clothes inside out and ask brands: \"Who made my clothes?\"",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Fashion%20Revolution%20Who%20made%20my%20clothes",
+   "wiki": "https://en.wikipedia.org/wiki/Fashion_Revolution",
    "place": "london",
    "people": [],
    "threads": [
@@ -8513,7 +8515,7 @@
    "domain": "visualart",
    "title": "The Life Jackets of Berlin",
    "body": "Ai Weiwei wraps the columns of Berlin's Konzerthaus in about 14,000 life jackets left behind by refugees on the Greek island of Lesbos.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Ai%20Weiwei%20life%20jackets%20Konzerthaus%20Berlin",
+   "wiki": "https://en.wikipedia.org/wiki/Ai_Weiwei",
    "place": "berlin",
    "people": [
     "Ai_Weiwei"
@@ -9501,7 +9503,7 @@
    "domain": "disasters",
    "title": "Cape Town's Day Zero",
    "body": "After three years of drought, Cape Town warns that its taps may run dry. Residents cut use to 50 litres a day, and Day Zero is averted.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Cape%20Town%20water%20crisis%20Day%20Zero",
+   "wiki": "https://en.wikipedia.org/wiki/Cape_Town_water_crisis",
    "place": "capetown",
    "people": [],
    "threads": [],
@@ -10169,7 +10171,7 @@
    "domain": "visualart",
    "title": "The Woman in White",
    "body": "Lana Haroun photographs a young woman, Alaa Salah, in a white robe, leading chants from the roof of a car at the sit-in in Khartoum. The picture becomes the icon of Sudan's revolution.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Alaa%20Salah%20Lana%20Haroun%20photograph",
+   "wiki": "https://en.wikipedia.org/wiki/Kandake_of_the_Sudanese_Revolution",
    "place": "khartoum",
    "people": [],
    "threads": [
@@ -10745,7 +10747,7 @@
    "domain": "society",
    "title": "South Africa Locks Down",
    "body": "South Africa enters one of the world's strictest lockdowns, with soldiers on the streets and a ban on alcohol and cigarette sales.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=COVID-19%20lockdown%20in%20South%20Africa",
+   "wiki": "https://en.wikipedia.org/wiki/COVID-19_lockdown_in_South_Africa",
    "place": "johannesburg",
    "people": [
     "Cyril_Ramaphosa"
@@ -10766,7 +10768,7 @@
    "domain": "literature",
    "title": "The Pandemic Is a Portal",
    "body": "Arundhati Roy writes that the pandemic is \"a gateway between one world and the next\", and asks what we choose to carry through it. The essay is read and shared around the world.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Arundhati%20Roy%20The%20Pandemic%20Is%20a%20Portal",
+   "wiki": "https://en.wikipedia.org/wiki/Arundhati_Roy",
    "place": "newdelhi",
    "people": [
     "Arundhati_Roy"
@@ -10869,7 +10871,7 @@
    "domain": "visualart",
    "title": "George Floyd in Idlib",
    "body": "Syrian artist Aziz Asmar paints a mural of George Floyd on a wall of a bombed building in Idlib, linking his death to Syria's own suffering.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Aziz%20Asmar%20George%20Floyd%20mural%20Idlib",
+   "wiki": "https://en.wikipedia.org/wiki/George_Floyd_protests",
    "place": "idlib",
    "people": [],
    "threads": [
@@ -12196,7 +12198,7 @@
    "domain": "visualart",
    "title": "Banksy in Borodianka",
    "body": "Banksy paints a gymnast balancing on rubble on a bombed building in Borodianka, near Kyiv, and other murals in towns damaged by the Russian invasion.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Banksy%20Ukraine%20murals%20Borodianka",
+   "wiki": "https://en.wikipedia.org/wiki/Solidarity_with_Ukraine_(Banksy)",
    "place": "borodianka",
    "people": [
     "Banksy"
@@ -12784,7 +12786,7 @@
    "domain": "disasters",
    "title": "The Derna Floods",
    "body": "Storm Daniel bursts two dams above the Libyan city of Derna, sweeping whole neighbourhoods into the sea. Thousands die.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=2023%20Derna%20dam%20collapse%20Storm%20Daniel",
+   "wiki": "https://en.wikipedia.org/wiki/Derna_dam_collapses",
    "place": "derna",
    "people": [],
    "threads": [],
@@ -13406,7 +13408,7 @@
    "domain": "law",
    "title": "ICC Warrants for Netanyahu",
    "body": "The International Criminal Court issues arrest warrants for Israel's prime minister and former defence minister, and for a Hamas commander, over the war in Gaza.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=International%20Criminal%20Court%20arrest%20warrants%20Netanyahu%20Gallant%202024",
+   "wiki": "https://en.wikipedia.org/wiki/ICC_arrest_warrants_for_Israeli_leaders",
    "place": "hague",
    "people": [
     "Benjamin_Netanyahu"
@@ -13748,7 +13750,7 @@
    "domain": "conflict",
    "title": "The Twelve-Day War",
    "body": "Israel attacks Iran's nuclear sites and military leaders; Iran fires missiles at Israel. The US bombs Iranian nuclear plants before a ceasefire twelve days later.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Twelve-Day%20War%20Iran%20Israel%20June%202025",
+   "wiki": "https://en.wikipedia.org/wiki/Twelve-Day_War",
    "place": "tehran",
    "people": [
     "Benjamin_Netanyahu",
@@ -13826,7 +13828,7 @@
    "domain": "conflict",
    "title": "The Gaza Ceasefire",
    "body": "Three days after a ceasefire takes effect, Hamas frees the last 20 living Israeli hostages and Israel releases nearly 2,000 Palestinian prisoners.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Gaza%20ceasefire%20October%202025%20hostage%20release",
+   "wiki": "https://en.wikipedia.org/wiki/Gaza_peace_plan",
    "place": "gaza",
    "people": [],
    "threads": [
@@ -13900,7 +13902,7 @@
    "domain": "politics",
    "title": "The G20 in Johannesburg",
    "body": "South Africa hosts the first G20 summit held in Africa. Leaders adopt a declaration on climate, debt and inequality despite a US boycott.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=2025%20G20%20Johannesburg%20summit",
+   "wiki": "https://en.wikipedia.org/wiki/2025_G20_Johannesburg_summit",
    "place": "johannesburg",
    "people": [
     "Cyril_Ramaphosa"

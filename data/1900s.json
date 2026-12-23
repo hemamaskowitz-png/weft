@@ -3085,7 +3085,7 @@
    "domain": "society",
    "title": "Gandhi Leads the Great March",
    "body": "Gandhi leads thousands of Indian mine workers and their families on a march from Natal into the Transvaal, defying the law. Their strike forces the government to compromise.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Gandhi%201913%20march%20Natal%20Transvaal%20satyagraha",
+   "wiki": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
    "place": "durban",
    "people": [
     "Mahatma_Gandhi"
@@ -9479,7 +9479,8 @@
    "id": 5128,
    "position": "mid",
    "image": null,
-   "imageCredit": null
+   "imageCredit": null,
+   "imageFile": "Mural del \"Guernica\" de Picasso.jpg"
   },
   {
    "id": 84237,
@@ -11792,7 +11793,7 @@
    "domain": "politics",
    "title": "The Philippines Becomes Independent",
    "body": "After nearly fifty years of American rule and Japanese occupation in the war, the Philippines becomes independent.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=Treaty%20of%20Manila%201946%20Philippine%20independence",
+   "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Manila_(1946)",
    "place": "manila",
    "people": [],
    "threads": [
@@ -18280,7 +18281,8 @@
    "threads": [
     5304
    ],
-   "art": true
+   "art": true,
+   "imageFile": "Roy Lichtenstein (1967).jpg"
   },
   {
    "id": 84463,
@@ -19587,7 +19589,7 @@
    "domain": "law",
    "title": "The 1967 Referendum",
    "body": "More than 90 per cent of Australian voters agree to count Aboriginal and Torres Strait Islander people in the census and let the federal government make laws for them.",
-   "wiki": "https://en.wikipedia.org/w/index.php?search=1967%20Australian%20referendum%20Aboriginals",
+   "wiki": "https://en.wikipedia.org/wiki/1967_Australian_referendum_(Aboriginals)",
    "place": "canberra",
    "people": [],
    "threads": [
@@ -26991,7 +26993,8 @@
    ],
    "threads": [
     2105
-   ]
+   ],
+   "imageFile": "Peter Gabriel Back To Front-Tour Biko 29042014.jpg"
   },
   {
    "id": 1018,
@@ -27796,7 +27799,8 @@
    ],
    "threads": [
     2083
-   ]
+   ],
+   "imageFile": "Mural del \"Guernica\" de Picasso.jpg"
   },
   {
    "id": 1324,
@@ -34103,7 +34107,8 @@
    "respondsTo": [],
    "threads": [
     1141
-   ]
+   ],
+   "imageFile": "Goddess of Democracy at UBC.jpg"
   },
   {
    "id": 1141,
@@ -36297,7 +36302,8 @@
    "threads": [
     2161,
     1315
-   ]
+   ],
+   "imageFile": "Sarajevo, knihovna.jpg"
   },
   {
    "id": 2167,
