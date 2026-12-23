@@ -42,6 +42,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Abd_al-Rahman_III": {
+"born": "0891-01-07",
+"bornPrec": 11,
+"died": "0961-10-15",
+"diedPrec": 11,
+"julian": true
+},
 "Abd_el-Krim": {
 "born": "1882-01-12",
 "bornPrec": 11,
@@ -91,6 +98,13 @@
 "died": "1865-04-15",
 "diedPrec": 11,
 "julian": false
+},
+"Abu_Bakr_al-Razi": {
+"born": "0866-00-00",
+"bornPrec": 9,
+"died": "0925-01-01",
+"diedPrec": 9,
+"julian": true
 },
 "Ada_Lovelace": {
 "born": "1815-12-10",
@@ -186,6 +200,13 @@
 "diedPrec": 10,
 "julian": false
 },
+"Ahmad_ibn_Fadlan": {
+"born": "0879-00-00",
+"bornPrec": 9,
+"died": "0922-00-00",
+"diedPrec": 9,
+"julian": true
+},
 "Ahmed_Sékou_Touré": {
 "born": "1922-01-09",
 "bornPrec": 11,
@@ -257,11 +278,25 @@
 "diedPrec": 11,
 "julian": true
 },
+"Al-Farabi": {
+"born": "0872-01-10",
+"bornPrec": 11,
+"died": "0951-01-01",
+"diedPrec": 9,
+"julian": true
+},
 "Al-Ghazali": {
 "born": "1058-01-01",
 "bornPrec": 9,
 "died": "1111-12-19",
 "diedPrec": 11,
+"julian": true
+},
+"Al-Masudi": {
+"born": "0896-01-01",
+"bornPrec": 9,
+"died": "0957-01-01",
+"diedPrec": 9,
 "julian": true
 },
 "Al_Capone": {
@@ -2992,6 +3027,13 @@
 "bornPrec": 11,
 "julian": false
 },
+"Dunstan": {
+"born": "0909-01-01",
+"bornPrec": 9,
+"died": "0988-05-19",
+"diedPrec": 11,
+"julian": true
+},
 "Dwight_D._Eisenhower": {
 "born": "1890-10-14",
 "bornPrec": 11,
@@ -3469,6 +3511,13 @@
 "died": "1912-07-30",
 "diedPrec": 11,
 "julian": false
+},
+"Emperor_Taizu_of_Song": {
+"born": "0927-03-21",
+"bornPrec": 11,
+"died": "0976-11-14",
+"diedPrec": 11,
+"julian": true
 },
 "Empress_Dowager_Cixi": {
 "born": "1835-11-29",
@@ -5187,6 +5236,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Harald_Bluetooth": {
+"born": "0911-01-01",
+"bornPrec": 9,
+"died": "0985-11-01",
+"diedPrec": 11,
+"julian": false
+},
 "Harald_Hardrada": {
 "born": "1015-01-01",
 "bornPrec": 9,
@@ -5750,6 +5806,13 @@
 "died": "1994-02-09",
 "diedPrec": 11,
 "julian": false
+},
+"Hugh_Capet": {
+"born": "0940-01-01",
+"bornPrec": 9,
+"died": "0996-10-24",
+"diedPrec": 11,
+"julian": true
 },
 "Hugh_Masekela": {
 "born": "1939-04-04",
@@ -9323,6 +9386,10 @@
 "bornPrec": 11,
 "julian": false
 },
+"Mieszko_I": {
+"died": "0992-05-25",
+"diedPrec": 11
+},
 "Miguel_Hidalgo_y_Costilla": {
 "born": "1753-05-08",
 "bornPrec": 11,
@@ -10083,6 +10150,13 @@
 "born": "1962-01-29",
 "bornPrec": 11,
 "julian": false
+},
+"Olga_of_Kiev": {
+"born": "0890-00-00",
+"bornPrec": 9,
+"died": "0969-07-11",
+"diedPrec": 11,
+"julian": true
 },
 "Oliver_E._Williamson": {
 "born": "1932-09-27",
@@ -12428,6 +12502,13 @@
 "diedPrec": 11,
 "julian": false
 },
+"Simeon_I_of_Bulgaria": {
+"born": "0863-00-00",
+"bornPrec": 9,
+"died": "0927-05-27",
+"diedPrec": 11,
+"julian": true
+},
 "Simon_Johnson_(economist)": {
 "born": "1963-01-16",
 "bornPrec": 11,
@@ -12777,6 +12858,13 @@
 "bornPrec": 11,
 "julian": false
 },
+"Sviatoslav_I": {
+"born": "0942-00-00",
+"bornPrec": 9,
+"died": "0972-00-00",
+"diedPrec": 9,
+"julian": true
+},
 "Swami_Vivekananda": {
 "born": "1863-01-12",
 "bornPrec": 11,
@@ -12833,6 +12921,13 @@
 "born": "1941-09-13",
 "bornPrec": 11,
 "julian": false
+},
+"Taejo_of_Goryeo": {
+"born": "0877-01-31",
+"bornPrec": 11,
+"died": "0943-07-04",
+"diedPrec": 11,
+"julian": true
 },
 "Takaaki_Kajita": {
 "born": "1959-03-09",
@@ -13548,6 +13643,13 @@
 "died": "2006-08-26",
 "diedPrec": 11,
 "julian": false
+},
+"Vladimir_the_Great": {
+"born": "0958-00-00",
+"bornPrec": 9,
+"died": "1015-07-15",
+"diedPrec": 11,
+"julian": true
 },
 "Vladimír_Mečiar": {
 "born": "1942-07-26",
