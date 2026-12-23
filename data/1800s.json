@@ -4532,6 +4532,23 @@
    "threads": []
   },
   {
+   "id": 86113,
+   "year": 1843,
+   "month": 5,
+   "day": 22,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Great Migration on the Oregon Trail",
+   "body": "About a thousand settlers leave Missouri in wagon trains for Oregon, starting mass migration along the trail.",
+   "wiki": "https://en.wikipedia.org/wiki/Oregon_Trail",
+   "image": null,
+   "imageCredit": null,
+   "place": "independence_mo",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1843,
    "month": 7,
    "day": 1,
@@ -6618,6 +6635,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 86112,
+   "year": 1862,
+   "month": 5,
+   "day": 20,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Homestead Act",
+   "body": "The US offers 160 acres of public land in the West to settlers who farm it for five years, much of it taken from Native American nations.",
+   "wiki": "https://en.wikipedia.org/wiki/Homestead_Acts",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    86113
+   ]
   },
   {
    "year": 1862,
@@ -8802,6 +8838,23 @@
    "threads": []
   },
   {
+   "id": 86105,
+   "year": 1879,
+   "month": 1,
+   "day": 11,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Anglo-Zulu War Begins",
+   "body": "British forces invade the Zulu kingdom after King Cetshwayo ignores an ultimatum.",
+   "wiki": "https://en.wikipedia.org/wiki/Anglo-Zulu_War",
+   "image": null,
+   "imageCredit": null,
+   "place": "ulundi",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1879,
    "month": 1,
    "day": 22,
@@ -8815,7 +8868,8 @@
     "Cetshwayo"
    ],
    "threads": [
-    10072
+    10072,
+    86105
    ],
    "id": 10170,
    "position": "mid",
@@ -8864,6 +8918,25 @@
    "regions": [
     "melanesia",
     "southern-asia"
+   ]
+  },
+  {
+   "id": 86106,
+   "year": 1879,
+   "month": 7,
+   "day": 4,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Battle of Ulundi",
+   "body": "The British burn the royal kraal at Ulundi, ending the Anglo-Zulu War. Cetshwayo is captured and the kingdom broken up.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Ulundi",
+   "image": null,
+   "imageCredit": null,
+   "place": "ulundi",
+   "people": [],
+   "threads": [
+    10170
    ]
   },
   {
@@ -9336,6 +9409,23 @@
    "threads": [
     10101
    ]
+  },
+  {
+   "id": 86107,
+   "year": 1883,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Eugenics",
+   "body": "Francis Galton coins the word 'eugenics' for the idea of improving humans by controlling who has children. It feeds into forced sterilisation laws and Nazi racial policy.",
+   "wiki": "https://en.wikipedia.org/wiki/Eugenics",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1883,
@@ -14818,6 +14908,18 @@
    "country": "Netherlands",
    "lat": 52.01,
    "lon": 4.36
+  },
+  "ulundi": {
+   "name": "Ulundi",
+   "country": "South Africa",
+   "lat": -28.33,
+   "lon": 31.42
+  },
+  "independence_mo": {
+   "name": "Independence, Missouri",
+   "country": "United States",
+   "lat": 39.09,
+   "lon": -94.42
   }
  }
 }

@@ -4149,6 +4149,25 @@
    "imageCredit": null
   },
   {
+   "id": 86102,
+   "year": 1916,
+   "month": 7,
+   "day": 15,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Delville Wood",
+   "body": "The South African Brigade is ordered to hold Delville Wood on the Somme 'at all costs'. Of over 3,000 men who go in, fewer than 800 come out unhurt (approximate figures).",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_Delville_Wood",
+   "image": null,
+   "imageCredit": null,
+   "place": "longueval",
+   "people": [],
+   "threads": [
+    5040
+   ]
+  },
+  {
    "id": 82616,
    "year": 1916,
    "month": 12,
@@ -5128,6 +5147,44 @@
    "threads": []
   },
   {
+   "id": 86116,
+   "year": 1921,
+   "month": 3,
+   "day": 15,
+   "precision": "month",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Kronstadt Rebellion",
+   "body": "Sailors at the Kronstadt naval base, once heroes of the revolution, rise against the Bolsheviks and are crushed.",
+   "wiki": "https://en.wikipedia.org/wiki/Kronstadt_rebellion",
+   "image": null,
+   "imageCredit": null,
+   "place": "kronstadt",
+   "people": [],
+   "threads": [
+    5046
+   ]
+  },
+  {
+   "id": 86117,
+   "year": 1921,
+   "month": 3,
+   "day": 21,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "The New Economic Policy",
+   "body": "Lenin allows small private trade and farming again to revive the shattered Soviet economy.",
+   "wiki": "https://en.wikipedia.org/wiki/New_Economic_Policy",
+   "image": null,
+   "imageCredit": null,
+   "place": "moscow",
+   "people": [],
+   "threads": [
+    86116
+   ]
+  },
+  {
    "id": 7007,
    "year": 1921,
    "month": 5,
@@ -5914,7 +5971,8 @@
     "Joseph_Stalin"
    ],
    "threads": [
-    5046
+    5046,
+    86117
    ],
    "id": 5078,
    "position": "mid",
@@ -8345,6 +8403,25 @@
    ]
   },
   {
+   "id": 86111,
+   "year": 1933,
+   "month": 2,
+   "day": 27,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Reichstag Fire",
+   "body": "Germany's parliament building burns. Hitler blames communists and uses the fire to suspend civil liberties.",
+   "wiki": "https://en.wikipedia.org/wiki/Reichstag_fire",
+   "image": null,
+   "imageCredit": null,
+   "place": "berlin",
+   "people": [],
+   "threads": [
+    5113
+   ]
+  },
+  {
    "id": 7222,
    "year": 1933,
    "month": 3,
@@ -8630,7 +8707,8 @@
    "place": "munich",
    "people": [],
    "threads": [
-    5113
+    5113,
+    86111
    ]
   },
   {
@@ -8902,7 +8980,8 @@
     "Adolf_Hitler"
    ],
    "threads": [
-    5113
+    5113,
+    86107
    ],
    "id": 5118,
    "position": "mid",
@@ -9701,6 +9780,23 @@
    ]
   },
   {
+   "id": 86115,
+   "year": 1938,
+   "month": 3,
+   "day": 12,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Anschluss",
+   "body": "German troops march into Austria, which is annexed to Nazi Germany.",
+   "wiki": "https://en.wikipedia.org/wiki/Anschluss",
+   "image": null,
+   "imageCredit": null,
+   "place": "vienna",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1938,
    "month": 3,
    "day": 18,
@@ -9805,7 +9901,9 @@
     "Neville_Chamberlain",
     "Adolf_Hitler"
    ],
-   "threads": [],
+   "threads": [
+    86115
+   ],
    "id": 5133,
    "position": "mid",
    "image": null,
@@ -10688,6 +10786,23 @@
    "imageCredit": null
   },
   {
+   "id": 86104,
+   "year": 1942,
+   "month": 8,
+   "day": 13,
+   "precision": "day",
+   "domain": "tech",
+   "position": "mid",
+   "title": "The Manhattan Project",
+   "body": "The US Army sets up the Manhattan District to build an atomic bomb, a secret project that will employ over 100,000 people.",
+   "wiki": "https://en.wikipedia.org/wiki/Manhattan_Project",
+   "image": null,
+   "imageCredit": null,
+   "place": "losalamos",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1942,
    "month": 11,
    "day": 11,
@@ -10705,6 +10820,24 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 86110,
+   "year": 1942,
+   "month": 12,
+   "day": 1,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Beveridge Report",
+   "body": "William Beveridge's report proposes a welfare state to fight the five 'giants' of want, disease, ignorance, squalor and idleness. It leads to the NHS.",
+   "wiki": "https://en.wikipedia.org/wiki/Beveridge_Report",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [],
+   "aka": "welfare state"
   },
   {
    "year": 1943,
@@ -11251,7 +11384,8 @@
     "Robert_Oppenheimer"
    ],
    "threads": [
-    5136
+    5136,
+    86104
    ],
    "id": 5165,
    "position": "mid",
@@ -11273,7 +11407,8 @@
    ],
    "threads": [
     5148,
-    5165
+    5165,
+    86104
    ],
    "id": 5166,
    "position": "mid",
@@ -12499,7 +12634,9 @@
    "wiki": "https://en.wikipedia.org/wiki/National_Health_Service",
    "place": "london",
    "people": [],
-   "threads": [],
+   "threads": [
+    86110
+   ],
    "id": 5193,
    "position": "mid",
    "image": null,
@@ -14330,6 +14467,24 @@
    "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
+   "id": 86103,
+   "year": 1953,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Bantu Education Act",
+   "body": "South Africa puts the schooling of Black children under state control, designed to train them only for labour. It is one of the causes of the 1976 uprising.",
+   "wiki": "https://en.wikipedia.org/wiki/Bantu_Education_Act,_1953",
+   "image": null,
+   "imageCredit": null,
+   "place": "pretoria",
+   "people": [],
+   "threads": [],
+   "aka": "apartheid education"
+  },
+  {
    "year": 1953,
    "month": 7,
    "day": 27,
@@ -14488,6 +14643,25 @@
    ],
    "threads": [],
    "aka": "nobel prize laureate"
+  },
+  {
+   "id": 86101,
+   "year": 1954,
+   "month": 4,
+   "day": 17,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The Federation of South African Women",
+   "body": "Women including Lilian Ngoyi, Helen Joseph and Albertina Sisulu found the Federation of South African Women, which will lead the 1956 march on the Union Buildings.",
+   "wiki": "https://en.wikipedia.org/wiki/Federation_of_South_African_Women",
+   "image": null,
+   "imageCredit": null,
+   "place": "johannesburg",
+   "people": [
+    "Albertina_Sisulu"
+   ],
+   "threads": []
   },
   {
    "year": 1954,
@@ -15412,7 +15586,8 @@
     "Helen_Joseph"
    ],
    "threads": [
-    5222
+    5222,
+    86101
    ],
    "id": 5228,
    "position": "mid",
@@ -18924,6 +19099,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 86114,
+   "year": 1965,
+   "month": 11,
+   "day": 8,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "Britain Ends Hanging for Murder",
+   "body": "Britain suspends the death penalty for murder; it is made permanent in 1969.",
+   "wiki": "https://en.wikipedia.org/wiki/Murder_(Abolition_of_Death_Penalty)_Act_1965",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1965,
@@ -24102,7 +24294,8 @@
    "imageCredit": null,
    "threads": [
     2105,
-    7001
+    7001,
+    86103
    ],
    "place": "soweto",
    "people": [
@@ -31001,6 +31194,23 @@
    ]
   },
   {
+   "id": 86108,
+   "year": 1985,
+   "month": 12,
+   "day": 1,
+   "precision": "day",
+   "domain": "economics",
+   "position": "mid",
+   "title": "COSATU",
+   "body": "The Congress of South African Trade Unions is founded in Durban, bringing together 33 unions in the fight against apartheid.",
+   "wiki": "https://en.wikipedia.org/wiki/Congress_of_South_African_Trade_Unions",
+   "image": null,
+   "imageCredit": null,
+   "place": "durban",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 82085,
    "year": 1985,
    "month": 12,
@@ -34549,7 +34759,8 @@
    "image": null,
    "imageCredit": null,
    "threads": [
-    2149
+    2149,
+    86108
    ],
    "place": "paarl",
    "people": [
@@ -35675,6 +35886,26 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 86109,
+   "year": 1991,
+   "month": 12,
+   "day": 20,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "CODESA",
+   "body": "Negotiations to end apartheid open at Kempton Park, with the government, the ANC and 17 other parties.",
+   "wiki": "https://en.wikipedia.org/wiki/Convention_for_a_Democratic_South_Africa",
+   "image": null,
+   "imageCredit": null,
+   "place": "kemptonpark",
+   "people": [],
+   "threads": [
+    2137
+   ],
+   "aka": "negotiations democracy 1994"
+  },
+  {
    "id": 2158,
    "year": 1991,
    "month": 12,
@@ -36394,7 +36625,8 @@
    "image": null,
    "imageCredit": null,
    "threads": [
-    2185
+    2185,
+    86109
    ],
    "place": "boksburg",
    "people": [
@@ -36956,7 +37188,8 @@
    "image": null,
    "imageCredit": null,
    "threads": [
-    2188
+    2188,
+    86109
    ],
    "place": "johannesburg",
    "people": [
@@ -47721,6 +47954,11 @@
    "name": "Al Unser Jr.",
    "desc": "Racing driver, Indianapolis 500 winner",
    "wiki": "https://en.wikipedia.org/wiki/Al_Unser_Jr."
+  },
+  "Albertina_Sisulu": {
+   "name": "Albertina Sisulu",
+   "desc": "Anti-apartheid activist",
+   "wiki": "https://en.wikipedia.org/wiki/Albertina_Sisulu"
   }
  },
  "places": {
@@ -50723,6 +50961,24 @@
    "country": "Saudi Arabia",
    "lat": 24.71,
    "lon": 46.68
+  },
+  "longueval": {
+   "name": "Longueval",
+   "country": "France",
+   "lat": 50.03,
+   "lon": 2.8
+  },
+  "kemptonpark": {
+   "name": "Kempton Park",
+   "country": "South Africa",
+   "lat": -26.1,
+   "lon": 28.23
+  },
+  "kronstadt": {
+   "name": "Kronstadt",
+   "country": "Russia",
+   "lat": 59.99,
+   "lon": 29.77
   }
  }
 }
