@@ -1433,33 +1433,58 @@ function buildGenBand() {
   genBand = new THREE.Group();
   // several generations share the floor as side-by-side strips: oldest at the front, newest at the back
   const stripD = (DEPTH + 60) / gs.length;
-  gs.forEach((g, gi) => {
-    const sp = WeftWho.genSpan(g);
-    const t0 = Math.max(sp.from, T0), t1 = Math.min(sp.fadeEnd, TNOW);
-    if (t1 <= t0) return;
-    const x0 = xOfT(t0), x1 = xOfT(t1), w = Math.max(2, x1 - x0);
+  FUT_X0 = Math.max(FUT_X0, labelEnd + 140);   // the ahead zone starts clear of the lane names, as in buildFuture
+  // how strong the floor is at time t: fills while they are born, empties over the decades when most have died
+  const alphaAt = (sp, t) => {
+    let a = 0.3;
+    if (t < sp.birthEnd) a *= Math.max(0.04, (t - sp.from) / (sp.birthEnd - sp.from));
+    if (t > sp.fadeStart) a *= Math.max(0, 1 - (t - sp.fadeStart) / (sp.fadeEnd - sp.fadeStart));
+    return a;
+  };
+  const strip = (x0, x1, tAt, sp, fade, col, y, zMid) => {
+    const w = Math.max(2, x1 - x0);
     const c = document.createElement('canvas'); c.width = 1024; c.height = 1;
     const cx = c.getContext('2d'), img = cx.createImageData(1024, 1);
     for (let i = 0; i < 1024; i++) {
-      const t = tOfX(x0 + w * (i + 0.5) / 1024);
-      let a = 0.3;
-      if (t < sp.birthEnd) a *= Math.max(0.04, (t - sp.from) / (sp.birthEnd - sp.from));             // being born
-      if (t > sp.fadeStart) a *= Math.max(0, 1 - (t - sp.fadeStart) / (sp.fadeEnd - sp.fadeStart)); // dying out
+      const a = alphaAt(sp, tAt(x0 + w * (i + 0.5) / 1024)) * fade;
       img.data[i * 4] = img.data[i * 4 + 1] = img.data[i * 4 + 2] = 255; img.data[i * 4 + 3] = Math.round(a * 255);
     }
     cx.putImageData(img, 0, 0);
     const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+    const geo = new THREE.PlaneGeometry(w, stripD - 4); geo.rotateX(-Math.PI / 2);
+    const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tex, color: col, transparent: true, depthWrite: false, side: THREE.DoubleSide }));
+    mesh.position.set(x0 + w / 2, y, zMid); genBand.add(mesh);
+  };
+  gs.forEach((g, gi) => {
+    const sp = WeftWho.genSpan(g), col = new THREE.Color(g.color || '#e8c878');
     // newest generations sit a little higher, so overlapping lifetimes stack instead of merging
     const y = -STAGGER * 1.35 - 40 + gi * 6, zFront = 30 - gi * stripD, zMid = zFront - stripD / 2;
-    const geo = new THREE.PlaneGeometry(w, stripD - 4); geo.rotateX(-Math.PI / 2);
-    const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tex, color: new THREE.Color(g.color || '#e8c878'), transparent: true, depthWrite: false, side: THREE.DoubleSide }));
-    mesh.position.set(x0 + w / 2, y, zMid); genBand.add(mesh);
-    // a clear coloured edge along the front, from first birth to the last of them, so overlaps stay readable
-    const xe = xOfT(Math.min(sp.fadeStart, TNOW));
-    const eg = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(xOfT(Math.min(sp.birthEnd, TNOW)), y, zFront - 2), new THREE.Vector3(Math.max(xe, xOfT(Math.min(sp.birthEnd, TNOW)) + 1), y, zFront - 2)]);
-    genBand.add(new THREE.Line(eg, new THREE.LineBasicMaterial({ color: new THREE.Color(g.color || '#e8c878'), transparent: true, opacity: 0.8 })));
+    let labX = null;
+    // the lived part, up to today
+    const t0 = Math.max(sp.from, T0), t1 = Math.min(sp.fadeEnd, TNOW);
+    if (t1 > t0) {
+      strip(xOfT(t0), xOfT(t1), tOfX, sp, 1, col, y, zMid);
+      // a clear coloured edge along the front, from first birth to the last of them, so overlaps stay readable
+      const xa = xOfT(Math.min(sp.birthEnd, TNOW)), xe = xOfT(Math.min(sp.fadeStart, TNOW));
+      genBand.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(xa, y, zFront - 2), new THREE.Vector3(Math.max(xe, xa + 1), y, zFront - 2)]),
+        new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: 0.8 })));
+      labX = xa;
+    }
+    // the years still to come carry on in the Ahead zone, fainter and dashed, like everything else there
+    const f0 = Math.max(sp.from, TNOW), f1 = Math.min(sp.fadeEnd, FUT_END);
+    if (f1 > f0) {
+      strip(xFut(f0), xFut(f1), tOfXFut, sp, 0.6, col, y, zMid);
+      const ea = Math.max(sp.birthEnd, TNOW), ee = Math.min(sp.fadeStart, FUT_END);
+      if (ee > f0) {
+        const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(xFut(Math.min(ea, ee)), y, zFront - 2), new THREE.Vector3(xFut(ee), y, zFront - 2)]),
+          new THREE.LineDashedMaterial({ color: col, dashSize: 8, gapSize: 8, transparent: true, opacity: 0.6 }));
+        ln.computeLineDistances(); genBand.add(ln);
+      }
+      if (labX == null) labX = xFut(Math.min(sp.birthEnd, FUT_END));
+    }
+    if (labX == null) return;
     const lab = textSprite(`${g.name} · born ${g.from}–${g.to}`, { size: 24, color: g.color || '#e8c878' });
-    lab.position.set(xOfT(Math.min(sp.birthEnd, TNOW)) + lab.scale.x / 2 + 6, y + 9, zFront - 6); genBand.add(lab);
+    lab.position.set(labX + lab.scale.x / 2 + 6, y + 9, zFront - 6); genBand.add(lab);
   });
   world.add(genBand);
 }
