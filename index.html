@@ -1924,9 +1924,14 @@ const card = document.getElementById('card');
 document.getElementById('cardClose').addEventListener('click', () => { card.classList.remove('on'); currentFocusId = null; refreshThreads(); });
 // when the card closes, however it closes, the thread lets go
 new MutationObserver(() => {
-  if (!card.classList.contains('on')) clearThreadSelection();
-  // one panel at a time: an event card closes the person or place panel
-  else if (document.getElementById('whoPanel').classList.contains('on')) document.querySelector('#whoPanel .wp-close').click();
+  const wp = document.getElementById('whoPanel');
+  if (!card.classList.contains('on')) {
+    clearThreadSelection();
+    // a person's lifeline stays while you look at their events, and goes when the card closes
+    if (!wp.classList.contains('on') && lifeState) document.querySelector('#whoPanel .wp-close').click();
+  }
+  // one panel at a time: an event card hides the person or place panel (the lifeline stays)
+  else if (wp.classList.contains('on')) wp.classList.remove('on');
   if (mode === 'globe' && globeBuilt) updateGlobeTime(true);
 }).observe(card, { attributes: true, attributeFilter: ['class'] });
 // ...and a person or place panel closes the event card
@@ -2093,8 +2098,8 @@ function drawLife() {
     k.position.set(m.position.x, LY, LZ); lifeGroup.add(k);
     m.scale.setScalar(1.3); m.userData.base = 1.3; lifeLit.push(m);
     // and each of their events glows gold on the loom, so their life reads as one set of dots
-    const gl = new THREE.Sprite(new THREE.SpriteMaterial({ map: haloTex, color: GOLD, transparent: true, opacity: 0.8, depthWrite: false }));
-    gl.scale.set(30, 30, 1); gl.position.copy(m.position); lifeGroup.add(gl);
+    const gl = new THREE.Sprite(new THREE.SpriteMaterial({ map: haloTex, color: GOLD, transparent: true, opacity: 1, depthWrite: false }));
+    gl.scale.set(42, 42, 1); gl.position.copy(m.position); lifeGroup.add(gl);
   });
 }
 let WEFT_PEOPLE = {};
