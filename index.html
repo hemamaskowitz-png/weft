@@ -198,6 +198,7 @@
   </div>
   <div class="era-bar">
     <button class="era-btn mode" id="modeBtn">&#9711; Globe</button>
+    <button class="era-btn" id="allTimeBtn" style="display:none" title="Show events from every century on the globe, not just those near the date you are at">All time</button>
     <button class="era-btn thr" id="thrBtn" title="Key threads: direct links within 50 years. All threads: every link, including echoes and long ones.">&#12336; Key threads</button>
     <select class="lens-select" id="lensSel"></select>
     <button type="button" class="lens-select gen-select" id="genSel">Generations</button>
@@ -248,7 +249,7 @@
     <div class="intro-step">
       <div class="intro-kicker">Find your way</div>
       <h2>Wander, then follow a thread</h2>
-      <p>On a computer, drag to turn, scroll to zoom and right-drag to move. On a phone, drag one finger to move along the loom, pinch to zoom and drag or twist two fingers to turn it. The century menu at the top jumps between centuries, and Today brings you back; the Globe shows where things happened. Pick a generation from the Generations menu to see its lifetime under the loom, and how old they were for each event.</p>
+      <p>On a computer, drag to turn, scroll to zoom and right-drag to move. On a phone, drag one finger to move along the loom, pinch to zoom and drag or twist two fingers to turn it. The century menu at the top jumps between centuries, and Today brings you back; the Globe shows where things happened around the date you are at (All time shows every century at once). Pick a generation from the Generations menu to see its lifetime under the loom, and how old they were for each event.</p>
       <p>Click anything to read its story. Weft is a map of how things connect, not the last word — every card links out so you can read further.</p>
       <p class="soft intro-phone">Tip: turn your phone sideways for the widest view.</p>
     </div>
@@ -1810,7 +1811,8 @@ function updateHover(force) {
   hoverDirty = false;
   ray.setFromCamera(mouse, camera);
   const list = mode === 'globe' ? (globeSphere ? [globeSphere, ...globePins] : globePins) : pickables;
-  const hit = ray.intersectObjects(list, false)[0];
+  // on the globe, dots outside the date window are hidden (unless All time is on), so the pointer passes through them
+  const hit = ray.intersectObjects(list, false).find(h => !(h.object === globeInst && !pinShown(h.instanceId)));
   const obj = !hit || hit.object === globeSphere ? null : hit.object === globeInst ? pinProxies[hit.instanceId] : hit.object;
   // no star under the pointer: look for a thread, with a margin that grows as you pull back
   let line = null;
@@ -1896,7 +1898,15 @@ function openThread(x, y) {
 const card = document.getElementById('card');
 document.getElementById('cardClose').addEventListener('click', () => { card.classList.remove('on'); currentFocusId = null; refreshThreads(); });
 // when the card closes, however it closes, the thread lets go
-new MutationObserver(() => { if (!card.classList.contains('on')) clearThreadSelection(); }).observe(card, { attributes: true, attributeFilter: ['class'] });
+new MutationObserver(() => {
+  if (!card.classList.contains('on')) clearThreadSelection();
+  // one panel at a time: an event card closes the person or place panel
+  else if (document.getElementById('whoPanel').classList.contains('on')) document.querySelector('#whoPanel .wp-close').click();
+  if (mode === 'globe' && globeBuilt) updateGlobeTime(true);
+}).observe(card, { attributes: true, attributeFilter: ['class'] });
+// ...and a person or place panel closes the event card
+new MutationObserver(() => { if (document.getElementById('whoPanel').classList.contains('on') && card.classList.contains('on')) { card.classList.remove('on'); currentFocusId = null; } })
+  .observe(document.getElementById('whoPanel'), { attributes: true, attributeFilter: ['class'] });
 // Keep the card clear of the time and zoom controls: it ends just above them, whatever the screen size.
 function fitCard() {
   const navTop = document.getElementById('nav').getBoundingClientRect().top;
@@ -1918,6 +1928,7 @@ addEventListener('resize', fitCard);
 function openCard(ev) {
   clearThreadSelection();
   currentFocusId = ev.id;
+  if (mode === 'globe' && globeBuilt) updateGlobeTime(true);   // light this dot's threads on the globe
   document.getElementById('cMine').style.display = ''; document.getElementById('cMinePick').classList.remove('on');
   refreshThreads();
   fitCard();
@@ -2459,6 +2470,8 @@ function arcProxy(i) {
 }
 
 // how far either side of the moment a pin stays lit: half a year near today, wider in the thinner past
+let globeAllTime = (() => { try { return localStorage.getItem('weft-globe-all') === '1'; } catch (e) { return false; } })();
+function pinShown(i) { const P = pinProxies[i]; return !!P && (globeAllTime || P.userData.lit); }
 function globeWindow() { return Math.max(0.5, (TNOW - globeT) / 100); }
 function updateGlobeTime(force) {
   if (!globeInst || (!force && globeLastT === globeT)) return;
@@ -2467,29 +2480,37 @@ function updateGlobeTime(force) {
   const sc = globeStalks.geometry.attributes.rgba, ia = globeInst.geometry.attributes.ialpha, hr = globeHalo.geometry.attributes.rgba, rr = globeRing.geometry.attributes.rgba;
   pinProxies.forEach((P, i) => {
     const u = P.userData, d = Math.abs(u.t - globeT), inL = WeftWho.inLens(u.ev), lit = d <= W && inL;
+    u.lit = lit;
     const base = lit ? 1.35 : inL ? 0.7 : 0.5;
     if (base !== u.base || force) { u.base = base; if (P !== hovered) setPinScale(i, base); }
-    ia.setX(i, lit ? 1 : inL ? 0.28 : 0.07);
-    const so = lit ? 0.85 : inL ? 0.14 : 0.03;
+    // other centuries fade almost to nothing unless All time is on
+    ia.setX(i, lit ? 1 : globeAllTime ? (inL ? 0.28 : 0.07) : (inL ? 0.035 : 0));
+    const so = lit ? 0.85 : globeAllTime ? (inL ? 0.14 : 0.03) : 0;
     sc.setXYZW(i * 2, u.col.r, u.col.g, u.col.b, so); sc.setXYZW(i * 2 + 1, u.col.r, u.col.g, u.col.b, so);
     hr.setXYZW(i, u.col.r, u.col.g, u.col.b, lit ? 0.55 * (1 - d / W * 0.6) : 0);
-    if (u.ring != null) rr.setXYZW(u.ring, 1, 1, 1, lit ? 0.9 : inL ? 0.15 : 0.04);
+    if (u.ring != null) rr.setXYZW(u.ring, 1, 1, 1, lit ? 0.9 : globeAllTime ? (inL ? 0.15 : 0.04) : 0);
     if (lit) litPins.push([d, P]);
   });
   ia.needsUpdate = true; sc.needsUpdate = true; hr.needsUpdate = true; rr.needsUpdate = true;
   const ac = globeArcObj.geometry.attributes.rgba; let arcsChanged = false;
+  // threads stay hidden until a dot is chosen; then that dot's threads light up (All time shows every thread in the window)
   arcData.forEach((A, i) => {
     const [ea, eb] = A.thread, inL = WeftWho.inLens(ea) || WeftWho.inLens(eb);
-    const lit = inL && (Math.abs(A.ta - globeT) <= W || Math.abs(A.tb - globeT) <= W);
-    if (lit === A.lit) return;
+    const near = inL && (Math.abs(A.ta - globeT) <= W || Math.abs(A.tb - globeT) <= W);
+    const mine = currentFocusId != null && (ea.id === currentFocusId || eb.id === currentFocusId);
+    const lit = mine || (globeAllTime && near);
+    if (lit === A.lit && !force) return;
     A.lit = lit; arcsChanged = true;
-    const v = lit ? 0.85 : 0.03, from = arcStarts[i], to = i + 1 < arcStarts.length ? arcStarts[i + 1] : ac.count;
+    const v = lit ? 0.85 : 0, from = arcStarts[i], to = i + 1 < arcStarts.length ? arcStarts[i + 1] : ac.count;
     for (let j = from; j < to; j++) ac.setXYZW(j, ARC_C.r, ARC_C.g, ARC_C.b, v);
   });
   if (arcsChanged) ac.needsUpdate = true;
   // name the events lit right now (nearest in time first); each label is made once and kept
   globeLabels.clear();
-  litPins.sort((a, b) => a[0] - b[0]).slice(0, COARSE ? 6 : 14).forEach(([, P]) => {
+  // fewer names, and none on top of another: a name is skipped if it would sit too close to one already shown
+  const shown = [], maxL = COARSE ? 4 : 8;
+  for (const [, P] of litPins.sort((a, b) => a[0] - b[0])) {
+    if (shown.length >= maxL) break;
     const e = P.userData.ev;
     let t = globeLabelCache.get(e.id);
     if (!t) {
@@ -2497,8 +2518,9 @@ function updateGlobeTime(force) {
       t.position.copy(P.userData.tip.clone().setLength(P.userData.tip.length() + 9));
       globeLabelCache.set(e.id, t);
     }
-    globeLabels.add(t);
-  });
+    if (shown.some(o => o.position.distanceTo(t.position) < (o.scale.x + t.scale.x) * 0.55)) continue;
+    shown.push(t); globeLabels.add(t);
+  }
 }
 
 async function setMode(m) {
@@ -2525,11 +2547,20 @@ async function setMode(m) {
     controls.target.x += dx; camera.position.x += dx;
   }
   document.getElementById('modeBtn').innerHTML = mode === 'globe' ? '&#8801; Loom' : '&#9711; Globe';
+  document.getElementById('allTimeBtn').style.display = mode === 'globe' ? '' : 'none';
   if (hovered) { hovered = null; tip.classList.remove('on'); }
   setThreadHover(null); clearThreadSelection(); hoverDirty = true;
   setTouch(); drawLife();
 }
 controls.addEventListener('start', () => { controls.autoRotate = false; });
+{ const b = document.getElementById('allTimeBtn');
+  const paint = () => { b.classList.toggle('active', globeAllTime); b.setAttribute('aria-pressed', globeAllTime ? 'true' : 'false'); };
+  paint();
+  b.addEventListener('click', () => {
+    globeAllTime = !globeAllTime; paint();
+    try { localStorage.setItem('weft-globe-all', globeAllTime ? '1' : '0'); } catch (e) {}
+    if (mode === 'globe' && globeBuilt) updateGlobeTime(true);
+  }); }
 
 function focusGlobe(e) {
   const p = placeOf(e); if (!p) return;
