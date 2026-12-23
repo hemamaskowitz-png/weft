@@ -14572,30 +14572,10 @@
 "type": "E",
 "why": "Márquez equalled Agostini's record of eight premier-class titles."
 },
-"84316-84318": {
-"from": 84316,
-"type": "L",
-"why": "Two years after losing on the last lap, Toyota finally won."
-},
-"84230-84303": {
-"from": 84230,
-"type": "E",
-"why": "Bentley returned to win 73 years later."
-},
-"84265-84323": {
-"from": 84265,
-"type": "E",
-"why": "Ferrari's next overall win, 58 years later, at the centenary race."
-},
 "84121-84843": {
 "from": 84843,
 "type": "E",
 "why": "The series' new audience watched the 2021 title fight."
-},
-"84249-84807": {
-"from": 84807,
-"type": "L",
-"why": "Ferrari's first Le Mans win came in the first race after the war."
 },
 "84052-84807": {
 "from": 84807,
@@ -14606,11 +14586,6 @@
 "from": 84802,
 "type": "L",
 "why": "The TT was part of the first motorcycle world championship."
-},
-"84064-84456": {
-"from": 84456,
-"type": "E",
-"why": "Surtees became the only champion on two wheels and four."
 },
 "84846-84847": {
 "from": 84846,
@@ -18581,6 +18556,241 @@
 "from": 93892,
 "type": "E",
 "why": "Cluny and the church tried to tame violence and comfort the dead."
+},
+"87001-87002": {
+"from": 87001,
+"type": "L",
+"why": "Italy won back-to-back."
+},
+"87003-87005": {
+"from": 87003,
+"type": "E",
+"why": "West Germany's first and last titles before reunification."
+},
+"87004-87006": {
+"from": 87004,
+"type": "E",
+"why": "Brazil's second and fourth titles."
+},
+"87007-87008": {
+"from": 87007,
+"type": "L",
+"why": "Spain followed Italy as European champions."
+},
+"87008-87009": {
+"from": 87008,
+"type": "L",
+"why": "Germany followed Spain."
+},
+"87010-87011": {
+"from": 87010,
+"type": "L",
+"why": "The second Women's World Cup."
+},
+"87011-87012": {
+"from": 87011,
+"type": "L",
+"why": "The tournament grew to fill the Rose Bowl."
+},
+"87012-87013": {
+"from": 87012,
+"type": "L",
+"why": "Germany's first title."
+},
+"87013-87014": {
+"from": 87013,
+"type": "L",
+"why": "Germany retained it."
+},
+"87014-87015": {
+"from": 87014,
+"type": "L",
+"why": "Japan won next."
+},
+"87015-87016": {
+"from": 87015,
+"type": "L",
+"why": "The US took revenge on Japan."
+},
+"87016-87017": {
+"from": 87016,
+"type": "L",
+"why": "The US retained the title."
+},
+"87010-87084": {
+"from": 87084,
+"type": "L",
+"why": "Seventy years after England's ban, the first Women's World Cup."
+},
+"87018-87024": {
+"from": 87018,
+"type": "L",
+"why": "Women won the right to run at the Olympics."
+},
+"87020-87026": {
+"from": 87020,
+"type": "E",
+"why": "London hosted twice, 40 years apart."
+},
+"87026-87057": {
+"from": 87026,
+"type": "E",
+"why": "The Paralympic movement began on the Olympics' opening day."
+},
+"87057-87058": {
+"from": 87057,
+"type": "L",
+"why": "Guttmann's games became the Paralympics."
+},
+"87058-87059": {
+"from": 87058,
+"type": "L",
+"why": "Winter events followed."
+},
+"87059-87060": {
+"from": 87059,
+"type": "L",
+"why": "Seoul shared Olympic venues."
+},
+"87060-87061": {
+"from": 87060,
+"type": "L",
+"why": "London's Paralympics broke ticket records."
+},
+"87029-87030": {
+"from": 87029,
+"type": "L",
+"why": "Bikila won again at Tokyo, the first to win two Olympic marathons."
+},
+"87030-87088": {
+"from": 87030,
+"type": "L",
+"why": "Barred from Tokyo, South Africa was expelled six years later."
+},
+"87033-87088": {
+"from": 87088,
+"type": "L",
+"why": "African nations boycotted over contact with South African sport."
+},
+"87033-87091": {
+"from": 87033,
+"type": "L",
+"why": "The boycott led to the Gleneagles Agreement."
+},
+"87091-87092": {
+"from": 87091,
+"type": "L",
+"why": "Despite Gleneagles, the Springboks toured New Zealand."
+},
+"87092-87093": {
+"from": 87092,
+"type": "L",
+"why": "Isolation lasted until apartheid began to end."
+},
+"87093-87094": {
+"from": 87093,
+"type": "L",
+"why": "South Africa returned to world sport."
+},
+"87021-87083": {
+"from": 87021,
+"type": "L",
+"why": "Thorpe lost the medals he won in Stockholm."
+},
+"87082-87085": {
+"from": 87082,
+"type": "E",
+"why": "Breaking sport's colour lines."
+},
+"87085-87087": {
+"from": 87085,
+"type": "E",
+"why": "The first Black Grand Slam champions."
+},
+"87086-87089": {
+"from": 87086,
+"type": "E",
+"why": "Women demanded a place in sport."
+},
+"87089-87090": {
+"from": 87089,
+"type": "E",
+"why": "Title IX and King's victory changed women's sport."
+},
+"87012-87090": {
+"from": 87090,
+"type": "E",
+"why": "American women's sport came of age."
+},
+"87017-87095": {
+"from": 87095,
+"type": "E",
+"why": "Equality in sport: places and pay."
+},
+"87069-87070": {
+"from": 87069,
+"type": "L",
+"why": "The West Indies retained the cup."
+},
+"87070-87071": {
+"from": 87070,
+"type": "L",
+"why": "India ended West Indian dominance."
+},
+"87071-87078": {
+"from": 87071,
+"type": "L",
+"why": "India won again 28 years later."
+},
+"87075-87076": {
+"from": 87075,
+"type": "L",
+"why": "Australia's run continued."
+},
+"87076-87077": {
+"from": 87076,
+"type": "L",
+"why": "Three in a row."
+},
+"87079-87081": {
+"from": 87079,
+"type": "L",
+"why": "A sixth title."
+},
+"87073-87074": {
+"from": 87073,
+"type": "L",
+"why": "Two South Asian champions in a row."
+},
+"87062-87063": {
+"from": 87062,
+"type": "L",
+"why": "Australia won again."
+},
+"87063-87064": {
+"from": 87063,
+"type": "L",
+"why": "England beat the champions in their own backyard."
+},
+"87065-87068": {
+"from": 87065,
+"type": "E",
+"why": "Two of South Africa's four titles were won in Paris."
+},
+"87066-87067": {
+"from": 87066,
+"type": "L",
+"why": "The All Blacks retained the cup."
+},
+"87032-87033": {
+"from": 87032,
+"type": "E",
+"why": "Two troubled Games in a row."
+},
+"87048-87049": {
+"from": 87048,
+"type": "L",
+"why": "The Winter Games moved to a new cycle."
 }
 }
 }

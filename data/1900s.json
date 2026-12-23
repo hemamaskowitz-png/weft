@@ -111,6 +111,24 @@
    ]
   },
   {
+   "id": 87018,
+   "year": 1900,
+   "month": 7,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Women at the Olympics",
+   "body": "Women compete at the Olympics for the first time in Paris. Charlotte Cooper wins the tennis to become the first female Olympic champion.",
+   "wiki": "https://en.wikipedia.org/wiki/1900_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [],
+   "aka": "women olympics first"
+  },
+  {
    "id": 7200,
    "year": 1900,
    "month": 7,
@@ -852,6 +870,23 @@
    "image": null,
    "imageCredit": null,
    "place": "budapest",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 87019,
+   "year": 1904,
+   "month": 7,
+   "day": 1,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The St Louis Olympics",
+   "body": "The first Olympics outside Europe are held in St Louis; the marathon winner is found to have ridden in a car.",
+   "wiki": "https://en.wikipedia.org/wiki/1904_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "stlouis",
    "people": [],
    "threads": []
   },
@@ -1671,6 +1706,23 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 87020,
+   "year": 1908,
+   "month": 4,
+   "day": 27,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The London Olympics",
+   "body": "London hosts the Olympics; the marathon is set at 26 miles 385 yards so it can finish in front of the royal box, now the standard distance.",
+   "wiki": "https://en.wikipedia.org/wiki/1908_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1908,
    "month": 5,
    "day": 20,
@@ -1886,6 +1938,23 @@
    ],
    "threads": [],
    "aka": "nobel prize laureate"
+  },
+  {
+   "id": 87082,
+   "year": 1908,
+   "month": 12,
+   "day": 26,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Jack Johnson",
+   "body": "Jack Johnson becomes the first Black world heavyweight boxing champion, in Sydney.",
+   "wiki": "https://en.wikipedia.org/wiki/Jack_Johnson_(boxer)",
+   "image": null,
+   "imageCredit": null,
+   "place": "sydney",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1908,
@@ -2749,24 +2818,6 @@
    "imageCredit": null
   },
   {
-   "id": 84612,
-   "year": 1912,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Dawson",
-   "body": "Joe Dawson wins the 1912 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1912_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 80082,
    "year": 1912,
    "month": 7,
@@ -2801,6 +2852,23 @@
    "threads": [
     41470
    ]
+  },
+  {
+   "id": 87021,
+   "year": 1912,
+   "month": 7,
+   "day": 6,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Stockholm Olympics",
+   "body": "Electronic timing and photo finishes appear at the Stockholm Games. Jim Thorpe wins the pentathlon and decathlon.",
+   "wiki": "https://en.wikipedia.org/wiki/1912_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "stockholm",
+   "people": [],
+   "threads": []
   },
   {
    "id": 82012,
@@ -2904,6 +2972,25 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 87083,
+   "year": 1913,
+   "month": 1,
+   "day": 15,
+   "precision": "month",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Jim Thorpe Stripped",
+   "body": "Jim Thorpe, a Native American athlete, is stripped of his Olympic golds for having played semi-pro baseball. They are restored in 1983 (as co-winner) and fully in 2022.",
+   "wiki": "https://en.wikipedia.org/wiki/Jim_Thorpe",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    87021
+   ]
+  },
+  {
    "id": 80084,
    "year": 1913,
    "month": 4,
@@ -2921,26 +3008,6 @@
    "threads": [
     80074
    ]
-  },
-  {
-   "id": 84613,
-   "year": 1913,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Goux",
-   "body": "Jules Goux wins the 1913 Indianapolis 500, the first foreign winner, for Peugeot.",
-   "wiki": "https://en.wikipedia.org/wiki/1913_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Jules_Goux"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "year": 1913,
@@ -3310,24 +3377,6 @@
     "George_V"
    ],
    "threads": []
-  },
-  {
-   "id": 84614,
-   "year": 1914,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Thomas",
-   "body": "René Thomas wins the 1914 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1914_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "id": 1304,
@@ -3821,26 +3870,6 @@
    "imageCredit": null
   },
   {
-   "id": 84615,
-   "year": 1915,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: DePalma",
-   "body": "Ralph DePalma wins the 1915 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1915_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Ralph_DePalma"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1915,
    "month": 7,
    "day": 1,
@@ -4044,24 +4073,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84616,
-   "year": 1916,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Resta",
-   "body": "Dario Resta wins the 1916 Indianapolis 500, the race was cut to 300 miles.",
-   "wiki": "https://en.wikipedia.org/wiki/1916_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "year": 1916,
@@ -4728,24 +4739,6 @@
    "imageCredit": null
   },
   {
-   "id": 84619,
-   "year": 1919,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Wilcox",
-   "body": "Howdy Wilcox wins the 1919 Indianapolis 500, the first race after the First World War.",
-   "wiki": "https://en.wikipedia.org/wiki/1919_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1919,
    "month": 5,
    "day": 29,
@@ -4949,24 +4942,21 @@
    "imageCredit": null
   },
   {
-   "id": 84620,
+   "id": 87022,
    "year": 1920,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
+   "month": 8,
+   "day": 14,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "Indy 500: Chevrolet",
-   "body": "Gaston Chevrolet wins the 1920 Indianapolis 500, brother of the car company's co-founder Louis Chevrolet.",
-   "wiki": "https://en.wikipedia.org/wiki/1920_Indianapolis_500",
+   "title": "The Antwerp Olympics",
+   "body": "The Olympics return after the war in Antwerp, introducing the Olympic flag and oath. Germany is not invited.",
+   "wiki": "https://en.wikipedia.org/wiki/1920_Summer_Olympics",
    "image": null,
    "imageCredit": null,
-   "place": null,
-   "people": [
-    "Gaston_Chevrolet"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+   "place": "antwerp",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1920,
@@ -5206,26 +5196,6 @@
    ]
   },
   {
-   "id": 84621,
-   "year": 1921,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Milton",
-   "body": "Tommy Milton wins the 1921 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1921_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Tommy_Milton"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1921,
    "month": 5,
    "day": 24,
@@ -5334,6 +5304,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 87084,
+   "year": 1921,
+   "month": 12,
+   "day": 5,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The FA Bans Women's Football",
+   "body": "England's Football Association bans women's teams from members' grounds, just as women's football draws crowds of over 50,000. The ban lasts 50 years.",
+   "wiki": "https://en.wikipedia.org/wiki/Women's_association_football",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1921,
@@ -5514,24 +5501,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84622,
-   "year": 1922,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Murphy",
-   "body": "Jimmy Murphy wins the 1922 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1922_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "year": 1922,
@@ -5756,26 +5725,6 @@
     84801
    ],
    "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
-   "id": 84623,
-   "year": 1923,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Milton",
-   "body": "Tommy Milton wins the 1923 Indianapolis 500, the first two-time winner.",
-   "wiki": "https://en.wikipedia.org/wiki/1923_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Tommy_Milton"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "id": 7102,
@@ -6014,24 +5963,6 @@
    "imageCredit": null
   },
   {
-   "id": 84624,
-   "year": 1924,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Boyer",
-   "body": "Joe Boyer wins the 1924 Indianapolis 500, sharing the drive with L. L. Corum.",
-   "wiki": "https://en.wikipedia.org/wiki/1924_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 7218,
    "year": 1924,
    "month": 6,
@@ -6049,24 +5980,6 @@
    "threads": []
   },
   {
-   "id": 84224,
-   "year": 1924,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Bentley wins",
-   "body": "John Duff and Frank Clement win the 1924 24 Hours of Le Mans for Bentley, Bentley's first win.",
-   "wiki": "https://en.wikipedia.org/wiki/1924_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "year": 1924,
    "month": 7,
    "day": 1,
@@ -6082,6 +5995,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 87023,
+   "year": 1924,
+   "month": 7,
+   "day": 5,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Paris Olympics",
+   "body": "Paris hosts the Games of Chariots of Fire; Finland's Paavo Nurmi wins five golds.",
+   "wiki": "https://en.wikipedia.org/wiki/1924_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": []
   },
   {
    "id": 82024,
@@ -6202,42 +6132,6 @@
    "threads": [
     10159
    ]
-  },
-  {
-   "id": 84625,
-   "year": 1925,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: DePaolo",
-   "body": "Peter DePaolo wins the 1925 Indianapolis 500, the first to average over 100 mph.",
-   "wiki": "https://en.wikipedia.org/wiki/1925_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84225,
-   "year": 1925,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Lorraine-Dietrich wins",
-   "body": "Gérard de Courcelles and André Rossignol win the 1925 24 Hours of Le Mans for Lorraine-Dietrich.",
-   "wiki": "https://en.wikipedia.org/wiki/1925_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1925,
@@ -6438,42 +6332,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84626,
-   "year": 1926,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Lockhart",
-   "body": "Frank Lockhart wins the 1926 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1926_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84226,
-   "year": 1926,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Lorraine-Dietrich wins",
-   "body": "Robert Bloch and André Rossignol win the 1926 24 Hours of Le Mans for Lorraine-Dietrich.",
-   "wiki": "https://en.wikipedia.org/wiki/1926_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1926,
@@ -6689,24 +6547,6 @@
    "imageCredit": null
   },
   {
-   "id": 84627,
-   "year": 1927,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Souders",
-   "body": "George Souders wins the 1927 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1927_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1927,
    "month": 5,
    "day": 21,
@@ -6726,24 +6566,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84227,
-   "year": 1927,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Bentley wins",
-   "body": "Dudley Benjafield and Sammy Davis win the 1927 24 Hours of Le Mans for Bentley, the surviving car of a multi-car crash at White House corner.",
-   "wiki": "https://en.wikipedia.org/wiki/1927_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1927,
@@ -6986,6 +6808,23 @@
    "art": true
   },
   {
+   "id": 87036,
+   "year": 1928,
+   "month": 2,
+   "day": 11,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "St Moritz",
+   "body": "The second Winter Olympics are held in St Moritz. Sonja Henie, aged 15, wins figure skating gold.",
+   "wiki": "https://en.wikipedia.org/wiki/1928_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "stmoritz",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1928,
    "month": 3,
    "day": 15,
@@ -7003,44 +6842,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84628,
-   "year": 1928,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Meyer",
-   "body": "Louis Meyer wins the 1928 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1928_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Louis_Meyer"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84228,
-   "year": 1928,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Bentley wins",
-   "body": "Woolf Barnato and Bernard Rubin win the 1928 24 Hours of Le Mans for Bentley, the first of three in a row for the 'Bentley Boys' leader Woolf Barnato.",
-   "wiki": "https://en.wikipedia.org/wiki/1928_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1928,
@@ -7075,6 +6876,25 @@
    "place": "boston",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 87024,
+   "year": 1928,
+   "month": 7,
+   "day": 28,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Women Run at the Olympics",
+   "body": "At Amsterdam, women compete in athletics for the first time, and the Olympic flame is lit for the first time.",
+   "wiki": "https://en.wikipedia.org/wiki/1928_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": [
+    87018
+   ]
   },
   {
    "year": 1928,
@@ -7339,42 +7159,6 @@
     84805
    ],
    "aka": "motor racing motorsport"
-  },
-  {
-   "id": 84629,
-   "year": 1929,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Keech",
-   "body": "Ray Keech wins the 1929 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1929_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84229,
-   "year": 1929,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Bentley wins",
-   "body": "Woolf Barnato and Tim Birkin win the 1929 24 Hours of Le Mans for Bentley, with Bentleys finishing first to fourth.",
-   "wiki": "https://en.wikipedia.org/wiki/1929_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 7104,
@@ -7646,24 +7430,6 @@
    "imageCredit": null
   },
   {
-   "id": 84630,
-   "year": 1930,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Arnold",
-   "body": "Billy Arnold wins the 1930 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1930_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 80085,
    "year": 1930,
    "month": 5,
@@ -7681,24 +7447,6 @@
    "threads": [
     10195
    ]
-  },
-  {
-   "id": 84230,
-   "year": 1930,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Bentley wins",
-   "body": "Woolf Barnato and Glen Kidston win the 1930 24 Hours of Le Mans for Bentley, Bentley's last win for 73 years.",
-   "wiki": "https://en.wikipedia.org/wiki/1930_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1930,
@@ -7881,42 +7629,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84631,
-   "year": 1931,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Schneider",
-   "body": "Louis Schneider wins the 1931 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1931_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84231,
-   "year": 1931,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Alfa Romeo wins",
-   "body": "Earl Howe and Tim Birkin win the 1931 24 Hours of Le Mans for Alfa Romeo, the first of four Alfa Romeo wins in a row.",
-   "wiki": "https://en.wikipedia.org/wiki/1931_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1931,
@@ -8125,6 +7837,23 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 87037,
+   "year": 1932,
+   "month": 2,
+   "day": 4,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Lake Placid",
+   "body": "The Winter Games go to Lake Placid in the US.",
+   "wiki": "https://en.wikipedia.org/wiki/1932_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "lakeplacid",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 7220,
    "year": 1932,
    "month": 2,
@@ -8157,42 +7886,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84632,
-   "year": 1932,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Frame",
-   "body": "Fred Frame wins the 1932 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1932_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84232,
-   "year": 1932,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Alfa Romeo wins",
-   "body": "Raymond Sommer and Luigi Chinetti win the 1932 24 Hours of Le Mans for Alfa Romeo.",
-   "wiki": "https://en.wikipedia.org/wiki/1932_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1932,
@@ -8264,6 +7957,23 @@
    "people": [],
    "threads": [],
    "aka": "medical ethics syphilis"
+  },
+  {
+   "id": 87025,
+   "year": 1932,
+   "month": 7,
+   "day": 30,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Los Angeles Olympics",
+   "body": "Los Angeles hosts the first Games with an Olympic village and a victory podium.",
+   "wiki": "https://en.wikipedia.org/wiki/1932_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "la",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1932,
@@ -8480,44 +8190,6 @@
    "imageCredit": null
   },
   {
-   "id": 84633,
-   "year": 1933,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Meyer",
-   "body": "Louis Meyer wins the 1933 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1933_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Louis_Meyer"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84233,
-   "year": 1933,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Alfa Romeo wins",
-   "body": "Tazio Nuvolari and Raymond Sommer win the 1933 24 Hours of Le Mans for Alfa Romeo.",
-   "wiki": "https://en.wikipedia.org/wiki/1933_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 7223,
    "year": 1933,
    "month": 12,
@@ -8635,24 +8307,6 @@
    "imageCredit": null
   },
   {
-   "id": 84634,
-   "year": 1934,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Cummings",
-   "body": "Bill Cummings wins the 1934 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1934_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 7010,
    "year": 1934,
    "month": 5,
@@ -8674,22 +8328,21 @@
    ]
   },
   {
-   "id": 84234,
+   "id": 87001,
    "year": 1934,
    "month": 6,
-   "day": 15,
-   "precision": "month",
+   "day": 10,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "Le Mans: Alfa Romeo wins",
-   "body": "Luigi Chinetti and Philippe Étancelin win the 1934 24 Hours of Le Mans for Alfa Romeo.",
-   "wiki": "https://en.wikipedia.org/wiki/1934_24_Hours_of_Le_Mans",
+   "title": "Italy Win the World Cup",
+   "body": "Italy beat Czechoslovakia in extra time in Rome to win a World Cup staged under Mussolini.",
+   "wiki": "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
    "image": null,
    "imageCredit": null,
-   "place": null,
+   "place": "rome",
    "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
+   "threads": []
   },
   {
    "id": 7224,
@@ -8851,42 +8504,6 @@
    "people": [],
    "threads": [],
    "aka": "motor racing motorsport"
-  },
-  {
-   "id": 84635,
-   "year": 1935,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Petillo",
-   "body": "Kelly Petillo wins the 1935 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1935_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84235,
-   "year": 1935,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Lagonda wins",
-   "body": "Johnny Hindmarsh and Luis Fontés win the 1935 24 Hours of Le Mans for Lagonda.",
-   "wiki": "https://en.wikipedia.org/wiki/1935_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1935,
@@ -9131,6 +8748,23 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 87038,
+   "year": 1936,
+   "month": 2,
+   "day": 6,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Garmisch-Partenkirchen",
+   "body": "Nazi Germany hosts the Winter Olympics, with alpine skiing included for the first time.",
+   "wiki": "https://en.wikipedia.org/wiki/1936_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "garmisch",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1936,
    "month": 4,
    "day": 15,
@@ -9148,26 +8782,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84636,
-   "year": 1936,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Meyer",
-   "body": "Louis Meyer wins the 1936 Indianapolis 500, the first three-time winner, who asked for a bottle of milk, starting a tradition.",
-   "wiki": "https://en.wikipedia.org/wiki/1936_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Louis_Meyer"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "year": 1936,
@@ -9418,26 +9032,6 @@
    "imageCredit": null
   },
   {
-   "id": 84637,
-   "year": 1937,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Shaw",
-   "body": "Wilbur Shaw wins the 1937 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1937_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Wilbur_Shaw"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 80088,
    "year": 1937,
    "month": 5,
@@ -9481,24 +9075,6 @@
    "image": null,
    "imageCredit": null,
    "imageFile": "Mural del \"Guernica\" de Picasso.jpg"
-  },
-  {
-   "id": 84237,
-   "year": 1937,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Bugatti wins",
-   "body": "Jean-Pierre Wimille and Robert Benoist win the 1937 24 Hours of Le Mans for Bugatti, after the 1936 race was cancelled during France's general strikes.",
-   "wiki": "https://en.wikipedia.org/wiki/1937_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1937,
@@ -9853,40 +9429,23 @@
    "imageCredit": null
   },
   {
-   "id": 84638,
-   "year": 1938,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Roberts",
-   "body": "Floyd Roberts wins the 1938 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1938_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84238,
+   "id": 87002,
    "year": 1938,
    "month": 6,
-   "day": 15,
-   "precision": "month",
+   "day": 19,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "Le Mans: Delahaye wins",
-   "body": "Eugène Chaboud and Jean Trémoulet win the 1938 24 Hours of Le Mans for Delahaye.",
-   "wiki": "https://en.wikipedia.org/wiki/1938_24_Hours_of_Le_Mans",
+   "title": "Italy Win Again",
+   "body": "Italy beat Hungary in Paris to become the first team to win two World Cups. There will not be another tournament for 12 years.",
+   "wiki": "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup",
    "image": null,
    "imageCredit": null,
-   "place": null,
+   "place": "paris",
    "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
+   "threads": [
+    87001
+   ]
   },
   {
    "year": 1938,
@@ -10131,44 +9690,6 @@
    "imageCredit": null
   },
   {
-   "id": 84639,
-   "year": 1939,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Shaw",
-   "body": "Wilbur Shaw wins the 1939 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1939_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Wilbur_Shaw"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84239,
-   "year": 1939,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Bugatti wins",
-   "body": "Jean-Pierre Wimille and Pierre Veyron win the 1939 24 Hours of Le Mans for Bugatti, the last race before the Second World War stopped it for a decade.",
-   "wiki": "https://en.wikipedia.org/wiki/1939_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "year": 1939,
    "month": 7,
    "day": 1,
@@ -10365,26 +9886,6 @@
    "imageCredit": null
   },
   {
-   "id": 84640,
-   "year": 1940,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Shaw",
-   "body": "Wilbur Shaw wins the 1940 Indianapolis 500, his third win.",
-   "wiki": "https://en.wikipedia.org/wiki/1940_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Wilbur_Shaw"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1940,
    "month": 6,
    "day": 4,
@@ -10530,26 +10031,6 @@
    "place": "berlin",
    "people": [],
    "threads": []
-  },
-  {
-   "id": 84641,
-   "year": 1941,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Rose",
-   "body": "Mauri Rose wins the 1941 Indianapolis 500, sharing the drive with Floyd Davis, in the last race before the Second World War stopped it.",
-   "wiki": "https://en.wikipedia.org/wiki/1941_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mauri_Rose"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "year": 1941,
@@ -11732,24 +11213,6 @@
    ]
   },
   {
-   "id": 84646,
-   "year": 1946,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Robson",
-   "body": "George Robson wins the 1946 Indianapolis 500, the first race after the war, at a speedway saved from ruin by Tony Hulman.",
-   "wiki": "https://en.wikipedia.org/wiki/1946_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1946,
    "month": 7,
    "day": 1,
@@ -12034,26 +11497,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84647,
-   "year": 1947,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Rose",
-   "body": "Mauri Rose wins the 1947 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1947_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mauri_Rose"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "year": 1947,
@@ -12367,6 +11810,23 @@
    "imageCredit": null
   },
   {
+   "id": 87039,
+   "year": 1948,
+   "month": 1,
+   "day": 30,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "St Moritz Again",
+   "body": "The Winter Olympics return after the war in neutral Switzerland.",
+   "wiki": "https://en.wikipedia.org/wiki/1948_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "stmoritz",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 84809,
    "year": 1948,
    "month": 2,
@@ -12467,26 +11927,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84648,
-   "year": 1948,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Rose",
-   "body": "Mauri Rose wins the 1948 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1948_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mauri_Rose"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "year": 1948,
@@ -12644,6 +12084,45 @@
    "imageCredit": null
   },
   {
+   "id": 87026,
+   "year": 1948,
+   "month": 7,
+   "day": 29,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Austerity Games",
+   "body": "London hosts the first Olympics after the war, with athletes in borrowed lodgings and rationing in force. Fanny Blankers-Koen wins four golds.",
+   "wiki": "https://en.wikipedia.org/wiki/1948_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    87020
+   ]
+  },
+  {
+   "id": 87057,
+   "year": 1948,
+   "month": 7,
+   "day": 29,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Stoke Mandeville Games",
+   "body": "On the opening day of the London Olympics, Dr Ludwig Guttmann holds an archery contest for 16 wheelchair-using veterans at Stoke Mandeville. It grows into the Paralympics.",
+   "wiki": "https://en.wikipedia.org/wiki/Stoke_Mandeville_Games",
+   "image": null,
+   "imageCredit": null,
+   "place": "stokemandeville",
+   "people": [],
+   "threads": [
+    87026
+   ],
+   "aka": "paralympics origin"
+  },
+  {
    "year": 1948,
    "month": 12,
    "day": 1,
@@ -12785,24 +12264,6 @@
    "imageCredit": null
   },
   {
-   "id": 84649,
-   "year": 1949,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Holland",
-   "body": "Bill Holland wins the 1949 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1949_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1949,
    "month": 6,
    "day": 8,
@@ -12823,26 +12284,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84249,
-   "year": 1949,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Ferrari wins",
-   "body": "Luigi Chinetti and Lord Selsdon win the 1949 24 Hours of Le Mans for Ferrari, Ferrari's first win, in the first race after the war.",
-   "wiki": "https://en.wikipedia.org/wiki/1949_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [
-    84807
-   ],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1949,
@@ -13118,24 +12559,6 @@
    "aka": "formula one f1 first grand prix silverstone motor racing"
   },
   {
-   "id": 84650,
-   "year": 1950,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Parsons",
-   "body": "Johnnie Parsons wins the 1950 Indianapolis 500, cut short by rain.",
-   "wiki": "https://en.wikipedia.org/wiki/1950_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 84811,
    "year": 1950,
    "month": 5,
@@ -13152,24 +12575,6 @@
    "people": [],
    "threads": [],
    "aka": "motor racing motorsport"
-  },
-  {
-   "id": 84250,
-   "year": 1950,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Talbot-Lago wins",
-   "body": "Louis Rosier and Jean-Louis Rosier win the 1950 24 Hours of Le Mans for Talbot-Lago, a father and son, with the father driving almost the whole race.",
-   "wiki": "https://en.wikipedia.org/wiki/1950_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1950,
@@ -13257,26 +12662,6 @@
    "place": "capetown",
    "people": [],
    "threads": []
-  },
-  {
-   "id": 84450,
-   "year": 1950,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Masetti",
-   "body": "Umberto Masetti wins the 1950 500cc motorcycle world championship on a Gilera.",
-   "wiki": "https://en.wikipedia.org/wiki/1950_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Umberto_Masetti"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 7232,
@@ -13551,24 +12936,6 @@
    "threads": []
   },
   {
-   "id": 84651,
-   "year": 1951,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Wallard",
-   "body": "Lee Wallard wins the 1951 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1951_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 7241,
    "year": 1951,
    "month": 5,
@@ -13584,24 +12951,6 @@
    "place": "beijing",
    "people": [],
    "threads": []
-  },
-  {
-   "id": 84251,
-   "year": 1951,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Jaguar wins",
-   "body": "Peter Walker and Peter Whitehead win the 1951 24 Hours of Le Mans for Jaguar, Jaguar's first win.",
-   "wiki": "https://en.wikipedia.org/wiki/1951_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1951,
@@ -13640,26 +12989,6 @@
    "threads": [
     5020
    ]
-  },
-  {
-   "id": 84451,
-   "year": 1951,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Duke",
-   "body": "Geoff Duke wins the 1951 500cc motorcycle world championship on a Norton.",
-   "wiki": "https://en.wikipedia.org/wiki/1951_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Geoff_Duke"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 7245,
@@ -13930,6 +13259,23 @@
    "imageCredit": null
   },
   {
+   "id": 87040,
+   "year": 1952,
+   "month": 2,
+   "day": 14,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Oslo",
+   "body": "Oslo hosts the first Winter Olympics in Scandinavia, the home of skiing.",
+   "wiki": "https://en.wikipedia.org/wiki/1952_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "oslo",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 7014,
    "year": 1952,
    "month": 4,
@@ -13964,42 +13310,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84652,
-   "year": 1952,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Ruttman",
-   "body": "Troy Ruttman wins the 1952 Indianapolis 500, the youngest winner, at 22.",
-   "wiki": "https://en.wikipedia.org/wiki/1952_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84252,
-   "year": 1952,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Mercedes-Benz wins",
-   "body": "Hermann Lang and Fritz Riess win the 1952 24 Hours of Le Mans for Mercedes-Benz, Mercedes' return to top-level racing after the war.",
-   "wiki": "https://en.wikipedia.org/wiki/1952_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1952,
@@ -14043,26 +13353,6 @@
    "art": true
   },
   {
-   "id": 84452,
-   "year": 1952,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Masetti",
-   "body": "Umberto Masetti wins the 1952 500cc motorcycle world championship on a Gilera.",
-   "wiki": "https://en.wikipedia.org/wiki/1952_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Umberto_Masetti"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "id": 85084,
    "year": 1952,
    "month": 7,
@@ -14080,6 +13370,23 @@
    "threads": [
     85070
    ]
+  },
+  {
+   "id": 87027,
+   "year": 1952,
+   "month": 7,
+   "day": 19,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Zátopek’s Treble",
+   "body": "At Helsinki, Emil Zátopek wins the 5,000 m, 10,000 m and his first-ever marathon. The Soviet Union competes for the first time.",
+   "wiki": "https://en.wikipedia.org/wiki/1952_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "helsinki",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1952,
@@ -14390,26 +13697,6 @@
    "imageCredit": null
   },
   {
-   "id": 84653,
-   "year": 1953,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Vukovich",
-   "body": "Bill Vukovich wins the 1953 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1953_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Bill_Vukovich"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1953,
    "month": 5,
    "day": 29,
@@ -14428,44 +13715,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84253,
-   "year": 1953,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Jaguar wins",
-   "body": "Tony Rolt and Duncan Hamilton win the 1953 24 Hours of Le Mans for Jaguar, with disc brakes, which soon spread to road cars.",
-   "wiki": "https://en.wikipedia.org/wiki/1953_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
-   "id": 84453,
-   "year": 1953,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Duke",
-   "body": "Geoff Duke wins the 1953 500cc motorcycle world championship on a Gilera.",
-   "wiki": "https://en.wikipedia.org/wiki/1953_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Geoff_Duke"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 86103,
@@ -14706,26 +13955,6 @@
    "imageCredit": null
   },
   {
-   "id": 84654,
-   "year": 1954,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Vukovich",
-   "body": "Bill Vukovich wins the 1954 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1954_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Bill_Vukovich"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1954,
    "month": 5,
    "day": 17,
@@ -14743,24 +13972,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84254,
-   "year": 1954,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Ferrari wins",
-   "body": "José Froilán González and Maurice Trintignant win the 1954 24 Hours of Le Mans for Ferrari.",
-   "wiki": "https://en.wikipedia.org/wiki/1954_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1954,
@@ -14823,24 +14034,21 @@
    "imageCredit": null
   },
   {
-   "id": 84454,
+   "id": 87003,
    "year": 1954,
    "month": 7,
-   "day": 1,
-   "precision": "year",
+   "day": 4,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "500cc champion: Duke",
-   "body": "Geoff Duke wins the 1954 500cc motorcycle world championship on a Gilera.",
-   "wiki": "https://en.wikipedia.org/wiki/1954_Grand_Prix_motorcycle_racing_season",
+   "title": "The Miracle of Bern",
+   "body": "West Germany come from two goals down to beat Hungary's 'Magical Magyars', unbeaten in four years, in the World Cup final.",
+   "wiki": "https://en.wikipedia.org/wiki/Miracle_of_Bern",
    "image": null,
    "imageCredit": null,
-   "place": null,
-   "people": [
-    "Geoff_Duke"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+   "place": "bern",
+   "people": [],
+   "threads": []
   },
   {
    "id": 7017,
@@ -15145,24 +14353,6 @@
    "aka": "motor racing motorsport"
   },
   {
-   "id": 84655,
-   "year": 1955,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Sweikert",
-   "body": "Bob Sweikert wins the 1955 Indianapolis 500, in the race where two-time winner Bill Vukovich was killed while leading.",
-   "wiki": "https://en.wikipedia.org/wiki/1955_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 84814,
    "year": 1955,
    "month": 6,
@@ -15252,26 +14442,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84455,
-   "year": 1955,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Duke",
-   "body": "Geoff Duke wins the 1955 500cc motorcycle world championship on a Gilera.",
-   "wiki": "https://en.wikipedia.org/wiki/1955_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Geoff_Duke"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 1955,
@@ -15438,6 +14608,23 @@
    "imageCredit": null
   },
   {
+   "id": 87041,
+   "year": 1956,
+   "month": 1,
+   "day": 26,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Cortina d’Ampezzo",
+   "body": "Cortina hosts the first televised Winter Olympics; the Soviet Union competes for the first time.",
+   "wiki": "https://en.wikipedia.org/wiki/1956_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "cortina",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1956,
    "month": 1,
    "day": 27,
@@ -15476,22 +14663,23 @@
    "imageCredit": null
   },
   {
-   "id": 84656,
+   "id": 87085,
    "year": 1956,
    "month": 5,
-   "day": 15,
-   "precision": "month",
+   "day": 26,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "Indy 500: Flaherty",
-   "body": "Pat Flaherty wins the 1956 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1956_Indianapolis_500",
+   "title": "Althea Gibson",
+   "body": "Althea Gibson wins the French Championships, the first Black player to win a Grand Slam tennis title.",
+   "wiki": "https://en.wikipedia.org/wiki/Althea_Gibson",
    "image": null,
    "imageCredit": null,
-   "place": null,
+   "place": "paris",
    "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+   "threads": [
+    87082
+   ]
   },
   {
    "id": 7003,
@@ -15512,44 +14700,6 @@
     5201,
     12079
    ]
-  },
-  {
-   "id": 84456,
-   "year": 1956,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Surtees",
-   "body": "John Surtees wins the 1956 500cc motorcycle world championship on a MV Agusta: John Surtees, later the 1964 Formula One champion, takes his first title.",
-   "wiki": "https://en.wikipedia.org/wiki/1956_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "John_Surtees"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
-   "id": 84256,
-   "year": 1956,
-   "month": 7,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Jaguar wins",
-   "body": "Ron Flockhart and Ninian Sanderson win the 1956 24 Hours of Le Mans for Jaguar, for the Scottish team Ecurie Ecosse.",
-   "wiki": "https://en.wikipedia.org/wiki/1956_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1956,
@@ -15655,6 +14805,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 87028,
+   "year": 1956,
+   "month": 11,
+   "day": 22,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Melbourne Olympics",
+   "body": "The first Olympics in the southern hemisphere; equestrian events are held in Stockholm because of quarantine laws. A water polo match between Hungary and the USSR turns bloody.",
+   "wiki": "https://en.wikipedia.org/wiki/1956_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "melbourne",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1956,
@@ -15809,42 +14976,6 @@
    "imageCredit": null
   },
   {
-   "id": 84657,
-   "year": 1957,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Hanks",
-   "body": "Sam Hanks wins the 1957 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1957_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84257,
-   "year": 1957,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Jaguar wins",
-   "body": "Ron Flockhart and Ivor Bueb win the 1957 24 Hours of Le Mans for Jaguar, Ecurie Ecosse again, with Jaguars first to fourth.",
-   "wiki": "https://en.wikipedia.org/wiki/1957_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "year": 1957,
    "month": 7,
    "day": 1,
@@ -15862,26 +14993,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84457,
-   "year": 1957,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Liberati",
-   "body": "Libero Liberati wins the 1957 500cc motorcycle world championship on a Gilera.",
-   "wiki": "https://en.wikipedia.org/wiki/1957_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Libero_Liberati"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 85086,
@@ -16150,24 +15261,6 @@
    "imageCredit": null
   },
   {
-   "id": 84658,
-   "year": 1958,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Bryan",
-   "body": "Jimmy Bryan wins the 1958 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1958_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 85087,
    "year": 1958,
    "month": 6,
@@ -16183,24 +15276,6 @@
    "place": "glasgow",
    "people": [],
    "threads": []
-  },
-  {
-   "id": 84258,
-   "year": 1958,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Ferrari wins",
-   "body": "Olivier Gendebien and Phil Hill win the 1958 24 Hours of Le Mans for Ferrari.",
-   "wiki": "https://en.wikipedia.org/wiki/1958_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 84815,
@@ -16277,26 +15352,6 @@
    "place": "nyc",
    "people": [],
    "threads": []
-  },
-  {
-   "id": 84458,
-   "year": 1958,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Surtees",
-   "body": "John Surtees wins the 1958 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1958_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "John_Surtees"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 1958,
@@ -16649,42 +15704,6 @@
    "imageCredit": null
   },
   {
-   "id": 84659,
-   "year": 1959,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Ward",
-   "body": "Rodger Ward wins the 1959 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1959_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84259,
-   "year": 1959,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Aston Martin wins",
-   "body": "Roy Salvadori and Carroll Shelby win the 1959 24 Hours of Le Mans for Aston Martin, Aston Martin's only overall win to date.",
-   "wiki": "https://en.wikipedia.org/wiki/1959_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "year": 1959,
    "month": 7,
    "day": 1,
@@ -16700,26 +15719,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84459,
-   "year": 1959,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Surtees",
-   "body": "John Surtees wins the 1959 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1959_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "John_Surtees"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 80092,
@@ -16883,6 +15882,23 @@
    "imageCredit": null
   },
   {
+   "id": 87042,
+   "year": 1960,
+   "month": 2,
+   "day": 18,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Squaw Valley",
+   "body": "Squaw Valley, California, hosts a Winter Games with a ceremony staged by Walt Disney; computers tally results for the first time.",
+   "wiki": "https://en.wikipedia.org/wiki/1960_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "squawvalley",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1960,
    "month": 3,
    "day": 21,
@@ -16950,24 +15966,6 @@
    "imageCredit": null
   },
   {
-   "id": 84660,
-   "year": 1960,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Rathmann",
-   "body": "Jim Rathmann wins the 1960 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1960_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1960,
    "month": 5,
    "day": 16,
@@ -17002,24 +16000,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84260,
-   "year": 1960,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Ferrari wins",
-   "body": "Olivier Gendebien and Paul Frère win the 1960 24 Hours of Le Mans for Ferrari.",
-   "wiki": "https://en.wikipedia.org/wiki/1960_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 7019,
@@ -17122,26 +16102,6 @@
    "imageCredit": null
   },
   {
-   "id": 84460,
-   "year": 1960,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Surtees",
-   "body": "John Surtees wins the 1960 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1960_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "John_Surtees"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "id": 84060,
    "year": 1960,
    "month": 8,
@@ -17162,6 +16122,23 @@
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
+   "id": 87029,
+   "year": 1960,
+   "month": 9,
+   "day": 10,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Abebe Bikila Runs Barefoot",
+   "body": "Ethiopia's Abebe Bikila wins the Olympic marathon in Rome running barefoot, the first Black African Olympic champion.",
+   "wiki": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+   "image": null,
+   "imageCredit": null,
+   "place": "rome",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 86001,
    "year": 1960,
    "month": 9,
@@ -17177,6 +16154,25 @@
    "place": "baghdad",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 87058,
+   "year": 1960,
+   "month": 9,
+   "day": 18,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The First Paralympics",
+   "body": "Some 400 athletes from 23 countries compete in Rome in the first Paralympic Games.",
+   "wiki": "https://en.wikipedia.org/wiki/1960_Summer_Paralympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "rome",
+   "people": [],
+   "threads": [
+    87057
+   ]
   },
   {
    "id": 82060,
@@ -17363,26 +16359,6 @@
    "imageCredit": null
   },
   {
-   "id": 84661,
-   "year": 1961,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Foyt",
-   "body": "A. J. Foyt wins the 1961 Indianapolis 500, the first of his four wins.",
-   "wiki": "https://en.wikipedia.org/wiki/1961_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "A._J._Foyt"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1961,
    "month": 5,
    "day": 28,
@@ -17419,44 +16395,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84261,
-   "year": 1961,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Ferrari wins",
-   "body": "Olivier Gendebien and Phil Hill win the 1961 24 Hours of Le Mans for Ferrari.",
-   "wiki": "https://en.wikipedia.org/wiki/1961_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
-   "id": 84461,
-   "year": 1961,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Hocking",
-   "body": "Gary Hocking wins the 1961 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1961_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Gary_Hocking"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 85090,
@@ -17704,40 +16642,21 @@
    "imageCredit": null
   },
   {
-   "id": 84662,
-   "year": 1962,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Ward",
-   "body": "Rodger Ward wins the 1962 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1962_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84262,
+   "id": 87004,
    "year": 1962,
    "month": 6,
-   "day": 15,
-   "precision": "month",
+   "day": 17,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "Le Mans: Ferrari wins",
-   "body": "Olivier Gendebien and Phil Hill win the 1962 24 Hours of Le Mans for Ferrari, Gendebien's fourth win.",
-   "wiki": "https://en.wikipedia.org/wiki/1962_24_Hours_of_Le_Mans",
+   "title": "Brazil Win in Chile",
+   "body": "Brazil retain the World Cup in Santiago, with Garrincha the star after Pelé is injured.",
+   "wiki": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup",
    "image": null,
    "imageCredit": null,
-   "place": null,
+   "place": "santiago",
    "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
+   "threads": []
   },
   {
    "year": 1962,
@@ -17793,26 +16712,6 @@
    "place": "chandigarh",
    "people": [],
    "threads": []
-  },
-  {
-   "id": 84462,
-   "year": 1962,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Hailwood",
-   "body": "Mike Hailwood wins the 1962 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1962_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mike_Hailwood"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 1962,
@@ -18140,26 +17039,6 @@
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
-   "id": 84663,
-   "year": 1963,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Jones",
-   "body": "Parnelli Jones wins the 1963 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1963_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Parnelli_Jones"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1963,
    "month": 5,
    "day": 25,
@@ -18200,24 +17079,6 @@
    ],
    "threads": [],
    "aka": "triple crown monaco graham hill"
-  },
-  {
-   "id": 84263,
-   "year": 1963,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Ferrari wins",
-   "body": "Ludovico Scarfiotti and Lorenzo Bandini win the 1963 24 Hours of Le Mans for Ferrari.",
-   "wiki": "https://en.wikipedia.org/wiki/1963_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1963,
@@ -18283,26 +17144,6 @@
    ],
    "art": true,
    "imageFile": "Roy Lichtenstein (1967).jpg"
-  },
-  {
-   "id": 84463,
-   "year": 1963,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Hailwood",
-   "body": "Mike Hailwood wins the 1963 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1963_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mike_Hailwood"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 1963,
@@ -18543,6 +17384,23 @@
    ]
   },
   {
+   "id": 87043,
+   "year": 1964,
+   "month": 1,
+   "day": 29,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Innsbruck",
+   "body": "Innsbruck hosts the Winter Olympics; the army carves snow from mountains as winter is mild.",
+   "wiki": "https://en.wikipedia.org/wiki/1964_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "innsbruck",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1964,
    "month": 2,
    "day": 25,
@@ -18599,26 +17457,6 @@
    "imageCredit": null
   },
   {
-   "id": 84664,
-   "year": 1964,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Foyt",
-   "body": "A. J. Foyt wins the 1964 Indianapolis 500, the last win for a front-engined car.",
-   "wiki": "https://en.wikipedia.org/wiki/1964_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "A._J._Foyt"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1964,
    "month": 6,
    "day": 12,
@@ -18639,24 +17477,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84264,
-   "year": 1964,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Ferrari wins",
-   "body": "Jean Guichet and Nino Vaccarella win the 1964 24 Hours of Le Mans for Ferrari.",
-   "wiki": "https://en.wikipedia.org/wiki/1964_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "year": 1964,
@@ -18709,26 +17529,6 @@
    "imageCredit": null
   },
   {
-   "id": 84464,
-   "year": 1964,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Hailwood",
-   "body": "Mike Hailwood wins the 1964 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1964_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mike_Hailwood"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "year": 1964,
    "month": 7,
    "day": 2,
@@ -18768,6 +17568,25 @@
    "imageCredit": null
   },
   {
+   "id": 87030,
+   "year": 1964,
+   "month": 10,
+   "day": 10,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Tokyo Olympics",
+   "body": "Tokyo hosts the first Olympics in Asia, its opening lit by a runner born near Hiroshima on the day of the bomb. South Africa is barred.",
+   "wiki": "https://en.wikipedia.org/wiki/1964_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [],
+   "threads": [
+    87029
+   ]
+  },
+  {
    "id": 84064,
    "year": 1964,
    "month": 10,
@@ -18784,9 +17603,7 @@
    "people": [
     "John_Surtees"
    ],
-   "threads": [
-    84456
-   ],
+   "threads": [],
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
@@ -18987,24 +17804,6 @@
    "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
-   "id": 84265,
-   "year": 1965,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Ferrari wins",
-   "body": "Masten Gregory and Jochen Rindt win the 1965 24 Hours of Le Mans for Ferrari, Ferrari's last overall win for 58 years.",
-   "wiki": "https://en.wikipedia.org/wiki/1965_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 7113,
    "year": 1965,
    "month": 7,
@@ -19023,26 +17822,6 @@
    ],
    "threads": [],
    "art": true
-  },
-  {
-   "id": 84465,
-   "year": 1965,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Hailwood",
-   "body": "Mike Hailwood wins the 1965 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1965_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mike_Hailwood"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 85092,
@@ -19366,26 +18145,6 @@
    "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
-   "id": 84466,
-   "year": 1966,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Agostini",
-   "body": "Giacomo Agostini wins the 1966 500cc motorcycle world championship on a MV Agusta: the first of Giacomo Agostini's record eight premier-class titles.",
-   "wiki": "https://en.wikipedia.org/wiki/1966_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Giacomo_Agostini"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "year": 1966,
    "month": 7,
    "day": 2,
@@ -19562,24 +18321,21 @@
    "aka": "nobel prize laureate"
   },
   {
-   "id": 84667,
+   "id": 87086,
    "year": 1967,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
+   "month": 4,
+   "day": 19,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "Indy 500: Foyt",
-   "body": "A. J. Foyt wins the 1967 Indianapolis 500, his third win.",
-   "wiki": "https://en.wikipedia.org/wiki/1967_Indianapolis_500",
+   "title": "Kathrine Switzer's Run",
+   "body": "Kathrine Switzer runs the Boston Marathon with an official number; an official tries to drag her off the course.",
+   "wiki": "https://en.wikipedia.org/wiki/Kathrine_Switzer",
    "image": null,
    "imageCredit": null,
-   "place": null,
-   "people": [
-    "A._J._Foyt"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+   "place": "boston",
+   "people": [],
+   "threads": []
   },
   {
    "year": 1967,
@@ -19661,24 +18417,6 @@
    "imageCredit": null
   },
   {
-   "id": 84267,
-   "year": 1967,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Ford wins",
-   "body": "Dan Gurney and A. J. Foyt win the 1967 24 Hours of Le Mans for Ford, an all-American car and crew; Gurney sprayed the champagne on the podium, starting a tradition.",
-   "wiki": "https://en.wikipedia.org/wiki/1967_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "year": 1967,
    "month": 7,
    "day": 1,
@@ -19716,26 +18454,6 @@
    ],
    "threads": [],
    "art": true
-  },
-  {
-   "id": 84467,
-   "year": 1967,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Agostini",
-   "body": "Giacomo Agostini wins the 1967 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1967_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Giacomo_Agostini"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 85093,
@@ -19922,6 +18640,23 @@
    "imageCredit": null
   },
   {
+   "id": 87044,
+   "year": 1968,
+   "month": 2,
+   "day": 6,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Grenoble",
+   "body": "Jean-Claude Killy wins all three alpine skiing golds at home in France.",
+   "wiki": "https://en.wikipedia.org/wiki/1968_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "grenoble",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1968,
    "month": 3,
    "day": 16,
@@ -20022,26 +18757,6 @@
    "imageCredit": null
   },
   {
-   "id": 84668,
-   "year": 1968,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Unser",
-   "body": "Bobby Unser wins the 1968 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1968_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Bobby_Unser"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "year": 1968,
    "month": 6,
    "day": 28,
@@ -20099,26 +18814,6 @@
    "imageCredit": null
   },
   {
-   "id": 84468,
-   "year": 1968,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Agostini",
-   "body": "Giacomo Agostini wins the 1968 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1968_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Giacomo_Agostini"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "id": 85094,
    "year": 1968,
    "month": 7,
@@ -20160,22 +18855,23 @@
    "imageCredit": null
   },
   {
-   "id": 84268,
+   "id": 87087,
    "year": 1968,
    "month": 9,
-   "day": 15,
-   "precision": "month",
+   "day": 9,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "Le Mans: Ford wins",
-   "body": "Pedro Rodríguez and Lucien Bianchi win the 1968 24 Hours of Le Mans for Ford, run in September after the May 1968 unrest in France.",
-   "wiki": "https://en.wikipedia.org/wiki/1968_24_Hours_of_Le_Mans",
+   "title": "Arthur Ashe Wins the US Open",
+   "body": "Arthur Ashe wins the first US Open of the professional era, the first Black man to win a Grand Slam singles title.",
+   "wiki": "https://en.wikipedia.org/wiki/Arthur_Ashe",
    "image": null,
    "imageCredit": null,
-   "place": null,
+   "place": "nyc",
    "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
+   "threads": [
+    87085
+   ]
   },
   {
    "year": 1968,
@@ -20233,6 +18929,23 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 87031,
+   "year": 1968,
+   "month": 10,
+   "day": 18,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Beamon's Leap",
+   "body": "At Mexico City, Bob Beamon long-jumps 8.90 m, beating the world record by 55 cm. It stands for 23 years.",
+   "wiki": "https://en.wikipedia.org/wiki/Bob_Beamon",
+   "image": null,
+   "imageCredit": null,
+   "place": "mexicocity",
+   "people": [],
+   "threads": []
   },
   {
    "id": 84068,
@@ -20400,24 +19113,6 @@
    "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
-   "id": 84269,
-   "year": 1969,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Ford wins",
-   "body": "Jacky Ickx and Jackie Oliver win the 1969 24 Hours of Le Mans for Ford, by about 100 metres after 24 hours; Ickx had walked to his car at the start in protest at the running start.",
-   "wiki": "https://en.wikipedia.org/wiki/1969_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "year": 1969,
    "month": 6,
    "day": 28,
@@ -20454,26 +19149,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84469,
-   "year": 1969,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Agostini",
-   "body": "Giacomo Agostini wins the 1969 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1969_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Giacomo_Agostini"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "year": 1969,
@@ -20921,24 +19596,24 @@
    ]
   },
   {
-   "id": 84670,
+   "id": 87088,
    "year": 1970,
    "month": 5,
    "day": 15,
-   "precision": "month",
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "Indy 500: Unser",
-   "body": "Al Unser wins the 1970 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1970_Indianapolis_500",
+   "title": "South Africa Expelled from the Olympics",
+   "body": "The IOC expels South Africa over apartheid in sport. Most international sport has already cut ties.",
+   "wiki": "https://en.wikipedia.org/wiki/South_Africa_at_the_Olympics",
    "image": null,
    "imageCredit": null,
-   "place": null,
-   "people": [
-    "Al_Unser"
+   "place": "amsterdam",
+   "people": [],
+   "threads": [
+    87030
    ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
+   "aka": "apartheid sport boycott"
   },
   {
    "id": 3001,
@@ -21021,26 +19696,6 @@
     "Pelé"
    ],
    "threads": []
-  },
-  {
-   "id": 84470,
-   "year": 1970,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Agostini",
-   "body": "Giacomo Agostini wins the 1970 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1970_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Giacomo_Agostini"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 2011,
@@ -21405,64 +20060,6 @@
    "threads": []
   },
   {
-   "id": 84671,
-   "year": 1971,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Unser",
-   "body": "Al Unser wins the 1971 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1971_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Al_Unser"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84271,
-   "year": 1971,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Helmut Marko and Gijs van Lennep win the 1971 24 Hours of Le Mans for Porsche.",
-   "wiki": "https://en.wikipedia.org/wiki/1971_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
-   "id": 84471,
-   "year": 1971,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Agostini",
-   "body": "Giacomo Agostini wins the 1971 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1971_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Giacomo_Agostini"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "id": 2022,
    "year": 1971,
    "month": 7,
@@ -21822,6 +20419,23 @@
    "threads": []
   },
   {
+   "id": 87045,
+   "year": 1972,
+   "month": 2,
+   "day": 3,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Sapporo",
+   "body": "Sapporo hosts the first Winter Olympics outside Europe and North America.",
+   "wiki": "https://en.wikipedia.org/wiki/1972_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "sapporo",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 2032,
    "year": 1972,
    "month": 2,
@@ -21883,26 +20497,6 @@
     "Al_Pacino"
    ],
    "threads": []
-  },
-  {
-   "id": 84672,
-   "year": 1972,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Donohue",
-   "body": "Mark Donohue wins the 1972 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1972_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mark_Donohue"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
   },
   {
    "id": 2034,
@@ -22082,6 +20676,26 @@
    ]
   },
   {
+   "id": 87089,
+   "year": 1972,
+   "month": 6,
+   "day": 23,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Title IX",
+   "body": "A US law bans sex discrimination in education programmes that get federal money, transforming women's sport in schools and colleges.",
+   "wiki": "https://en.wikipedia.org/wiki/Title_IX",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    87086
+   ],
+   "aka": "title nine women sport"
+  },
+  {
    "id": 3100,
    "year": 1972,
    "month": 7,
@@ -22107,24 +20721,21 @@
    ]
   },
   {
-   "id": 84472,
+   "id": 87032,
    "year": 1972,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
+   "month": 8,
+   "day": 26,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "500cc champion: Agostini",
-   "body": "Giacomo Agostini wins the 1972 500cc motorcycle world championship on a MV Agusta: Agostini's seventh in a row.",
-   "wiki": "https://en.wikipedia.org/wiki/1972_Grand_Prix_motorcycle_racing_season",
+   "title": "The Munich Olympics",
+   "body": "West Germany hosts the Olympics, which are overshadowed by the murder of 11 Israeli team members. Mark Spitz wins seven golds.",
+   "wiki": "https://en.wikipedia.org/wiki/1972_Summer_Olympics",
    "image": null,
    "imageCredit": null,
-   "place": null,
-   "people": [
-    "Giacomo_Agostini"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+   "place": "munich",
+   "people": [],
+   "threads": []
   },
   {
    "id": 2039,
@@ -22513,24 +21124,6 @@
    "people": []
   },
   {
-   "id": 84673,
-   "year": 1973,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Johncock",
-   "body": "Gordon Johncock wins the 1973 Indianapolis 500, cut short by rain after a race of fatal crashes.",
-   "wiki": "https://en.wikipedia.org/wiki/1973_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 2053,
    "year": 1973,
    "month": 6,
@@ -22545,24 +21138,6 @@
    "place": "nyc",
    "people": [],
    "threads": []
-  },
-  {
-   "id": 84273,
-   "year": 1973,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Matra wins",
-   "body": "Henri Pescarolo and Gérard Larrousse win the 1973 24 Hours of Le Mans for Matra.",
-   "wiki": "https://en.wikipedia.org/wiki/1973_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 3102,
@@ -22586,26 +21161,6 @@
    "threads": [
     2057
    ]
-  },
-  {
-   "id": 84473,
-   "year": 1973,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Read",
-   "body": "Phil Read wins the 1973 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1973_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Phil_Read"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 2054,
@@ -22677,6 +21232,25 @@
    ],
    "threads": [],
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
+  },
+  {
+   "id": 87090,
+   "year": 1973,
+   "month": 9,
+   "day": 20,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Battle of the Sexes",
+   "body": "Billie Jean King beats Bobby Riggs in front of some 90 million TV viewers.",
+   "wiki": "https://en.wikipedia.org/wiki/Battle_of_the_Sexes_(tennis)",
+   "image": null,
+   "imageCredit": null,
+   "place": "houston",
+   "people": [],
+   "threads": [
+    87089
+   ]
   },
   {
    "id": 2056,
@@ -23106,24 +21680,6 @@
    ]
   },
   {
-   "id": 84674,
-   "year": 1974,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Rutherford",
-   "body": "Johnny Rutherford wins the 1974 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1974_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 2063,
    "year": 1974,
    "month": 5,
@@ -23140,24 +21696,6 @@
     "Indira_Gandhi"
    ],
    "threads": []
-  },
-  {
-   "id": 84274,
-   "year": 1974,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Matra wins",
-   "body": "Henri Pescarolo and Gérard Larrousse win the 1974 24 Hours of Le Mans for Matra.",
-   "wiki": "https://en.wikipedia.org/wiki/1974_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 3004,
@@ -23227,26 +21765,6 @@
    "threads": [
     2051
    ]
-  },
-  {
-   "id": 84474,
-   "year": 1974,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Read",
-   "body": "Phil Read wins the 1974 500cc motorcycle world championship on a MV Agusta.",
-   "wiki": "https://en.wikipedia.org/wiki/1974_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Phil_Read"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 86010,
@@ -23686,44 +22204,6 @@
    "threads": []
   },
   {
-   "id": 84675,
-   "year": 1975,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Unser",
-   "body": "Bobby Unser wins the 1975 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1975_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Bobby_Unser"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84275,
-   "year": 1975,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Mirage wins",
-   "body": "Jacky Ickx and Derek Bell win the 1975 24 Hours of Le Mans for Mirage.",
-   "wiki": "https://en.wikipedia.org/wiki/1975_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 86011,
    "year": 1975,
    "month": 6,
@@ -23758,6 +22238,23 @@
    "people": [
     "Steven_Spielberg"
    ],
+   "threads": []
+  },
+  {
+   "id": 87069,
+   "year": 1975,
+   "month": 6,
+   "day": 21,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The First Cricket World Cup",
+   "body": "The West Indies, led by Clive Lloyd, beat Australia at Lord's.",
+   "wiki": "https://en.wikipedia.org/wiki/1975_Cricket_World_Cup",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
    "threads": []
   },
   {
@@ -24174,6 +22671,42 @@
    "threads": []
   },
   {
+   "id": 87046,
+   "year": 1976,
+   "month": 2,
+   "day": 4,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Innsbruck Again",
+   "body": "Innsbruck steps in after Denver voters reject hosting the Games over costs.",
+   "wiki": "https://en.wikipedia.org/wiki/1976_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "innsbruck",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 87059,
+   "year": 1976,
+   "month": 2,
+   "day": 21,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The First Winter Paralympics",
+   "body": "The first Winter Paralympics are held at Örnsköldsvik in Sweden.",
+   "wiki": "https://en.wikipedia.org/wiki/1976_Winter_Paralympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "ornskoldsvik",
+   "people": [],
+   "threads": [
+    87058
+   ]
+  },
+  {
    "id": 2085,
    "year": 1976,
    "month": 3,
@@ -24245,42 +22778,6 @@
     "Joey_Ramone"
    ],
    "threads": []
-  },
-  {
-   "id": 84676,
-   "year": 1976,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Rutherford",
-   "body": "Johnny Rutherford wins the 1976 Indianapolis 500, the shortest race, stopped by rain after 102 laps.",
-   "wiki": "https://en.wikipedia.org/wiki/1976_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84276,
-   "year": 1976,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Jacky Ickx and Gijs van Lennep win the 1976 24 Hours of Le Mans for Porsche, the first turbocharged winner.",
-   "wiki": "https://en.wikipedia.org/wiki/1976_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 2088,
@@ -24362,26 +22859,6 @@
    "threads": []
   },
   {
-   "id": 84476,
-   "year": 1976,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Sheene",
-   "body": "Barry Sheene wins the 1976 500cc motorcycle world championship on a Suzuki: Barry Sheene becomes a household name in Britain.",
-   "wiki": "https://en.wikipedia.org/wiki/1976_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Barry_Sheene"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "id": 2089,
    "year": 1976,
    "month": 7,
@@ -24419,6 +22896,26 @@
     "Idi_Amin"
    ],
    "threads": []
+  },
+  {
+   "id": 87033,
+   "year": 1976,
+   "month": 7,
+   "day": 17,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The African Boycott",
+   "body": "Most African countries boycott the Montreal Olympics because New Zealand's rugby team had toured apartheid South Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/1976_Summer_Olympics_boycott",
+   "image": null,
+   "imageCredit": null,
+   "place": "montreal",
+   "people": [],
+   "threads": [
+    87032,
+    87088
+   ]
   },
   {
    "id": 2091,
@@ -24870,22 +23367,23 @@
    "threads": []
   },
   {
-   "id": 84277,
+   "id": 87091,
    "year": 1977,
    "month": 6,
    "day": 15,
    "precision": "month",
    "domain": "sport",
    "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Jacky Ickx, Jürgen Barth and Hurley Haywood win the 1977 24 Hours of Le Mans for Porsche.",
-   "wiki": "https://en.wikipedia.org/wiki/1977_24_Hours_of_Le_Mans",
+   "title": "The Gleneagles Agreement",
+   "body": "Commonwealth leaders agree to discourage sporting contact with apartheid South Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/Gleneagles_Agreement",
    "image": null,
    "imageCredit": null,
-   "place": null,
+   "place": "gleneagles",
    "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
+   "threads": [
+    87033
+   ]
   },
   {
    "id": 86014,
@@ -24931,26 +23429,6 @@
     2074,
     3009
    ]
-  },
-  {
-   "id": 84477,
-   "year": 1977,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Sheene",
-   "body": "Barry Sheene wins the 1977 500cc motorcycle world championship on a Suzuki.",
-   "wiki": "https://en.wikipedia.org/wiki/1977_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Barry_Sheene"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 2102,
@@ -25392,44 +23870,6 @@
    "threads": []
   },
   {
-   "id": 84678,
-   "year": 1978,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Unser",
-   "body": "Al Unser wins the 1978 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1978_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Al_Unser"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84278,
-   "year": 1978,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Renault-Alpine wins",
-   "body": "Didier Pironi and Jean-Pierre Jaussaud win the 1978 24 Hours of Le Mans for Renault-Alpine.",
-   "wiki": "https://en.wikipedia.org/wiki/1978_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 2114,
    "year": 1978,
    "month": 6,
@@ -25541,26 +23981,6 @@
    "threads": [
     2066
    ]
-  },
-  {
-   "id": 84478,
-   "year": 1978,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Roberts",
-   "body": "Kenny Roberts wins the 1978 500cc motorcycle world championship on a Yamaha: Kenny Roberts, the first American champion.",
-   "wiki": "https://en.wikipedia.org/wiki/1978_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Kenny_Roberts"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 2116,
@@ -25980,26 +24400,6 @@
    "aka": "oil crisis 1979 energy crisis"
   },
   {
-   "id": 84679,
-   "year": 1979,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Mears",
-   "body": "Rick Mears wins the 1979 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1979_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Rick_Mears"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 2125,
    "year": 1979,
    "month": 5,
@@ -26038,22 +24438,23 @@
    ]
   },
   {
-   "id": 84279,
+   "id": 87070,
    "year": 1979,
    "month": 6,
-   "day": 15,
-   "precision": "month",
+   "day": 23,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Klaus Ludwig and the brothers Bill and Don Whittington win the 1979 24 Hours of Le Mans for Porsche.",
-   "wiki": "https://en.wikipedia.org/wiki/1979_24_Hours_of_Le_Mans",
+   "title": "West Indies Retain the Cup",
+   "body": "Viv Richards scores a century as the West Indies beat England.",
+   "wiki": "https://en.wikipedia.org/wiki/1979_Cricket_World_Cup",
    "image": null,
    "imageCredit": null,
-   "place": null,
+   "place": "london",
    "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
+   "threads": [
+    87069
+   ]
   },
   {
    "id": 2126,
@@ -26143,26 +24544,6 @@
     80091
    ],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84479,
-   "year": 1979,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Roberts",
-   "body": "Kenny Roberts wins the 1979 500cc motorcycle world championship on a Yamaha.",
-   "wiki": "https://en.wikipedia.org/wiki/1979_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Kenny_Roberts"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 2127,
@@ -26689,24 +25070,6 @@
    ]
   },
   {
-   "id": 84680,
-   "year": 1980,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Rutherford",
-   "body": "Johnny Rutherford wins the 1980 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1980_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 1009,
    "year": 1980,
    "month": 5,
@@ -26816,24 +25179,6 @@
    "people": []
   },
   {
-   "id": 84280,
-   "year": 1980,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Rondeau wins",
-   "body": "Jean Rondeau and Jean-Pierre Jaussaud win the 1980 24 Hours of Le Mans for Rondeau, the only time a driver has won in a car bearing his own name.",
-   "wiki": "https://en.wikipedia.org/wiki/1980_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 3111,
    "year": 1980,
    "month": 7,
@@ -26877,26 +25222,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84480,
-   "year": 1980,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Roberts",
-   "body": "Kenny Roberts wins the 1980 500cc motorcycle world championship on a Yamaha.",
-   "wiki": "https://en.wikipedia.org/wiki/1980_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Kenny_Roberts"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 1014,
@@ -27443,26 +25768,6 @@
    "threads": []
   },
   {
-   "id": 84681,
-   "year": 1981,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Unser",
-   "body": "Bobby Unser wins the 1981 Indianapolis 500, his third win, confirmed months later after a disputed penalty.",
-   "wiki": "https://en.wikipedia.org/wiki/1981_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Bobby_Unser"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 1031,
    "year": 1981,
    "month": 6,
@@ -27517,24 +25822,6 @@
     "George_Lucas"
    ],
    "threads": []
-  },
-  {
-   "id": 84281,
-   "year": 1981,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Jacky Ickx and Derek Bell win the 1981 24 Hours of Le Mans for Porsche.",
-   "wiki": "https://en.wikipedia.org/wiki/1981_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 1034,
@@ -27622,26 +25909,6 @@
    "aka": "pritzker architecture prize award"
   },
   {
-   "id": 84481,
-   "year": 1981,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Lucchinelli",
-   "body": "Marco Lucchinelli wins the 1981 500cc motorcycle world championship on a Suzuki.",
-   "wiki": "https://en.wikipedia.org/wiki/1981_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Marco_Lucchinelli"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "id": 1035,
    "year": 1981,
    "month": 7,
@@ -27701,6 +25968,25 @@
     "Bob_Willis"
    ],
    "threads": []
+  },
+  {
+   "id": 87092,
+   "year": 1981,
+   "month": 7,
+   "day": 25,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Springbok Tour Protests",
+   "body": "Protesters invade the pitch at Hamilton and the Springboks' match is cancelled; the tour divides New Zealand.",
+   "wiki": "https://en.wikipedia.org/wiki/1981_South_Africa_rugby_union_tour_of_New_Zealand",
+   "image": null,
+   "imageCredit": null,
+   "place": "hamilton_nz",
+   "people": [],
+   "threads": [
+    87091
+   ]
   },
   {
    "id": 1037,
@@ -28146,24 +26432,6 @@
    "aka": "motor racing motorsport"
   },
   {
-   "id": 84682,
-   "year": 1982,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Johncock",
-   "body": "Gordon Johncock wins the 1982 Indianapolis 500, by 0.16 seconds from Rick Mears.",
-   "wiki": "https://en.wikipedia.org/wiki/1982_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 1049,
    "year": 1982,
    "month": 5,
@@ -28239,24 +26507,6 @@
     "Margaret_Thatcher",
     "Leopoldo_Galtieri"
    ]
-  },
-  {
-   "id": 84282,
-   "year": 1982,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Jacky Ickx and Derek Bell win the 1982 24 Hours of Le Mans for Porsche, Ickx's sixth win.",
-   "wiki": "https://en.wikipedia.org/wiki/1982_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 1053,
@@ -28411,26 +26661,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84482,
-   "year": 1982,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Uncini",
-   "body": "Franco Uncini wins the 1982 500cc motorcycle world championship on a Suzuki.",
-   "wiki": "https://en.wikipedia.org/wiki/1982_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Franco_Uncini"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 1055,
@@ -28954,24 +27184,6 @@
    "threads": []
   },
   {
-   "id": 84683,
-   "year": 1983,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Sneva",
-   "body": "Tom Sneva wins the 1983 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1983_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 1071,
    "year": 1983,
    "month": 5,
@@ -29068,24 +27280,6 @@
    "threads": []
   },
   {
-   "id": 84283,
-   "year": 1983,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Vern Schuppan, Hurley Haywood and Al Holbert win the 1983 24 Hours of Le Mans for Porsche.",
-   "wiki": "https://en.wikipedia.org/wiki/1983_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 1076,
    "year": 1983,
    "month": 6,
@@ -29102,6 +27296,25 @@
     "Sally_Ride"
    ],
    "threads": []
+  },
+  {
+   "id": 87071,
+   "year": 1983,
+   "month": 6,
+   "day": 25,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "India's Shock Win",
+   "body": "Kapil Dev's India beat the mighty West Indies at Lord's, transforming cricket in India.",
+   "wiki": "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    87070
+   ]
   },
   {
    "id": 3017,
@@ -29186,26 +27399,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84483,
-   "year": 1983,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Spencer",
-   "body": "Freddie Spencer wins the 1983 500cc motorcycle world championship on a Honda: after a season-long duel between Freddie Spencer and Kenny Roberts.",
-   "wiki": "https://en.wikipedia.org/wiki/1983_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Freddie_Spencer"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 1077,
@@ -29768,26 +27961,6 @@
    ]
   },
   {
-   "id": 84684,
-   "year": 1984,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Mears",
-   "body": "Rick Mears wins the 1984 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1984_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Rick_Mears"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 108,
    "year": 1984,
    "month": 6,
@@ -29843,24 +28016,6 @@
    "threads": []
   },
   {
-   "id": 84284,
-   "year": 1984,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Henri Pescarolo and Klaus Ludwig win the 1984 24 Hours of Le Mans for Porsche, Pescarolo's fourth win.",
-   "wiki": "https://en.wikipedia.org/wiki/1984_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 3116,
    "year": 1984,
    "month": 7,
@@ -29904,26 +28059,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84484,
-   "year": 1984,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Lawson",
-   "body": "Eddie Lawson wins the 1984 500cc motorcycle world championship on a Yamaha.",
-   "wiki": "https://en.wikipedia.org/wiki/1984_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Eddie_Lawson"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 85099,
@@ -30522,26 +28657,6 @@
    "threads": []
   },
   {
-   "id": 84685,
-   "year": 1985,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Sullivan",
-   "body": "Danny Sullivan wins the 1985 Indianapolis 500, after spinning in front of Mario Andretti while passing him for the lead.",
-   "wiki": "https://en.wikipedia.org/wiki/1985_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Danny_Sullivan"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 10,
    "year": 1985,
    "month": 5,
@@ -30635,24 +28750,6 @@
    "threads": [
     2134
    ]
-  },
-  {
-   "id": 84285,
-   "year": 1985,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Klaus Ludwig, Paolo Barilla and “John Winter” win the 1985 24 Hours of Le Mans for Porsche.",
-   "wiki": "https://en.wikipedia.org/wiki/1985_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 26,
@@ -30844,26 +28941,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84485,
-   "year": 1985,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Spencer",
-   "body": "Freddie Spencer wins the 1985 500cc motorcycle world championship on a Honda.",
-   "wiki": "https://en.wikipedia.org/wiki/1985_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Freddie_Spencer"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 14,
@@ -31583,44 +29660,6 @@
    "threads": []
   },
   {
-   "id": 84686,
-   "year": 1986,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Rahal",
-   "body": "Bobby Rahal wins the 1986 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1986_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Bobby_Rahal"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84286,
-   "year": 1986,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Derek Bell, Hans-Joachim Stuck and Al Holbert win the 1986 24 Hours of Le Mans for Porsche.",
-   "wiki": "https://en.wikipedia.org/wiki/1986_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 210,
    "year": 1986,
    "month": 6,
@@ -31741,26 +29780,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84486,
-   "year": 1986,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Lawson",
-   "body": "Eddie Lawson wins the 1986 500cc motorcycle world championship on a Yamaha.",
-   "wiki": "https://en.wikipedia.org/wiki/1986_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Eddie_Lawson"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 86019,
@@ -32457,24 +30476,6 @@
    ]
   },
   {
-   "id": 84287,
-   "year": 1987,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Derek Bell, Hans-Joachim Stuck and Al Holbert win the 1987 24 Hours of Le Mans for Porsche, Bell's fifth win.",
-   "wiki": "https://en.wikipedia.org/wiki/1987_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 1097,
    "year": 1987,
    "month": 6,
@@ -32633,26 +30634,6 @@
     5166
    ],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84487,
-   "year": 1987,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Gardner",
-   "body": "Wayne Gardner wins the 1987 500cc motorcycle world championship on a Honda.",
-   "wiki": "https://en.wikipedia.org/wiki/1987_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Wayne_Gardner"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 1098,
@@ -32908,6 +30889,23 @@
    "threads": []
   },
   {
+   "id": 87072,
+   "year": 1987,
+   "month": 11,
+   "day": 8,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Australia Win in Kolkata",
+   "body": "Australia win the first World Cup held outside England.",
+   "wiki": "https://en.wikipedia.org/wiki/1987_Cricket_World_Cup",
+   "image": null,
+   "imageCredit": null,
+   "place": "kolkata",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 3036,
    "year": 1987,
    "month": 11,
@@ -33115,6 +31113,23 @@
    "threads": []
   },
   {
+   "id": 87047,
+   "year": 1988,
+   "month": 2,
+   "day": 13,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Calgary",
+   "body": "Calgary's Games are remembered for the Jamaican bobsleigh team and Eddie 'the Eagle' Edwards.",
+   "wiki": "https://en.wikipedia.org/wiki/1988_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "calgary",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 1110,
    "year": 1988,
    "month": 3,
@@ -33190,26 +31205,6 @@
    ]
   },
   {
-   "id": 84688,
-   "year": 1988,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Mears",
-   "body": "Rick Mears wins the 1988 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1988_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Rick_Mears"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 85101,
    "year": 1988,
    "month": 5,
@@ -33261,24 +31256,6 @@
      "url": "https://www.aamarchives.org/archive/history/1980s/mda40-nelson-mandela-70th-birthday-tribute-programme.html"
     }
    ]
-  },
-  {
-   "id": 84288,
-   "year": 1988,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Jaguar wins",
-   "body": "Jan Lammers, Johnny Dumfries and Andy Wallace win the 1988 24 Hours of Le Mans for Jaguar.",
-   "wiki": "https://en.wikipedia.org/wiki/1988_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 1115,
@@ -33390,26 +31367,6 @@
     5339
    ],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84488,
-   "year": 1988,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Lawson",
-   "body": "Eddie Lawson wins the 1988 500cc motorcycle world championship on a Yamaha.",
-   "wiki": "https://en.wikipedia.org/wiki/1988_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Eddie_Lawson"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 1116,
@@ -33593,6 +31550,25 @@
    ],
    "threads": [],
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
+  },
+  {
+   "id": 87060,
+   "year": 1988,
+   "month": 10,
+   "day": 15,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Seoul Paralympics",
+   "body": "At Seoul, the Paralympics use the same venues as the Olympics for the first time.",
+   "wiki": "https://en.wikipedia.org/wiki/1988_Summer_Paralympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "seoul",
+   "people": [],
+   "threads": [
+    87059
+   ]
   },
   {
    "id": 1124,
@@ -34069,26 +32045,6 @@
    "threads": []
   },
   {
-   "id": 84689,
-   "year": 1989,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Fittipaldi",
-   "body": "Emerson Fittipaldi wins the 1989 Indianapolis 500, the first Brazilian winner.",
-   "wiki": "https://en.wikipedia.org/wiki/1989_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Emerson_Fittipaldi"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 3039,
    "year": 1989,
    "month": 5,
@@ -34195,24 +32151,6 @@
    "threads": []
   },
   {
-   "id": 84289,
-   "year": 1989,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Sauber-Mercedes wins",
-   "body": "Jochen Mass, Manuel Reuter and Stanley Dickens win the 1989 24 Hours of Le Mans for Sauber-Mercedes.",
-   "wiki": "https://en.wikipedia.org/wiki/1989_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 1143,
    "year": 1989,
    "month": 6,
@@ -34273,26 +32211,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84489,
-   "year": 1989,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Lawson",
-   "body": "Eddie Lawson wins the 1989 500cc motorcycle world championship on a Honda.",
-   "wiki": "https://en.wikipedia.org/wiki/1989_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Eddie_Lawson"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 85102,
@@ -34846,42 +32764,6 @@
    "threads": []
   },
   {
-   "id": 84690,
-   "year": 1990,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Luyendyk",
-   "body": "Arie Luyendyk wins the 1990 Indianapolis 500, at a record average speed.",
-   "wiki": "https://en.wikipedia.org/wiki/1990_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84290,
-   "year": 1990,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Jaguar wins",
-   "body": "John Nielsen, Price Cobb and Martin Brundle win the 1990 24 Hours of Le Mans for Jaguar, the first race with chicanes breaking up the long Mulsanne Straight.",
-   "wiki": "https://en.wikipedia.org/wiki/1990_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 3043,
    "year": 1990,
    "month": 7,
@@ -34952,26 +32834,6 @@
    "aka": "pritzker architecture prize award"
   },
   {
-   "id": 84490,
-   "year": 1990,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Rainey",
-   "body": "Wayne Rainey wins the 1990 500cc motorcycle world championship on a Yamaha.",
-   "wiki": "https://en.wikipedia.org/wiki/1990_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Wayne_Rainey"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "id": 2142,
    "year": 1990,
    "month": 7,
@@ -34989,6 +32851,25 @@
    "place": "turin",
    "people": [
     "Paul_Gascoigne"
+   ]
+  },
+  {
+   "id": 87005,
+   "year": 1990,
+   "month": 7,
+   "day": 8,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "West Germany Win in Rome",
+   "body": "West Germany beat Argentina 1–0 in Rome, months before German reunification.",
+   "wiki": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+   "image": null,
+   "imageCredit": null,
+   "place": "rome",
+   "people": [],
+   "threads": [
+    87003
    ]
   },
   {
@@ -35571,26 +33452,6 @@
    "aka": "pritzker architecture prize award"
   },
   {
-   "id": 84491,
-   "year": 1991,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Rainey",
-   "body": "Wayne Rainey wins the 1991 500cc motorcycle world championship on a Yamaha.",
-   "wiki": "https://en.wikipedia.org/wiki/1991_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Wayne_Rainey"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "id": 2151,
    "year": 1991,
    "month": 7,
@@ -35608,6 +33469,25 @@
     "Arnold_Schwarzenegger"
    ],
    "threads": []
+  },
+  {
+   "id": 87093,
+   "year": 1991,
+   "month": 7,
+   "day": 9,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "South Africa Back in the Olympics",
+   "body": "The IOC readmits South Africa; the next day cricket's ICC does the same.",
+   "wiki": "https://en.wikipedia.org/wiki/South_Africa_at_the_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "lausanne",
+   "people": [],
+   "threads": [
+    87092
+   ]
   },
   {
    "id": 2152,
@@ -35748,6 +33628,23 @@
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
   },
   {
+   "id": 87062,
+   "year": 1991,
+   "month": 11,
+   "day": 2,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Australia Win the Rugby World Cup",
+   "body": "Australia beat England at Twickenham.",
+   "wiki": "https://en.wikipedia.org/wiki/1991_Rugby_World_Cup",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 2157,
    "year": 1991,
    "month": 11,
@@ -35766,6 +33663,26 @@
    "people": [
     "Freddie_Mercury"
    ]
+  },
+  {
+   "id": 87010,
+   "year": 1991,
+   "month": 11,
+   "day": 30,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The First Women's World Cup",
+   "body": "The United States win the first FIFA Women's World Cup, held in China.",
+   "wiki": "https://en.wikipedia.org/wiki/1991_FIFA_Women's_World_Cup",
+   "image": null,
+   "imageCredit": null,
+   "place": "guangzhou",
+   "people": [],
+   "threads": [
+    87084
+   ],
+   "aka": "womens world cup football soccer"
   },
   {
    "id": 82091,
@@ -35971,6 +33888,23 @@
    ]
   },
   {
+   "id": 87048,
+   "year": 1992,
+   "month": 2,
+   "day": 8,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Albertville",
+   "body": "Albertville is the last Winter Games held in the same year as the Summer Games.",
+   "wiki": "https://en.wikipedia.org/wiki/1992_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "albertville",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 84829,
    "year": 1992,
    "month": 3,
@@ -36012,6 +33946,23 @@
    "people": [
     "F._W._de_Klerk"
    ]
+  },
+  {
+   "id": 87073,
+   "year": 1992,
+   "month": 3,
+   "day": 25,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Imran Khan's Cornered Tigers",
+   "body": "Pakistan, led by Imran Khan, win the World Cup in Melbourne, the first in coloured clothes with a white ball.",
+   "wiki": "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup",
+   "image": null,
+   "imageCredit": null,
+   "place": "melbourne",
+   "people": [],
+   "threads": []
   },
   {
    "id": 2161,
@@ -36091,26 +34042,6 @@
    ]
   },
   {
-   "id": 84692,
-   "year": 1992,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Unser Jr.",
-   "body": "Al Unser Jr. wins the 1992 Indianapolis 500, by 0.043 seconds, then the closest finish.",
-   "wiki": "https://en.wikipedia.org/wiki/1992_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Al_Unser_Jr."
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 2163,
    "year": 1992,
    "month": 6,
@@ -36148,24 +34079,6 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
-  },
-  {
-   "id": 84292,
-   "year": 1992,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Peugeot wins",
-   "body": "Derek Warwick, Yannick Dalmas and Mark Blundell win the 1992 24 Hours of Le Mans for Peugeot.",
-   "wiki": "https://en.wikipedia.org/wiki/1992_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 2164,
@@ -36206,26 +34119,6 @@
    "aka": "pritzker architecture prize award"
   },
   {
-   "id": 84492,
-   "year": 1992,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Rainey",
-   "body": "Wayne Rainey wins the 1992 500cc motorcycle world championship on a Yamaha: Wayne Rainey's third title in a row; a crash the following year left him paralysed.",
-   "wiki": "https://en.wikipedia.org/wiki/1992_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Wayne_Rainey"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "id": 2165,
    "year": 1992,
    "month": 7,
@@ -36242,6 +34135,25 @@
     "Michael_Jordan"
    ],
    "threads": []
+  },
+  {
+   "id": 87094,
+   "year": 1992,
+   "month": 8,
+   "day": 7,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "South Africa Returns at Barcelona",
+   "body": "South Africa competes at the Olympics for the first time since 1960. After the 10,000 m final, Elana Meyer and Derartu Tulu run a lap of honour together.",
+   "wiki": "https://en.wikipedia.org/wiki/Elana_Meyer",
+   "image": null,
+   "imageCredit": null,
+   "place": "barcelona",
+   "people": [],
+   "threads": [
+    87093
+   ]
   },
   {
    "id": 2166,
@@ -36642,26 +34554,6 @@
    ]
   },
   {
-   "id": 84693,
-   "year": 1993,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Fittipaldi",
-   "body": "Emerson Fittipaldi wins the 1993 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1993_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Emerson_Fittipaldi"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 2176,
    "year": 1993,
    "month": 6,
@@ -36678,24 +34570,6 @@
     "Steven_Spielberg"
    ],
    "threads": []
-  },
-  {
-   "id": 84293,
-   "year": 1993,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Peugeot wins",
-   "body": "Geoff Brabham, Christophe Bouchut and Éric Hélary win the 1993 24 Hours of Le Mans for Peugeot.",
-   "wiki": "https://en.wikipedia.org/wiki/1993_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 3053,
@@ -36766,26 +34640,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84493,
-   "year": 1993,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Schwantz",
-   "body": "Kevin Schwantz wins the 1993 500cc motorcycle world championship on a Suzuki.",
-   "wiki": "https://en.wikipedia.org/wiki/1993_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Kevin_Schwantz"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 2177,
@@ -37090,6 +34944,25 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 87049,
+   "year": 1994,
+   "month": 2,
+   "day": 12,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Lillehammer",
+   "body": "Lillehammer, in Norway, hosts the Winter Olympics just two years after Albertville.",
+   "wiki": "https://en.wikipedia.org/wiki/1994_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "lillehammer",
+   "people": [],
+   "threads": [
+    87048
+   ]
+  },
+  {
    "id": 3054,
    "year": 1994,
    "month": 2,
@@ -37293,26 +35166,6 @@
    ]
   },
   {
-   "id": 84694,
-   "year": 1994,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Unser Jr.",
-   "body": "Al Unser Jr. wins the 1994 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1994_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Al_Unser_Jr."
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 84830,
    "year": 1994,
    "month": 5,
@@ -37331,24 +35184,6 @@
     2186
    ],
    "aka": "motor racing motorsport"
-  },
-  {
-   "id": 84294,
-   "year": 1994,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Dauer-Porsche wins",
-   "body": "Yannick Dalmas, Hurley Haywood and Mauro Baldi win the 1994 24 Hours of Le Mans for Dauer-Porsche.",
-   "wiki": "https://en.wikipedia.org/wiki/1994_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 3055,
@@ -37461,26 +35296,6 @@
    "aka": "pritzker architecture prize award"
   },
   {
-   "id": 84494,
-   "year": 1994,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Doohan",
-   "body": "Mick Doohan wins the 1994 500cc motorcycle world championship on a Honda.",
-   "wiki": "https://en.wikipedia.org/wiki/1994_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mick_Doohan"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
-  },
-  {
    "id": 2189,
    "year": 1994,
    "month": 7,
@@ -37499,6 +35314,25 @@
     "David_H._Levy"
    ],
    "threads": []
+  },
+  {
+   "id": 87006,
+   "year": 1994,
+   "month": 7,
+   "day": 17,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Brazil Win on Penalties",
+   "body": "Brazil win the first World Cup final decided on penalties, after Roberto Baggio misses for Italy in Pasadena.",
+   "wiki": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup",
+   "image": null,
+   "imageCredit": null,
+   "place": "pasadena",
+   "people": [],
+   "threads": [
+    87004
+   ]
   },
   {
    "id": 2190,
@@ -37813,42 +35647,23 @@
    "threads": []
   },
   {
-   "id": 84695,
-   "year": 1995,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Villeneuve",
-   "body": "Jacques Villeneuve wins the 1995 Indianapolis 500, two years before his F1 title.",
-   "wiki": "https://en.wikipedia.org/wiki/1995_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Jacques_Villeneuve"
-   ],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84295,
+   "id": 87011,
    "year": 1995,
    "month": 6,
-   "day": 15,
-   "precision": "month",
+   "day": 18,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "Le Mans: McLaren wins",
-   "body": "Yannick Dalmas, JJ Lehto and Masanori Sekiya win the 1995 24 Hours of Le Mans for McLaren, a road-based McLaren F1, on its first attempt.",
-   "wiki": "https://en.wikipedia.org/wiki/1995_24_Hours_of_Le_Mans",
+   "title": "Norway Win the Women’s World Cup",
+   "body": "Norway beat Germany in Stockholm to win the second Women's World Cup.",
+   "wiki": "https://en.wikipedia.org/wiki/1995_FIFA_Women's_World_Cup",
    "image": null,
    "imageCredit": null,
-   "place": null,
+   "place": "stockholm",
    "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
+   "threads": [
+    87010
+   ]
   },
   {
    "id": 2197,
@@ -37913,26 +35728,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84495,
-   "year": 1995,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Doohan",
-   "body": "Mick Doohan wins the 1995 500cc motorcycle world championship on a Honda.",
-   "wiki": "https://en.wikipedia.org/wiki/1995_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mick_Doohan"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 2198,
@@ -38366,6 +36161,25 @@
    "threads": []
   },
   {
+   "id": 87074,
+   "year": 1996,
+   "month": 3,
+   "day": 17,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Sri Lanka Win the World Cup",
+   "body": "Sri Lanka beat Australia in Lahore.",
+   "wiki": "https://en.wikipedia.org/wiki/1996_Cricket_World_Cup",
+   "image": null,
+   "imageCredit": null,
+   "place": "lahore",
+   "people": [],
+   "threads": [
+    87073
+   ]
+  },
+  {
    "id": 85103,
    "year": 1996,
    "month": 3,
@@ -38439,42 +36253,6 @@
    "form": "musical"
   },
   {
-   "id": 84696,
-   "year": 1996,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Lazier",
-   "body": "Buddy Lazier wins the 1996 Indianapolis 500, in the first year of the split between two rival American series.",
-   "wiki": "https://en.wikipedia.org/wiki/1996_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84296,
-   "year": 1996,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: TWR-Porsche wins",
-   "body": "Manuel Reuter, Davy Jones and Alexander Wurz win the 1996 24 Hours of Le Mans for TWR-Porsche.",
-   "wiki": "https://en.wikipedia.org/wiki/1996_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 83296,
    "year": 1996,
    "month": 7,
@@ -38493,26 +36271,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84496,
-   "year": 1996,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Doohan",
-   "body": "Mick Doohan wins the 1996 500cc motorcycle world championship on a Honda.",
-   "wiki": "https://en.wikipedia.org/wiki/1996_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mick_Doohan"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 2211,
@@ -38568,6 +36326,23 @@
    "threads": [
     85100
    ]
+  },
+  {
+   "id": 87034,
+   "year": 1996,
+   "month": 7,
+   "day": 19,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "The Atlanta Olympics",
+   "body": "Muhammad Ali, shaking from Parkinson's disease, lights the flame at the centenary Games in Atlanta.",
+   "wiki": "https://en.wikipedia.org/wiki/1996_Summer_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "atlanta",
+   "people": [],
+   "threads": []
   },
   {
    "id": 2213,
@@ -38863,42 +36638,6 @@
    "threads": []
   },
   {
-   "id": 84697,
-   "year": 1997,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Luyendyk",
-   "body": "Arie Luyendyk wins the 1997 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1997_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84297,
-   "year": 1997,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: TWR-Porsche wins",
-   "body": "Michele Alboreto, Stefan Johansson and Tom Kristensen win the 1997 24 Hours of Le Mans for TWR-Porsche, the first of Tom Kristensen's record nine wins.",
-   "wiki": "https://en.wikipedia.org/wiki/1997_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 2221,
    "year": 1997,
    "month": 6,
@@ -39048,26 +36787,6 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84497,
-   "year": 1997,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Doohan",
-   "body": "Mick Doohan wins the 1997 500cc motorcycle world championship on a Honda.",
-   "wiki": "https://en.wikipedia.org/wiki/1997_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mick_Doohan"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 2224,
@@ -39384,6 +37103,23 @@
    "threads": []
   },
   {
+   "id": 87050,
+   "year": 1998,
+   "month": 2,
+   "day": 7,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Nagano",
+   "body": "Women's ice hockey and snowboarding debut at Nagano.",
+   "wiki": "https://en.wikipedia.org/wiki/1998_Winter_Olympics",
+   "image": null,
+   "imageCredit": null,
+   "place": "nagano",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 7117,
    "year": 1998,
    "month": 2,
@@ -39478,42 +37214,6 @@
     "John_Hume",
     "David_Trimble"
    ]
-  },
-  {
-   "id": 84698,
-   "year": 1998,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Cheever",
-   "body": "Eddie Cheever wins the 1998 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1998_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
-   "id": 84298,
-   "year": 1998,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: Porsche wins",
-   "body": "Allan McNish, Laurent Aïello and Stéphane Ortelli win the 1998 24 Hours of Le Mans for Porsche.",
-   "wiki": "https://en.wikipedia.org/wiki/1998_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
   },
   {
    "id": 3059,
@@ -39635,26 +37335,6 @@
     2098
    ],
    "aka": "pritzker architecture prize award"
-  },
-  {
-   "id": 84498,
-   "year": 1998,
-   "month": 7,
-   "day": 1,
-   "precision": "year",
-   "domain": "sport",
-   "position": "mid",
-   "title": "500cc champion: Doohan",
-   "body": "Mick Doohan wins the 1998 500cc motorcycle world championship on a Honda: Mick Doohan's fifth in a row.",
-   "wiki": "https://en.wikipedia.org/wiki/1998_Grand_Prix_motorcycle_racing_season",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [
-    "Mick_Doohan"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
   },
   {
    "id": 2234,
@@ -40091,24 +37771,6 @@
    "threads": []
   },
   {
-   "id": 84699,
-   "year": 1999,
-   "month": 5,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Indy 500: Bräck",
-   "body": "Kenny Bräck wins the 1999 Indianapolis 500.",
-   "wiki": "https://en.wikipedia.org/wiki/1999_Indianapolis_500",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "indy indianapolis 500 indycar motor racing motorsport"
-  },
-  {
    "id": 2249,
    "year": 1999,
    "month": 5,
@@ -40146,24 +37808,6 @@
    "threads": []
   },
   {
-   "id": 84299,
-   "year": 1999,
-   "month": 6,
-   "day": 15,
-   "precision": "month",
-   "domain": "sport",
-   "position": "mid",
-   "title": "Le Mans: BMW wins",
-   "body": "Pierluigi Martini, Joachim Winkelhock and Yannick Dalmas win the 1999 24 Hours of Le Mans for BMW.",
-   "wiki": "https://en.wikipedia.org/wiki/1999_24_Hours_of_Le_Mans",
-   "image": null,
-   "imageCredit": null,
-   "place": null,
-   "people": [],
-   "threads": [],
-   "aka": "le mans 24 hours endurance motor racing motorsport"
-  },
-  {
    "id": 2251,
    "year": 1999,
    "month": 6,
@@ -40180,6 +37824,23 @@
     "Thabo_Mbeki",
     "Nelson_Mandela"
    ],
+   "threads": []
+  },
+  {
+   "id": 87075,
+   "year": 1999,
+   "month": 6,
+   "day": 20,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Australia Win at Lord’s",
+   "body": "Australia begin a run of three straight World Cup titles.",
+   "wiki": "https://en.wikipedia.org/wiki/1999_Cricket_World_Cup",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
    "threads": []
   },
   {
@@ -40246,24 +37907,24 @@
    "aka": "pritzker architecture prize award"
   },
   {
-   "id": 84499,
+   "id": 87012,
    "year": 1999,
    "month": 7,
-   "day": 1,
-   "precision": "year",
+   "day": 10,
+   "precision": "day",
    "domain": "sport",
    "position": "mid",
-   "title": "500cc champion: Crivillé",
-   "body": "Àlex Crivillé wins the 1999 500cc motorcycle world championship on a Honda.",
-   "wiki": "https://en.wikipedia.org/wiki/1999_Grand_Prix_motorcycle_racing_season",
+   "title": "Brandi Chastain’s Penalty",
+   "body": "The US beat China on penalties before 90,185 fans in Pasadena, then a record for a women's sporting event.",
+   "wiki": "https://en.wikipedia.org/wiki/1999_FIFA_Women's_World_Cup_final",
    "image": null,
    "imageCredit": null,
-   "place": null,
-   "people": [
-    "Àlex_Crivillé"
-   ],
-   "threads": [],
-   "aka": "motogp 500cc motorcycle grand prix world champion motorsport"
+   "place": "pasadena",
+   "people": [],
+   "threads": [
+    87011,
+    87090
+   ]
   },
   {
    "id": 2252,
@@ -40334,6 +37995,25 @@
    ],
    "threads": [],
    "aka": "formula one f1 world champion grand prix motor racing motorsport"
+  },
+  {
+   "id": 87063,
+   "year": 1999,
+   "month": 11,
+   "day": 6,
+   "precision": "day",
+   "domain": "sport",
+   "position": "mid",
+   "title": "Australia Win Again",
+   "body": "Australia become the first team to win two Rugby World Cups, in Cardiff.",
+   "wiki": "https://en.wikipedia.org/wiki/1999_Rugby_World_Cup",
+   "image": null,
+   "imageCredit": null,
+   "place": "cardiff",
+   "people": [],
+   "threads": [
+    87062
+   ]
   },
   {
    "id": 80106,
@@ -50985,6 +48665,144 @@
    "country": "Russia",
    "lat": 59.99,
    "lon": 29.77
+  },
+  "pasadena": {
+   "name": "Pasadena",
+   "country": "United States",
+   "lat": 34.15,
+   "lon": -118.14
+  },
+  "guangzhou": {
+   "name": "Guangzhou",
+   "country": "China",
+   "lat": 23.13,
+   "lon": 113.26
+  },
+  "stlouis": {
+   "name": "St. Louis",
+   "country": "United States",
+   "lat": 38.63,
+   "lon": -90.2
+  },
+  "antwerp": {
+   "name": "Antwerp",
+   "country": "Belgium",
+   "lat": 51.22,
+   "lon": 4.4
+  },
+  "melbourne": {
+   "name": "Melbourne",
+   "country": "Australia",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "stmoritz": {
+   "name": "St. Moritz",
+   "country": "Switzerland",
+   "lat": 46.5,
+   "lon": 9.84
+  },
+  "garmisch": {
+   "name": "Garmisch-Partenkirchen",
+   "country": "Germany",
+   "lat": 47.49,
+   "lon": 11.1
+  },
+  "cortina": {
+   "name": "Cortina d'Ampezzo",
+   "country": "Italy",
+   "lat": 46.54,
+   "lon": 12.14
+  },
+  "squawvalley": {
+   "name": "Palisades Tahoe",
+   "country": "United States",
+   "lat": 39.2,
+   "lon": -120.24
+  },
+  "innsbruck": {
+   "name": "Innsbruck",
+   "country": "Austria",
+   "lat": 47.27,
+   "lon": 11.39
+  },
+  "grenoble": {
+   "name": "Grenoble",
+   "country": "France",
+   "lat": 45.19,
+   "lon": 5.72
+  },
+  "sapporo": {
+   "name": "Sapporo",
+   "country": "Japan",
+   "lat": 43.06,
+   "lon": 141.35
+  },
+  "calgary": {
+   "name": "Calgary",
+   "country": "Canada",
+   "lat": 51.05,
+   "lon": -114.07
+  },
+  "albertville": {
+   "name": "Albertville",
+   "country": "France",
+   "lat": 45.68,
+   "lon": 6.39
+  },
+  "lillehammer": {
+   "name": "Lillehammer",
+   "country": "Norway",
+   "lat": 61.12,
+   "lon": 10.47
+  },
+  "nagano": {
+   "name": "Nagano (Kawanakajima)",
+   "country": "Japan",
+   "lat": 36.65,
+   "lon": 138.19
+  },
+  "stokemandeville": {
+   "name": "Stoke Mandeville",
+   "country": "United Kingdom",
+   "lat": 51.79,
+   "lon": -0.79
+  },
+  "ornskoldsvik": {
+   "name": "Örnsköldsvik",
+   "country": "Sweden",
+   "lat": 63.29,
+   "lon": 18.72
+  },
+  "cardiff": {
+   "name": "Cardiff",
+   "country": "United Kingdom",
+   "lat": 51.48,
+   "lon": -3.18
+  },
+  "houston": {
+   "name": "Houston",
+   "country": "United States",
+   "lat": 29.76,
+   "lon": -95.37
+  },
+  "gleneagles": {
+   "name": "Gleneagles",
+   "country": "United Kingdom",
+   "lat": 56.28,
+   "lon": -3.73
+  },
+  "hamilton_nz": {
+   "name": "Hamilton",
+   "country": "New Zealand",
+   "lat": -37.79,
+   "lon": 175.28
+  },
+  "lausanne": {
+   "name": "Lausanne",
+   "country": "Switzerland",
+   "lat": 46.52,
+   "lon": 6.63
   }
  }
 }

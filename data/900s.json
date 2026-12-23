@@ -10303,7 +10303,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Almanzor",
    "image": null,
    "imageCredit": null,
-   "place": "santiago",
+   "place": "compostela",
    "people": [],
    "threads": [
     93853
@@ -11988,6 +11988,12 @@
    "country": "Italy",
    "lat": 41.21,
    "lon": 13.57
+  },
+  "compostela": {
+   "name": "Santiago de Compostela",
+   "country": "Spain",
+   "lat": 42.88,
+   "lon": -8.54
   }
  }
 }

@@ -1118,7 +1118,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Diego_Gelm%C3%ADrez",
    "image": null,
    "imageCredit": null,
-   "place": "santiago",
+   "place": "compostela",
    "people": [],
    "threads": []
   },
@@ -3887,7 +3887,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Codex_Calixtinus",
    "image": null,
    "imageCredit": null,
-   "place": "santiago",
+   "place": "compostela",
    "people": [],
    "threads": []
   },
@@ -8563,7 +8563,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Portico_of_Glory",
    "image": null,
    "imageCredit": null,
-   "place": "santiago",
+   "place": "compostela",
    "people": [],
    "threads": []
   },
@@ -11445,6 +11445,12 @@
    "country": "Spain",
    "lat": 42.34,
    "lon": -3.7
+  },
+  "compostela": {
+   "name": "Santiago de Compostela",
+   "country": "Spain",
+   "lat": 42.88,
+   "lon": -8.54
   }
  }
 }

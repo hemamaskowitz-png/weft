@@ -7481,7 +7481,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral",
    "image": null,
    "imageCredit": null,
-   "place": "santiago",
+   "place": "compostela",
    "people": [],
    "threads": []
   },
@@ -11352,6 +11352,12 @@
    "country": "China",
    "lat": 24.87,
    "lon": 118.68
+  },
+  "compostela": {
+   "name": "Santiago de Compostela",
+   "country": "Spain",
+   "lat": 42.88,
+   "lon": -8.54
   }
  }
 }
