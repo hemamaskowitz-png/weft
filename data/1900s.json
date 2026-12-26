@@ -111,6 +111,25 @@
    ]
   },
   {
+   "id": 89018,
+   "year": 1900,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Mendel Rediscovered",
+   "body": "Three botanists, Hugo de Vries, Carl Correns and Erich von Tschermak, independently find Mendel's forgotten laws of inheritance.",
+   "wiki": "https://en.wikipedia.org/wiki/Mendelian_inheritance",
+   "image": null,
+   "imageCredit": null,
+   "place": "amsterdam",
+   "people": [],
+   "threads": [
+    42661
+   ]
+  },
+  {
    "id": 87018,
    "year": 1900,
    "month": 7,
@@ -198,6 +217,25 @@
    "people": [],
    "threads": [
     40479
+   ]
+  },
+  {
+   "id": 89008,
+   "year": 1901,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "Scotland Yard Takes Fingerprints",
+   "body": "Scotland Yard sets up its fingerprint bureau, using the Henry system.",
+   "wiki": "https://en.wikipedia.org/wiki/Henry_Classification_System",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    89007
    ]
   },
   {
@@ -1081,6 +1119,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 89009,
+   "year": 1905,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Stratton Brothers",
+   "body": "Alfred and Albert Stratton are hanged for murder in London, the first murder conviction in Britain based on fingerprint evidence.",
+   "wiki": "https://en.wikipedia.org/wiki/Stratton_Brothers_case",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    89008
+   ]
   },
   {
    "year": 1905,
@@ -2294,6 +2351,42 @@
    "threads": [
     60950,
     82408
+   ]
+  },
+  {
+   "id": 89010,
+   "year": 1910,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "Locard's Laboratory",
+   "body": "Edmond Locard opens a police laboratory in Lyon. His principle: every contact leaves a trace.",
+   "wiki": "https://en.wikipedia.org/wiki/Edmond_Locard",
+   "image": null,
+   "imageCredit": null,
+   "place": "lyon",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 89019,
+   "year": 1910,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Fly Room",
+   "body": "At Columbia University, Thomas Hunt Morgan's work on fruit flies shows that genes sit on chromosomes.",
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Hunt_Morgan",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    89018
    ]
   },
   {
@@ -6069,6 +6162,26 @@
    "imageCredit": null
   },
   {
+   "id": 89042,
+   "year": 1924,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Taung Child",
+   "body": "A fossil skull from a lime quarry at Taung reaches Raymond Dart in Johannesburg. In 1925 he names it Australopithecus africanus and argues that humans began in Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/Taung_Child",
+   "image": null,
+   "imageCredit": null,
+   "place": "taung",
+   "people": [],
+   "threads": [
+    89041
+   ],
+   "aka": "australopithecus africanus raymond dart"
+  },
+  {
    "id": 87023,
    "year": 1924,
    "month": 7,
@@ -6984,6 +7097,25 @@
    "place": "boston",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 89020,
+   "year": 1928,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Griffith's Experiment",
+   "body": "Frederick Griffith finds that harmless bacteria can be turned deadly by something passed from dead deadly bacteria.",
+   "wiki": "https://en.wikipedia.org/wiki/Griffith's_experiment",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    89015
+   ]
   },
   {
    "id": 87024,
@@ -10822,6 +10954,25 @@
    "imageCredit": null
   },
   {
+   "id": 89021,
+   "year": 1944,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "DNA Carries Genes",
+   "body": "Oswald Avery, Colin MacLeod and Maclyn McCarty show that the something in Griffith's experiment is DNA.",
+   "wiki": "https://en.wikipedia.org/wiki/Avery%E2%80%93MacLeod%E2%80%93McCarty_experiment",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    89020
+   ]
+  },
+  {
    "year": 1944,
    "month": 8,
    "day": 4,
@@ -11718,6 +11869,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 89043,
+   "year": 1947,
+   "month": 4,
+   "day": 18,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Mrs Ples",
+   "body": "At Sterkfontein, Robert Broom and John Robinson find the most complete Australopithecus skull then known.",
+   "wiki": "https://en.wikipedia.org/wiki/Mrs._Ples",
+   "image": null,
+   "imageCredit": null,
+   "place": "sterkfontein",
+   "people": [],
+   "threads": [
+    89042
+   ]
   },
   {
    "year": 1947,
@@ -12920,6 +13090,23 @@
    "threads": []
   },
   {
+   "id": 89022,
+   "year": 1950,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Chargaff's Rules",
+   "body": "Erwin Chargaff finds that DNA always holds equal amounts of A and T, and of G and C, a clue to its structure.",
+   "wiki": "https://en.wikipedia.org/wiki/Chargaff's_rules",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 7232,
    "year": 1950,
    "month": 7,
@@ -13566,6 +13753,23 @@
    "imageCredit": null
   },
   {
+   "id": 89023,
+   "year": 1952,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Photo 51",
+   "body": "At King's College London, Rosalind Franklin and her student Raymond Gosling take an X-ray picture of DNA that reveals its helix.",
+   "wiki": "https://en.wikipedia.org/wiki/Photo_51",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1952,
    "month": 6,
    "day": 26,
@@ -13642,6 +13846,25 @@
    "people": [],
    "threads": [
     10046
+   ]
+  },
+  {
+   "id": 89024,
+   "year": 1952,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Hershey–Chase Experiment",
+   "body": "Alfred Hershey and Martha Chase confirm that genes are made of DNA, using viruses that infect bacteria.",
+   "wiki": "https://en.wikipedia.org/wiki/Hershey%E2%80%93Chase_experiment",
+   "image": null,
+   "imageCredit": null,
+   "place": "coldspring",
+   "people": [],
+   "threads": [
+    89021
    ]
   },
   {
@@ -13958,7 +14181,9 @@
     "Rosalind_Franklin"
    ],
    "threads": [
-    20006
+    20006,
+    89022,
+    89023
    ],
    "id": 5211,
    "position": "mid",
@@ -14004,6 +14229,25 @@
    "people": [],
    "threads": [],
    "aka": "apartheid education"
+  },
+  {
+   "id": 89044,
+   "year": 1953,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Rift in the Ocean",
+   "body": "Mapping the Atlantic floor in New York, Marie Tharp finds a rift valley running down the Mid-Atlantic Ridge.",
+   "wiki": "https://en.wikipedia.org/wiki/Marie_Tharp",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    5315
+   ]
   },
   {
    "year": 1953,
@@ -15663,6 +15907,25 @@
    "threads": []
   },
   {
+   "id": 89025,
+   "year": 1958,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "How DNA Copies Itself",
+   "body": "Matthew Meselson and Franklin Stahl show that DNA copies itself by unzipping, each strand a template for a new one.",
+   "wiki": "https://en.wikipedia.org/wiki/Meselson%E2%80%93Stahl_experiment",
+   "image": null,
+   "imageCredit": null,
+   "place": "pasadena",
+   "people": [],
+   "threads": [
+    5211
+   ]
+  },
+  {
    "year": 1958,
    "month": 7,
    "day": 14,
@@ -16028,6 +16291,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 89045,
+   "year": 1959,
+   "month": 7,
+   "day": 17,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Zinj",
+   "body": "At Olduvai Gorge in Tanzania, Mary Leakey finds a robust early human skull, later named Paranthropus boisei.",
+   "wiki": "https://en.wikipedia.org/wiki/Paranthropus_boisei",
+   "image": null,
+   "imageCredit": null,
+   "place": "olduvai",
+   "people": [],
+   "threads": [
+    89043
+   ]
   },
   {
    "id": 80092,
@@ -16725,6 +17007,25 @@
    ]
   },
   {
+   "id": 89026,
+   "year": 1961,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Genetic Code Cracked",
+   "body": "Marshall Nirenberg and Heinrich Matthaei decode the first word of the genetic code.",
+   "wiki": "https://en.wikipedia.org/wiki/Nirenberg_and_Matthaei_experiment",
+   "image": null,
+   "imageCredit": null,
+   "place": "bethesda",
+   "people": [],
+   "threads": [
+    5211
+   ]
+  },
+  {
    "year": 1961,
    "month": 5,
    "day": 28,
@@ -17078,6 +17379,26 @@
    "place": "chandigarh",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 89046,
+   "year": 1962,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "Sea-Floor Spreading",
+   "body": "Harry Hess proposes that new ocean floor wells up at mid-ocean ridges and spreads outwards.",
+   "wiki": "https://en.wikipedia.org/wiki/Harry_Hammond_Hess",
+   "image": null,
+   "imageCredit": null,
+   "place": "princeton",
+   "people": [],
+   "threads": [
+    89044
+   ],
+   "aka": "plate tectonics"
   },
   {
    "year": 1962,
@@ -17530,6 +17851,26 @@
    ],
    "art": true,
    "imageFile": "Roy Lichtenstein (1967).jpg"
+  },
+  {
+   "id": 89047,
+   "year": 1963,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Magnetic Stripes",
+   "body": "Fred Vine and Drummond Matthews show that magnetic stripes on the sea floor record it spreading, proof for plate tectonics.",
+   "wiki": "https://en.wikipedia.org/wiki/Vine%E2%80%93Matthews%E2%80%93Morley_hypothesis",
+   "image": null,
+   "imageCredit": null,
+   "place": "cambridge",
+   "people": [],
+   "threads": [
+    89046
+   ],
+   "aka": "plate tectonics"
   },
   {
    "year": 1963,
@@ -19808,7 +20149,9 @@
     "Alfred_Hershey",
     "Salvador_Luria"
    ],
-   "threads": [],
+   "threads": [
+    89024
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -21699,6 +22042,23 @@
    ]
   },
   {
+   "id": 89027,
+   "year": 1973,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Genetic Engineering",
+   "body": "Stanley Cohen and Herbert Boyer splice DNA from one organism into another, the start of genetic engineering.",
+   "wiki": "https://en.wikipedia.org/wiki/Recombinant_DNA",
+   "image": null,
+   "imageCredit": null,
+   "place": "sanfrancisco",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 2054,
    "year": 1973,
    "month": 7,
@@ -22506,7 +22866,9 @@
    "people": [
     "Donald_Johanson"
    ],
-   "threads": []
+   "threads": [
+    89045
+   ]
   },
   {
    "id": 82074,
@@ -22668,6 +23030,25 @@
     "Umm_Kulthum"
    ],
    "threads": []
+  },
+  {
+   "id": 89028,
+   "year": 1975,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Asilomar Conference",
+   "body": "Scientists meet at Asilomar in California to agree safety rules for genetic engineering.",
+   "wiki": "https://en.wikipedia.org/wiki/Asilomar_Conference_on_Recombinant_DNA",
+   "image": null,
+   "imageCredit": null,
+   "place": "asilomar",
+   "people": [],
+   "threads": [
+    89027
+   ]
   },
   {
    "id": 2072,
@@ -23984,6 +24365,23 @@
     2074,
     3009
    ]
+  },
+  {
+   "id": 89029,
+   "year": 1977,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Reading DNA",
+   "body": "In Cambridge, Frederick Sanger publishes a method for reading the sequence of DNA.",
+   "wiki": "https://en.wikipedia.org/wiki/Sanger_sequencing",
+   "image": null,
+   "imageCredit": null,
+   "place": "cambridge",
+   "people": [],
+   "threads": []
   },
   {
    "id": 2102,
@@ -25732,6 +26130,24 @@
    "people": []
   },
   {
+   "id": 89048,
+   "year": 1980,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Asteroid Theory",
+   "body": "Luis and Walter Alvarez propose that an asteroid strike wiped out the dinosaurs 66 million years ago.",
+   "wiki": "https://en.wikipedia.org/wiki/Alvarez_hypothesis",
+   "image": null,
+   "imageCredit": null,
+   "place": "berkeleyca",
+   "people": [],
+   "threads": [],
+   "aka": "dinosaur extinction"
+  },
+  {
    "id": 3111,
    "year": 1980,
    "month": 7,
@@ -26050,7 +26466,10 @@
     "Walter_Gilbert",
     "Frederick_Sanger"
    ],
-   "threads": [],
+   "threads": [
+    89027,
+    89029
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -27969,6 +28388,24 @@
    "aka": "pritzker architecture prize award"
   },
   {
+   "id": 89030,
+   "year": 1983,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "PCR",
+   "body": "Kary Mullis invents the polymerase chain reaction, a way to copy a scrap of DNA millions of times.",
+   "wiki": "https://en.wikipedia.org/wiki/Polymerase_chain_reaction",
+   "image": null,
+   "imageCredit": null,
+   "place": "emeryville",
+   "people": [],
+   "threads": [],
+   "aka": "polymerase chain reaction"
+  },
+  {
    "id": 1077,
    "year": 1983,
    "month": 7,
@@ -28663,6 +29100,25 @@
    "threads": []
   },
   {
+   "id": 89049,
+   "year": 1984,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Turkana Boy",
+   "body": "Near Lake Turkana in Kenya, Kamoya Kimeu finds the most complete early human skeleton yet, a Homo erectus boy.",
+   "wiki": "https://en.wikipedia.org/wiki/Turkana_Boy",
+   "image": null,
+   "imageCredit": null,
+   "place": "turkana",
+   "people": [],
+   "threads": [
+    89041
+   ]
+  },
+  {
    "id": 84827,
    "year": 1984,
    "month": 7,
@@ -28717,6 +29173,27 @@
     "Bruce_Springsteen"
    ],
    "threads": []
+  },
+  {
+   "id": 89011,
+   "year": 1984,
+   "month": 9,
+   "day": 10,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "DNA Fingerprinting",
+   "body": "In Leicester, Alec Jeffreys sees that patterns in DNA differ from person to person, and realises they can identify people.",
+   "wiki": "https://en.wikipedia.org/wiki/Alec_Jeffreys",
+   "image": null,
+   "imageCredit": null,
+   "place": "leicester",
+   "people": [],
+   "threads": [
+    89009,
+    89030
+   ],
+   "aka": "dna profiling genetic fingerprint"
   },
   {
    "id": 3117,
@@ -31677,6 +32154,25 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 89012,
+   "year": 1988,
+   "month": 1,
+   "day": 22,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "Convicted by DNA",
+   "body": "Colin Pitchfork becomes the first murderer convicted using DNA evidence. The same tests had cleared Richard Buckland, the first person shown innocent by DNA.",
+   "wiki": "https://en.wikipedia.org/wiki/Colin_Pitchfork",
+   "image": null,
+   "imageCredit": null,
+   "place": "leicester",
+   "people": [],
+   "threads": [
+    89011
+   ]
+  },
+  {
    "id": 1109,
    "year": 1988,
    "month": 1,
@@ -33592,6 +34088,25 @@
    "threads": []
   },
   {
+   "id": 89031,
+   "year": 1990,
+   "month": 10,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Human Genome Project Begins",
+   "body": "An international project starts to read all three billion letters of human DNA.",
+   "wiki": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+   "image": null,
+   "imageCredit": null,
+   "place": "washington",
+   "people": [],
+   "threads": [
+    89029
+   ]
+  },
+  {
    "id": 84090,
    "year": 1990,
    "month": 10,
@@ -34089,6 +34604,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 89050,
+   "year": 1991,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Crater Found",
+   "body": "The Chicxulub crater, buried under Mexico's Yucatán, is identified as the asteroid impact that ended the age of dinosaurs.",
+   "wiki": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+   "image": null,
+   "imageCredit": null,
+   "place": "chicxulub",
+   "people": [],
+   "threads": [
+    89048
+   ],
+   "aka": "dinosaur extinction"
   },
   {
    "id": 2151,
@@ -34773,6 +35308,26 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 89013,
+   "year": 1992,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "The Innocence Project",
+   "body": "Barry Scheck and Peter Neufeld found the Innocence Project in New York, using DNA tests to free people wrongly convicted.",
+   "wiki": "https://en.wikipedia.org/wiki/Innocence_Project",
+   "image": null,
+   "imageCredit": null,
+   "place": "nyc",
+   "people": [],
+   "threads": [
+    89012,
+    89030
+   ]
   },
   {
    "id": 2165,
@@ -35534,7 +36089,9 @@
     "Kary_Mullis",
     "Michael_Smith_(chemist)"
    ],
-   "threads": [],
+   "threads": [
+    89030
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -36285,6 +36842,25 @@
    "threads": []
   },
   {
+   "id": 89014,
+   "year": 1995,
+   "month": 4,
+   "day": 15,
+   "precision": "month",
+   "domain": "law",
+   "position": "mid",
+   "title": "The First National DNA Database",
+   "body": "Britain starts the world's first national DNA database for criminal investigations.",
+   "wiki": "https://en.wikipedia.org/wiki/United_Kingdom_National_DNA_Database",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    89012
+   ]
+  },
+  {
    "id": 2196,
    "year": 1995,
    "month": 4,
@@ -36929,6 +37505,25 @@
    "aka": "pritzker architecture prize award"
   },
   {
+   "id": 89051,
+   "year": 1996,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "A Feathered Dinosaur",
+   "body": "Sinosauropteryx, found in Liaoning, China, is the first dinosaur known to have had feathers.",
+   "wiki": "https://en.wikipedia.org/wiki/Sinosauropteryx",
+   "image": null,
+   "imageCredit": null,
+   "place": "liaoning",
+   "people": [],
+   "threads": [
+    89039
+   ]
+  },
+  {
    "id": 2211,
    "year": 1996,
    "month": 7,
@@ -36941,7 +37536,8 @@
    "image": null,
    "imageCredit": null,
    "threads": [
-    2217
+    2217,
+    89027
    ],
    "place": "roslin",
    "people": [
@@ -49512,6 +50108,72 @@
    "country": "United States",
    "lat": 37.44,
    "lon": -122.14
+  },
+  "coldspring": {
+   "name": "Cold Spring Harbor",
+   "country": "United States",
+   "lat": 40.86,
+   "lon": -73.47
+  },
+  "bethesda": {
+   "name": "Bethesda",
+   "country": "United States",
+   "lat": 38.98,
+   "lon": -77.1
+  },
+  "asilomar": {
+   "name": "Pacific Grove",
+   "country": "United States",
+   "lat": 36.62,
+   "lon": -121.94
+  },
+  "taung": {
+   "name": "Taung",
+   "country": "South Africa",
+   "lat": -27.53,
+   "lon": 24.78
+  },
+  "sterkfontein": {
+   "name": "Sterkfontein",
+   "country": "South Africa",
+   "lat": -26.02,
+   "lon": 27.73
+  },
+  "olduvai": {
+   "name": "Olduvai Gorge",
+   "country": "Tanzania",
+   "lat": -2.99,
+   "lon": 35.35
+  },
+  "princeton": {
+   "name": "Princeton",
+   "country": "United States",
+   "lat": 40.35,
+   "lon": -74.66
+  },
+  "berkeleyca": {
+   "name": "Berkeley, California",
+   "country": "United States",
+   "lat": 37.87,
+   "lon": -122.27
+  },
+  "turkana": {
+   "name": "Nariokotome, Lake Turkana",
+   "country": "Kenya",
+   "lat": 4.1,
+   "lon": 35.9
+  },
+  "chicxulub": {
+   "name": "Chicxulub",
+   "country": "Mexico",
+   "lat": 21.4,
+   "lon": -89.52
+  },
+  "liaoning": {
+   "name": "Sihetun, Liaoning",
+   "country": "China",
+   "lat": 41.59,
+   "lon": 120.79
   }
  }
 }

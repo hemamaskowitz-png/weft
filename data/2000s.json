@@ -164,7 +164,8 @@
     "Francis_Collins"
    ],
    "threads": [
-    2211
+    2211,
+    89031
    ],
    "id": 20006,
    "position": "mid",
@@ -5240,6 +5241,25 @@
    ]
   },
   {
+   "id": 89032,
+   "year": 2010,
+   "month": 5,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The Neanderthal Genome",
+   "body": "Svante Pääbo's team publishes a draft Neanderthal genome. Most people outside Africa carry a little Neanderthal DNA.",
+   "wiki": "https://en.wikipedia.org/wiki/Neanderthal_genome_project",
+   "image": null,
+   "imageCredit": null,
+   "place": "leipzig",
+   "people": [],
+   "threads": [
+    20043
+   ]
+  },
+  {
    "year": 2010,
    "month": 6,
    "day": 11,
@@ -6212,6 +6232,24 @@
    "threads": [
     83304
    ]
+  },
+  {
+   "id": 89033,
+   "year": 2012,
+   "month": 6,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "CRISPR",
+   "body": "Jennifer Doudna and Emmanuelle Charpentier show that a bacterial defence system, CRISPR, can be used to edit DNA precisely.",
+   "wiki": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
+   "image": null,
+   "imageCredit": null,
+   "place": "berkeleyca",
+   "people": [],
+   "threads": [],
+   "aka": "gene editing cas9"
   },
   {
    "id": 88025,
@@ -7937,6 +7975,25 @@
    "imageCredit": null
   },
   {
+   "id": 89052,
+   "year": 2015,
+   "month": 9,
+   "day": 10,
+   "precision": "day",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Homo naledi",
+   "body": "Lee Berger's team announces a new human species from bones deep in the Rising Star cave in the Cradle of Humankind.",
+   "wiki": "https://en.wikipedia.org/wiki/Homo_naledi",
+   "image": null,
+   "imageCredit": null,
+   "place": "risingstar",
+   "people": [],
+   "threads": [
+    89043
+   ]
+  },
+  {
    "year": 2015,
    "month": 9,
    "day": 14,
@@ -9623,7 +9680,9 @@
     "He_Jiankui"
    ],
    "threads": [
-    2211
+    2211,
+    89028,
+    89033
    ],
    "id": 20231,
    "position": "mid",
@@ -10829,7 +10888,9 @@
     "Emmanuelle_Charpentier",
     "Jennifer_Doudna"
    ],
-   "threads": [],
+   "threads": [
+    89033
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -11897,7 +11958,9 @@
    "people": [
     "Svante_Pääbo"
    ],
-   "threads": [],
+   "threads": [
+    89032
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -18553,6 +18616,24 @@
    "country": "Kazakhstan",
    "lat": 51.17,
    "lon": 71.43
+  },
+  "leipzig": {
+   "name": "Leipzig",
+   "country": "Germany",
+   "lat": 51.34,
+   "lon": 12.37
+  },
+  "berkeleyca": {
+   "name": "Berkeley, California",
+   "country": "United States",
+   "lat": 37.87,
+   "lon": -122.27
+  },
+  "risingstar": {
+   "name": "Rising Star cave",
+   "country": "South Africa",
+   "lat": -26.02,
+   "lon": 27.71
   }
  }
 }

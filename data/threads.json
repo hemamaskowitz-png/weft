@@ -13545,7 +13545,7 @@
 "5211-82462": {
 "from": 5211,
 "type": "L",
-"why": "The double helix was honoured; Rosalind Franklin, who had died in 1958, could not be."
+"why": "The double helix won the 1962 Nobel. Franklin, who died in 1958, could not share it."
 },
 "1073-82508": {
 "from": 1073,
@@ -18666,6 +18666,306 @@
 "from": 60400,
 "type": "E",
 "why": "Printing reached the Philippines."
+},
+"86107-89002": {
+"from": 89002,
+"type": "E",
+"why": "Six centuries apart, both try to make the identification of criminals a science."
+},
+"89001-89003": {
+"from": 89001,
+"type": "E",
+"why": "Herschel and Faulds each saw the use of prints, and argued for decades over who was first."
+},
+"89003-89005": {
+"from": 89003,
+"type": "L",
+"why": "Galton took up Faulds's idea and gave it statistics."
+},
+"89002-89005": {
+"from": 89002,
+"type": "A",
+"why": "Galton's fingerprints were simpler and surer than Bertillon's measurements."
+},
+"89004-89005": {
+"from": 89004,
+"type": "M",
+"why": "Vucetich built his files on Galton's work."
+},
+"89004-89006": {
+"from": 89004,
+"type": "M",
+"why": "Vucetich's method matched the print at Necochea."
+},
+"89005-89007": {
+"from": 89005,
+"type": "M",
+"why": "The Calcutta system grew out of Galton's patterns."
+},
+"89007-89008": {
+"from": 89007,
+"type": "L",
+"why": "Edward Henry took the Bengal system to Scotland Yard."
+},
+"89008-89009": {
+"from": 89008,
+"type": "M",
+"why": "The Yard's new bureau matched Alfred Stratton's thumbprint."
+},
+"85006-89005": {
+"from": 85006,
+"type": "E",
+"why": "The same Galton who founded eugenics also put fingerprints on a scientific footing."
+},
+"89009-89011": {
+"from": 89009,
+"type": "E",
+"why": "Eighty years on, DNA becomes the new fingerprint."
+},
+"89011-89012": {
+"from": 89011,
+"type": "L",
+"why": "Jeffreys's method caught Pitchfork and cleared Buckland."
+},
+"89012-89014": {
+"from": 89012,
+"type": "L",
+"why": "The Pitchfork case showed the power of DNA, and Britain built a database."
+},
+"89012-89013": {
+"from": 89012,
+"type": "E",
+"why": "DNA can free the innocent as well as convict the guilty."
+},
+"89013-89030": {
+"from": 89030,
+"type": "M",
+"why": "PCR made it possible to test tiny, old samples from cold cases."
+},
+"30076-89016": {
+"from": 30076,
+"type": "L",
+"why": "Hooke's 'cells' became the basic unit of life."
+},
+"89016-89017": {
+"from": 89016,
+"type": "L",
+"why": "Schwann extended Schleiden's plant cells to all living things."
+},
+"85043-89017": {
+"from": 89017,
+"type": "L",
+"why": "Virchow built on cell theory: every cell comes from a cell."
+},
+"89015-89017": {
+"from": 89017,
+"type": "M",
+"why": "Looking inside the cell nucleus, Miescher found DNA."
+},
+"42661-89018": {
+"from": 42661,
+"type": "L",
+"why": "Mendel's laws were ignored for 34 years, then found three times over."
+},
+"89018-89019": {
+"from": 89018,
+"type": "L",
+"why": "Morgan's flies put Mendel's factors on chromosomes."
+},
+"89015-89020": {
+"from": 89015,
+"type": "L",
+"why": "What was the \"transforming principle\"? Miescher had already found it."
+},
+"89020-89021": {
+"from": 89020,
+"type": "A",
+"why": "Avery answered Griffith's mystery: it was DNA."
+},
+"89021-89024": {
+"from": 89021,
+"type": "E",
+"why": "Hershey and Chase confirmed what Avery had shown."
+},
+"5211-89022": {
+"from": 89022,
+"type": "M",
+"why": "Chargaff's pairs pointed to how the two strands fit together."
+},
+"5211-89023": {
+"from": 89023,
+"type": "M",
+"why": "Franklin's photograph, shown to Watson without her knowledge, revealed the helix."
+},
+"5211-89025": {
+"from": 5211,
+"type": "L",
+"why": "The double helix suggested how DNA copies itself; Meselson and Stahl proved it."
+},
+"5211-89026": {
+"from": 5211,
+"type": "L",
+"why": "Once the structure was known, the race was on to read its code."
+},
+"82469-89024": {
+"from": 89024,
+"type": "L",
+"why": "Hershey's experiment was part of his 1969 Nobel."
+},
+"89027-89028": {
+"from": 89027,
+"type": "L",
+"why": "Genetic engineering raised fears, and scientists stopped to set rules."
+},
+"2211-89027": {
+"from": 89027,
+"type": "L",
+"why": "Genetic engineering led on to cloning."
+},
+"82280-89027": {
+"from": 89027,
+"type": "L",
+"why": "Berg, a pioneer of recombinant DNA, shared the 1980 Nobel with Sanger and Gilbert."
+},
+"82280-89029": {
+"from": 89029,
+"type": "L",
+"why": "Sequencing won Sanger his second Nobel."
+},
+"89029-89031": {
+"from": 89029,
+"type": "M",
+"why": "Sanger's method was used to read the human genome."
+},
+"82293-89030": {
+"from": 89030,
+"type": "L",
+"why": "PCR won Mullis the 1993 Nobel."
+},
+"89011-89030": {
+"from": 89030,
+"type": "E",
+"why": "Two ways of reading identity in DNA, a year apart."
+},
+"20006-89031": {
+"from": 89031,
+"type": "L",
+"why": "Ten years in, the first draft was announced."
+},
+"20043-89032": {
+"from": 20043,
+"type": "M",
+"why": "With a human genome to compare, the Neanderthal one could be read."
+},
+"82522-89032": {
+"from": 89032,
+"type": "L",
+"why": "The Neanderthal genome won Pääbo the 2022 Nobel."
+},
+"82320-89033": {
+"from": 89033,
+"type": "L",
+"why": "CRISPR won Doudna and Charpentier the 2020 Nobel."
+},
+"20231-89033": {
+"from": 89033,
+"type": "L",
+"why": "Six years later, CRISPR was used on human embryos."
+},
+"20231-89028": {
+"from": 89028,
+"type": "E",
+"why": "The rules agreed at Asilomar were broken in Shenzhen."
+},
+"89034-89035": {
+"from": 89034,
+"type": "L",
+"why": "Anning's finds showed that strange creatures once lived and died out."
+},
+"89035-89036": {
+"from": 89035,
+"type": "E",
+"why": "The first two dinosaurs were named a year apart in England."
+},
+"89036-89037": {
+"from": 89036,
+"type": "L",
+"why": "Owen grouped Megalosaurus and Iguanodon as dinosaurs."
+},
+"10116-89038": {
+"from": 89038,
+"type": "E",
+"why": "Three years before Darwin, a different human had already been found."
+},
+"10116-89039": {
+"from": 10116,
+"type": "A",
+"why": "Archaeopteryx, a creature between dinosaur and bird, came two years after Darwin predicted such links."
+},
+"89037-89040": {
+"from": 89037,
+"type": "L",
+"why": "Dinosaurs became a race for fame."
+},
+"10116-89041": {
+"from": 10116,
+"type": "L",
+"why": "Dubois went to Java looking for Darwin's missing link."
+},
+"89041-89042": {
+"from": 89041,
+"type": "E",
+"why": "Asia or Africa? Taung pointed to Africa as the cradle."
+},
+"89042-89043": {
+"from": 89042,
+"type": "L",
+"why": "Broom went looking for more of Dart's ape-men and found them at Sterkfontein."
+},
+"89043-89045": {
+"from": 89043,
+"type": "E",
+"why": "Southern and eastern Africa both held early humans."
+},
+"2070-89045": {
+"from": 89045,
+"type": "E",
+"why": "East Africa kept giving up older ancestors."
+},
+"89041-89049": {
+"from": 89041,
+"type": "E",
+"why": "Java Man and Turkana Boy are the same species, Homo erectus, found 93 years apart."
+},
+"89043-89052": {
+"from": 89043,
+"type": "E",
+"why": "The same Cradle of Humankind, a new species 68 years later."
+},
+"5315-89044": {
+"from": 5315,
+"type": "A",
+"why": "Tharp's rift valley gave Wegener's drift a mechanism."
+},
+"89044-89046": {
+"from": 89044,
+"type": "L",
+"why": "The rift led Hess to sea-floor spreading."
+},
+"89046-89047": {
+"from": 89046,
+"type": "A",
+"why": "The magnetic stripes confirmed Hess."
+},
+"89048-89050": {
+"from": 89048,
+"type": "A",
+"why": "The crater was the smoking gun for the asteroid theory."
+},
+"89039-89051": {
+"from": 89039,
+"type": "E",
+"why": "Feathered dinosaurs confirmed what Archaeopteryx had hinted."
 }
 }
 }

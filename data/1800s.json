@@ -1191,6 +1191,23 @@
    "imageCredit": null
   },
   {
+   "id": 89034,
+   "year": 1811,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Annings' Ichthyosaur",
+   "body": "At Lyme Regis, Joseph Anning digs up an ichthyosaur skull; months later his sister Mary finds the rest. She becomes a leading fossil hunter.",
+   "wiki": "https://en.wikipedia.org/wiki/Mary_Anning",
+   "image": null,
+   "imageCredit": null,
+   "place": "lymeregis",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 11906,
    "year": 1811,
    "month": 7,
@@ -2631,6 +2648,25 @@
    "threads": []
   },
   {
+   "id": 89035,
+   "year": 1824,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "Megalosaurus",
+   "body": "William Buckland describes Megalosaurus, the first dinosaur to be scientifically named.",
+   "wiki": "https://en.wikipedia.org/wiki/Megalosaurus",
+   "image": null,
+   "imageCredit": null,
+   "place": "oxford",
+   "people": [],
+   "threads": [
+    89034
+   ]
+  },
+  {
    "year": 1824,
    "month": 12,
    "day": 9,
@@ -2651,6 +2687,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 89036,
+   "year": 1825,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "Iguanodon",
+   "body": "Gideon Mantell names Iguanodon from teeth found in Sussex.",
+   "wiki": "https://en.wikipedia.org/wiki/Iguanodon",
+   "image": null,
+   "imageCredit": null,
+   "place": "lewes",
+   "people": [],
+   "threads": [
+    89035
+   ]
   },
   {
    "year": 1825,
@@ -4174,6 +4229,25 @@
    ]
   },
   {
+   "id": 89016,
+   "year": 1838,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Plants Are Made of Cells",
+   "body": "Matthias Schleiden argues that all plants are built from cells.",
+   "wiki": "https://en.wikipedia.org/wiki/Matthias_Jakob_Schleiden",
+   "image": null,
+   "imageCredit": null,
+   "place": "berlin",
+   "people": [],
+   "threads": [
+    30076
+   ]
+  },
+  {
    "id": 11805,
    "year": 1838,
    "month": 9,
@@ -4271,6 +4345,26 @@
     10011
    ],
    "art": true
+  },
+  {
+   "id": 89017,
+   "year": 1839,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Cell Theory",
+   "body": "Theodor Schwann extends Schleiden's idea to animals: all living things are made of cells.",
+   "wiki": "https://en.wikipedia.org/wiki/Cell_theory",
+   "image": null,
+   "imageCredit": null,
+   "place": "berlin",
+   "people": [],
+   "threads": [
+    89016
+   ],
+   "aka": "cell theory"
   },
   {
    "year": 1839,
@@ -4620,6 +4714,26 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 89037,
+   "year": 1842,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "Dinosaurs Named",
+   "body": "Richard Owen coins the word 'dinosaur', meaning 'terrible lizard'.",
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Owen",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    89036
+   ],
+   "aka": "dinosaur"
   },
   {
    "id": 42420,
@@ -6218,6 +6332,24 @@
    "imageCredit": null
   },
   {
+   "id": 89038,
+   "year": 1856,
+   "month": 8,
+   "day": 15,
+   "precision": "month",
+   "domain": "biology",
+   "position": "mid",
+   "title": "The First Neanderthal",
+   "body": "Quarry workers in the Neander valley near Düsseldorf find bones that turn out to be a different kind of human.",
+   "wiki": "https://en.wikipedia.org/wiki/Neanderthal_1",
+   "image": null,
+   "imageCredit": null,
+   "place": "neander",
+   "people": [],
+   "threads": [],
+   "aka": "neanderthal"
+  },
+  {
    "id": 11930,
    "year": 1857,
    "month": 3,
@@ -6396,8 +6528,26 @@
    "place": "berlin",
    "people": [],
    "threads": [
-    85028
+    85028,
+    89017
    ]
+  },
+  {
+   "id": 89001,
+   "year": 1858,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "Handprints on Contracts",
+   "body": "In Bengal, the British official William Herschel has a local contractor press his handprint on a contract, and goes on to use prints to identify people.",
+   "wiki": "https://en.wikipedia.org/wiki/Sir_William_Herschel,_2nd_Baronet",
+   "image": null,
+   "imageCredit": null,
+   "place": "bengal",
+   "people": [],
+   "threads": []
   },
   {
    "id": 42580,
@@ -6545,7 +6695,8 @@
    ],
    "threads": [
     10066,
-    88007
+    88007,
+    89038
    ],
    "id": 10116,
    "position": "mid",
@@ -6765,6 +6916,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 89039,
+   "year": 1861,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "Archaeopteryx",
+   "body": "A fossil from Solnhofen in Bavaria shows a creature that is part dinosaur, part bird.",
+   "wiki": "https://en.wikipedia.org/wiki/Archaeopteryx",
+   "image": null,
+   "imageCredit": null,
+   "place": "solnhofen",
+   "people": [],
+   "threads": [
+    10116
+   ]
   },
   {
    "year": 1861,
@@ -7264,7 +7434,7 @@
    "day": 8,
    "precision": "day",
    "domain": "biology",
-   "title": "Mendel's Peas",
+   "title": "Mendel Presents His Peas",
    "body": "Gregor Mendel, a friar in Brno, presents years of pea-breeding experiments showing how traits are inherited. He is ignored until 1900.",
    "wiki": "https://en.wikipedia.org/wiki/Gregor_Mendel",
    "place": "brno",
@@ -7477,7 +7647,7 @@
    "precision": "year",
    "domain": "biology",
    "position": "mid",
-   "title": "Mendel's Peas",
+   "title": "Mendel's Laws Published",
    "body": "Gregor Mendel publishes his laws of inheritance. Almost nobody notices for 34 years.",
    "wiki": "https://en.wikipedia.org/wiki/Experiments_on_Plant_Hybridization",
    "image": null,
@@ -7901,6 +8071,25 @@
    "position": "mid",
    "image": null,
    "imageCredit": null
+  },
+  {
+   "id": 89015,
+   "year": 1869,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Nuclein",
+   "body": "In Tübingen, Friedrich Miescher finds a new substance in the nuclei of white blood cells. He calls it nuclein; we now call it DNA.",
+   "wiki": "https://en.wikipedia.org/wiki/Friedrich_Miescher",
+   "image": null,
+   "imageCredit": null,
+   "place": "tubingen",
+   "people": [],
+   "threads": [
+    89017
+   ]
   },
   {
    "id": 80066,
@@ -8877,6 +9066,25 @@
    "threads": []
   },
   {
+   "id": 89040,
+   "year": 1877,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "earth",
+   "position": "mid",
+   "title": "The Bone Wars",
+   "body": "The American fossil hunters Edward Cope and Othniel Marsh race to dig up dinosaurs in the West, naming dozens of species.",
+   "wiki": "https://en.wikipedia.org/wiki/Bone_Wars",
+   "image": null,
+   "imageCredit": null,
+   "place": "comobluff",
+   "people": [],
+   "threads": [
+    89037
+   ]
+  },
+  {
    "year": 1877,
    "month": 7,
    "day": 9,
@@ -9117,6 +9325,24 @@
    "imageCredit": null
   },
   {
+   "id": 89002,
+   "year": 1879,
+   "month": 3,
+   "day": 15,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "Bertillonage",
+   "body": "Alphonse Bertillon joins the Paris police as a clerk and devises a way to identify repeat offenders by measuring their bodies: head, arms, feet and ears.",
+   "wiki": "https://en.wikipedia.org/wiki/Alphonse_Bertillon",
+   "image": null,
+   "imageCredit": null,
+   "place": "paris",
+   "people": [],
+   "threads": [],
+   "aka": "anthropometry"
+  },
+  {
    "year": 1879,
    "month": 5,
    "day": 14,
@@ -9218,6 +9444,25 @@
    ],
    "threads": [],
    "art": true
+  },
+  {
+   "id": 89003,
+   "year": 1880,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "Fingerprints Proposed",
+   "body": "Henry Faulds, a Scottish doctor in Tokyo, writes to Nature suggesting that fingerprints left at crime scenes could identify criminals.",
+   "wiki": "https://en.wikipedia.org/wiki/Henry_Faulds",
+   "image": null,
+   "imageCredit": null,
+   "place": "tokyo",
+   "people": [],
+   "threads": [
+    89001
+   ]
   },
   {
    "id": 42801,
@@ -9644,7 +9889,9 @@
    "imageCredit": null,
    "place": "london",
    "people": [],
-   "threads": []
+   "threads": [
+    89002
+   ]
   },
   {
    "id": 88011,
@@ -10691,6 +10938,42 @@
    "threads": []
   },
   {
+   "id": 89004,
+   "year": 1891,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "The First Fingerprint Files",
+   "body": "Juan Vucetich, a Croatian-born police officer in La Plata, Argentina, sets up the first police fingerprint files.",
+   "wiki": "https://en.wikipedia.org/wiki/Juan_Vucetich",
+   "image": null,
+   "imageCredit": null,
+   "place": "laplata",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 89041,
+   "year": 1891,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "biology",
+   "position": "mid",
+   "title": "Java Man",
+   "body": "Eugène Dubois finds the first known fossils of Homo erectus at Trinil in Java.",
+   "wiki": "https://en.wikipedia.org/wiki/Java_Man",
+   "image": null,
+   "imageCredit": null,
+   "place": "trinil",
+   "people": [],
+   "threads": [
+    10116
+   ]
+  },
+  {
    "id": 42911,
    "year": 1891,
    "month": 10,
@@ -10780,6 +11063,25 @@
    "threads": []
   },
   {
+   "id": 89006,
+   "year": 1892,
+   "month": 6,
+   "day": 29,
+   "precision": "day",
+   "domain": "law",
+   "position": "mid",
+   "title": "The First Fingerprint Conviction",
+   "body": "In Necochea, Argentina, a bloody fingerprint left at the murder of two children matches their mother, Francisca Rojas. She confesses.",
+   "wiki": "https://en.wikipedia.org/wiki/Francisca_Rojas",
+   "image": null,
+   "imageCredit": null,
+   "place": "necochea",
+   "people": [],
+   "threads": [
+    89004
+   ]
+  },
+  {
    "id": 42922,
    "year": 1892,
    "month": 7,
@@ -10795,6 +11097,28 @@
    "place": "stpetersburg",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 89005,
+   "year": 1892,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "Finger Prints",
+   "body": "Francis Galton publishes Finger Prints, arguing that a person's prints never change and are unique to them.",
+   "wiki": "https://en.wikipedia.org/wiki/Francis_Galton",
+   "image": null,
+   "imageCredit": null,
+   "place": "london",
+   "people": [],
+   "threads": [
+    85006,
+    89002,
+    89003,
+    89004
+   ]
   },
   {
    "id": 42920,
@@ -11552,6 +11876,26 @@
    ],
    "threads": [],
    "art": true
+  },
+  {
+   "id": 89007,
+   "year": 1897,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "law",
+   "position": "mid",
+   "title": "The First Fingerprint Bureau",
+   "body": "In Calcutta, Azizul Haque and Hem Chandra Bose work out the classification system that becomes known as the Henry system, after their superior Edward Henry.",
+   "wiki": "https://en.wikipedia.org/wiki/Qazi_Azizul_Haque",
+   "image": null,
+   "imageCredit": null,
+   "place": "kolkata",
+   "people": [],
+   "threads": [
+    89005
+   ],
+   "aka": "henry system hem chandra bose"
   },
   {
    "id": 85055,
@@ -15278,6 +15622,60 @@
    "country": "Cameroon",
    "lat": 5.73,
    "lon": 10.9
+  },
+  "laplata": {
+   "name": "La Plata",
+   "country": "Argentina",
+   "lat": -34.92,
+   "lon": -57.95
+  },
+  "necochea": {
+   "name": "Necochea",
+   "country": "Argentina",
+   "lat": -38.55,
+   "lon": -58.74
+  },
+  "tubingen": {
+   "name": "Tübingen",
+   "country": "Germany",
+   "lat": 48.52,
+   "lon": 9.06
+  },
+  "lymeregis": {
+   "name": "Lyme Regis",
+   "country": "United Kingdom",
+   "lat": 50.72,
+   "lon": -2.94
+  },
+  "lewes": {
+   "name": "Lewes",
+   "country": "United Kingdom",
+   "lat": 50.87,
+   "lon": 0.01
+  },
+  "neander": {
+   "name": "Neander valley",
+   "country": "Germany",
+   "lat": 51.23,
+   "lon": 6.95
+  },
+  "solnhofen": {
+   "name": "Solnhofen",
+   "country": "Germany",
+   "lat": 48.89,
+   "lon": 10.99
+  },
+  "comobluff": {
+   "name": "Como Bluff, Wyoming",
+   "country": "United States",
+   "lat": 41.87,
+   "lon": -106.18
+  },
+  "trinil": {
+   "name": "Trinil",
+   "country": "Indonesia",
+   "lat": -7.37,
+   "lon": 111.36
   }
  }
 }
