@@ -18966,6 +18966,806 @@
 "from": 89039,
 "type": "E",
 "why": "Feathered dinosaurs confirmed what Archaeopteryx had hinted."
+},
+"97110-97113": {
+"from": 97113,
+"type": "L",
+"why": "Victory at Guadalete opened the road to the Visigothic capital."
+},
+"97110-97181": {
+"from": 97110,
+"type": "L",
+"why": "Covadonga was the first Christian stand after the conquest."
+},
+"97181-97220": {
+"from": 97181,
+"type": "L",
+"why": "The victory at Covadonga gave birth to the kingdom of Asturias."
+},
+"97210-97320": {
+"from": 97210,
+"type": "E",
+"why": "Two Frankish victories that turned back the Arabs in Gaul."
+},
+"97320-97591": {
+"from": 97320,
+"type": "L",
+"why": "Tours began the Franks' push that ended with Narbonne."
+},
+"97111-97130": {
+"from": 97111,
+"type": "L",
+"why": "From Debal the conquest moved up the Indus to Multan."
+},
+"97111-97382": {
+"from": 97111,
+"type": "A",
+"why": "Indian kings halted the advance that began in Sindh."
+},
+"97170-97180": {
+"from": 97170,
+"type": "L",
+"why": "The great siege ended in disaster for the Arabs."
+},
+"97180-97400": {
+"from": 97180,
+"type": "L",
+"why": "After failing at Constantinople, the Arabs were beaten again at Akroinon."
+},
+"97471-97500": {
+"from": 97471,
+"type": "L",
+"why": "The black banners of Khorasan led to the end of the Umayyads."
+},
+"97500-97501": {
+"from": 97500,
+"type": "L",
+"why": "After the Zab, the Abbasids hunted down the Umayyad family."
+},
+"97501-97551": {
+"from": 97501,
+"type": "L",
+"why": "The one Umayyad prince who escaped fled to Spain."
+},
+"97551-97560": {
+"from": 97551,
+"type": "L",
+"why": "Abd al-Rahman landed, then took Córdoba."
+},
+"97560-97850": {
+"from": 97560,
+"type": "L",
+"why": "The new emirate built the Great Mosque of Córdoba."
+},
+"97543-97620": {
+"from": 97543,
+"type": "L",
+"why": "Al-Mansur founded his new capital, Baghdad."
+},
+"96254-97620": {
+"from": 97620,
+"type": "M",
+"why": "Baghdad's wealth paid for the House of Wisdom."
+},
+"97510-97511": {
+"from": 97511,
+"type": "L",
+"why": "Tradition says prisoners taken at Talas carried papermaking west."
+},
+"97511-97914": {
+"from": 97511,
+"type": "L",
+"why": "Paper reached Baghdad and transformed its government."
+},
+"96204-97712": {
+"from": 97712,
+"type": "L",
+"why": "Indian astronomy brought Indian numerals with it."
+},
+"96203-96204": {
+"from": 96204,
+"type": "E",
+"why": "Al-Khwarizmi wrote on both Indian numbers and algebra."
+},
+"93006-96203": {
+"from": 96203,
+"type": "L",
+"why": "Abu Kamil built directly on al-Khwarizmi's algebra."
+},
+"97861-97880": {
+"from": 97861,
+"type": "L",
+"why": "A survivor of Fakhkh founded the Idrisid dynasty in Morocco."
+},
+"96080-97880": {
+"from": 97880,
+"type": "L",
+"why": "The Idrisids built Fez."
+},
+"96080-96590": {
+"from": 96080,
+"type": "L",
+"why": "Fez's al-Qarawiyyin became a great centre of learning."
+},
+"96090-97860": {
+"from": 97860,
+"type": "L",
+"why": "The reign that began on the night of three caliphs ended at Tus."
+},
+"96090-96100": {
+"from": 96090,
+"type": "L",
+"why": "Harun's division of power between his sons led to civil war."
+},
+"96100-96130": {
+"from": 96100,
+"type": "L",
+"why": "The civil war ended with al-Maʾmun in Baghdad."
+},
+"96130-96271": {
+"from": 96130,
+"type": "L",
+"why": "Al-Maʾmun imposed the doctrine of the created Quran."
+},
+"96271-96471": {
+"from": 96271,
+"type": "A",
+"why": "Al-Mutawakkil ended the mihna."
+},
+"96360-96610": {
+"from": 96360,
+"type": "L",
+"why": "The Turkish guards housed at Samarra later murdered a caliph."
+},
+"96610-96920": {
+"from": 96610,
+"type": "L",
+"why": "After the anarchy at Samarra, the caliphs returned to Baghdad."
+},
+"96691-96830": {
+"from": 96691,
+"type": "L",
+"why": "Fourteen years of slave revolt ended at Mukhtara."
+},
+"96681-96760": {
+"from": 96681,
+"type": "L",
+"why": "Ahmad ibn Tulun built his great mosque in Cairo."
+},
+"93051-96681": {
+"from": 96681,
+"type": "L",
+"why": "The dynasty Ahmad ibn Tulun founded fell in 905."
+},
+"96001-96270": {
+"from": 96001,
+"type": "L",
+"why": "The Aghlabids launched the conquest of Sicily."
+},
+"96270-96310": {
+"from": 96270,
+"type": "L",
+"why": "Palermo became the capital of Muslim Sicily."
+},
+"96310-96781": {
+"from": 96310,
+"type": "L",
+"why": "Syracuse fell 47 years after Palermo."
+},
+"93020-96781": {
+"from": 96781,
+"type": "L",
+"why": "Taormina, the last Byzantine town, fell in 902."
+},
+"93094-96001": {
+"from": 96001,
+"type": "L",
+"why": "The dynasty founded in 800 fell to the Fatimids in 909."
+},
+"93091-96932": {
+"from": 96932,
+"type": "L",
+"why": "Abu Abdallah's mission prepared the Fatimid caliphate."
+},
+"96611-96730": {
+"from": 96611,
+"type": "L",
+"why": "The Saffarids swept away the Tahirids."
+},
+"96191-96921": {
+"from": 96191,
+"type": "L",
+"why": "The Samanid governorships grew into an empire under Ismail."
+},
+"96742-97650": {
+"from": 97650,
+"type": "L",
+"why": "The Twelver line from Ja'far al-Sadiq ended in the occultation."
+},
+"96220-96221": {
+"from": 96221,
+"type": "E",
+"why": "Ziryab flourished under Abd al-Rahman II."
+},
+"97261-97540": {
+"from": 97261,
+"type": "L",
+"why": "Leo III began iconoclasm; his son made it church law."
+},
+"97540-97871": {
+"from": 97540,
+"type": "A",
+"why": "Irene's council at Nicaea overturned Hieria."
+},
+"97871-97900": {
+"from": 97871,
+"type": "L",
+"why": "The Franks rejected Nicaea's ruling in the Libri Carolini."
+},
+"96150-97871": {
+"from": 97871,
+"type": "E",
+"why": "Images restored in 787 were banned again in 815."
+},
+"96150-96430": {
+"from": 96150,
+"type": "A",
+"why": "The Triumph of Orthodoxy ended iconoclasm for good."
+},
+"97261-97262": {
+"from": 97262,
+"type": "L",
+"why": "Leo III saw the eruption of Thera as a sign against images."
+},
+"97800-97970": {
+"from": 97800,
+"type": "L",
+"why": "The regent Irene ended by blinding her son to rule alone."
+},
+"96022-97970": {
+"from": 97970,
+"type": "L",
+"why": "Irene was overthrown by Nikephoros I."
+},
+"96110-96141": {
+"from": 96110,
+"type": "E",
+"why": "Krum killed one emperor and died preparing to attack another."
+},
+"96580-96671": {
+"from": 96580,
+"type": "L",
+"why": "Photios's appointment led to the schism with Rome."
+},
+"96670-96860": {
+"from": 96670,
+"type": "L",
+"why": "Basil founded the dynasty; his son Leo VI the Wise continued it."
+},
+"96860-96922": {
+"from": 96860,
+"type": "L",
+"why": "Leo VI completed the Basilika law code."
+},
+"93073-96600": {
+"from": 96600,
+"type": "E",
+"why": "The Rus attacked Constantinople in 860 and again in 907."
+},
+"97320-97512": {
+"from": 97320,
+"type": "M",
+"why": "Charles Martel's victories built the power that made his son king."
+},
+"97530-97542": {
+"from": 97530,
+"type": "L",
+"why": "The pope's journey ended in Pepin's anointing."
+},
+"97542-97561": {
+"from": 97542,
+"type": "L",
+"why": "Pepin repaid the pope with land: the Papal States."
+},
+"97280-97561": {
+"from": 97280,
+"type": "E",
+"why": "The Donation of Sutri was the seed of the Papal States."
+},
+"97513-97561": {
+"from": 97513,
+"type": "L",
+"why": "Pepin gave the pope the lands the Lombards had taken, including Ravenna."
+},
+"97730-97741": {
+"from": 97730,
+"type": "L",
+"why": "The siege of Pavia ended the Lombard kingdom."
+},
+"97720-97820": {
+"from": 97720,
+"type": "L",
+"why": "The war that began at the Irminsul led to the massacre of Verden."
+},
+"97820-97851": {
+"from": 97820,
+"type": "L",
+"why": "After Verden and years of war, Widukind surrendered."
+},
+"97781-97954": {
+"from": 97781,
+"type": "L",
+"why": "After Roncesvalles, Charlemagne secured the Spanish March."
+},
+"97811-97823": {
+"from": 97811,
+"type": "M",
+"why": "Alcuin's court school spread the new minuscule script."
+},
+"97811-97890": {
+"from": 97811,
+"type": "M",
+"why": "Alcuin's learning shaped the General Admonition."
+},
+"96000-97990": {
+"from": 97990,
+"type": "L",
+"why": "Rescued by Charlemagne, Leo III crowned him emperor."
+},
+"96000-96120": {
+"from": 96000,
+"type": "L",
+"why": "Byzantium accepted the new Western emperor in 812."
+},
+"96140-96432": {
+"from": 96140,
+"type": "L",
+"why": "Charlemagne's empire was divided among his grandsons."
+},
+"96411-96421": {
+"from": 96411,
+"type": "L",
+"why": "After Fontenoy, the brothers sealed their alliance with oaths."
+},
+"96421-96432": {
+"from": 96421,
+"type": "L",
+"why": "The Strasbourg alliance forced the Treaty of Verdun."
+},
+"96134-96421": {
+"from": 96134,
+"type": "E",
+"why": "Latin and spoken French had parted, and in 842 French was written down."
+},
+"96870-96880": {
+"from": 96870,
+"type": "L",
+"why": "Charles the Fat's fall let a non-Carolingian become king of France."
+},
+"96850-96880": {
+"from": 96850,
+"type": "M",
+"why": "Defending Paris made Odo a hero, then a king."
+},
+"93110-96850": {
+"from": 96850,
+"type": "L",
+"why": "Viking pressure on the Seine ended with Normandy."
+},
+"93004-96630": {
+"from": 96630,
+"type": "L",
+"why": "Glagolitic was replaced in Bulgaria by Cyrillic."
+},
+"96852-96862": {
+"from": 96852,
+"type": "L",
+"why": "Methodius's followers carried Slavonic letters to Bulgaria."
+},
+"96640-96930": {
+"from": 96640,
+"type": "L",
+"why": "Boris made Bulgaria Christian; Simeon made it great."
+},
+"93130-96930": {
+"from": 96930,
+"type": "L",
+"why": "Simeon went on to claim the title of emperor."
+},
+"93060-96303": {
+"from": 96303,
+"type": "L",
+"why": "Great Moravia, founded around 830, fell in 906."
+},
+"93060-96950": {
+"from": 96950,
+"type": "L",
+"why": "The Magyars destroyed Great Moravia."
+},
+"96950-96992": {
+"from": 96950,
+"type": "L",
+"why": "Three years after crossing the Carpathians, the Magyars crushed Italy's army."
+},
+"96620-96820": {
+"from": 96620,
+"type": "L",
+"why": "Rurik's successor Oleg moved the capital to Kiev."
+},
+"97891-97931": {
+"from": 97891,
+"type": "L",
+"why": "Raids at Portland were followed by the sack of Lindisfarne."
+},
+"97931-97942": {
+"from": 97931,
+"type": "L",
+"why": "The next year the Vikings struck Jarrow."
+},
+"96024-97931": {
+"from": 97931,
+"type": "L",
+"why": "The raids spread north to Iona."
+},
+"96002-96024": {
+"from": 96002,
+"type": "L",
+"why": "After the raids, Iona's monks moved to Kells, perhaps with the Book of Kells."
+},
+"96002-97004": {
+"from": 97004,
+"type": "E",
+"why": "Two masterpieces of Insular art, from Lindisfarne and Iona."
+},
+"96451-96850": {
+"from": 96451,
+"type": "E",
+"why": "Forty years apart, Vikings besieged Paris twice."
+},
+"96650-96660": {
+"from": 96650,
+"type": "L",
+"why": "The Great Heathen Army took York."
+},
+"96650-96693": {
+"from": 96650,
+"type": "L",
+"why": "The army killed King Edmund of East Anglia."
+},
+"96710-96780": {
+"from": 96710,
+"type": "L",
+"why": "Alfred's fight against the Vikings ended in victory at Edington."
+},
+"96780-96791": {
+"from": 96780,
+"type": "L",
+"why": "After Edington, Alfred and Guthrum divided England."
+},
+"93011-96990": {
+"from": 96990,
+"type": "L",
+"why": "Alfred's son Edward the Elder took up his work."
+},
+"96735-97311": {
+"from": 97311,
+"type": "L",
+"why": "Alfred's scholars translated Bede's history into English."
+},
+"96900-96931": {
+"from": 96900,
+"type": "E",
+"why": "Alfred's court produced both the Chronicle and his biography."
+},
+"93062-96433": {
+"from": 96433,
+"type": "L",
+"why": "Kenneth MacAlpin's kingdom became Alba, then Scotland."
+},
+"96251-96740": {
+"from": 96251,
+"type": "E",
+"why": "Irish monks knew Iceland before the Norse settled it."
+},
+"96604-96740": {
+"from": 96604,
+"type": "L",
+"why": "Sightings of Iceland were followed by settlement."
+},
+"97571-97802": {
+"from": 97571,
+"type": "L",
+"why": "Offa built the dyke that bears his name."
+},
+"97505-97931": {
+"from": 97505,
+"type": "E",
+"why": "Scandinavian raiding began in the Baltic before it reached England."
+},
+"97010-97100": {
+"from": 97010,
+"type": "M",
+"why": "The new law code needed a new capital."
+},
+"97120-97200": {
+"from": 97120,
+"type": "E",
+"why": "Japan's two founding histories appeared eight years apart."
+},
+"97352-97431": {
+"from": 97352,
+"type": "L",
+"why": "After the epidemic, Shōmu turned to the Buddha for protection."
+},
+"97431-97520": {
+"from": 97431,
+"type": "L",
+"why": "The Great Buddha was dedicated in 752."
+},
+"97494-97520": {
+"from": 97494,
+"type": "M",
+"why": "Newly found gold gilded the Great Buddha."
+},
+"97482-97531": {
+"from": 97482,
+"type": "L",
+"why": "After five failures, Ganjin reached Japan."
+},
+"97651-97691": {
+"from": 97651,
+"type": "L",
+"why": "Dōkyō's rise ended when the oracle said no."
+},
+"97691-97701": {
+"from": 97691,
+"type": "L",
+"why": "After the Usa oracle, Dōkyō fell."
+},
+"97840-97940": {
+"from": 97840,
+"type": "L",
+"why": "Kanmu abandoned cursed Nagaoka for Heian-kyō."
+},
+"96042-96052": {
+"from": 96042,
+"type": "L",
+"why": "Saichō brought Tendai home from China."
+},
+"96042-96063": {
+"from": 96042,
+"type": "L",
+"why": "Kūkai brought Shingon home from the same embassy."
+},
+"96063-96162": {
+"from": 96063,
+"type": "L",
+"why": "Shingon found its home on Mount Kōya."
+},
+"94008-96403": {
+"from": 96403,
+"type": "L",
+"why": "Kana writing developed into hiragana."
+},
+"93050-96940": {
+"from": 96940,
+"type": "L",
+"why": "Cut off from China, Japan's own poetry flowered in the Kokinshū."
+},
+"93030-96913": {
+"from": 96913,
+"type": "L",
+"why": "Michizane rose high, then died in exile."
+},
+"94010-96802": {
+"from": 96802,
+"type": "L",
+"why": "Narihira's poems became the Tales of Ise."
+},
+"97121-97550": {
+"from": 97121,
+"type": "L",
+"why": "Xuanzong's long reign ended in An Lushan's rebellion."
+},
+"97450-97562": {
+"from": 97450,
+"type": "L",
+"why": "The emperor's love for Yang Guifei ended at Mawei."
+},
+"96060-97562": {
+"from": 97562,
+"type": "L",
+"why": "Bai Juyi told their story in The Song of Everlasting Sorrow."
+},
+"97550-97631": {
+"from": 97550,
+"type": "L",
+"why": "Eight years of war."
+},
+"97582-97631": {
+"from": 97582,
+"type": "E",
+"why": "The war bankrupted the Tang, who turned to salt."
+},
+"96741-97631": {
+"from": 97631,
+"type": "L",
+"why": "The provincial generals left in charge after An Lushan helped wreck the dynasty."
+},
+"96741-96810": {
+"from": 96741,
+"type": "L",
+"why": "Huang Chao took the capital."
+},
+"96741-96790": {
+"from": 96741,
+"type": "L",
+"why": "Huang Chao's rebels sacked Guangzhou."
+},
+"93070-96824": {
+"from": 96824,
+"type": "L",
+"why": "Zhu Wen, who changed sides, later ended the Tang."
+},
+"96450-96680": {
+"from": 96450,
+"type": "E",
+"why": "Buddhist texts were still being printed after the persecution."
+},
+"96680-97641": {
+"from": 97641,
+"type": "E",
+"why": "Japan's million printed prayers and China's printed sutra: the dawn of printing."
+},
+"97011-97621": {
+"from": 97011,
+"type": "L",
+"why": "Li Bai, born in Central Asia, died by a river in China."
+},
+"97451-97700": {
+"from": 97451,
+"type": "L",
+"why": "Du Fu wrote poems to his friend Li Bai until his own death."
+},
+"97564-97700": {
+"from": 97564,
+"type": "L",
+"why": "From war-torn Chang'an to a boat on the Xiang river."
+},
+"96152-97600": {
+"from": 97600,
+"type": "L",
+"why": "The Chinese way of tea reached the Japanese court."
+},
+"97211-97253": {
+"from": 97211,
+"type": "L",
+"why": "Yixing's calendar work led to his water-powered clock."
+},
+"93042-96504": {
+"from": 96504,
+"type": "L",
+"why": "Gunpowder was soon put to use in war: flying fire."
+},
+"96020-96890": {
+"from": 96020,
+"type": "L",
+"why": "The Khmer Empire founded on Phnom Kulen built its first city at Angkor."
+},
+"96770-96813": {
+"from": 96770,
+"type": "L",
+"why": "Indravarman I built the first great Khmer temple-mountain."
+},
+"96813-96890": {
+"from": 96813,
+"type": "L",
+"why": "His son founded Angkor."
+},
+"96252-96560": {
+"from": 96252,
+"type": "E",
+"why": "Java's great Buddhist and Hindu monuments, built within a few decades."
+},
+"97610-97752": {
+"from": 97610,
+"type": "L",
+"why": "Trisong Detsen's turn to Buddhism led to Samye."
+},
+"96211-96482": {
+"from": 96211,
+"type": "L",
+"why": "Tibet's empire weakened, and Dunhuang was freed."
+},
+"97482-97592": {
+"from": 97482,
+"type": "L",
+"why": "Ganjin founded Tōshōdai-ji."
+},
+"96400-97622": {
+"from": 97622,
+"type": "E",
+"why": "The Manichaean Uyghur khaganate fell in 840."
+},
+"97522-97674": {
+"from": 97522,
+"type": "L",
+"why": "The Rashtrakutas carved the Kailasa temple."
+},
+"96524-97502": {
+"from": 97502,
+"type": "L",
+"why": "Gopala founded the dynasty; his heirs built the Pala Empire."
+},
+"96854-97843": {
+"from": 97843,
+"type": "L",
+"why": "The struggle for Kannauj ran through the century."
+},
+"97663-97784": {
+"from": 97663,
+"type": "L",
+"why": "Copán's kings kept recording their dynasty."
+},
+"97381-97663": {
+"from": 97381,
+"type": "A",
+"why": "After the humiliation of 738, Copán rebuilt its royal story in stone."
+},
+"93005-96505": {
+"from": 96505,
+"type": "E",
+"why": "As the southern Maya cities emptied, Chichen Itza rose in the north."
+},
+"96003-97002": {
+"from": 97002,
+"type": "E",
+"why": "West Africa grew rich on trade long before Islam arrived."
+},
+"97742-97743": {
+"from": 97742,
+"type": "E",
+"why": "The red cross in the English sky may have been the same solar storm."
+},
+"97251-97311": {
+"from": 97251,
+"type": "M",
+"why": "Bede's work on time gave his History its AD dates."
+},
+"96014-96731": {
+"from": 96014,
+"type": "L",
+"why": "Al-Kindi, born in Kufa, died in Baghdad."
+},
+"96404-96732": {
+"from": 96404,
+"type": "L",
+"why": "Hunayn's translations made Galen's medicine Arabic."
+},
+"96332-96603": {
+"from": 96332,
+"type": "E",
+"why": "Scholars of the House of Wisdom."
+},
+"94018-96774": {
+"from": 96774,
+"type": "L",
+"why": "Al-Battani's observations became his star tables."
+},
+"97684-97864": {
+"from": 97684,
+"type": "M",
+"why": "Sibawayh learned from al-Khalil."
+},
+"96480-96690": {
+"from": 96480,
+"type": "L",
+"why": "Al-Jahiz worked into his nineties."
+},
+"96704-96874": {
+"from": 96704,
+"type": "L",
+"why": "The inventor who flew died in 887."
 }
 }
 }

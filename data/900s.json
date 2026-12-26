@@ -85,7 +85,9 @@
    "imageCredit": null,
    "place": "preslav",
    "people": [],
-   "threads": []
+   "threads": [
+    96630
+   ]
   },
   {
    "id": 93005,
@@ -102,7 +104,9 @@
    "imageCredit": null,
    "place": "tikal",
    "people": [],
-   "threads": []
+   "threads": [
+    96505
+   ]
   },
   {
    "id": 93006,
@@ -119,7 +123,9 @@
    "imageCredit": null,
    "place": "cairo",
    "people": [],
-   "threads": []
+   "threads": [
+    96203
+   ]
   },
   {
    "id": 94001,
@@ -255,7 +261,9 @@
    "imageCredit": null,
    "place": "winchester",
    "people": [],
-   "threads": []
+   "threads": [
+    96990
+   ]
   },
   {
    "id": 93012,
@@ -265,8 +273,8 @@
    "precision": "year",
    "domain": "conflict",
    "position": "mid",
-   "title": "The Battle of Brenta",
-   "body": "Hungarian raiders defeat the army of King Berengar of Italy, and raid Italy for decades after.",
+   "title": "Hungarian Raids on Italy",
+   "body": "Hungarian raiders return to northern Italy and plunder the Po valley. They will raid Italy for decades.",
    "wiki": "https://en.wikipedia.org/wiki/Hungarian_invasions_of_Europe",
    "image": null,
    "imageCredit": null,
@@ -391,7 +399,9 @@
    "imageCredit": null,
    "place": "taormina",
    "people": [],
-   "threads": []
+   "threads": [
+    96781
+   ]
   },
   {
    "id": 93030,
@@ -408,7 +418,9 @@
    "imageCredit": null,
    "place": "fukuoka",
    "people": [],
-   "threads": []
+   "threads": [
+    96913
+   ]
   },
   {
    "id": 93031,
@@ -510,7 +522,9 @@
    "imageCredit": null,
    "place": "nanchang",
    "people": [],
-   "threads": []
+   "threads": [
+    96504
+   ]
   },
   {
    "id": 93043,
@@ -595,7 +609,9 @@
    "imageCredit": null,
    "place": "kyoto",
    "people": [],
-   "threads": []
+   "threads": [
+    96940
+   ]
   },
   {
    "id": 93051,
@@ -612,7 +628,9 @@
    "imageCredit": null,
    "place": "cairo",
    "people": [],
-   "threads": []
+   "threads": [
+    96681
+   ]
   },
   {
    "id": 93052,
@@ -680,7 +698,9 @@
    "imageCredit": null,
    "place": "kyoto",
    "people": [],
-   "threads": []
+   "threads": [
+    96403
+   ]
   },
   {
    "id": 93060,
@@ -697,7 +717,10 @@
    "imageCredit": null,
    "place": "mikulcice",
    "people": [],
-   "threads": []
+   "threads": [
+    96303,
+    96950
+   ]
   },
   {
    "id": 93061,
@@ -731,7 +754,9 @@
    "imageCredit": null,
    "place": "scone",
    "people": [],
-   "threads": []
+   "threads": [
+    96433
+   ]
   },
   {
    "id": 93063,
@@ -799,7 +824,9 @@
    "imageCredit": null,
    "place": "kaifeng",
    "people": [],
-   "threads": [],
+   "threads": [
+    96824
+   ],
    "aka": "tang dynasty end five dynasties"
   },
   {
@@ -834,7 +861,9 @@
    "imageCredit": null,
    "place": "istanbul",
    "people": [],
-   "threads": []
+   "threads": [
+    96600
+   ]
   },
   {
    "id": 93074,
@@ -972,7 +1001,9 @@
    "imageCredit": null,
    "place": "kyoto",
    "people": [],
-   "threads": []
+   "threads": [
+    96802
+   ]
   },
   {
    "id": 93090,
@@ -1006,7 +1037,9 @@
    "imageCredit": null,
    "place": "kairouan",
    "people": [],
-   "threads": []
+   "threads": [
+    96932
+   ]
   },
   {
    "id": 93092,
@@ -1057,7 +1090,9 @@
    "imageCredit": null,
    "place": "kairouan",
    "people": [],
-   "threads": []
+   "threads": [
+    96001
+   ]
   },
   {
    "id": 93102,
@@ -1161,7 +1196,9 @@
    "imageCredit": null,
    "place": "rouen",
    "people": [],
-   "threads": []
+   "threads": [
+    96850
+   ]
   },
   {
    "id": 93113,
@@ -1373,7 +1410,9 @@
    "people": [
     "Simeon_I_of_Bulgaria"
    ],
-   "threads": []
+   "threads": [
+    96930
+   ]
   },
   {
    "id": 93131,
@@ -2481,7 +2520,9 @@
    "imageCredit": null,
    "place": "raqqa",
    "people": [],
-   "threads": []
+   "threads": [
+    96774
+   ]
   },
   {
    "id": 93240,
