@@ -1950,6 +1950,23 @@
    "threads": []
   },
   {
+   "id": 97195,
+   "year": 719,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Murals of Panjakent",
+   "body": "Around this time the houses of Panjakent, a Sogdian city near Samarkand, are covered with murals of heroes, feasts and gods. The city falls to the Arabs in 722.",
+   "wiki": "https://en.wikipedia.org/wiki/Panjakent",
+   "image": null,
+   "imageCredit": null,
+   "place": "panjakent",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 97201,
    "year": 720,
    "month": 2,
@@ -2054,6 +2071,25 @@
    "threads": []
   },
   {
+   "id": 97206,
+   "year": 720,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Franks Casket",
+   "body": "Around this time a Northumbrian carver makes a whalebone box carved with scenes from Roman, Jewish, Christian and Germanic stories, labelled in runes.",
+   "wiki": "https://en.wikipedia.org/wiki/Franks_Casket",
+   "image": null,
+   "imageCredit": null,
+   "place": "jarrow",
+   "people": [],
+   "threads": [
+    97004
+   ]
+  },
+  {
    "id": 97210,
    "year": 721,
    "month": 6,
@@ -2136,7 +2172,9 @@
    "imageCredit": null,
    "place": "samarkand",
    "people": [],
-   "threads": []
+   "threads": [
+    97195
+   ]
   },
   {
    "id": 97220,
@@ -2496,6 +2534,23 @@
    "image": null,
    "imageCredit": null,
    "place": "taian",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 97255,
+   "year": 725,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Yaxchilan Lintel 24",
+   "body": "Around this time a carved stone lintel at Yaxchilan shows Lady K'abal Xook drawing a thorned rope through her tongue as her husband, the king, holds a torch.",
+   "wiki": "https://en.wikipedia.org/wiki/Yaxchilan_Lintel_24",
+   "image": null,
+   "imageCredit": null,
+   "place": "yaxchilan",
    "people": [],
    "threads": []
   },
@@ -3048,6 +3103,23 @@
    "threads": []
   },
   {
+   "id": 97316,
+   "year": 731,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Copán's Royal Stelae",
+   "body": "Around this time Copán's king Uaxaclajuun Ub'aah K'awiil sets up stelae of himself, carved so deeply they are almost statues in the round.",
+   "wiki": "https://en.wikipedia.org/wiki/Cop%C3%A1n",
+   "image": null,
+   "imageCredit": null,
+   "place": "copan",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 97321,
    "year": 732,
    "month": 7,
@@ -3315,6 +3387,23 @@
    "title": "Sumo at Court",
    "body": "In tradition, Emperor Shōmu holds sumo bouts at court, the start of the annual sechie-zumo festival.",
    "wiki": "https://en.wikipedia.org/wiki/Sumo",
+   "image": null,
+   "imageCredit": null,
+   "place": "nara",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 97346,
+   "year": 734,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Ashura Statue",
+   "body": "Empress Kōmyō commissions a set of dry-lacquer guardian figures for Kōfuku-ji. The three-faced, six-armed Ashura is one of Japan's best-loved statues.",
+   "wiki": "https://en.wikipedia.org/wiki/K%C5%8Dfuku-ji",
    "image": null,
    "imageCredit": null,
    "place": "nara",
@@ -3625,7 +3714,9 @@
    "imageCredit": null,
    "place": "copan",
    "people": [],
-   "threads": []
+   "threads": [
+    97316
+   ]
   },
   {
    "id": 97380,
@@ -4947,6 +5038,42 @@
    "threads": []
   },
   {
+   "id": 97508,
+   "year": 750,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Ardagh Chalice",
+   "body": "Around this time Irish smiths make the Ardagh Chalice of silver, gold, bronze and enamel. It is found by two boys digging potatoes in 1868.",
+   "wiki": "https://en.wikipedia.org/wiki/Ardagh_Hoard",
+   "image": null,
+   "imageCredit": null,
+   "place": "limerick",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 97509,
+   "year": 750,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "visualart",
+   "position": "mid",
+   "title": "Night-Shining White",
+   "body": "Around this time Han Gan paints Night-Shining White, the favourite horse of Emperor Xuanzong, tethered and rearing.",
+   "wiki": "https://en.wikipedia.org/wiki/Night-Shining_White",
+   "image": null,
+   "imageCredit": null,
+   "place": "xian",
+   "people": [],
+   "threads": [
+    97476
+   ]
+  },
+  {
    "id": 97511,
    "year": 751,
    "month": 7,
@@ -5771,6 +5898,25 @@
    "threads": []
   },
   {
+   "id": 97586,
+   "year": 758,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "visualart",
+   "position": "mid",
+   "title": "A Requiem in Ink",
+   "body": "Yan Zhenqing writes a draft eulogy for his nephew, killed in the An Lushan rebellion. Its crossings-out and racing brush make it the most admired piece of Chinese calligraphy after Wang Xizhi's.",
+   "wiki": "https://en.wikipedia.org/wiki/Yan_Zhenqing",
+   "image": null,
+   "imageCredit": null,
+   "place": "xian",
+   "people": [],
+   "threads": [
+    97550
+   ]
+  },
+  {
    "id": 97590,
    "year": 759,
    "month": 7,
@@ -6222,6 +6368,25 @@
    "place": "regensburg",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 97635,
+   "year": 763,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "Ganjin's Portrait",
+   "body": "The blind monk Ganjin dies at Tōshōdai-ji. A lacquer portrait made of him as he sat in meditation is the oldest portrait sculpture in Japan.",
+   "wiki": "https://en.wikipedia.org/wiki/Jianzhen",
+   "image": null,
+   "imageCredit": null,
+   "place": "nara",
+   "people": [],
+   "threads": [
+    97531
+   ]
   },
   {
    "id": 97630,
@@ -7293,6 +7458,25 @@
    ]
   },
   {
+   "id": 97745,
+   "year": 774,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Seokguram Buddha",
+   "body": "Around this time the granite Buddha of the Seokguram grotto in Silla is completed, gazing east towards the sea.",
+   "wiki": "https://en.wikipedia.org/wiki/Seokguram",
+   "image": null,
+   "imageCredit": null,
+   "place": "gyeongju",
+   "people": [],
+   "threads": [
+    97514
+   ]
+  },
+  {
    "id": 97752,
    "year": 775,
    "month": 7,
@@ -7582,6 +7766,25 @@
    "place": "xian",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 97775,
+   "year": 777,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "visualart",
+   "position": "mid",
+   "title": "Huaisu's Autobiography",
+   "body": "The monk Huaisu writes his Autobiography in 'wild cursive', brush strokes so fast they seem to fly.",
+   "wiki": "https://en.wikipedia.org/wiki/Huaisu",
+   "image": null,
+   "imageCredit": null,
+   "place": "changsha",
+   "people": [],
+   "threads": [
+    97586
+   ]
   },
   {
    "id": 97780,
@@ -8881,6 +9084,23 @@
    "threads": []
   },
   {
+   "id": 97906,
+   "year": 790,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "visualart",
+   "position": "mid",
+   "title": "Court Ladies with Flowers",
+   "body": "Around this time Zhou Fang paints court ladies of the Tang with flowers in their hair, playing with a little dog and a crane.",
+   "wiki": "https://en.wikipedia.org/wiki/Zhou_Fang_(Tang_dynasty)",
+   "image": null,
+   "imageCredit": null,
+   "place": "xian",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 97910,
    "year": 791,
    "month": 7,
@@ -9348,6 +9568,25 @@
    "people": [],
    "threads": [
     97781
+   ]
+  },
+  {
+   "id": 97955,
+   "year": 795,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "fineart",
+   "position": "mid",
+   "title": "The Coronation Gospels",
+   "body": "Around this time the Coronation Gospels are made at Charlemagne's court, painted in purple and gold. German kings later swear their coronation oath on them.",
+   "wiki": "https://en.wikipedia.org/wiki/Vienna_Coronation_Gospels",
+   "image": null,
+   "imageCredit": null,
+   "place": "aachen",
+   "people": [],
+   "threads": [
+    97813
    ]
   },
   {
@@ -11093,6 +11332,24 @@
    "country": "India",
    "lat": 25.32,
    "lon": 87.28
+  },
+  "panjakent": {
+   "name": "Panjakent",
+   "country": "Tajikistan",
+   "lat": 39.49,
+   "lon": 67.61
+  },
+  "yaxchilan": {
+   "name": "Yaxchilan",
+   "country": "Mexico",
+   "lat": 16.9,
+   "lon": -90.96
+  },
+  "limerick": {
+   "name": "Limerick",
+   "country": "Ireland",
+   "lat": 52.66,
+   "lon": -8.63
   }
  }
 }
