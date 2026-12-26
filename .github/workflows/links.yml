@@ -2,7 +2,7 @@ name: Check Wikipedia links
 on:
   push:
     branches: [main]
-    paths: ['data/1*.json', 'data/2*.json', 'scripts/check_links.py']
+    paths: ['data/*s.json', 'data/manifest.json', 'scripts/check_links.py']
   schedule:
     - cron: '17 3 * * 1'
   workflow_dispatch:
