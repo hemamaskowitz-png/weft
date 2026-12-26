@@ -9387,8 +9387,11 @@
 "julian": false
 },
 "Mieszko_I": {
+"born": "0940-00-00",
+"bornPrec": 9,
 "died": "0992-05-25",
-"diedPrec": 11
+"diedPrec": 11,
+"julian": true
 },
 "Miguel_Hidalgo_y_Costilla": {
 "born": "1753-05-08",
