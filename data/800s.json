@@ -2119,6 +2119,25 @@
    ]
   },
   {
+   "id": 89302,
+   "year": 822,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Copán's Last Monument",
+   "body": "Copán's last king begins an altar that is never finished, the last dated monument at the city. Copán is soon abandoned.",
+   "wiki": "https://en.wikipedia.org/wiki/Cop%C3%A1n",
+   "image": null,
+   "imageCredit": null,
+   "place": "copan",
+   "people": [],
+   "threads": [
+    97784
+   ]
+  },
+  {
    "id": 96220,
    "year": 822,
    "month": 7,
@@ -4173,7 +4192,9 @@
    "imageCredit": null,
    "place": "scone",
    "people": [],
-   "threads": []
+   "threads": [
+    98850
+   ]
   },
   {
    "id": 96434,
@@ -6808,6 +6829,25 @@
    "place": "rome",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 89303,
+   "year": 869,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Tikal's Last Stela",
+   "body": "Tikal raises its last dated stela. Within decades the great city is empty.",
+   "wiki": "https://en.wikipedia.org/wiki/Tikal",
+   "image": null,
+   "imageCredit": null,
+   "place": "tikal",
+   "people": [],
+   "threads": [
+    89302
+   ]
   },
   {
    "id": 96690,
@@ -11320,6 +11360,18 @@
    "country": "United Kingdom",
    "lat": 57.77,
    "lon": -3.9
+  },
+  "copan": {
+   "name": "Copán",
+   "country": "Honduras",
+   "lat": 14.84,
+   "lon": -89.14
+  },
+  "tikal": {
+   "name": "Tikal",
+   "country": "Guatemala",
+   "lat": 17.22,
+   "lon": -89.62
   }
  }
 }

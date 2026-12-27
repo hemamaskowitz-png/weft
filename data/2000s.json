@@ -9324,6 +9324,25 @@
    "imageCredit": null
   },
   {
+   "id": 89317,
+   "year": 2018,
+   "month": 2,
+   "day": 15,
+   "precision": "month",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Hidden Maya Cities",
+   "body": "Laser scans from aircraft reveal more than 60,000 Maya structures hidden under the forest of northern Guatemala.",
+   "wiki": "https://en.wikipedia.org/wiki/Maya_civilization",
+   "image": null,
+   "imageCredit": null,
+   "place": "tikal",
+   "people": [],
+   "threads": [
+    89310
+   ]
+  },
+  {
    "year": 2018,
    "month": 2,
    "day": 16,
@@ -18634,6 +18653,12 @@
    "country": "South Africa",
    "lat": -26.02,
    "lon": 27.71
+  },
+  "tikal": {
+   "name": "Tikal",
+   "country": "Guatemala",
+   "lat": 17.22,
+   "lon": -89.62
   }
  }
 }

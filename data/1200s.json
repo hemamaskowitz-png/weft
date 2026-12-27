@@ -36,6 +36,23 @@
    "threads": []
   },
   {
+   "id": 89304,
+   "year": 1200,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "The Dresden Codex",
+   "body": "Around this time Maya scribes in Yucatán paint the Dresden Codex, a book of astronomy and divination with tables tracking Venus and eclipses. It is one of only four Maya books to survive.",
+   "wiki": "https://en.wikipedia.org/wiki/Dresden_Codex",
+   "image": null,
+   "imageCredit": null,
+   "place": "chichenitza",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 90000,
    "year": 1200,
    "month": 7,
@@ -11896,6 +11913,12 @@
    "country": "United Kingdom",
    "lat": 51.75,
    "lon": -0.34
+  },
+  "chichenitza": {
+   "name": "Chichen Itza",
+   "country": "Mexico",
+   "lat": 20.68,
+   "lon": -88.57
   }
  }
 }

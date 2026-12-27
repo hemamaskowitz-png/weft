@@ -76,6 +76,23 @@
    "aka": "extinct bird new zealand"
   },
   {
+   "id": 89305,
+   "year": 1400,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "The K'iche' Kingdom",
+   "body": "Around this time the K'iche' Maya rule much of highland Guatemala from their capital, Q'umarkaj.",
+   "wiki": "https://en.wikipedia.org/wiki/Q'umarkaj",
+   "image": null,
+   "imageCredit": null,
+   "place": "qumarkaj",
+   "people": [],
+   "threads": []
+  },
+  {
    "id": 60001,
    "year": 1400,
    "month": 9,
@@ -3874,6 +3891,25 @@
    "threads": []
   },
   {
+   "id": 89306,
+   "year": 1441,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "Mayapán Falls",
+   "body": "Around this time a revolt destroys Mayapán and its ruling Cocom family. Yucatán splits into rival Maya states.",
+   "wiki": "https://en.wikipedia.org/wiki/Mayapan",
+   "image": null,
+   "imageCredit": null,
+   "place": "mayapan",
+   "people": [],
+   "threads": [
+    90207
+   ]
+  },
+  {
    "id": 60411,
    "year": 1441,
    "month": 7,
@@ -6536,6 +6572,23 @@
     60380,
     90505
    ]
+  },
+  {
+   "id": 89307,
+   "year": 1470,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Iximche",
+   "body": "The Kaqchikel Maya break from the K'iche' and found their own capital, Iximche.",
+   "wiki": "https://en.wikipedia.org/wiki/Iximche",
+   "image": null,
+   "imageCredit": null,
+   "place": "iximche",
+   "people": [],
+   "threads": []
   },
   {
    "id": 60701,
@@ -10962,6 +11015,24 @@
    "country": "New Zealand",
    "lat": -40.8,
    "lon": 172.8
+  },
+  "qumarkaj": {
+   "name": "Q'umarkaj",
+   "country": "Guatemala",
+   "lat": 15.02,
+   "lon": -91.17
+  },
+  "mayapan": {
+   "name": "Mayapán",
+   "country": "Mexico",
+   "lat": 20.63,
+   "lon": -89.46
+  },
+  "iximche": {
+   "name": "Iximche",
+   "country": "Guatemala",
+   "lat": 14.74,
+   "lon": -91.0
   }
  }
 }

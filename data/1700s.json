@@ -184,6 +184,25 @@
    "threads": []
   },
   {
+   "id": 89309,
+   "year": 1701,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "literature",
+   "position": "mid",
+   "title": "The Popol Vuh Copied",
+   "body": "Around this time the friar Francisco Ximénez copies and translates the Popol Vuh. His copy is the only one that survives.",
+   "wiki": "https://en.wikipedia.org/wiki/Francisco_Xim%C3%A9nez",
+   "image": null,
+   "imageCredit": null,
+   "place": "chichicastenango",
+   "people": [],
+   "threads": [
+    89308
+   ]
+  },
+  {
    "id": 41013,
    "year": 1701,
    "month": 10,
@@ -13613,6 +13632,12 @@
    "country": "United Kingdom",
    "lat": 51.48,
    "lon": 0.0
+  },
+  "chichicastenango": {
+   "name": "Chichicastenango",
+   "country": "Guatemala",
+   "lat": 14.94,
+   "lon": -91.11
   }
  }
 }

@@ -19856,6 +19856,611 @@
 "from": 96002,
 "type": "E",
 "why": "Pictish and Irish art of the same age."
+},
+"98574-98952": {
+"from": 98574,
+"type": "A",
+"why": "Tikal took revenge on Calakmul 38 years later."
+},
+"97341-98952": {
+"from": 98952,
+"type": "L",
+"why": "The king who beat Calakmul was buried under Temple I."
+},
+"98294-98574": {
+"from": 98294,
+"type": "M",
+"why": "Dos Pilas fought on Calakmul's side against Tikal."
+},
+"89302-97784": {
+"from": 97784,
+"type": "L",
+"why": "Copán's dynasty ended within a generation of Altar Q."
+},
+"89302-89303": {
+"from": 89302,
+"type": "E",
+"why": "One by one, the great southern cities fell silent."
+},
+"89303-93005": {
+"from": 89303,
+"type": "L",
+"why": "Tikal's last stela came near the end of the Classic Maya."
+},
+"89306-90207": {
+"from": 90207,
+"type": "L",
+"why": "Mayapán ruled Yucatán for two centuries, then fell."
+},
+"50173-89306": {
+"from": 89306,
+"type": "L",
+"why": "The Spanish arrived in a Yucatán split among rival states."
+},
+"50622-89304": {
+"from": 89304,
+"type": "E",
+"why": "The Dresden Codex survived the burning of the Maya books."
+},
+"50232-89305": {
+"from": 89305,
+"type": "L",
+"why": "The K'iche' kingdom fell to Alvarado."
+},
+"50232-89307": {
+"from": 89307,
+"type": "L",
+"why": "The Kaqchikel first allied with the Spanish, then rose against them."
+},
+"89308-89309": {
+"from": 89308,
+"type": "L",
+"why": "Ximénez's copy saved the Popol Vuh."
+},
+"88818-89310": {
+"from": 89310,
+"type": "L",
+"why": "A century of study after Stephens led to decipherment."
+},
+"88818-89313": {
+"from": 88818,
+"type": "L",
+"why": "Proskouriakoff's breakthrough made Palenque's king list readable."
+},
+"89311-97905": {
+"from": 97905,
+"type": "L",
+"why": "The murals painted around 790 were revealed in 1946."
+},
+"5332-89314": {
+"from": 5332,
+"type": "L",
+"why": "The coup of 1954 led to a civil war that fell hardest on the Maya."
+},
+"82892-89314": {
+"from": 89314,
+"type": "L",
+"why": "Rigoberta Menchú, who lost her family in the violence, won the Peace Prize."
+},
+"89314-89316": {
+"from": 89314,
+"type": "L",
+"why": "The war ended in 1996."
+},
+"11029-89315": {
+"from": 11029,
+"type": "E",
+"why": "Maya revolts against landowners, 150 years apart."
+},
+"89310-89317": {
+"from": 89310,
+"type": "E",
+"why": "From Catherwood's drawings to laser scans."
+},
+"98101-98220": {
+"from": 98101,
+"type": "L",
+"why": "Persecution in Mecca drove Muhammad to Medina."
+},
+"98150-98220": {
+"from": 98150,
+"type": "E",
+"why": "Two migrations: to Ethiopia, then to Medina."
+},
+"98220-98241": {
+"from": 98220,
+"type": "L",
+"why": "From Medina, the Muslims fought Mecca."
+},
+"98241-98250": {
+"from": 98241,
+"type": "L",
+"why": "Mecca struck back at Uhud."
+},
+"98250-98270": {
+"from": 98250,
+"type": "L",
+"why": "Mecca's last great attack failed at the trench."
+},
+"98280-98300": {
+"from": 98280,
+"type": "L",
+"why": "The truce ended with Mecca's surrender."
+},
+"98300-98320": {
+"from": 98300,
+"type": "L",
+"why": "Two years after taking Mecca, Muhammad died."
+},
+"98320-98321": {
+"from": 98320,
+"type": "L",
+"why": "Abu Bakr became the first caliph."
+},
+"98332-98500": {
+"from": 98332,
+"type": "L",
+"why": "The death of reciters at Yamama led to the Quran being written down."
+},
+"98321-98341": {
+"from": 98321,
+"type": "L",
+"why": "Abu Bakr named Umar to succeed him."
+},
+"98360-98371": {
+"from": 98360,
+"type": "L",
+"why": "After the Yarmuk, Jerusalem surrendered."
+},
+"98361-98370": {
+"from": 98361,
+"type": "L",
+"why": "After al-Qadisiyyah, the Persian capital fell."
+},
+"98370-98420": {
+"from": 98370,
+"type": "L",
+"why": "The last Persian army was beaten at Nahavand."
+},
+"98420-98510": {
+"from": 98420,
+"type": "L",
+"why": "The last shah fled east and was killed at Merv."
+},
+"98390-98421": {
+"from": 98390,
+"type": "L",
+"why": "Alexandria fell three years after the Arabs entered Egypt."
+},
+"98560-98561": {
+"from": 98560,
+"type": "L",
+"why": "Uthman's murder set off the First Fitna."
+},
+"98561-98570": {
+"from": 98561,
+"type": "L",
+"why": "Ali fought first Aisha, then Muawiya."
+},
+"98570-98571": {
+"from": 98571,
+"type": "L",
+"why": "The arbitration at Siffin split Ali's camp."
+},
+"98571-98610": {
+"from": 98571,
+"type": "L",
+"why": "A Kharijite killed Ali."
+},
+"98610-98611": {
+"from": 98610,
+"type": "L",
+"why": "Muawiya took the caliphate after Ali's death."
+},
+"98611-98800": {
+"from": 98611,
+"type": "L",
+"why": "Umayyad rule led to the killing of Husayn."
+},
+"98800-98853": {
+"from": 98800,
+"type": "L",
+"why": "Al-Mukhtar rose to avenge Husayn."
+},
+"97005-98960": {
+"from": 98960,
+"type": "E",
+"why": "Abd al-Malik made the state Arabic in coins and documents."
+},
+"98020-98021": {
+"from": 98021,
+"type": "L",
+"why": "Maurice's murder gave Khosrow his excuse for war."
+},
+"98021-98140": {
+"from": 98021,
+"type": "L",
+"why": "The Persians took Jerusalem and the True Cross."
+},
+"98140-98301": {
+"from": 98140,
+"type": "L",
+"why": "Heraclius brought the True Cross back."
+},
+"98221-98271": {
+"from": 98221,
+"type": "L",
+"why": "Heraclius's counterattack ended at Nineveh."
+},
+"98260-98262": {
+"from": 98262,
+"type": "L",
+"why": "The Akathist Hymn is linked to the siege's end."
+},
+"98271-98281": {
+"from": 98271,
+"type": "L",
+"why": "Defeat cost Khosrow his throne and life."
+},
+"98021-98360": {
+"from": 98021,
+"type": "M",
+"why": "The great war left both empires too weak to stop the Arabs."
+},
+"98382-98802": {
+"from": 98382,
+"type": "A",
+"why": "The doctrine of one will was condemned in 680."
+},
+"98530-98621": {
+"from": 98530,
+"type": "E",
+"why": "Pope and monk punished for opposing the emperor."
+},
+"98804-98810": {
+"from": 98804,
+"type": "L",
+"why": "Victory at Ongal won Asparukh his kingdom."
+},
+"98324-98810": {
+"from": 98324,
+"type": "L",
+"why": "Kubrat's son Asparukh founded Bulgaria."
+},
+"98353-98412": {
+"from": 98353,
+"type": "E",
+"why": "Tibet borrowed from both China and India."
+},
+"98412-98413": {
+"from": 98412,
+"type": "L",
+"why": "Yan Liben painted the envoy who arranged the marriage."
+},
+"98480-98600": {
+"from": 98480,
+"type": "L",
+"why": "The alliance destroyed Baekje."
+},
+"98600-98631": {
+"from": 98600,
+"type": "L",
+"why": "Japan tried to save Baekje and lost at Baekgang."
+},
+"98631-98640": {
+"from": 98631,
+"type": "L",
+"why": "Defeat made Japan fortify Kyushu."
+},
+"98682-98761": {
+"from": 98682,
+"type": "L",
+"why": "Silla then drove out the Tang to unite Korea."
+},
+"98682-98981": {
+"from": 98682,
+"type": "L",
+"why": "Goguryeo's heirs founded Balhae."
+},
+"98451-98452": {
+"from": 98452,
+"type": "L",
+"why": "The coup led to the Taika Reform."
+},
+"98722-98730": {
+"from": 98722,
+"type": "L",
+"why": "Victory in the Jinshin War made Tenmu emperor."
+},
+"98060-98183": {
+"from": 98060,
+"type": "L",
+"why": "Harsha's push south was stopped at the Narmada."
+},
+"98282-98620": {
+"from": 98282,
+"type": "L",
+"why": "Indian numerals and zero began to travel west."
+},
+"97712-98282": {
+"from": 98282,
+"type": "L",
+"why": "Brahmagupta's tables reached Baghdad."
+},
+"98710-98833": {
+"from": 98710,
+"type": "E",
+"why": "Yijing described Srivijaya; its kings left the oldest Malay inscription."
+},
+"98384-98503": {
+"from": 98384,
+"type": "L",
+"why": "Narasimhavarman I carved the great reliefs of Mamallapuram."
+},
+"97001-98912": {
+"from": 98912,
+"type": "L",
+"why": "Rajasimha built the Shore Temple."
+},
+"98010-98023": {
+"from": 98010,
+"type": "M",
+"why": "The Roman mission brought writing to English law."
+},
+"98272-98330": {
+"from": 98272,
+"type": "L",
+"why": "Edwin was killed by Penda."
+},
+"98340-98350": {
+"from": 98340,
+"type": "L",
+"why": "Oswald brought Aidan from Iona to Lindisfarne."
+},
+"98350-98641": {
+"from": 98350,
+"type": "L",
+"why": "The Irish and Roman churches met at Whitby."
+},
+"98572-98701": {
+"from": 98572,
+"type": "L",
+"why": "Cædmon sang his hymn at Hild's Whitby."
+},
+"98551-98553": {
+"from": 98553,
+"type": "L",
+"why": "Penda's death opened Mercia to Christianity."
+},
+"97004-98983": {
+"from": 98983,
+"type": "L",
+"why": "The Lindisfarne Gospels were made in Cuthbert's honour."
+},
+"96433-98850": {
+"from": 98850,
+"type": "E",
+"why": "The Picts kept their independence at Dun Nechtain."
+},
+"97140-98871": {
+"from": 98871,
+"type": "L",
+"why": "Pepin's victory began his family's rule over the Franks."
+},
+"97040-98970": {
+"from": 98970,
+"type": "L",
+"why": "Adomnán died seven years after his Law of the Innocents."
+},
+"98251-98333": {
+"from": 98251,
+"type": "M",
+"why": "Isidore led the council that united church and kingdom."
+},
+"98230-98310": {
+"from": 98230,
+"type": "L",
+"why": "Samo's Slavs defeated the Franks."
+},
+"98245-98504": {
+"from": 98245,
+"type": "E",
+"why": "Two great Anglo-Saxon treasures."
+},
+"98000-98502": {
+"from": 98000,
+"type": "L",
+"why": "Xochicalco rose as Teotihuacan faded."
+},
+"98152-98831": {
+"from": 98152,
+"type": "L",
+"why": "Pakal's 68-year reign."
+},
+"89301-98831": {
+"from": 98831,
+"type": "L",
+"why": "Pakal's son finished his father's programme of temples."
+},
+"89312-98831": {
+"from": 98831,
+"type": "L",
+"why": "The tomb sealed in 683 was opened in 1952."
+},
+"98440-98560": {
+"from": 98440,
+"type": "L",
+"why": "Two caliphs murdered in twelve years."
+},
+"98851-98910": {
+"from": 98851,
+"type": "L",
+"why": "Abd al-Malik built the Dome of the Rock."
+},
+"97060-98910": {
+"from": 98910,
+"type": "E",
+"why": "Two great Umayyad buildings with gold mosaics."
+},
+"98702-98980": {
+"from": 98702,
+"type": "L",
+"why": "From Kairouan the Arabs took Carthage."
+},
+"98811-98821": {
+"from": 98811,
+"type": "L",
+"why": "Uqba reached the ocean, then died on the way back."
+},
+"97110-98980": {
+"from": 98980,
+"type": "L",
+"why": "From North Africa the Arabs crossed to Spain."
+},
+"98740-98770": {
+"from": 98740,
+"type": "L",
+"why": "Greek fire broke the siege."
+},
+"98721-98770": {
+"from": 98721,
+"type": "M",
+"why": "Greek fire destroyed the Arab fleet."
+},
+"97170-98770": {
+"from": 98770,
+"type": "E",
+"why": "The Arabs besieged Constantinople again in 717."
+},
+"98102-98103": {
+"from": 98103,
+"type": "E",
+"why": "Heraclius made Greek the language of the empire."
+},
+"98004-98050": {
+"from": 98004,
+"type": "L",
+"why": "The reunited Sui dug the Grand Canal."
+},
+"98050-98093": {
+"from": 98050,
+"type": "L",
+"why": "The canal network was finished in 609."
+},
+"98120-98181": {
+"from": 98120,
+"type": "L",
+"why": "Failed wars in Korea brought down the Sui."
+},
+"98181-98261": {
+"from": 98181,
+"type": "L",
+"why": "Li Shimin seized the throne from his brothers."
+},
+"98261-98274": {
+"from": 98261,
+"type": "L",
+"why": "Taizong's reign became a golden age."
+},
+"98290-98453": {
+"from": 98290,
+"type": "L",
+"why": "Xuanzang came home after 16 years."
+},
+"98453-98522": {
+"from": 98453,
+"type": "L",
+"why": "The Great Wild Goose Pagoda housed his texts."
+},
+"98453-98460": {
+"from": 98453,
+"type": "L",
+"why": "His travels became a book, and later Journey to the West."
+},
+"97380-98051": {
+"from": 98051,
+"type": "E",
+"why": "Chinese government by scholars."
+},
+"98550-98900": {
+"from": 98550,
+"type": "L",
+"why": "Empress Wu became emperor in her own right."
+},
+"97051-98900": {
+"from": 98900,
+"type": "L",
+"why": "Her reign ended in 705."
+},
+"98723-98754": {
+"from": 98723,
+"type": "L",
+"why": "The Longmen Buddha was finished in 675."
+},
+"98441-98451": {
+"from": 98441,
+"type": "L",
+"why": "The two plotters met at a game of kemari."
+},
+"97120-98813": {
+"from": 98813,
+"type": "L",
+"why": "Tenmu's order produced the Kojiki."
+},
+"97100-98940": {
+"from": 98940,
+"type": "L",
+"why": "Fujiwara-kyō was replaced by Nara."
+},
+"98071-98705": {
+"from": 98071,
+"type": "L",
+"why": "Hōryū-ji burned and was rebuilt."
+},
+"98223-98231": {
+"from": 98223,
+"type": "L",
+"why": "The Shaka Triad was made in Shōtoku's memory."
+},
+"98602-98711": {
+"from": 98602,
+"type": "L",
+"why": "Prince Naka's water clock began striking the hours."
+},
+"98100-98423": {
+"from": 98100,
+"type": "L",
+"why": "The Pallavas killed Pulakeshin at Badami."
+},
+"98641-98691": {
+"from": 98641,
+"type": "L",
+"why": "Rome's victory at Whitby brought Theodore to Canterbury."
+},
+"98741-98820": {
+"from": 98741,
+"type": "L",
+"why": "Benedict Biscop founded twin monasteries."
+},
+"98731-98820": {
+"from": 98731,
+"type": "E",
+"why": "Bede joined Jarrow as a boy."
+},
+"98872-98983": {
+"from": 98872,
+"type": "L",
+"why": "Cuthbert's body was found undecayed."
+},
+"97384-98902": {
+"from": 98902,
+"type": "L",
+"why": "Willibrord's mission lasted nearly 50 years."
+},
+"98121-98151": {
+"from": 98121,
+"type": "E",
+"why": "Columbanus and his companion Gall founded monasteries across Europe."
 }
 }
 }

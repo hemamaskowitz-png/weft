@@ -33,7 +33,9 @@
    "imageCredit": null,
    "place": "mamallapuram",
    "people": [],
-   "threads": []
+   "threads": [
+    98912
+   ]
   },
   {
    "id": 97002,
@@ -84,7 +86,9 @@
    "imageCredit": null,
    "place": "lindisfarne",
    "people": [],
-   "threads": []
+   "threads": [
+    98983
+   ]
   },
   {
    "id": 97005,
@@ -101,7 +105,9 @@
    "imageCredit": null,
    "place": "damascus",
    "people": [],
-   "threads": []
+   "threads": [
+    98960
+   ]
   },
   {
    "id": 97006,
@@ -117,6 +123,23 @@
    "image": null,
    "imageCredit": null,
    "place": "asuka",
+   "people": [],
+   "threads": []
+  },
+  {
+   "id": 99000,
+   "year": 700,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "society",
+   "position": "mid",
+   "title": "Japan's First Cremation",
+   "body": "The monk Dōshō is cremated, the first recorded cremation in Japan.",
+   "wiki": "https://en.wikipedia.org/wiki/D%C5%8Dsh%C5%8D",
+   "image": null,
+   "imageCredit": null,
+   "place": "nara",
    "people": [],
    "threads": []
   },
@@ -509,7 +532,9 @@
    "imageCredit": null,
    "place": "iona",
    "people": [],
-   "threads": []
+   "threads": [
+    98970
+   ]
   },
   {
    "id": 97051,
@@ -526,7 +551,9 @@
    "imageCredit": null,
    "place": "luoyang",
    "people": [],
-   "threads": []
+   "threads": [
+    98900
+   ]
   },
   {
    "id": 97050,
@@ -628,7 +655,9 @@
    "imageCredit": null,
    "place": "damascus",
    "people": [],
-   "threads": []
+   "threads": [
+    98910
+   ]
   },
   {
    "id": 97061,
@@ -1020,7 +1049,8 @@
    "place": "nara",
    "people": [],
    "threads": [
-    97010
+    97010,
+    98940
    ]
   },
   {
@@ -1175,7 +1205,8 @@
    "place": "jerez",
    "people": [],
    "threads": [
-    97113
+    97113,
+    98980
    ]
   },
   {
@@ -1210,7 +1241,9 @@
    "imageCredit": null,
    "place": "nara",
    "people": [],
-   "threads": []
+   "threads": [
+    98813
+   ]
   },
   {
    "id": 97121,
@@ -1484,7 +1517,9 @@
    "imageCredit": null,
    "place": "jupille",
    "people": [],
-   "threads": []
+   "threads": [
+    98871
+   ]
   },
   {
    "id": 97150,
@@ -1756,7 +1791,9 @@
    "imageCredit": null,
    "place": "istanbul",
    "people": [],
-   "threads": []
+   "threads": [
+    98770
+   ]
   },
   {
    "id": 97181,
@@ -3323,7 +3360,9 @@
    "imageCredit": null,
    "place": "tikal",
    "people": [],
-   "threads": []
+   "threads": [
+    98952
+   ]
   },
   {
    "id": 97342,
@@ -3733,7 +3772,9 @@
    "imageCredit": null,
    "place": "xian",
    "people": [],
-   "threads": []
+   "threads": [
+    98051
+   ]
   },
   {
    "id": 97382,
@@ -3786,7 +3827,9 @@
    "imageCredit": null,
    "place": "echternach",
    "people": [],
-   "threads": []
+   "threads": [
+    98902
+   ]
   },
   {
    "id": 97385,
@@ -7128,7 +7171,9 @@
    "imageCredit": null,
    "place": "baghdad",
    "people": [],
-   "threads": []
+   "threads": [
+    98282
+   ]
   },
   {
    "id": 97713,

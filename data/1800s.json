@@ -4367,6 +4367,23 @@
    "aka": "cell theory"
   },
   {
+   "id": 89310,
+   "year": 1839,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Stephens and Catherwood",
+   "body": "John Lloyd Stephens and the artist Frederick Catherwood reach Copán. Their illustrated travel books show the world that the Maya built great cities.",
+   "wiki": "https://en.wikipedia.org/wiki/John_Lloyd_Stephens",
+   "image": null,
+   "imageCredit": null,
+   "place": "copan",
+   "people": [],
+   "threads": []
+  },
+  {
    "year": 1839,
    "month": 8,
    "day": 19,
@@ -15676,6 +15693,12 @@
    "country": "Indonesia",
    "lat": -7.37,
    "lon": 111.36
+  },
+  "copan": {
+   "name": "Copán",
+   "country": "Honduras",
+   "lat": 14.84,
+   "lon": -89.14
   }
  }
 }

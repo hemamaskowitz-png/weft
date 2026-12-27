@@ -11621,6 +11621,25 @@
    "threads": []
   },
   {
+   "id": 89311,
+   "year": 1946,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "The Bonampak Murals Revealed",
+   "body": "Lacandon Maya guide the photographer Giles Healey to Bonampak, and the outside world sees its painted rooms for the first time.",
+   "wiki": "https://en.wikipedia.org/wiki/Bonampak",
+   "image": null,
+   "imageCredit": null,
+   "place": "bonampak",
+   "people": [],
+   "threads": [
+    97905
+   ]
+  },
+  {
    "year": 1946,
    "month": 7,
    "day": 4,
@@ -13768,6 +13787,25 @@
    "place": "london",
    "people": [],
    "threads": []
+  },
+  {
+   "id": 89312,
+   "year": 1952,
+   "month": 6,
+   "day": 15,
+   "precision": "day",
+   "domain": "exploration",
+   "position": "mid",
+   "title": "Pakal's Tomb Found",
+   "body": "Archaeologist Alberto Ruz opens a hidden stairway in Palenque's Temple of the Inscriptions and finds Pakal's tomb, with his jade mask.",
+   "wiki": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions",
+   "image": null,
+   "imageCredit": null,
+   "place": "palenque",
+   "people": [],
+   "threads": [
+    98831
+   ]
   },
   {
    "year": 1952,
@@ -16708,7 +16746,8 @@
    "place": "cambridgema",
    "people": [],
    "threads": [
-    88815
+    88815,
+    89310
    ]
   },
   {
@@ -22420,6 +22459,25 @@
    "aka": "nobel prize laureate"
   },
   {
+   "id": 89313,
+   "year": 1973,
+   "month": 12,
+   "day": 15,
+   "precision": "month",
+   "domain": "language",
+   "position": "mid",
+   "title": "The Palenque Round Table",
+   "body": "At the first Palenque Round Table, Linda Schele, Peter Mathews and Floyd Lounsbury read the city's royal history from its glyphs in an afternoon.",
+   "wiki": "https://en.wikipedia.org/wiki/Linda_Schele",
+   "image": null,
+   "imageCredit": null,
+   "place": "palenque",
+   "people": [],
+   "threads": [
+    88818
+   ]
+  },
+  {
    "id": 2059,
    "year": 1973,
    "month": 12,
@@ -27629,6 +27687,25 @@
    ],
    "threads": [],
    "aka": "pritzker architecture prize award"
+  },
+  {
+   "id": 89314,
+   "year": 1982,
+   "month": 7,
+   "day": 1,
+   "precision": "year",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Guatemalan Genocide",
+   "body": "Under General Ríos Montt, the army destroys hundreds of Maya villages. A UN truth commission later calls it genocide.",
+   "wiki": "https://en.wikipedia.org/wiki/Guatemalan_genocide",
+   "image": null,
+   "imageCredit": null,
+   "place": "guatemalacity",
+   "people": [],
+   "threads": [
+    5332
+   ]
   },
   {
    "id": 1055,
@@ -35644,7 +35721,9 @@
    "people": [
     "Rigoberta_Menchú"
    ],
-   "threads": [],
+   "threads": [
+    89314
+   ],
    "aka": "nobel prize laureate"
   },
   {
@@ -36155,6 +36234,25 @@
    ],
    "threads": [],
    "aka": "nobel prize laureate"
+  },
+  {
+   "id": 89315,
+   "year": 1994,
+   "month": 1,
+   "day": 1,
+   "precision": "day",
+   "domain": "conflict",
+   "position": "mid",
+   "title": "The Zapatista Uprising",
+   "body": "Maya rebels of the Zapatista Army seize towns in Chiapas on the day NAFTA comes into force, demanding land and rights.",
+   "wiki": "https://en.wikipedia.org/wiki/Zapatista_uprising",
+   "image": null,
+   "imageCredit": null,
+   "place": "sancristobal",
+   "people": [],
+   "threads": [
+    11029
+   ]
   },
   {
    "id": 87049,
@@ -37816,6 +37914,25 @@
    ],
    "threads": [],
    "aka": "nobel prize laureate"
+  },
+  {
+   "id": 89316,
+   "year": 1996,
+   "month": 12,
+   "day": 29,
+   "precision": "day",
+   "domain": "politics",
+   "position": "mid",
+   "title": "Guatemala's Peace",
+   "body": "Guatemala signs peace accords ending 36 years of civil war, which killed some 200,000 people, most of them Maya (UN figures).",
+   "wiki": "https://en.wikipedia.org/wiki/Guatemalan_Peace_Process_(1994%E2%80%931996)",
+   "image": null,
+   "imageCredit": null,
+   "place": "guatemalacity",
+   "people": [],
+   "threads": [
+    89314
+   ]
   },
   {
    "id": 2217,
@@ -50174,6 +50291,24 @@
    "country": "China",
    "lat": 41.59,
    "lon": 120.79
+  },
+  "bonampak": {
+   "name": "Bonampak",
+   "country": "Mexico",
+   "lat": 16.7,
+   "lon": -91.06
+  },
+  "palenque": {
+   "name": "Palenque",
+   "country": "Mexico",
+   "lat": 17.48,
+   "lon": -92.05
+  },
+  "sancristobal": {
+   "name": "San Cristóbal de las Casas",
+   "country": "Mexico",
+   "lat": 16.74,
+   "lon": -92.64
   }
  }
 }
