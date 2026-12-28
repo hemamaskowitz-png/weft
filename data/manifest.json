@@ -2,6 +2,37 @@
  "about": "Weft data. Each century is its own file; to add one, add its file and a line under \"files\". Files listed under \"hidden\" are kept but not shown.",
  "files": [
   {
+   "name": "0s",
+   "label": "1–99",
+   "file": "data/0s.json",
+   "from": 1,
+   "to": 99
+  },
+  {
+   "name": "100s",
+   "file": "data/100s.json",
+   "from": 100,
+   "to": 199
+  },
+  {
+   "name": "200s",
+   "file": "data/200s.json",
+   "from": 200,
+   "to": 299
+  },
+  {
+   "name": "300s",
+   "file": "data/300s.json",
+   "from": 300,
+   "to": 399
+  },
+  {
+   "name": "400s",
+   "file": "data/400s.json",
+   "from": 400,
+   "to": 499
+  },
+  {
    "name": "500s",
    "file": "data/500s.json",
    "from": 500,

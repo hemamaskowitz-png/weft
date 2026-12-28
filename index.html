@@ -2147,7 +2147,7 @@ function makeEraButtons() {
   CENTURIES.forEach(c => {
     const m = Math.floor(c.from / 1000) + 1;
     if (!groups[m]) { groups[m] = document.createElement('optgroup'); groups[m].label = ord(m) + ' millennium'; sel.appendChild(groups[m]); }
-    const o = document.createElement('option'); o.value = c.name; o.textContent = c.name; groups[m].appendChild(o);
+    const o = document.createElement('option'); o.value = c.name; o.textContent = c.label || c.name; groups[m].appendChild(o);
   });
   sel.value = '';
   sel.addEventListener('change', () => { const c = CENTURIES.find(c => c.name === sel.value); if (c) goCentury(c); });
@@ -2663,7 +2663,7 @@ setShowAll(showAllThreads);
 (async () => {
   try {
     const data = await WeftWho.loadAll();
-    CENTURIES = data.files.map(f => ({ name: f.name, from: f.from, to: f.to }));
+    CENTURIES = data.files.map(f => ({ name: f.name, label: f.label, from: f.from, to: f.to }));
     T0 = Math.min(...CENTURIES.map(c => c.from), ...data.events.map(e => e.year));
     DOMAINS = data.domains;
     ALL_EVENTS = data.events;

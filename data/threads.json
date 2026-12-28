@@ -20941,6 +20941,5201 @@
 "from": 14154,
 "type": "L",
 "why": "Kaleb invaded Yemen."
+},
+"15010-15020": {
+"from": 15010,
+"type": "L",
+"why": "Stilicho met the invasion at Pollentia."
+},
+"15020-15025": {
+"from": 15020,
+"type": "L",
+"why": "Beaten twice, Alaric left Italy."
+},
+"15081-15082": {
+"from": 15082,
+"type": "L",
+"why": "With Stilicho dead, nothing stopped Alaric marching on Rome."
+},
+"15082-15093": {
+"from": 15082,
+"type": "L",
+"why": "The second siege produced a puppet emperor."
+},
+"15093-15100": {
+"from": 15093,
+"type": "L",
+"why": "Talks broke down and Alaric took the city."
+},
+"15100-15102": {
+"from": 15102,
+"type": "L",
+"why": "Alaric died months after the sack."
+},
+"15100-15130": {
+"from": 15100,
+"type": "M",
+"why": "Augustine wrote The City of God to answer those who blamed Christians for the sack."
+},
+"15100-15124": {
+"from": 15100,
+"type": "E",
+"why": "Jerome heard the news in Bethlehem."
+},
+"15102-15120": {
+"from": 15102,
+"type": "L",
+"why": "His brother-in-law Ataulf led the Goths into Gaul."
+},
+"15120-15140": {
+"from": 15120,
+"type": "L",
+"why": "In Gaul Ataulf married his captive."
+},
+"15140-15151": {
+"from": 15140,
+"type": "L",
+"why": "Ataulf was murdered a year later."
+},
+"15151-15160": {
+"from": 15151,
+"type": "L",
+"why": "His successor Wallia fought for Rome in Spain."
+},
+"15160-15180": {
+"from": 15160,
+"type": "L",
+"why": "Rome paid the Goths with land in Aquitaine."
+},
+"15140-15172": {
+"from": 15140,
+"type": "L",
+"why": "Widowed and returned, Placidia was married off again."
+},
+"15172-15210": {
+"from": 15172,
+"type": "L",
+"why": "Her husband was made emperor."
+},
+"15210-15501": {
+"from": 15210,
+"type": "L",
+"why": "Placidia outlived him by nearly 30 years."
+},
+"15180-15511": {
+"from": 15180,
+"type": "L",
+"why": "The Visigoths fought beside Aetius against Attila."
+},
+"15511-15531": {
+"from": 15511,
+"type": "L",
+"why": "Theodoric I fell; his sons fought over the throne."
+},
+"15531-15660": {
+"from": 15531,
+"type": "L",
+"why": "Theodoric II was killed in turn by Euric."
+},
+"15660-15753": {
+"from": 15660,
+"type": "L",
+"why": "Euric had Visigothic law written down."
+},
+"15660-15743": {
+"from": 15660,
+"type": "L",
+"why": "Euric forced Rome to give up Auvergne."
+},
+"14071-15753": {
+"from": 15753,
+"type": "L",
+"why": "Clovis would destroy the kingdom Euric built."
+},
+"15061-15090": {
+"from": 15061,
+"type": "L",
+"why": "The same peoples crossed into Spain three years later."
+},
+"15090-15112": {
+"from": 15090,
+"type": "L",
+"why": "The invaders divided Hispania."
+},
+"15090-15194": {
+"from": 15090,
+"type": "L",
+"why": "The Vandals moved south."
+},
+"15281-15290": {
+"from": 15281,
+"type": "L",
+"why": "Gaiseric led his people to Africa."
+},
+"15272-15290": {
+"from": 15272,
+"type": "M",
+"why": "Later writers blamed Boniface for inviting the Vandals."
+},
+"15290-15301": {
+"from": 15290,
+"type": "L",
+"why": "The Vandals besieged Hippo."
+},
+"15300-15301": {
+"from": 15301,
+"type": "L",
+"why": "Augustine died during the siege."
+},
+"15301-15313": {
+"from": 15301,
+"type": "L",
+"why": "The city fell after the siege."
+},
+"15351-15390": {
+"from": 15351,
+"type": "L",
+"why": "Gaiseric broke the treaty and took Carthage."
+},
+"15390-15401": {
+"from": 15390,
+"type": "L",
+"why": "From Carthage the Vandals took to the sea."
+},
+"15390-15420": {
+"from": 15390,
+"type": "L",
+"why": "Rome had to accept the loss."
+},
+"15420-15421": {
+"from": 15420,
+"type": "L",
+"why": "The treaty came with a royal betrothal."
+},
+"15550-15551": {
+"from": 15550,
+"type": "L",
+"why": "Gaiseric used the murder as his excuse to sail on Rome."
+},
+"15551-15621": {
+"from": 15551,
+"type": "L",
+"why": "The empress taken in the sack was freed seven years later."
+},
+"15601-15680": {
+"from": 15601,
+"type": "E",
+"why": "A second great fleet against the Vandals ended the same way."
+},
+"15680-15742": {
+"from": 15680,
+"type": "L",
+"why": "After Cape Bon, the East made peace."
+},
+"15770-15842": {
+"from": 15770,
+"type": "L",
+"why": "His son Huneric turned on the Catholics."
+},
+"15842-15853": {
+"from": 15842,
+"type": "L",
+"why": "His successor eased the persecution."
+},
+"14233-15964": {
+"from": 15964,
+"type": "L",
+"why": "Thrasamund was followed by Hilderic."
+},
+"15253-15331": {
+"from": 15253,
+"type": "L",
+"why": "Hun friends helped Aetius to power."
+},
+"15331-15333": {
+"from": 15331,
+"type": "L",
+"why": "Pannonia was the Huns' reward."
+},
+"15331-15360": {
+"from": 15331,
+"type": "L",
+"why": "Aetius used Huns to crush the Burgundians."
+},
+"15360-15430": {
+"from": 15360,
+"type": "L",
+"why": "The survivors were resettled in Savoy."
+},
+"15340-15350": {
+"from": 15340,
+"type": "L",
+"why": "The new kings squeezed better terms from the East."
+},
+"15350-15410": {
+"from": 15350,
+"type": "L",
+"why": "The Huns broke the treaty and sacked the Danube cities."
+},
+"15410-15431": {
+"from": 15410,
+"type": "L",
+"why": "Defeat forced a tripled tribute."
+},
+"15340-15450": {
+"from": 15340,
+"type": "L",
+"why": "Attila killed his co-ruler."
+},
+"15470-15471": {
+"from": 15470,
+"type": "L",
+"why": "The walls were rebuilt as Attila's army closed in."
+},
+"15471-15472": {
+"from": 15471,
+"type": "L",
+"why": "After the Utus, the Balkans lay open."
+},
+"15480-15493": {
+"from": 15480,
+"type": "L",
+"why": "Priscus's embassy was cover for a murder plot."
+},
+"15502-15511": {
+"from": 15502,
+"type": "L",
+"why": "Attila used Honoria's ring as a claim on the West."
+},
+"15341-15502": {
+"from": 15341,
+"type": "L",
+"why": "Exiled after the scandal, Honoria turned to Attila."
+},
+"15511-15520": {
+"from": 15511,
+"type": "L",
+"why": "Driven from Gaul, Attila struck Italy."
+},
+"15520-15524": {
+"from": 15520,
+"type": "L",
+"why": "Refugees from Aquileia fled into the lagoon."
+},
+"15520-15521": {
+"from": 15520,
+"type": "L",
+"why": "Attila halted at the Mincio."
+},
+"15530-15540": {
+"from": 15530,
+"type": "L",
+"why": "His sons could not hold the empire together."
+},
+"15540-15542": {
+"from": 15540,
+"type": "L",
+"why": "The Ostrogoths were freed from Hun rule."
+},
+"15673-15690": {
+"from": 15673,
+"type": "L",
+"why": "His war ended with his head on a pole."
+},
+"15131-15470": {
+"from": 15131,
+"type": "L",
+"why": "The earthquake brought down the new walls."
+},
+"15541-15550": {
+"from": 15541,
+"type": "L",
+"why": "Aetius's guards avenged him."
+},
+"15550-15554": {
+"from": 15550,
+"type": "L",
+"why": "His successor lasted 11 weeks."
+},
+"15552-15561": {
+"from": 15552,
+"type": "L",
+"why": "Ricimer deposed Avitus."
+},
+"15561-15570": {
+"from": 15561,
+"type": "L",
+"why": "Ricimer made Majorian emperor."
+},
+"15570-15601": {
+"from": 15570,
+"type": "L",
+"why": "Majorian's fleet was burned before it sailed."
+},
+"15601-15610": {
+"from": 15601,
+"type": "L",
+"why": "Ricimer had him killed after the failure."
+},
+"15610-15613": {
+"from": 15613,
+"type": "L",
+"why": "Aegidius refused to accept Majorian's murder."
+},
+"15640-15854": {
+"from": 15640,
+"type": "L",
+"why": "His son kept the Domain of Soissons."
+},
+"15854-15860": {
+"from": 15854,
+"type": "L",
+"why": "Clovis ended it."
+},
+"15670-15720": {
+"from": 15670,
+"type": "L",
+"why": "Ricimer turned on the emperor sent from the East."
+},
+"15721-15730": {
+"from": 15721,
+"type": "L",
+"why": "Ricimer's nephew made Glycerius emperor."
+},
+"15730-15741": {
+"from": 15730,
+"type": "L",
+"why": "Nepos deposed Glycerius."
+},
+"15741-15751": {
+"from": 15741,
+"type": "L",
+"why": "Orestes drove out Nepos."
+},
+"15751-15760": {
+"from": 15751,
+"type": "L",
+"why": "Odoacer deposed the boy emperor."
+},
+"15760-15800": {
+"from": 15760,
+"type": "L",
+"why": "Nepos lived on in Dalmatia, still the legal emperor."
+},
+"15800-15803": {
+"from": 15800,
+"type": "L",
+"why": "Odoacer claimed Dalmatia."
+},
+"15592-15712": {
+"from": 15592,
+"type": "L",
+"why": "Theodoric came home after ten years at court."
+},
+"15782-15880": {
+"from": 15782,
+"type": "L",
+"why": "Zeno sent him to take Italy."
+},
+"15880-15890": {
+"from": 15880,
+"type": "L",
+"why": "The Ostrogoths met Odoacer on the Isonzo."
+},
+"15890-15891": {
+"from": 15890,
+"type": "L",
+"why": "Victory followed victory."
+},
+"15900-15901": {
+"from": 15901,
+"type": "L",
+"why": "Odoacer was shut in Ravenna."
+},
+"15901-15930": {
+"from": 15901,
+"type": "L",
+"why": "The siege ended with Odoacer's murder."
+},
+"15930-15970": {
+"from": 15930,
+"type": "L",
+"why": "Constantinople recognised the new king."
+},
+"14261-15970": {
+"from": 15970,
+"type": "L",
+"why": "Theodoric ruled Italy for 33 years."
+},
+"14240-15802": {
+"from": 15802,
+"type": "L",
+"why": "Born in these years, Boethius would die on Theodoric's orders."
+},
+"14290-15801": {
+"from": 15801,
+"type": "L",
+"why": "Benedict later founded Monte Cassino."
+},
+"15632-15811": {
+"from": 15632,
+"type": "L",
+"why": "Childeric was buried at Tournai."
+},
+"15810-15811": {
+"from": 15811,
+"type": "L",
+"why": "His son Clovis succeeded."
+},
+"15810-15860": {
+"from": 15810,
+"type": "L",
+"why": "Clovis's first great victory."
+},
+"15860-15861": {
+"from": 15860,
+"type": "L",
+"why": "The story of the vase comes from the loot of Soissons."
+},
+"15922-15931": {
+"from": 15922,
+"type": "L",
+"why": "Clovis married the Burgundian princess."
+},
+"14030-15931": {
+"from": 15931,
+"type": "M",
+"why": "Clotilde urged her husband to convert."
+},
+"14030-15960": {
+"from": 15960,
+"type": "M",
+"why": "Tradition links his conversion to victory over the Alemanni."
+},
+"15041-15071": {
+"from": 15041,
+"type": "L",
+"why": "He died on the road to exile."
+},
+"15031-15041": {
+"from": 15031,
+"type": "L",
+"why": "The synod led to his final banishment."
+},
+"15071-15385": {
+"from": 15071,
+"type": "L",
+"why": "His body came back 31 years later."
+},
+"15114-15153": {
+"from": 15114,
+"type": "L",
+"why": "Pelagius was cleared in Palestine."
+},
+"15153-15162": {
+"from": 15153,
+"type": "L",
+"why": "The African bishops struck back."
+},
+"15162-15181": {
+"from": 15162,
+"type": "L",
+"why": "Pelagianism was condemned at last."
+},
+"15114-15291": {
+"from": 15114,
+"type": "M",
+"why": "Germanus went to Britain to fight Pelagian teaching."
+},
+"15280-15310": {
+"from": 15280,
+"type": "L",
+"why": "The council condemned Nestorius."
+},
+"15310-15330": {
+"from": 15310,
+"type": "L",
+"why": "The quarrel it caused was patched up two years later."
+},
+"15310-15353": {
+"from": 15310,
+"type": "L",
+"why": "Nestorius was banished."
+},
+"15310-15314": {
+"from": 15310,
+"type": "L",
+"why": "His followers found refuge in Persia."
+},
+"15314-15892": {
+"from": 15314,
+"type": "L",
+"why": "The school of Edessa was the last Roman base of the Nestorian side."
+},
+"15892-15893": {
+"from": 15892,
+"type": "L",
+"why": "Its teachers moved to Nisibis."
+},
+"15103-15241": {
+"from": 15103,
+"type": "L",
+"why": "The Persian church went on to declare its independence."
+},
+"15463-15482": {
+"from": 15463,
+"type": "L",
+"why": "Eutyches was condemned."
+},
+"15482-15490": {
+"from": 15482,
+"type": "L",
+"why": "The second council at Ephesus reversed the ruling."
+},
+"15490-15491": {
+"from": 15491,
+"type": "L",
+"why": "Leo's letter was ignored at Ephesus."
+},
+"15490-15512": {
+"from": 15490,
+"type": "L",
+"why": "Chalcedon overturned the robber council."
+},
+"15512-15820": {
+"from": 15512,
+"type": "L",
+"why": "The Henotikon tried to heal the split Chalcedon left."
+},
+"15820-15841": {
+"from": 15820,
+"type": "L",
+"why": "Rome rejected the Henotikon."
+},
+"14190-15841": {
+"from": 15841,
+"type": "L",
+"why": "The schism lasted 35 years."
+},
+"15841-15940": {
+"from": 15841,
+"type": "M",
+"why": "Gelasius wrote during the schism."
+},
+"15400-15491": {
+"from": 15400,
+"type": "L",
+"why": "Leo set out Rome's view of Christ."
+},
+"15400-15521": {
+"from": 15400,
+"type": "L",
+"why": "The pope met Attila."
+},
+"15400-15611": {
+"from": 15400,
+"type": "L",
+"why": "Leo ruled the church for 21 years."
+},
+"15311-15320": {
+"from": 15311,
+"type": "L",
+"why": "Patrick followed Palladius to Ireland."
+},
+"15320-15563": {
+"from": 15320,
+"type": "L",
+"why": "Patrick told his own story."
+},
+"15563-15612": {
+"from": 15563,
+"type": "L",
+"why": "He died in Ireland."
+},
+"15232-15591": {
+"from": 15232,
+"type": "L",
+"why": "He lived on the pillar until his death."
+},
+"15981-15992": {
+"from": 15981,
+"type": "L",
+"why": "The disputed election led to new rules."
+},
+"14144-15981": {
+"from": 15981,
+"type": "L",
+"why": "Symmachus held on for 16 years."
+},
+"15052-15201": {
+"from": 15052,
+"type": "L",
+"why": "Jerome died in Bethlehem."
+},
+"15002-15130": {
+"from": 15002,
+"type": "L",
+"why": "Augustine's next great book."
+},
+"15130-15260": {
+"from": 15130,
+"type": "L",
+"why": "It took him 13 years."
+},
+"15260-15300": {
+"from": 15260,
+"type": "L",
+"why": "He died four years later."
+},
+"15121-15150": {
+"from": 15121,
+"type": "M",
+"why": "The mob that killed her was linked to Cyril's supporters."
+},
+"15121-15440": {
+"from": 15121,
+"type": "L",
+"why": "Cyril led Alexandria for 32 years."
+},
+"15050-15510": {
+"from": 15050,
+"type": "M",
+"why": "With their own alphabet and Bible, Armenians fought to keep their faith."
+},
+"15473-15484": {
+"from": 15473,
+"type": "L",
+"why": "The nobles refused."
+},
+"15484-15510": {
+"from": 15484,
+"type": "L",
+"why": "Refusal led to war."
+},
+"15510-15852": {
+"from": 15510,
+"type": "L",
+"why": "Persia granted toleration in the end."
+},
+"15084-15203": {
+"from": 15084,
+"type": "L",
+"why": "Yazdegerd's tolerance ended in persecution."
+},
+"15203-15211": {
+"from": 15203,
+"type": "L",
+"why": "Christians fleeing Persia sparked the war."
+},
+"15211-15220": {
+"from": 15211,
+"type": "L",
+"why": "The war ended in a draw."
+},
+"15590-15840": {
+"from": 15590,
+"type": "L",
+"why": "Peroz died fighting the Huns who had helped him to the throne."
+},
+"15604-15840": {
+"from": 15604,
+"type": "L",
+"why": "The Hephthalites destroyed his army."
+},
+"15863-15962": {
+"from": 15863,
+"type": "L",
+"why": "Kavad's support for Mazdak cost him the throne."
+},
+"15962-15980": {
+"from": 15962,
+"type": "L",
+"why": "He returned with Hun help."
+},
+"14280-15980": {
+"from": 15980,
+"type": "L",
+"why": "Kavad later turned on Mazdak."
+},
+"14013-15604": {
+"from": 15604,
+"type": "L",
+"why": "The Hephthalites went on to rule into India."
+},
+"15553-15593": {
+"from": 15553,
+"type": "M",
+"why": "The Hun wars drained the Gupta treasury."
+},
+"14084-15553": {
+"from": 15553,
+"type": "L",
+"why": "The Huns came back under Toramana and Mihirakula."
+},
+"15032-15043": {
+"from": 15032,
+"type": "L",
+"why": "Liu Yu overthrew the usurper."
+},
+"15043-15104": {
+"from": 15043,
+"type": "L",
+"why": "Liu Yu turned to conquest."
+},
+"15104-15164": {
+"from": 15104,
+"type": "L",
+"why": "Next he marched on the Later Qin."
+},
+"15164-15170": {
+"from": 15164,
+"type": "L",
+"why": "Chang'an fell."
+},
+"15170-15182": {
+"from": 15170,
+"type": "L",
+"why": "The Xia snatched Chang'an when he left."
+},
+"15193-15200": {
+"from": 15193,
+"type": "L",
+"why": "Liu Yu ended the Jin."
+},
+"15200-15222": {
+"from": 15200,
+"type": "L",
+"why": "He reigned two years."
+},
+"15222-15240": {
+"from": 15222,
+"type": "L",
+"why": "His son Emperor Wen ruled for 30 years."
+},
+"15240-15532": {
+"from": 15240,
+"type": "L",
+"why": "Wen was murdered by his heir."
+},
+"15494-15504": {
+"from": 15494,
+"type": "L",
+"why": "Song's campaign brought a crushing counter-attack."
+},
+"15504-15514": {
+"from": 15504,
+"type": "L",
+"why": "Wei rode to the Yangtze."
+},
+"15072-15270": {
+"from": 15072,
+"type": "L",
+"why": "Wei took the Xia capital."
+},
+"15270-15312": {
+"from": 15270,
+"type": "L",
+"why": "The Xia were finished off."
+},
+"15073-15361": {
+"from": 15073,
+"type": "L",
+"why": "The Northern Yan fell to Wei."
+},
+"15233-15391": {
+"from": 15233,
+"type": "L",
+"why": "Taiwu united the north."
+},
+"15402-15461": {
+"from": 15402,
+"type": "M",
+"why": "Taoist advisers pushed Taiwu against Buddhism."
+},
+"15442-15461": {
+"from": 15442,
+"type": "L",
+"why": "Restrictions became persecution."
+},
+"15461-15522": {
+"from": 15461,
+"type": "L",
+"why": "Taiwu was murdered six years later."
+},
+"15522-15523": {
+"from": 15522,
+"type": "L",
+"why": "The new emperor brought Buddhism back."
+},
+"15523-15600": {
+"from": 15523,
+"type": "L",
+"why": "Yungang was carved in penance for the persecution."
+},
+"14004-15600": {
+"from": 15600,
+"type": "L",
+"why": "Carving went on for decades."
+},
+"15932-15933": {
+"from": 15932,
+"type": "L",
+"why": "The new capital got its own cave temples."
+},
+"14031-15933": {
+"from": 15933,
+"type": "L",
+"why": "The carving went on."
+},
+"15763-15850": {
+"from": 15763,
+"type": "L",
+"why": "Empress Dowager Feng drove the land reform."
+},
+"15844-15850": {
+"from": 15844,
+"type": "L",
+"why": "Salaries and land reform came together."
+},
+"15850-15862": {
+"from": 15850,
+"type": "L",
+"why": "The village system made the land system work."
+},
+"15902-15932": {
+"from": 15902,
+"type": "L",
+"why": "After her death Xiaowen moved the capital."
+},
+"15932-15941": {
+"from": 15932,
+"type": "L",
+"why": "At Luoyang, Xiaowen set about making Wei Chinese."
+},
+"15941-15953": {
+"from": 15941,
+"type": "L",
+"why": "Dress first, then language."
+},
+"15953-15961": {
+"from": 15953,
+"type": "L",
+"why": "Then names."
+},
+"15961-15991": {
+"from": 15961,
+"type": "L",
+"why": "Xiaowen died three years later."
+},
+"15790-15934": {
+"from": 15790,
+"type": "L",
+"why": "The new dynasty's second emperor."
+},
+"15942-15984": {
+"from": 15942,
+"type": "L",
+"why": "Emperor Ming's reign was short and bloody."
+},
+"15292-15620": {
+"from": 15292,
+"type": "L",
+"why": "Zu Chongzhi's calendar."
+},
+"14100-15620": {
+"from": 15620,
+"type": "L",
+"why": "It was adopted after his death."
+},
+"15620-15702": {
+"from": 15620,
+"type": "L",
+"why": "His work on pi."
+},
+"14000-15702": {
+"from": 15702,
+"type": "L",
+"why": "He died in 500."
+},
+"15702-15904": {
+"from": 15702,
+"type": "L",
+"why": "His son carried on the work."
+},
+"15432-15620": {
+"from": 15432,
+"type": "L",
+"why": "Zu improved on the Yuanjia calendar."
+},
+"15342-15451": {
+"from": 15342,
+"type": "L",
+"why": "He was executed before finishing."
+},
+"15011-15062": {
+"from": 15011,
+"type": "L",
+"why": "His most famous translation."
+},
+"15062-15133": {
+"from": 15062,
+"type": "L",
+"why": "He died in Chang'an."
+},
+"15001-15122": {
+"from": 15001,
+"type": "L",
+"why": "Faxian's long way home."
+},
+"15122-15143": {
+"from": 15122,
+"type": "L",
+"why": "He wrote up his travels."
+},
+"15001-15024": {
+"from": 15001,
+"type": "L",
+"why": "He visited the Buddhist holy places."
+},
+"14004-15950": {
+"from": 15950,
+"type": "E",
+"why": "Both were royal Wei gifts to Buddhism."
+},
+"15174-15273": {
+"from": 15174,
+"type": "L",
+"why": "His best-known story."
+},
+"15264-15332": {
+"from": 15264,
+"type": "L",
+"why": "The poet died for rebellion."
+},
+"15134-15142": {
+"from": 15134,
+"type": "L",
+"why": "His son raised his memorial stone."
+},
+"15134-15271": {
+"from": 15134,
+"type": "L",
+"why": "His son moved the capital south."
+},
+"15271-15752": {
+"from": 15271,
+"type": "L",
+"why": "From Pyongyang, Goguryeo struck Baekje."
+},
+"14374-15752": {
+"from": 15752,
+"type": "L",
+"why": "Baekje moved again, to Sabi."
+},
+"15752-15913": {
+"from": 15752,
+"type": "L",
+"why": "Jangsu died after 79 years."
+},
+"15215-15780": {
+"from": 15215,
+"type": "L",
+"why": "The last of the Wa embassies."
+},
+"15414-15433": {
+"from": 15414,
+"type": "L",
+"why": "The great tombs of the Wa kings."
+},
+"15004-15152": {
+"from": 15004,
+"type": "L",
+"why": "His son succeeded."
+},
+"15152-15244": {
+"from": 15152,
+"type": "L",
+"why": "Kumaragupta founded Nalanda."
+},
+"15152-15553": {
+"from": 15152,
+"type": "L",
+"why": "His son fought the Huns."
+},
+"15553-15671": {
+"from": 15553,
+"type": "L",
+"why": "He died after a hard reign."
+},
+"15762-15990": {
+"from": 15762,
+"type": "L",
+"why": "He wrote it at 23."
+},
+"14023-15990": {
+"from": 15990,
+"type": "L",
+"why": "His work spread."
+},
+"15602-15824": {
+"from": 15602,
+"type": "L",
+"why": "The Vakataka king who paid for the caves."
+},
+"15304-15772": {
+"from": 15304,
+"type": "E",
+"why": "Sri Lanka was a centre of Buddhist learning and power."
+},
+"15261-15954": {
+"from": 15261,
+"type": "L",
+"why": "His successors built up the acropolis."
+},
+"14003-15794": {
+"from": 15794,
+"type": "L",
+"why": "The city was at its peak."
+},
+"14154-15994": {
+"from": 15994,
+"type": "L",
+"why": "Aksum's church grew under Kaleb."
+},
+"15091-15101": {
+"from": 15091,
+"type": "L",
+"why": "Honorius told the Britons to look to themselves."
+},
+"15101-15460": {
+"from": 15101,
+"type": "L",
+"why": "The Britons asked for help once more."
+},
+"15460-15492": {
+"from": 15460,
+"type": "L",
+"why": "Bede says the Britons then hired Saxons."
+},
+"15492-15771": {
+"from": 15492,
+"type": "L",
+"why": "More Saxon leaders followed."
+},
+"15771-15911": {
+"from": 15771,
+"type": "L",
+"why": "Aelle took Anderitum."
+},
+"14191-15951": {
+"from": 15951,
+"type": "L",
+"why": "Cerdic's line founded Wessex."
+},
+"14001-15911": {
+"from": 15911,
+"type": "L",
+"why": "The Britons fought back at Badon."
+},
+"15364-15380": {
+"from": 15364,
+"type": "L",
+"why": "The commission produced the Code."
+},
+"15380-15392": {
+"from": 15380,
+"type": "L",
+"why": "It came into force the next year."
+},
+"15262-15380": {
+"from": 15262,
+"type": "L",
+"why": "The Code built on a decade of legal work."
+},
+"15080-15083": {
+"from": 15080,
+"type": "L",
+"why": "Anthemius governed for the boy emperor."
+},
+"15083-15131": {
+"from": 15083,
+"type": "L",
+"why": "Anthemius built the new walls."
+},
+"15141-15213": {
+"from": 15141,
+"type": "L",
+"why": "Pulcheria chose her brother's bride."
+},
+"15213-15381": {
+"from": 15213,
+"type": "L",
+"why": "Eudocia went on pilgrimage."
+},
+"15500-15505": {
+"from": 15505,
+"type": "L",
+"why": "Marcian stopped paying the Huns."
+},
+"15571-15710": {
+"from": 15571,
+"type": "L",
+"why": "Leo turned on the man who made him."
+},
+"15662-15740": {
+"from": 15662,
+"type": "L",
+"why": "Zeno's marriage made him heir."
+},
+"15750-15761": {
+"from": 15750,
+"type": "L",
+"why": "Zeno came back."
+},
+"15910-15912": {
+"from": 15910,
+"type": "L",
+"why": "Anastasius threw out Zeno's Isaurians."
+},
+"15912-15921": {
+"from": 15912,
+"type": "L",
+"why": "They rebelled."
+},
+"15921-15972": {
+"from": 15921,
+"type": "L",
+"why": "The war lasted six years."
+},
+"14012-15983": {
+"from": 15983,
+"type": "L",
+"why": "Part of the same reforms."
+},
+"15924-15983": {
+"from": 15924,
+"type": "L",
+"why": "Anastasius's tax reforms."
+},
+"14113-15910": {
+"from": 15910,
+"type": "L",
+"why": "Anastasius favoured Chalcedon's opponents."
+},
+"16000-16010": {
+"from": 16000,
+"type": "L",
+"why": "The tetrarchs tried to fix prices across the empire."
+},
+"16000-16030": {
+"from": 16000,
+"type": "L",
+"why": "The persecution was the tetrarchs' policy."
+},
+"16030-16031": {
+"from": 16030,
+"type": "L",
+"why": "George was remembered as a martyr of this persecution."
+},
+"16030-16042": {
+"from": 16030,
+"type": "L",
+"why": "Agnes was remembered as another martyr."
+},
+"16030-16110": {
+"from": 16030,
+"type": "L",
+"why": "Galerius ended the persecution on his deathbed."
+},
+"16110-16130": {
+"from": 16110,
+"type": "L",
+"why": "The Edict of Milan went further."
+},
+"16050-16051": {
+"from": 16050,
+"type": "L",
+"why": "Retired to Split, Diocletian refused to come back."
+},
+"16023-16051": {
+"from": 16023,
+"type": "L",
+"why": "He retired to the palace he had built."
+},
+"16050-16060": {
+"from": 16050,
+"type": "L",
+"why": "The new system broke down when Constantius died."
+},
+"16060-16061": {
+"from": 16060,
+"type": "L",
+"why": "Maxentius claimed power too."
+},
+"16061-16071": {
+"from": 16061,
+"type": "L",
+"why": "Severus was sent against him and died."
+},
+"16071-16080": {
+"from": 16071,
+"type": "L",
+"why": "Diocletian came back to settle the mess."
+},
+"16061-16082": {
+"from": 16061,
+"type": "L",
+"why": "Maxentius built in Rome."
+},
+"16082-16124": {
+"from": 16082,
+"type": "L",
+"why": "His basilica got Constantine's colossal statue."
+},
+"16101-16120": {
+"from": 16101,
+"type": "M",
+"why": "Constantine's visions led him towards Christ."
+},
+"16120-16121": {
+"from": 16121,
+"type": "L",
+"why": "Constantine marched on Rome."
+},
+"16120-16150": {
+"from": 16120,
+"type": "L",
+"why": "The arch celebrated the victory."
+},
+"16120-16130": {
+"from": 16120,
+"type": "L",
+"why": "Victory was followed by toleration."
+},
+"16130-16131": {
+"from": 16130,
+"type": "L",
+"why": "Licinius defeated the last persecutor."
+},
+"16160-16173": {
+"from": 16160,
+"type": "L",
+"why": "The first war with Licinius."
+},
+"16230-16240": {
+"from": 16230,
+"type": "L",
+"why": "The second war ended at Chrysopolis."
+},
+"16231-16240": {
+"from": 16231,
+"type": "L",
+"why": "Crispus's naval win opened the way."
+},
+"16240-16241": {
+"from": 16240,
+"type": "L",
+"why": "Sole ruler, Constantine founded a new capital."
+},
+"16241-16300": {
+"from": 16241,
+"type": "L",
+"why": "It was dedicated six years later."
+},
+"16300-16304": {
+"from": 16300,
+"type": "L",
+"why": "He filled it with monuments from Greece."
+},
+"15131-16300": {
+"from": 16300,
+"type": "L",
+"why": "The city outgrew its walls within a century."
+},
+"16240-16251": {
+"from": 16240,
+"type": "L",
+"why": "Licinius was spared, then killed."
+},
+"16091-16481": {
+"from": 16091,
+"type": "L",
+"why": "Constantine's coinage system."
+},
+"16261-16262": {
+"from": 16261,
+"type": "L",
+"why": "Helena's visit led to the church."
+},
+"16262-16353": {
+"from": 16262,
+"type": "L",
+"why": "The church was dedicated nine years later."
+},
+"16260-16261": {
+"from": 16260,
+"type": "M",
+"why": "Helena's pilgrimage followed the family killings."
+},
+"16370-16371": {
+"from": 16370,
+"type": "L",
+"why": "His death was followed by a bloodbath."
+},
+"16371-16381": {
+"from": 16371,
+"type": "L",
+"why": "The surviving sons divided the empire."
+},
+"16381-16400": {
+"from": 16381,
+"type": "L",
+"why": "The brothers soon fought."
+},
+"16310-16371": {
+"from": 16310,
+"type": "M",
+"why": "Julian survived the massacre as a child."
+},
+"16070-16260": {
+"from": 16070,
+"type": "M",
+"why": "Fausta died soon after her stepson."
+},
+"16181-16250": {
+"from": 16181,
+"type": "L",
+"why": "The council was called to settle the Arian dispute."
+},
+"16250-16253": {
+"from": 16250,
+"type": "L",
+"why": "The council produced the creed."
+},
+"16253-16810": {
+"from": 16253,
+"type": "L",
+"why": "The creed was expanded at Constantinople."
+},
+"16250-16280": {
+"from": 16250,
+"type": "L",
+"why": "Athanasius led the Nicene side."
+},
+"16280-16350": {
+"from": 16280,
+"type": "L",
+"why": "His enemies deposed him at Tyre."
+},
+"16350-16362": {
+"from": 16350,
+"type": "L",
+"why": "He was exiled to Trier."
+},
+"16392-16430": {
+"from": 16392,
+"type": "L",
+"why": "The West took his side at Serdica."
+},
+"16461-16561": {
+"from": 16461,
+"type": "L",
+"why": "He was driven out again."
+},
+"16561-16564": {
+"from": 16561,
+"type": "L",
+"why": "In hiding with the monks, he wrote of Antony."
+},
+"16560-16564": {
+"from": 16560,
+"type": "L",
+"why": "Antony's life was written soon after his death."
+},
+"16324-16560": {
+"from": 16324,
+"type": "L",
+"why": "Antony lived in the desert for 70 years."
+},
+"16672-16730": {
+"from": 16672,
+"type": "E",
+"why": "His canon list came six years before his death."
+},
+"15952-16672": {
+"from": 16672,
+"type": "E",
+"why": "Later lists of approved books."
+},
+"16672-16931": {
+"from": 16672,
+"type": "L",
+"why": "African councils agreed on the same books."
+},
+"16931-16971": {
+"from": 16931,
+"type": "L",
+"why": "Carthage confirmed the list."
+},
+"16361-16370": {
+"from": 16361,
+"type": "E",
+"why": "Arius died a year before Constantine."
+},
+"16592-16602": {
+"from": 16592,
+"type": "L",
+"why": "The Homoian creed was confirmed."
+},
+"16800-16810": {
+"from": 16800,
+"type": "L",
+"why": "Theodosius made Nicene faith the law, then called a council."
+},
+"16183-16200": {
+"from": 16183,
+"type": "L",
+"why": "Pachomius founded communal monasticism."
+},
+"16200-16460": {
+"from": 16200,
+"type": "L",
+"why": "He died of plague."
+},
+"15801-16200": {
+"from": 16200,
+"type": "M",
+"why": "Pachomius's idea of a monk's rule reached Benedict."
+},
+"15615-16691": {
+"from": 16691,
+"type": "M",
+"why": "Basil's hospital was a model for the East."
+},
+"16691-16700": {
+"from": 16691,
+"type": "L",
+"why": "As bishop, Basil built his Basiliad."
+},
+"16113-16140": {
+"from": 16113,
+"type": "L",
+"why": "Constantine called a council to settle it."
+},
+"16140-16212": {
+"from": 16140,
+"type": "L",
+"why": "He gave up after ten years."
+},
+"15111-16212": {
+"from": 16212,
+"type": "L",
+"why": "The split lasted a century."
+},
+"16740-16870": {
+"from": 16740,
+"type": "L",
+"why": "Ambrose baptised Augustine."
+},
+"16541-16861": {
+"from": 16541,
+"type": "L",
+"why": "Augustine's path to faith."
+},
+"16861-16870": {
+"from": 16861,
+"type": "L",
+"why": "Baptism followed."
+},
+"15002-16873": {
+"from": 16873,
+"type": "L",
+"why": "Augustine wrote of his mother's death in the Confessions."
+},
+"15002-16960": {
+"from": 16960,
+"type": "L",
+"why": "As bishop he wrote his Confessions."
+},
+"16574-16821": {
+"from": 16574,
+"type": "L",
+"why": "The altar came and went."
+},
+"16821-16840": {
+"from": 16821,
+"type": "L",
+"why": "Symmachus pleaded for it."
+},
+"16840-16933": {
+"from": 16840,
+"type": "L",
+"why": "Eugenius restored it."
+},
+"16933-16940": {
+"from": 16933,
+"type": "L",
+"why": "Pagan hopes died at the Frigidus."
+},
+"16900-16902": {
+"from": 16900,
+"type": "L",
+"why": "Ambrose made the emperor do penance."
+},
+"16910-16911": {
+"from": 16910,
+"type": "L",
+"why": "The laws encouraged attacks on temples."
+},
+"16910-16922": {
+"from": 16910,
+"type": "L",
+"why": "The ban was made total."
+},
+"16922-16930": {
+"from": 16922,
+"type": "M",
+"why": "The Olympic Games ended in these years."
+},
+"15265-16930": {
+"from": 16930,
+"type": "L",
+"why": "Olympia itself was later burned."
+},
+"15150-16911": {
+"from": 16911,
+"type": "M",
+"why": "Religious violence in Alexandria grew."
+},
+"15150-16804": {
+"from": 16804,
+"type": "L",
+"why": "Hypatia was killed in 415."
+},
+"16471-16853": {
+"from": 16471,
+"type": "L",
+"why": "Jerome settled in Bethlehem."
+},
+"15052-16853": {
+"from": 16853,
+"type": "L",
+"why": "There he made the Vulgate."
+},
+"15052-16822": {
+"from": 16822,
+"type": "L",
+"why": "Damasus asked Jerome to revise the Latin Bible."
+},
+"16661-16822": {
+"from": 16661,
+"type": "L",
+"why": "Damasus's council."
+},
+"16472-16981": {
+"from": 16472,
+"type": "L",
+"why": "John became archbishop."
+},
+"16871-16981": {
+"from": 16871,
+"type": "L",
+"why": "His sermons during the riot made him famous."
+},
+"15031-16981": {
+"from": 16981,
+"type": "L",
+"why": "He was deposed five years later."
+},
+"15563-16850": {
+"from": 16850,
+"type": "E",
+"why": "A heretic executed by the state."
+},
+"16712-16972": {
+"from": 16712,
+"type": "L",
+"why": "Martin served as bishop for 26 years."
+},
+"16163-16712": {
+"from": 16163,
+"type": "L",
+"why": "The soldier became bishop."
+},
+"15810-16972": {
+"from": 16972,
+"type": "E",
+"why": "Martin became patron saint of the Franks."
+},
+"16360-16542": {
+"from": 16360,
+"type": "L",
+"why": "The date comes from the Calendar of 354."
+},
+"16011-16872": {
+"from": 16011,
+"type": "E",
+"why": "Armenia stayed Christian though divided."
+},
+"15050-16872": {
+"from": 16872,
+"type": "L",
+"why": "Armenians gained their own alphabet soon after."
+},
+"16011-16142": {
+"from": 16011,
+"type": "L",
+"why": "Gregory converted the king."
+},
+"15305-16270": {
+"from": 16270,
+"type": "L",
+"why": "Georgian Christianity soon had its own script."
+},
+"16274-16401": {
+"from": 16274,
+"type": "L",
+"why": "The shipwrecked boy became bishop."
+},
+"16401-16402": {
+"from": 16401,
+"type": "L",
+"why": "He converted Ezana."
+},
+"16254-16402": {
+"from": 16254,
+"type": "L",
+"why": "The boy king became Christian."
+},
+"16402-16504": {
+"from": 16402,
+"type": "L",
+"why": "Christian Aksum pushed into the Nile valley."
+},
+"15994-16402": {
+"from": 16402,
+"type": "L",
+"why": "Monks later spread the faith through Aksum."
+},
+"16410-16833": {
+"from": 16410,
+"type": "L",
+"why": "Wulfila died in 383."
+},
+"15094-16410": {
+"from": 16410,
+"type": "L",
+"why": "His Gothic Bible."
+},
+"15203-16391": {
+"from": 16391,
+"type": "E",
+"why": "Persian Christians were persecuted again."
+},
+"15444-16020": {
+"from": 16020,
+"type": "E",
+"why": "Manichaeans were hunted again in Rome."
+},
+"16360-16582": {
+"from": 16360,
+"type": "E",
+"why": "Jewish and Christian calendars took shape in the same century."
+},
+"16310-16550": {
+"from": 16310,
+"type": "L",
+"why": "Julian was made Caesar."
+},
+"16550-16570": {
+"from": 16550,
+"type": "L",
+"why": "He won his name in Gaul."
+},
+"16570-16600": {
+"from": 16570,
+"type": "L",
+"why": "His troops made him Augustus."
+},
+"16600-16610": {
+"from": 16600,
+"type": "L",
+"why": "Civil war was avoided by Constantius's death."
+},
+"16610-16611": {
+"from": 16610,
+"type": "L",
+"why": "Julian took over."
+},
+"16611-16620": {
+"from": 16611,
+"type": "L",
+"why": "Julian turned against the Christians."
+},
+"16611-16624": {
+"from": 16611,
+"type": "L",
+"why": "He ordered the Temple rebuilt."
+},
+"16624-16633": {
+"from": 16624,
+"type": "L",
+"why": "The earthquake ended the work."
+},
+"16630-16631": {
+"from": 16630,
+"type": "L",
+"why": "He died on campaign."
+},
+"16631-16632": {
+"from": 16631,
+"type": "L",
+"why": "Jovian gave up Nisibis."
+},
+"16591-16594": {
+"from": 16591,
+"type": "L",
+"why": "Ammianus was there."
+},
+"16594-16903": {
+"from": 16594,
+"type": "L",
+"why": "He later wrote the history."
+},
+"16621-16623": {
+"from": 16623,
+"type": "L",
+"why": "Julian quarrelled with Antioch."
+},
+"16090-16373": {
+"from": 16090,
+"type": "L",
+"why": "Shapur waged a long war on Rome."
+},
+"16373-16380": {
+"from": 16373,
+"type": "L",
+"why": "Nisibis was the key."
+},
+"16380-16464": {
+"from": 16380,
+"type": "L",
+"why": "He tried again."
+},
+"16464-16503": {
+"from": 16464,
+"type": "L",
+"why": "And a third time."
+},
+"16440-16591": {
+"from": 16440,
+"type": "L",
+"why": "The war dragged on."
+},
+"16632-16791": {
+"from": 16632,
+"type": "L",
+"why": "Shapur won Nisibis and died 16 years later."
+},
+"16791-16872": {
+"from": 16791,
+"type": "L",
+"why": "His successors divided Armenia with Rome."
+},
+"15084-16992": {
+"from": 16992,
+"type": "L",
+"why": "Yazdegerd's friendly reign."
+},
+"16320-16321": {
+"from": 16320,
+"type": "L",
+"why": "The Goths became allies."
+},
+"16701-16752": {
+"from": 16701,
+"type": "L",
+"why": "The Huns moved west."
+},
+"16752-16760": {
+"from": 16752,
+"type": "L",
+"why": "The Goths fled to the Danube."
+},
+"16760-16763": {
+"from": 16760,
+"type": "L",
+"why": "Starved, they revolted."
+},
+"16763-16770": {
+"from": 16763,
+"type": "L",
+"why": "War spread."
+},
+"16770-16780": {
+"from": 16770,
+"type": "L",
+"why": "It ended in disaster at Adrianople."
+},
+"16780-16790": {
+"from": 16780,
+"type": "L",
+"why": "Theodosius was made emperor after the defeat."
+},
+"16790-16820": {
+"from": 16790,
+"type": "L",
+"why": "He settled the Goths as allies."
+},
+"16820-16951": {
+"from": 16820,
+"type": "L",
+"why": "The Gothic allies became Alaric's army."
+},
+"15010-16951": {
+"from": 16951,
+"type": "L",
+"why": "Alaric went on to invade Italy."
+},
+"16961-16963": {
+"from": 16961,
+"type": "L",
+"why": "Stilicho sailed to stop him."
+},
+"15340-16952": {
+"from": 16952,
+"type": "L",
+"why": "The Huns grew into Attila's empire."
+},
+"16690-16760": {
+"from": 16690,
+"type": "L",
+"why": "Athanaric's people were driven out by the Huns."
+},
+"16812-16820": {
+"from": 16812,
+"type": "L",
+"why": "His welcome eased the peace."
+},
+"16500-16510": {
+"from": 16500,
+"type": "L",
+"why": "Constantius crushed the usurper."
+},
+"16510-16530": {
+"from": 16510,
+"type": "L",
+"why": "The end of Magnentius."
+},
+"16530-16534": {
+"from": 16530,
+"type": "L",
+"why": "His supporters were hunted down."
+},
+"16670-16680": {
+"from": 16670,
+"type": "L",
+"why": "Count Theodosius restored Britain."
+},
+"16680-16762": {
+"from": 16680,
+"type": "L",
+"why": "He was later executed."
+},
+"16762-16790": {
+"from": 16762,
+"type": "L",
+"why": "His son became emperor three years later."
+},
+"16641-16751": {
+"from": 16641,
+"type": "L",
+"why": "Valentinian died of rage."
+},
+"16751-16753": {
+"from": 16751,
+"type": "L",
+"why": "His young son was proclaimed."
+},
+"16831-16832": {
+"from": 16831,
+"type": "L",
+"why": "Gratian was killed by Maximus's men."
+},
+"16831-16850": {
+"from": 16831,
+"type": "L",
+"why": "Maximus had Priscillian executed."
+},
+"16874-16880": {
+"from": 16874,
+"type": "L",
+"why": "Theodosius destroyed Maximus."
+},
+"16920-16921": {
+"from": 16920,
+"type": "L",
+"why": "Arbogast made Eugenius emperor."
+},
+"16921-16940": {
+"from": 16921,
+"type": "L",
+"why": "Theodosius defeated him."
+},
+"16940-16950": {
+"from": 16940,
+"type": "L",
+"why": "Theodosius died four months later."
+},
+"15080-16950": {
+"from": 16950,
+"type": "L",
+"why": "His son Arcadius ruled the East."
+},
+"15230-16932": {
+"from": 16932,
+"type": "L",
+"why": "Honorius ruled the West for 28 years."
+},
+"16973-16980": {
+"from": 16973,
+"type": "L",
+"why": "The revolt failed."
+},
+"16473-16790": {
+"from": 16473,
+"type": "L",
+"why": "The Spaniard became emperor."
+},
+"16601-16670": {
+"from": 16601,
+"type": "L",
+"why": "Raids grew into a coordinated attack."
+},
+"16001-16012": {
+"from": 16001,
+"type": "L",
+"why": "Sima Lun usurped the throne."
+},
+"16012-16022": {
+"from": 16012,
+"type": "L",
+"why": "The princes fought on."
+},
+"16022-16062": {
+"from": 16022,
+"type": "L",
+"why": "The war ended with the emperor poisoned."
+},
+"16040-16084": {
+"from": 16040,
+"type": "L",
+"why": "Liu Yuan took the title of emperor."
+},
+"16084-16103": {
+"from": 16084,
+"type": "L",
+"why": "His son took over."
+},
+"16103-16112": {
+"from": 16103,
+"type": "L",
+"why": "His armies sacked Luoyang."
+},
+"16112-16123": {
+"from": 16112,
+"type": "L",
+"why": "A Sogdian merchant wrote home about the fall of Luoyang."
+},
+"16112-16133": {
+"from": 16112,
+"type": "L",
+"why": "The captured emperor was killed."
+},
+"16104-16112": {
+"from": 16104,
+"type": "L",
+"why": "Northern families fled south."
+},
+"16161-16170": {
+"from": 16161,
+"type": "L",
+"why": "The dynasty moved south."
+},
+"16170-16180": {
+"from": 16170,
+"type": "L",
+"why": "Sima Rui became emperor."
+},
+"16221-16222": {
+"from": 16221,
+"type": "L",
+"why": "The emperor died humiliated."
+},
+"16213-16221": {
+"from": 16213,
+"type": "L",
+"why": "Wang Dun marched on the capital."
+},
+"16221-16242": {
+"from": 16221,
+"type": "L",
+"why": "His second revolt failed."
+},
+"16271-16282": {
+"from": 16271,
+"type": "L",
+"why": "Su Jun took the capital."
+},
+"16152-16190": {
+"from": 16152,
+"type": "L",
+"why": "Shi Le founded his own state."
+},
+"16190-16290": {
+"from": 16190,
+"type": "L",
+"why": "He destroyed the Former Zhao."
+},
+"16331-16340": {
+"from": 16331,
+"type": "L",
+"why": "Shi Hu seized power."
+},
+"16340-16491": {
+"from": 16340,
+"type": "L",
+"why": "After Shi Hu's death, Ran Min took over."
+},
+"16491-16502": {
+"from": 16491,
+"type": "L",
+"why": "Ran Min massacred the Jie."
+},
+"16502-16520": {
+"from": 16502,
+"type": "L",
+"why": "Yan destroyed him."
+},
+"16102-16474": {
+"from": 16102,
+"type": "L",
+"why": "Fotudeng won Shi Hu's backing for Buddhism."
+},
+"16372-16702": {
+"from": 16372,
+"type": "L",
+"why": "The Former Yan fell to Former Qin."
+},
+"16512-16573": {
+"from": 16512,
+"type": "L",
+"why": "Fu Jian came to power."
+},
+"16573-16761": {
+"from": 16573,
+"type": "L",
+"why": "He united the north."
+},
+"16761-16830": {
+"from": 16761,
+"type": "L",
+"why": "He then tried to conquer the south."
+},
+"16750-16830": {
+"from": 16750,
+"type": "M",
+"why": "Wang Meng had warned against it."
+},
+"16774-16830": {
+"from": 16774,
+"type": "L",
+"why": "The refugee army won the battle."
+},
+"16830-16851": {
+"from": 16830,
+"type": "L",
+"why": "His empire broke apart and he was killed."
+},
+"16830-16841": {
+"from": 16830,
+"type": "L",
+"why": "Murong Chui broke away."
+},
+"16830-16860": {
+"from": 16830,
+"type": "L",
+"why": "The Tuoba rebuilt their kingdom."
+},
+"16382-16860": {
+"from": 16382,
+"type": "L",
+"why": "Dai was reborn as the Northern Wei."
+},
+"16860-16953": {
+"from": 16860,
+"type": "L",
+"why": "Wei beat Yan at Canhe."
+},
+"16953-16982": {
+"from": 16953,
+"type": "L",
+"why": "Tuoba Gui declared himself emperor."
+},
+"15092-16982": {
+"from": 16982,
+"type": "L",
+"why": "He was murdered in 409."
+},
+"16450-16462": {
+"from": 16450,
+"type": "L",
+"why": "Huan Wen marched on Sichuan."
+},
+"16462-16470": {
+"from": 16462,
+"type": "L",
+"why": "He conquered Cheng Han."
+},
+"16543-16563": {
+"from": 16543,
+"type": "L",
+"why": "He went north again."
+},
+"16693-16713": {
+"from": 16693,
+"type": "L",
+"why": "Defeated, he turned on the court."
+},
+"16713-16732": {
+"from": 16713,
+"type": "L",
+"why": "He died before taking the throne."
+},
+"15032-16732": {
+"from": 16732,
+"type": "L",
+"why": "His son Huan Xuan later seized it."
+},
+"16823-16834": {
+"from": 16823,
+"type": "L",
+"why": "Lü Guang took Kucha."
+},
+"15011-16834": {
+"from": 16834,
+"type": "L",
+"why": "Kumarajiva reached Chang'an in 401."
+},
+"15001-16990": {
+"from": 16990,
+"type": "L",
+"why": "He reached India."
+},
+"15043-16993": {
+"from": 16993,
+"type": "L",
+"why": "Liu Yu made his name fighting Sun En."
+},
+"16154-16531": {
+"from": 16154,
+"type": "L",
+"why": "Wang Xizhi was taught by Lady Wei."
+},
+"15064-16443": {
+"from": 16443,
+"type": "L",
+"why": "Gu Kaizhi died around 406."
+},
+"15285-16662": {
+"from": 16662,
+"type": "L",
+"why": "More caves followed."
+},
+"15053-16784": {
+"from": 16784,
+"type": "L",
+"why": "Dao'an's pupil Huiyuan."
+},
+"16172-16342": {
+"from": 16172,
+"type": "L",
+"why": "Ge Hong also wrote on remedies."
+},
+"16074-16172": {
+"from": 16074,
+"type": "L",
+"why": "His great book."
+},
+"15104-16983": {
+"from": 16983,
+"type": "L",
+"why": "The Southern Yan fell in 410."
+},
+"15391-16974": {
+"from": 16974,
+"type": "L",
+"why": "The Northern Liang fell to Wei in 439."
+},
+"15170-16842": {
+"from": 16842,
+"type": "L",
+"why": "The Later Qin fell to Liu Yu."
+},
+"16132-16711": {
+"from": 16132,
+"type": "L",
+"why": "Goguryeo and Baekje fought over the old Lelang lands."
+},
+"16694-16711": {
+"from": 16694,
+"type": "L",
+"why": "Baekje pushed north."
+},
+"16720-16843": {
+"from": 16720,
+"type": "L",
+"why": "Buddhism reached Baekje 12 years later."
+},
+"16912-16994": {
+"from": 16912,
+"type": "L",
+"why": "Gwanggaeto's wars."
+},
+"15134-16912": {
+"from": 16912,
+"type": "L",
+"why": "He died in 413."
+},
+"15215-16692": {
+"from": 16692,
+"type": "E",
+"why": "Wa kings dealt with Korea and China."
+},
+"16191-16202": {
+"from": 16191,
+"type": "L",
+"why": "The Gupta era began."
+},
+"16202-16352": {
+"from": 16202,
+"type": "L",
+"why": "His son conquered much of India."
+},
+"16352-16801": {
+"from": 16352,
+"type": "L",
+"why": "Then came Chandragupta II."
+},
+"15004-16801": {
+"from": 16801,
+"type": "L",
+"why": "His empire at its height."
+},
+"16801-16904": {
+"from": 16801,
+"type": "L",
+"why": "His daughter ruled the Vakataka kingdom."
+},
+"16782-16793": {
+"from": 16782,
+"type": "L",
+"why": "The new king was a Teotihuacan lord's son."
+},
+"15261-16793": {
+"from": 16793,
+"type": "M",
+"why": "Teotihuacan's influence reached Copán too."
+},
+"16034-16203": {
+"from": 16034,
+"type": "L",
+"why": "His eclipse dates his work."
+},
+"16134-16390": {
+"from": 16134,
+"type": "L",
+"why": "The historian died in 339."
+},
+"15393-16134": {
+"from": 16134,
+"type": "L",
+"why": "Later church historians carried his story on."
+},
+"16302-16505": {
+"from": 16302,
+"type": "E",
+"why": "The two great early Bibles."
+},
+"16302-16311": {
+"from": 16302,
+"type": "M",
+"why": "Some think the great codices were made for orders like Constantine's."
+},
+"16330-16811": {
+"from": 16330,
+"type": "E",
+"why": "Pilgrims followed the Bordeaux route."
+},
+"16911-16941": {
+"from": 16911,
+"type": "E",
+"why": "Egypt's old religion was ending."
+},
+"16024-16941": {
+"from": 16024,
+"type": "E",
+"why": "Coptic replaced the old scripts."
+},
+"16472-16493": {
+"from": 16472,
+"type": "M",
+"why": "Libanius taught John Chrysostom."
+},
+"15603-16710": {
+"from": 16710,
+"type": "E",
+"why": "Gallic Latin poetry carried on."
+},
+"15508-16204": {
+"from": 16204,
+"type": "E",
+"why": "Neoplatonism ran from Iamblichus to Proclus."
+},
+"16134-16144": {
+"from": 16134,
+"type": "E",
+"why": "Christian writers told the persecution's story."
+},
+"15040-16252": {
+"from": 16252,
+"type": "L",
+"why": "The shows lasted until the early 400s."
+},
+"17000-17070": {
+"from": 17000,
+"type": "L",
+"why": "After Guandu, Cao Cao finished off Yuan Shao's heirs."
+},
+"17021-17041": {
+"from": 17021,
+"type": "L",
+"why": "His sons' quarrels let Cao Cao take Ye."
+},
+"17041-17101": {
+"from": 17041,
+"type": "L",
+"why": "Ye became Cao Cao's capital."
+},
+"17071-17072": {
+"from": 17071,
+"type": "L",
+"why": "Zhuge Liang laid out his plan."
+},
+"17072-17080": {
+"from": 17072,
+"type": "L",
+"why": "The alliance with Wu won at Red Cliffs."
+},
+"17080-17083": {
+"from": 17083,
+"type": "L",
+"why": "Cao Cao took Jing province and sailed down the Yangtze."
+},
+"17080-17093": {
+"from": 17080,
+"type": "L",
+"why": "Wu followed up."
+},
+"17093-17100": {
+"from": 17093,
+"type": "L",
+"why": "Zhou Yu died a year later."
+},
+"17080-17092": {
+"from": 17080,
+"type": "L",
+"why": "The allies sealed their pact with a marriage."
+},
+"17113-17134": {
+"from": 17113,
+"type": "L",
+"why": "Liu Bei turned on his host."
+},
+"17134-17140": {
+"from": 17134,
+"type": "L",
+"why": "Chengdu fell."
+},
+"17151-17174": {
+"from": 17151,
+"type": "L",
+"why": "Liu Bei fought for Hanzhong."
+},
+"17174-17190": {
+"from": 17174,
+"type": "L",
+"why": "His generals won at Dingjun."
+},
+"17190-17192": {
+"from": 17190,
+"type": "L",
+"why": "He declared himself king."
+},
+"17191-17193": {
+"from": 17191,
+"type": "L",
+"why": "Wu struck while Guan Yu was busy."
+},
+"17193-17200": {
+"from": 17193,
+"type": "L",
+"why": "Guan Yu was captured."
+},
+"17201-17202": {
+"from": 17201,
+"type": "L",
+"why": "Cao Pi ended the Han."
+},
+"17161-17202": {
+"from": 17161,
+"type": "L",
+"why": "From king to emperor."
+},
+"17202-17210": {
+"from": 17202,
+"type": "L",
+"why": "Liu Bei claimed the Han throne."
+},
+"17200-17220": {
+"from": 17200,
+"type": "L",
+"why": "Liu Bei went to war to avenge Guan Yu."
+},
+"17220-17230": {
+"from": 17220,
+"type": "L",
+"why": "He died after the defeat."
+},
+"17230-17232": {
+"from": 17230,
+"type": "L",
+"why": "Zhuge Liang mended the alliance."
+},
+"17250-17270": {
+"from": 17250,
+"type": "L",
+"why": "With the south secure, Zhuge Liang turned north."
+},
+"17270-17280": {
+"from": 17270,
+"type": "L",
+"why": "The first northern expedition failed at Jieting."
+},
+"17280-17293": {
+"from": 17280,
+"type": "L",
+"why": "He tried again."
+},
+"17311-17340": {
+"from": 17311,
+"type": "L",
+"why": "His last campaign."
+},
+"17340-17344": {
+"from": 17340,
+"type": "L",
+"why": "Jiang Wan took over Shu."
+},
+"17005-17290": {
+"from": 17005,
+"type": "L",
+"why": "Sun Quan became emperor."
+},
+"17290-17520": {
+"from": 17290,
+"type": "L",
+"why": "He reigned 23 years."
+},
+"17520-17534": {
+"from": 17520,
+"type": "L",
+"why": "His regent overreached."
+},
+"17391-17490": {
+"from": 17391,
+"type": "L",
+"why": "The regents fell out."
+},
+"17471-17490": {
+"from": 17471,
+"type": "L",
+"why": "Sima Yi struck back."
+},
+"17490-17514": {
+"from": 17490,
+"type": "L",
+"why": "Sima Yi ruled Wei until his death."
+},
+"17514-17540": {
+"from": 17514,
+"type": "L",
+"why": "His son deposed the emperor."
+},
+"17550-17602": {
+"from": 17550,
+"type": "L",
+"why": "Sima Zhao's power drove Cao Mao to revolt."
+},
+"17630-17640": {
+"from": 17630,
+"type": "L",
+"why": "The conquerors fell out."
+},
+"17630-17650": {
+"from": 17630,
+"type": "L",
+"why": "Victory over Shu led to the Jin dynasty."
+},
+"17650-17661": {
+"from": 17650,
+"type": "L",
+"why": "Sima Yan was enthroned."
+},
+"17693-17790": {
+"from": 17693,
+"type": "L",
+"why": "Yang Hu planned the war on Wu."
+},
+"17790-17800": {
+"from": 17790,
+"type": "L",
+"why": "Wu surrendered."
+},
+"17800-17810": {
+"from": 17800,
+"type": "L",
+"why": "Chen Shou wrote the history of the age that had ended."
+},
+"17900-17910": {
+"from": 17900,
+"type": "L",
+"why": "His son's weakness led to civil war."
+},
+"16001-17910": {
+"from": 17910,
+"type": "L",
+"why": "Empress Jia was killed in 300."
+},
+"16040-17910": {
+"from": 17910,
+"type": "L",
+"why": "The civil war let the Xiongnu rise."
+},
+"16040-17990": {
+"from": 17990,
+"type": "M",
+"why": "Jiang Tong's warning came true within five years."
+},
+"16040-17164": {
+"from": 17164,
+"type": "L",
+"why": "The Xiongnu settled by Cao Cao founded the Han Zhao."
+},
+"16001-17992": {
+"from": 17992,
+"type": "L",
+"why": "The crown prince's murder led to Empress Jia's fall."
+},
+"16193-17631": {
+"from": 17631,
+"type": "E",
+"why": "Chinese mathematics and astronomy advanced."
+},
+"17673-17713": {
+"from": 17673,
+"type": "L",
+"why": "Pei Xiu died four years later."
+},
+"17621-17632": {
+"from": 17621,
+"type": "E",
+"why": "Two of the Seven Sages died within a year."
+},
+"17214-17222": {
+"from": 17214,
+"type": "L",
+"why": "His great rhapsody."
+},
+"17214-17321": {
+"from": 17214,
+"type": "L",
+"why": "He died in exile."
+},
+"16154-17304": {
+"from": 17304,
+"type": "L",
+"why": "Zhong Yao's script was handed down to Lady Wei and Wang Xizhi."
+},
+"17544-17821": {
+"from": 17544,
+"type": "L",
+"why": "He died in 282."
+},
+"17263-17492": {
+"from": 17263,
+"type": "L",
+"why": "He died at 23."
+},
+"17403-17492": {
+"from": 17403,
+"type": "L",
+"why": "The Dark Learning movement lost its brightest star."
+},
+"16102-17473": {
+"from": 17473,
+"type": "E",
+"why": "Buddhism spread in China."
+},
+"16274-17451": {
+"from": 17451,
+"type": "E",
+"why": "Envoys and travellers opened the southern seas."
+},
+"17262-17451": {
+"from": 17262,
+"type": "E",
+"why": "Wu looked to the seas."
+},
+"17312-17324": {
+"from": 17312,
+"type": "E",
+"why": "Inventors of the Three Kingdoms."
+},
+"17792-17810": {
+"from": 17792,
+"type": "E",
+"why": "Jin scholars rediscovered ancient history."
+},
+"17390-17482": {
+"from": 17390,
+"type": "L",
+"why": "Himiko died around 248."
+},
+"17390-17393": {
+"from": 17390,
+"type": "L",
+"why": "Wei sent her mirrors."
+},
+"17482-17663": {
+"from": 17482,
+"type": "L",
+"why": "Toyo succeeded her."
+},
+"16692-17663": {
+"from": 17663,
+"type": "L",
+"why": "Wa kept up ties with the mainland."
+},
+"17442-17460": {
+"from": 17442,
+"type": "L",
+"why": "The king fled."
+},
+"16132-17460": {
+"from": 17460,
+"type": "L",
+"why": "Goguryeo recovered and took Lelang."
+},
+"16132-17042": {
+"from": 17042,
+"type": "L",
+"why": "The Chinese commanderies fell in 313."
+},
+"17383-17390": {
+"from": 17383,
+"type": "L",
+"why": "With Liaodong taken, Wa could reach Wei."
+},
+"17110-17111": {
+"from": 17110,
+"type": "L",
+"why": "The brothers did not stay harmonious."
+},
+"17111-17121": {
+"from": 17111,
+"type": "L",
+"why": "Papinian died for refusing to justify the murder."
+},
+"17111-17114": {
+"from": 17114,
+"type": "L",
+"why": "Geta's face was scratched out."
+},
+"16030-17120": {
+"from": 17120,
+"type": "M",
+"why": "Universal citizenship meant universal sacrifice orders later."
+},
+"17170-17180": {
+"from": 17170,
+"type": "L",
+"why": "Julia Maesa put her grandson on the throne."
+},
+"17180-17194": {
+"from": 17180,
+"type": "L",
+"why": "He brought his god to Rome."
+},
+"17194-17221": {
+"from": 17194,
+"type": "L",
+"why": "He was killed."
+},
+"17221-17224": {
+"from": 17221,
+"type": "L",
+"why": "Alexander's mother ruled."
+},
+"17231-17282": {
+"from": 17231,
+"type": "L",
+"why": "The guards killed him."
+},
+"17240-17260": {
+"from": 17240,
+"type": "L",
+"why": "Ardashir was crowned."
+},
+"17260-17300": {
+"from": 17260,
+"type": "L",
+"why": "He attacked Rome."
+},
+"17300-17310": {
+"from": 17300,
+"type": "L",
+"why": "Alexander marched east."
+},
+"17342-17350": {
+"from": 17342,
+"type": "L",
+"why": "His troops killed him."
+},
+"17350-17380": {
+"from": 17350,
+"type": "L",
+"why": "Maximinus's rule ended in chaos."
+},
+"17380-17381": {
+"from": 17381,
+"type": "L",
+"why": "The revolt began at Thysdrus."
+},
+"17380-17392": {
+"from": 17380,
+"type": "L",
+"why": "Gordian III emerged."
+},
+"17420-17440": {
+"from": 17420,
+"type": "L",
+"why": "His Persian war ended with his death."
+},
+"17440-17441": {
+"from": 17441,
+"type": "L",
+"why": "Philip took over."
+},
+"17441-17481": {
+"from": 17441,
+"type": "L",
+"why": "Philip held Rome's millennium games."
+},
+"17491-17500": {
+"from": 17491,
+"type": "L",
+"why": "Decius ordered universal sacrifice."
+},
+"17500-17501": {
+"from": 17500,
+"type": "L",
+"why": "The pope died first."
+},
+"17500-17502": {
+"from": 17500,
+"type": "L",
+"why": "Certificates survive."
+},
+"17500-17512": {
+"from": 17500,
+"type": "L",
+"why": "The lapsed split the church."
+},
+"17500-17513": {
+"from": 17500,
+"type": "L",
+"why": "Cyprian wrote on the lapsed."
+},
+"17504-17510": {
+"from": 17504,
+"type": "L",
+"why": "Cniva killed Decius."
+},
+"17493-17522": {
+"from": 17493,
+"type": "L",
+"why": "The plague reached Rome."
+},
+"17522-17523": {
+"from": 17522,
+"type": "L",
+"why": "Cyprian told Christians to nurse the sick."
+},
+"17570-17580": {
+"from": 17570,
+"type": "L",
+"why": "Cyprian was killed."
+},
+"17570-17581": {
+"from": 17570,
+"type": "L",
+"why": "Sixtus II was killed."
+},
+"17581-17582": {
+"from": 17581,
+"type": "L",
+"why": "His deacon Lawrence died days later."
+},
+"17531-17532": {
+"from": 17531,
+"type": "L",
+"why": "Antioch fell."
+},
+"17560-17600": {
+"from": 17560,
+"type": "L",
+"why": "Shapur pressed on."
+},
+"17444-17560": {
+"from": 17444,
+"type": "L",
+"why": "The synagogue was buried in the defences and so survived."
+},
+"17394-17560": {
+"from": 17394,
+"type": "L",
+"why": "The house church survived the same way."
+},
+"17600-17603": {
+"from": 17600,
+"type": "L",
+"why": "Shapur carved his triumph."
+},
+"17600-17601": {
+"from": 17600,
+"type": "L",
+"why": "Gallienus ended his father's persecution."
+},
+"17591-17600": {
+"from": 17591,
+"type": "L",
+"why": "The West broke away."
+},
+"17604-17611": {
+"from": 17604,
+"type": "L",
+"why": "Odaenathus became Rome's deputy."
+},
+"17671-17691": {
+"from": 17671,
+"type": "L",
+"why": "Zenobia expanded."
+},
+"17701-17720": {
+"from": 17701,
+"type": "L",
+"why": "Aurelian struck back."
+},
+"17721-17722": {
+"from": 17721,
+"type": "L",
+"why": "Zenobia fled and was caught."
+},
+"17722-17730": {
+"from": 17722,
+"type": "L",
+"why": "Palmyra rebelled and was destroyed."
+},
+"17722-17742": {
+"from": 17722,
+"type": "L",
+"why": "She walked in his triumph."
+},
+"17591-17740": {
+"from": 17591,
+"type": "L",
+"why": "The Gallic Empire was retaken."
+},
+"17740-17741": {
+"from": 17740,
+"type": "L",
+"why": "Aurelian thanked the Sun."
+},
+"16360-17741": {
+"from": 17741,
+"type": "M",
+"why": "Christmas on 25 December may echo the Sun festival."
+},
+"17710-17750": {
+"from": 17710,
+"type": "L",
+"why": "He was killed before they were done."
+},
+"17710-17711": {
+"from": 17711,
+"type": "L",
+"why": "Invaders reaching Italy made Rome build walls."
+},
+"17670-17710": {
+"from": 17670,
+"type": "E",
+"why": "Athens and Rome both needed walls."
+},
+"16911-17620": {
+"from": 17620,
+"type": "E",
+"why": "Great temples fell."
+},
+"17680-17692": {
+"from": 17680,
+"type": "L",
+"why": "The victory gave him his name."
+},
+"17680-17681": {
+"from": 17680,
+"type": "L",
+"why": "Claudius led the army after Gallienus's murder."
+},
+"17760-17820": {
+"from": 17760,
+"type": "L",
+"why": "His troops turned on him."
+},
+"17830-17831": {
+"from": 17831,
+"type": "L",
+"why": "Numerian led the army home."
+},
+"17831-17840": {
+"from": 17831,
+"type": "L",
+"why": "His death put Diocletian on the throne."
+},
+"17840-17850": {
+"from": 17840,
+"type": "L",
+"why": "Diocletian beat Carinus."
+},
+"17840-17841": {
+"from": 17841,
+"type": "L",
+"why": "Egypt counts years from his accession."
+},
+"17851-17861": {
+"from": 17851,
+"type": "L",
+"why": "Maximian was promoted."
+},
+"17861-17930": {
+"from": 17861,
+"type": "L",
+"why": "Two became four."
+},
+"16000-17930": {
+"from": 17930,
+"type": "L",
+"why": "The Tetrarchy ruled into the 300s."
+},
+"17860-17931": {
+"from": 17860,
+"type": "L",
+"why": "Carausius was murdered."
+},
+"17931-17960": {
+"from": 17931,
+"type": "L",
+"why": "Constantius retook Britain."
+},
+"17960-17963": {
+"from": 17960,
+"type": "L",
+"why": "A medallion marks the moment."
+},
+"17961-17980": {
+"from": 17961,
+"type": "L",
+"why": "Galerius struck back."
+},
+"17980-17981": {
+"from": 17980,
+"type": "L",
+"why": "Narseh made peace."
+},
+"16005-17981": {
+"from": 17981,
+"type": "L",
+"why": "Narseh kept the peace."
+},
+"16004-17980": {
+"from": 17980,
+"type": "L",
+"why": "Galerius celebrated with an arch."
+},
+"17970-17982": {
+"from": 17970,
+"type": "L",
+"why": "Diocletian took Alexandria."
+},
+"17982-17983": {
+"from": 17982,
+"type": "L",
+"why": "A column honoured him."
+},
+"16030-17991": {
+"from": 17991,
+"type": "L",
+"why": "The purge of the army led to the Great Persecution."
+},
+"16020-17971": {
+"from": 17971,
+"type": "L",
+"why": "Diocletian's edict against the Manichaeans."
+},
+"16010-17940": {
+"from": 17940,
+"type": "L",
+"why": "Price controls followed."
+},
+"16010-17950": {
+"from": 17950,
+"type": "L",
+"why": "Part of the same reforms."
+},
+"17153-17714": {
+"from": 17153,
+"type": "L",
+"why": "Debased coins led to the moneyers' revolt."
+},
+"17714-17744": {
+"from": 17714,
+"type": "L",
+"why": "Aurelian reformed the coinage."
+},
+"17744-17940": {
+"from": 17744,
+"type": "L",
+"why": "Diocletian went further."
+},
+"16320-17712": {
+"from": 17712,
+"type": "E",
+"why": "The Goths settled the lands Rome gave up."
+},
+"17053-17234": {
+"from": 17053,
+"type": "L",
+"why": "Papak's son rebelled."
+},
+"17234-17240": {
+"from": 17234,
+"type": "L",
+"why": "He won the empire."
+},
+"17244-17614": {
+"from": 17244,
+"type": "L",
+"why": "The priesthood grew powerful."
+},
+"17614-17783": {
+"from": 17614,
+"type": "L",
+"why": "Kartir persecuted other faiths."
+},
+"17162-17400": {
+"from": 17162,
+"type": "L",
+"why": "He began preaching at 24."
+},
+"17400-17424": {
+"from": 17400,
+"type": "L",
+"why": "He presented his book to Shapur."
+},
+"17732-17743": {
+"from": 17732,
+"type": "L",
+"why": "He died in prison."
+},
+"17743-17772": {
+"from": 17743,
+"type": "L",
+"why": "His followers spread the faith."
+},
+"16020-17772": {
+"from": 17772,
+"type": "L",
+"why": "Rome turned on them too."
+},
+"17401-17410": {
+"from": 17401,
+"type": "L",
+"why": "He was crowned in 241."
+},
+"17410-17703": {
+"from": 17410,
+"type": "L",
+"why": "He ruled 30 years."
+},
+"17660-17664": {
+"from": 17664,
+"type": "E",
+"why": "Roman prisoners built for Shapur."
+},
+"16005-17932": {
+"from": 17932,
+"type": "L",
+"why": "Narseh's reign."
+},
+"17022-17032": {
+"from": 17022,
+"type": "L",
+"why": "His son began teaching."
+},
+"17313-17323": {
+"from": 17313,
+"type": "L",
+"why": "He founded a school at Caesarea."
+},
+"17323-17334": {
+"from": 17323,
+"type": "L",
+"why": "There he made the Hexapla."
+},
+"16134-17334": {
+"from": 17334,
+"type": "L",
+"why": "Eusebius later worked in Origen's library."
+},
+"16280-17533": {
+"from": 17533,
+"type": "E",
+"why": "Alexandrian theology carried on."
+},
+"17012-17032": {
+"from": 17012,
+"type": "L",
+"why": "Origen took over the Alexandrian school."
+},
+"17004-17064": {
+"from": 17004,
+"type": "L",
+"why": "Tertullian joined the Montanists."
+},
+"17004-17030": {
+"from": 17004,
+"type": "E",
+"why": "Carthage's church produced writers and martyrs."
+},
+"17172-17351": {
+"from": 17172,
+"type": "L",
+"why": "His rival Hippolytus ended in the mines with a later pope."
+},
+"17074-17273": {
+"from": 17074,
+"type": "L",
+"why": "Hippolytus's church order."
+},
+"17541-17553": {
+"from": 17541,
+"type": "L",
+"why": "Rome and Carthage disagreed."
+},
+"17485-17580": {
+"from": 17485,
+"type": "L",
+"why": "His ten years as bishop."
+},
+"17333-17422": {
+"from": 17333,
+"type": "L",
+"why": "He went east with the army."
+},
+"17450-17702": {
+"from": 17450,
+"type": "L",
+"why": "He taught in Rome until his death."
+},
+"16057-17702": {
+"from": 17702,
+"type": "L",
+"why": "Porphyry edited his works."
+},
+"16204-17702": {
+"from": 17702,
+"type": "L",
+"why": "Neoplatonism passed to Iamblichus."
+},
+"17001-17183": {
+"from": 17001,
+"type": "L",
+"why": "Later rabbis commented on the Mishnah."
+},
+"17183-17184": {
+"from": 17184,
+"type": "L",
+"why": "The Amoraim taught in Palestine and Babylonia."
+},
+"16324-17754": {
+"from": 17754,
+"type": "L",
+"why": "Antony drew followers to the desert."
+},
+"17081-17103": {
+"from": 17081,
+"type": "E",
+"why": "Two famous doctors of the same years."
+},
+"16034-17474": {
+"from": 17474,
+"type": "E",
+"why": "Alexandrian mathematics flourished."
+},
+"16015-17003": {
+"from": 17003,
+"type": "E",
+"why": "Roman food and drink."
+},
+"17010-17062": {
+"from": 17010,
+"type": "E",
+"why": "Edessa was an early Christian city."
+},
+"17054-17062": {
+"from": 17054,
+"type": "L",
+"why": "Bardaisan served Abgar's court."
+},
+"16031-17864": {
+"from": 17864,
+"type": "E",
+"why": "Soldier martyrs were remembered."
+},
+"16031-17881": {
+"from": 17881,
+"type": "E",
+"why": "Soldier saints."
+},
+"16030-17841": {
+"from": 17841,
+"type": "L",
+"why": "Diocletian's persecution gave the Copts their era of martyrs."
+},
+"17904-17920": {
+"from": 17904,
+"type": "L",
+"why": "Tikal raised the first dated stela."
+},
+"16782-17920": {
+"from": 17920,
+"type": "L",
+"why": "Tikal grew into a great city."
+},
+"18010-18011": {
+"from": 18010,
+"type": "L",
+"why": "The first battle of the war."
+},
+"18011-18021": {
+"from": 18011,
+"type": "L",
+"why": "Decebalus made peace."
+},
+"18021-18032": {
+"from": 18021,
+"type": "L",
+"why": "He broke it."
+},
+"18030-18053": {
+"from": 18030,
+"type": "L",
+"why": "The bridge took two years."
+},
+"18051-18053": {
+"from": 18051,
+"type": "L",
+"why": "The army crossed it."
+},
+"18051-18060": {
+"from": 18051,
+"type": "L",
+"why": "The Dacian capital fell."
+},
+"18060-18062": {
+"from": 18060,
+"type": "L",
+"why": "The king's treasure was found."
+},
+"18062-18120": {
+"from": 18062,
+"type": "L",
+"why": "Dacian gold paid for the forum."
+},
+"18060-18070": {
+"from": 18060,
+"type": "L",
+"why": "Rome celebrated with 123 days of games."
+},
+"18060-18073": {
+"from": 18060,
+"type": "L",
+"why": "Dacia became a province."
+},
+"18073-18130": {
+"from": 18073,
+"type": "L",
+"why": "The column told the story."
+},
+"18022-18130": {
+"from": 18022,
+"type": "E",
+"why": "Two monuments to the Dacian wars."
+},
+"17712-18073": {
+"from": 18073,
+"type": "L",
+"why": "Rome gave Dacia up 165 years later."
+},
+"18073-18674": {
+"from": 18073,
+"type": "L",
+"why": "Gold drew settlers to Dacia."
+},
+"18120-18121": {
+"from": 18120,
+"type": "L",
+"why": "The markets were part of the same project."
+},
+"18114-18131": {
+"from": 18114,
+"type": "L",
+"why": "The Armenian crisis led to war."
+},
+"18131-18140": {
+"from": 18131,
+"type": "L",
+"why": "Trajan took Armenia."
+},
+"18140-18144": {
+"from": 18140,
+"type": "L",
+"why": "Then Mesopotamia."
+},
+"18144-18160": {
+"from": 18144,
+"type": "L",
+"why": "Then the Parthian capital."
+},
+"18160-18161": {
+"from": 18160,
+"type": "L",
+"why": "He reached the Gulf."
+},
+"18160-18162": {
+"from": 18160,
+"type": "L",
+"why": "Revolts broke out behind him."
+},
+"18162-18170": {
+"from": 18162,
+"type": "L",
+"why": "Trajan died on the way home."
+},
+"18170-18171": {
+"from": 18170,
+"type": "L",
+"why": "Hadrian gave up the conquests."
+},
+"18151-18163": {
+"from": 18151,
+"type": "L",
+"why": "The revolt was crushed."
+},
+"18163-18173": {
+"from": 18163,
+"type": "L",
+"why": "The war ended."
+},
+"18150-18151": {
+"from": 18151,
+"type": "E",
+"why": "Disaster and revolt in the East."
+},
+"18101-18110": {
+"from": 18101,
+"type": "L",
+"why": "As governor, Pliny wrote about the Christians."
+},
+"18101-18111": {
+"from": 18101,
+"type": "L",
+"why": "He asked for a fire brigade."
+},
+"18171-18180": {
+"from": 18171,
+"type": "L",
+"why": "His reign began with executions."
+},
+"18202-18220": {
+"from": 18202,
+"type": "L",
+"why": "On his journeys he ordered the wall."
+},
+"18220-18221": {
+"from": 18220,
+"type": "L",
+"why": "Soldiers on the frontier wrote home."
+},
+"18221-18234": {
+"from": 18221,
+"type": "L",
+"why": "The tablets tell of daily life."
+},
+"18203-18251": {
+"from": 18203,
+"type": "L",
+"why": "The Pantheon was finished."
+},
+"18231-18611": {
+"from": 18231,
+"type": "L",
+"why": "Antinous drowned in the Nile."
+},
+"18304-18611": {
+"from": 18304,
+"type": "L",
+"why": "Hadrian had him made a god."
+},
+"18302-18303": {
+"from": 18303,
+"type": "L",
+"why": "The emperor visited the singing statues."
+},
+"18301-18320": {
+"from": 18301,
+"type": "L",
+"why": "The new Roman city in Jerusalem sparked revolt."
+},
+"18312-18320": {
+"from": 18312,
+"type": "M",
+"why": "The ban on circumcision may have fuelled it."
+},
+"18320-18323": {
+"from": 18320,
+"type": "L",
+"why": "The rebels minted coins."
+},
+"18320-18330": {
+"from": 18320,
+"type": "L",
+"why": "Rome sent its best general."
+},
+"18330-18350": {
+"from": 18330,
+"type": "L",
+"why": "Betar fell."
+},
+"18350-18352": {
+"from": 18350,
+"type": "L",
+"why": "Judea was renamed."
+},
+"18322-18351": {
+"from": 18322,
+"type": "L",
+"why": "Akiva died for teaching Torah."
+},
+"18331-18350": {
+"from": 18331,
+"type": "L",
+"why": "The last rebels hid in caves."
+},
+"18331-18332": {
+"from": 18332,
+"type": "E",
+"why": "Cave archives of the revolt."
+},
+"17001-18350": {
+"from": 18350,
+"type": "M",
+"why": "After the disaster, rabbis gathered Jewish law in the Mishnah."
+},
+"18282-18310": {
+"from": 18282,
+"type": "L",
+"why": "Hadrian's Greek league met in Athens."
+},
+"18214-18354": {
+"from": 18214,
+"type": "L",
+"why": "The temple took 14 years."
+},
+"18334-18390": {
+"from": 18334,
+"type": "L",
+"why": "The tomb was finished."
+},
+"18341-18390": {
+"from": 18341,
+"type": "L",
+"why": "The bridge led to the tomb."
+},
+"18360-18381": {
+"from": 18360,
+"type": "L",
+"why": "His heir died."
+},
+"18381-18382": {
+"from": 18381,
+"type": "L",
+"why": "Hadrian adopted Antoninus and died."
+},
+"18382-18383": {
+"from": 18383,
+"type": "L",
+"why": "Antoninus became emperor."
+},
+"18383-18384": {
+"from": 18383,
+"type": "L",
+"why": "He adopted Marcus and Lucius."
+},
+"18264-18610": {
+"from": 18264,
+"type": "L",
+"why": "Gaius taught the law that Julianus had fixed."
+},
+"17231-18610": {
+"from": 18610,
+"type": "L",
+"why": "Roman law reached its classical height."
+},
+"18420-18543": {
+"from": 18420,
+"type": "L",
+"why": "Rome pulled back from the new wall."
+},
+"18543-18603": {
+"from": 18543,
+"type": "L",
+"why": "Hadrian's Wall was manned again."
+},
+"18404-18410": {
+"from": 18404,
+"type": "L",
+"why": "Antoninus built her a temple."
+},
+"18404-18413": {
+"from": 18404,
+"type": "L",
+"why": "He founded a charity in her name."
+},
+"18383-18611": {
+"from": 18383,
+"type": "L",
+"why": "Antoninus ruled 23 years."
+},
+"18611-18612": {
+"from": 18611,
+"type": "L",
+"why": "Parthia struck when he died."
+},
+"18620-18650": {
+"from": 18620,
+"type": "L",
+"why": "The war ended in the sack of Seleucia."
+},
+"18650-18651": {
+"from": 18650,
+"type": "L",
+"why": "The army brought plague home."
+},
+"18651-18673": {
+"from": 18651,
+"type": "L",
+"why": "It reached Rome."
+},
+"18673-18690": {
+"from": 18673,
+"type": "L",
+"why": "It probably killed Lucius Verus."
+},
+"18651-18895": {
+"from": 18651,
+"type": "L",
+"why": "It came back in 189."
+},
+"17493-18651": {
+"from": 18651,
+"type": "E",
+"why": "Another great plague came in 249."
+},
+"18663-18700": {
+"from": 18663,
+"type": "L",
+"why": "The invaders reached Italy."
+},
+"18700-18710": {
+"from": 18700,
+"type": "L",
+"why": "Marcus drove them back."
+},
+"18693-18710": {
+"from": 18693,
+"type": "L",
+"why": "The palace sale paid for the war."
+},
+"18720-18815": {
+"from": 18720,
+"type": "L",
+"why": "The column shows the storm."
+},
+"18721-18802": {
+"from": 18721,
+"type": "L",
+"why": "Written in camp."
+},
+"18750-18753": {
+"from": 18750,
+"type": "L",
+"why": "Faustina died soon after the revolt."
+},
+"18750-18763": {
+"from": 18750,
+"type": "L",
+"why": "Marcus went east after the revolt."
+},
+"18771-18800": {
+"from": 18771,
+"type": "L",
+"why": "Commodus inherited."
+},
+"18800-18810": {
+"from": 18800,
+"type": "L",
+"why": "Commodus went home."
+},
+"18820-18823": {
+"from": 18820,
+"type": "L",
+"why": "After the plot, Perennis took charge."
+},
+"18823-18850": {
+"from": 18823,
+"type": "L",
+"why": "He was killed."
+},
+"18853-18893": {
+"from": 18853,
+"type": "L",
+"why": "He fell after a riot."
+},
+"18833-18923": {
+"from": 18833,
+"type": "L",
+"why": "Commodus as Hercules fought in the arena."
+},
+"18922-18923": {
+"from": 18923,
+"type": "L",
+"why": "He was strangled."
+},
+"18922-18930": {
+"from": 18922,
+"type": "L",
+"why": "Civil war followed."
+},
+"18930-18931": {
+"from": 18931,
+"type": "L",
+"why": "Severus won Rome."
+},
+"18932-18940": {
+"from": 18932,
+"type": "L",
+"why": "Severus beat Niger."
+},
+"18940-18950": {
+"from": 18940,
+"type": "L",
+"why": "Niger was killed."
+},
+"18941-18960": {
+"from": 18941,
+"type": "L",
+"why": "Byzantium fell after a long siege."
+},
+"18963-18970": {
+"from": 18963,
+"type": "L",
+"why": "Severus beat Albinus."
+},
+"18970-18973": {
+"from": 18970,
+"type": "L",
+"why": "He purged the senate."
+},
+"18980-18982": {
+"from": 18980,
+"type": "L",
+"why": "Caracalla was made Augustus."
+},
+"17111-18982": {
+"from": 18982,
+"type": "L",
+"why": "He later murdered his brother."
+},
+"18463-18931": {
+"from": 18463,
+"type": "L",
+"why": "The African became emperor."
+},
+"18874-18880": {
+"from": 18874,
+"type": "L",
+"why": "Their son Caracalla was born a year later."
+},
+"17404-18990": {
+"from": 18990,
+"type": "L",
+"why": "Hatra fell to Persia in 240."
+},
+"18292-18621": {
+"from": 18292,
+"type": "L",
+"why": "Galen moved to Rome."
+},
+"18570-18621": {
+"from": 18570,
+"type": "L",
+"why": "Experience with gladiators made his name."
+},
+"18621-18683": {
+"from": 18621,
+"type": "L",
+"why": "He became court doctor."
+},
+"17103-18921": {
+"from": 18921,
+"type": "L",
+"why": "Galen lived on into the next century."
+},
+"17486-18500": {
+"from": 18500,
+"type": "L",
+"why": "The Almagest ruled astronomy."
+},
+"18373-18500": {
+"from": 18373,
+"type": "L",
+"why": "His star catalogue went into the Almagest."
+},
+"18400-18521": {
+"from": 18400,
+"type": "L",
+"why": "His map of the world."
+},
+"18494-18521": {
+"from": 18494,
+"type": "L",
+"why": "He described Africa's interior."
+},
+"17385-18392": {
+"from": 18392,
+"type": "L",
+"why": "Censorinus dated the cycle to 139."
+},
+"18074-18550": {
+"from": 18074,
+"type": "E",
+"why": "Two early martyr bishops."
+},
+"18443-18550": {
+"from": 18443,
+"type": "L",
+"why": "Polycarp died at 86."
+},
+"18540-18550": {
+"from": 18540,
+"type": "L",
+"why": "He visited Rome a year or so before he died."
+},
+"18540-18903": {
+"from": 18540,
+"type": "L",
+"why": "The Easter dispute grew."
+},
+"18894-18903": {
+"from": 18894,
+"type": "L",
+"why": "Victor tried to force the issue."
+},
+"18401-18440": {
+"from": 18401,
+"type": "L",
+"why": "Rome expelled him."
+},
+"18440-18713": {
+"from": 18440,
+"type": "M",
+"why": "Lists of scripture answered Marcion."
+},
+"18403-18482": {
+"from": 18403,
+"type": "L",
+"why": "His defence of Christians."
+},
+"18482-18652": {
+"from": 18482,
+"type": "L",
+"why": "He was martyred."
+},
+"18403-18581": {
+"from": 18403,
+"type": "L",
+"why": "Tatian studied under Justin."
+},
+"18581-18703": {
+"from": 18581,
+"type": "L",
+"why": "Tatian made the Diatessaron."
+},
+"18542-18560": {
+"from": 18542,
+"type": "L",
+"why": "The New Prophecy spread."
+},
+"17064-18560": {
+"from": 18560,
+"type": "L",
+"why": "Tertullian later joined it."
+},
+"18770-18774": {
+"from": 18770,
+"type": "L",
+"why": "Irenaeus took over the church of Lyon."
+},
+"18774-18803": {
+"from": 18774,
+"type": "L",
+"why": "He wrote Against Heresies."
+},
+"17024-18803": {
+"from": 18803,
+"type": "L",
+"why": "He died around 202."
+},
+"17030-18801": {
+"from": 18801,
+"type": "L",
+"why": "African martyrs."
+},
+"17012-18814": {
+"from": 18814,
+"type": "L",
+"why": "Clement succeeded Pantaenus."
+},
+"17022-18854": {
+"from": 18854,
+"type": "L",
+"why": "Origen's father was martyred."
+},
+"17480-18594": {
+"from": 18594,
+"type": "L",
+"why": "Origen answered Celsus."
+},
+"17172-18894": {
+"from": 18894,
+"type": "L",
+"why": "The Roman church grew under African popes."
+},
+"18001-18050": {
+"from": 18001,
+"type": "E",
+"why": "Writing and paper advanced together."
+},
+"18023-18052": {
+"from": 18023,
+"type": "L",
+"why": "She ruled for his son."
+},
+"18052-18063": {
+"from": 18052,
+"type": "L",
+"why": "She chose the next emperor too."
+},
+"18064-18123": {
+"from": 18064,
+"type": "L",
+"why": "Ban Zhao taught at court."
+},
+"18020-18080": {
+"from": 18020,
+"type": "L",
+"why": "After Ban Chao, Han lost the West."
+},
+"18080-18201": {
+"from": 18080,
+"type": "L",
+"why": "His son went back."
+},
+"18201-18222": {
+"from": 18201,
+"type": "L",
+"why": "Ban Yong restored Han power."
+},
+"18071-18182": {
+"from": 18071,
+"type": "L",
+"why": "The war lasted 11 years."
+},
+"18210-18250": {
+"from": 18210,
+"type": "L",
+"why": "Emperor An ruled four years after her."
+},
+"18172-18321": {
+"from": 18172,
+"type": "L",
+"why": "Zhang Heng's inventions."
+},
+"18321-18380": {
+"from": 18321,
+"type": "L",
+"why": "It detected a distant quake."
+},
+"18380-18391": {
+"from": 18380,
+"type": "L",
+"why": "Zhang Heng died a year later."
+},
+"18411-18460": {
+"from": 18411,
+"type": "L",
+"why": "Liang Ji poisoned the boy emperor."
+},
+"18460-18461": {
+"from": 18460,
+"type": "L",
+"why": "He chose Huan."
+},
+"18461-18590": {
+"from": 18461,
+"type": "L",
+"why": "Huan turned on him."
+},
+"18590-18591": {
+"from": 18590,
+"type": "L",
+"why": "Eunuchs rose."
+},
+"18591-18661": {
+"from": 18591,
+"type": "L",
+"why": "They purged their critics."
+},
+"18661-18691": {
+"from": 18661,
+"type": "L",
+"why": "A second purge."
+},
+"18681-18691": {
+"from": 18681,
+"type": "L",
+"why": "After Dou Wu's failed coup."
+},
+"18691-18841": {
+"from": 18691,
+"type": "L",
+"why": "The ban was lifted when rebellion broke out."
+},
+"18783-18840": {
+"from": 18783,
+"type": "M",
+"why": "Corruption fed rebellion."
+},
+"18830-18840": {
+"from": 18830,
+"type": "L",
+"why": "His followers rose."
+},
+"18840-18843": {
+"from": 18840,
+"type": "L",
+"why": "Zhang Jue died."
+},
+"18840-18844": {
+"from": 18840,
+"type": "L",
+"why": "Cao Cao made his name."
+},
+"18890-18891": {
+"from": 18890,
+"type": "L",
+"why": "The eunuchs and generals fought."
+},
+"18891-18892": {
+"from": 18891,
+"type": "L",
+"why": "Dong Zhuo seized power."
+},
+"18892-18900": {
+"from": 18892,
+"type": "L",
+"why": "The warlords rose against him."
+},
+"18900-18901": {
+"from": 18900,
+"type": "L",
+"why": "He burned Luoyang."
+},
+"18901-18910": {
+"from": 18901,
+"type": "L",
+"why": "Sun Jian entered the ruins."
+},
+"18910-18911": {
+"from": 18910,
+"type": "L",
+"why": "He was killed."
+},
+"18911-18953": {
+"from": 18911,
+"type": "L",
+"why": "His son Sun Ce carried on."
+},
+"17005-18953": {
+"from": 18953,
+"type": "L",
+"why": "Sun Ce was killed and Sun Quan took over."
+},
+"18920-18952": {
+"from": 18920,
+"type": "L",
+"why": "The emperor escaped."
+},
+"18952-18961": {
+"from": 18952,
+"type": "L",
+"why": "Cao Cao took him in."
+},
+"18961-18962": {
+"from": 18961,
+"type": "L",
+"why": "Cao Cao built a base."
+},
+"17000-18981": {
+"from": 18981,
+"type": "L",
+"why": "With Lü Bu gone, Cao Cao faced Yuan Shao."
+},
+"17000-18991": {
+"from": 18991,
+"type": "L",
+"why": "Yuan Shao won the north-east, then lost at Guandu."
+},
+"18972-18992": {
+"from": 18972,
+"type": "L",
+"why": "His empire was a sad joke."
+},
+"17202-18812": {
+"from": 18812,
+"type": "L",
+"why": "The last Han emperor abdicated in 220."
+},
+"17071-18813": {
+"from": 18813,
+"type": "L",
+"why": "Zhuge Liang joined Liu Bei."
+},
+"17201-18551": {
+"from": 18551,
+"type": "L",
+"why": "Cao Cao died in 220."
+},
+"17007-18751": {
+"from": 18751,
+"type": "E",
+"why": "Han scholars fixed the classics."
+},
+"18421-18830": {
+"from": 18421,
+"type": "E",
+"why": "Taoist movements rose among the poor."
+},
+"17144-18421": {
+"from": 18421,
+"type": "L",
+"why": "Zhang Lu ruled a Taoist state."
+},
+"18470-18670": {
+"from": 18470,
+"type": "L",
+"why": "More monks came to translate."
+},
+"17473-18670": {
+"from": 18670,
+"type": "L",
+"why": "Buddhism spread south."
+},
+"17262-18660": {
+"from": 18660,
+"type": "L",
+"why": "Another Roman reached China in 226."
+},
+"18124-18660": {
+"from": 18124,
+"type": "L",
+"why": "Silk trade drew Romans east."
+},
+"17264-18924": {
+"from": 18924,
+"type": "E",
+"why": "The south broke from Han rule."
+},
+"17442-18942": {
+"from": 18942,
+"type": "E",
+"why": "Goguryeo grew strong."
+},
+"18462-18791": {
+"from": 18462,
+"type": "L",
+"why": "Goguryeo's kings."
+},
+"18072-18472": {
+"from": 18072,
+"type": "L",
+"why": "Wa fell into war."
+},
+"17390-18472": {
+"from": 18472,
+"type": "L",
+"why": "Himiko was chosen to end it."
+},
+"18552-18811": {
+"from": 18552,
+"type": "L",
+"why": "His empire broke up after him."
+},
+"18270-18444": {
+"from": 18270,
+"type": "L",
+"why": "Kanishka backed Buddhism."
+},
+"18270-18273": {
+"from": 18270,
+"type": "L",
+"why": "His inscription."
+},
+"18270-18523": {
+"from": 18270,
+"type": "L",
+"why": "He built a great stupa."
+},
+"18270-18573": {
+"from": 18270,
+"type": "L",
+"why": "Huvishka followed."
+},
+"18043-18502": {
+"from": 18043,
+"type": "L",
+"why": "The Satavahanas and Satraps fought for western India."
+},
+"18501-18502": {
+"from": 18502,
+"type": "L",
+"why": "He recorded his deeds in Sanskrit."
+},
+"18134-18270": {
+"from": 18134,
+"type": "L",
+"why": "Kanishka built on Vima's conquests."
+},
+"17294-18573": {
+"from": 18573,
+"type": "L",
+"why": "Vasudeva was the last great Kushan."
+},
+"18012-18200": {
+"from": 18012,
+"type": "L",
+"why": "Plutarch died around 120."
+},
+"18014-18081": {
+"from": 18014,
+"type": "L",
+"why": "Arrian wrote down his talks."
+},
+"18081-18802": {
+"from": 18081,
+"type": "M",
+"why": "Epictetus shaped Marcus's Stoicism."
+},
+"18084-18164": {
+"from": 18084,
+"type": "L",
+"why": "His next great work."
+},
+"18113-18194": {
+"from": 18113,
+"type": "L",
+"why": "His Lives of the Caesars."
+},
+"18194-18211": {
+"from": 18194,
+"type": "L",
+"why": "He was dismissed."
+},
+"18255-18553": {
+"from": 18255,
+"type": "L",
+"why": "He was tried for magic."
+},
+"18533-18553": {
+"from": 18533,
+"type": "L",
+"why": "His novel."
+},
+"18452-18653": {
+"from": 18452,
+"type": "L",
+"why": "Lucian mocked Peregrinus."
+},
+"18593-18701": {
+"from": 18593,
+"type": "E",
+"why": "Pausanias saw Greece just before the raids."
+},
+"18374-18614": {
+"from": 18374,
+"type": "L",
+"why": "His great theatre."
+},
+"18430-18633": {
+"from": 18430,
+"type": "L",
+"why": "Teacher and pupil."
+},
+"18733-18863": {
+"from": 18733,
+"type": "L",
+"why": "Galen kept writing."
+},
+"17103-18154": {
+"from": 18154,
+"type": "E",
+"why": "Greek doctors in Rome."
+},
+"18421-18422": {
+"from": 18422,
+"type": "E",
+"why": "Taoist practice."
+},
+"18030-18094": {
+"from": 18030,
+"type": "E",
+"why": "Trajan's engineering."
+},
+"18030-18040": {
+"from": 18030,
+"type": "E",
+"why": "Great bridges of Trajan's reign."
+},
+"19011-19030": {
+"from": 19011,
+"type": "L",
+"why": "Both grandsons died within two years."
+},
+"19020-19030": {
+"from": 19020,
+"type": "L",
+"why": "He died of the wound."
+},
+"19030-19031": {
+"from": 19030,
+"type": "L",
+"why": "Augustus turned to Tiberius."
+},
+"19022-19031": {
+"from": 19022,
+"type": "L",
+"why": "Tiberius came back from Rhodes."
+},
+"19031-19120": {
+"from": 19031,
+"type": "L",
+"why": "He was made co-ruler."
+},
+"19121-19130": {
+"from": 19121,
+"type": "L",
+"why": "His will and record of deeds were read after his death."
+},
+"19130-19131": {
+"from": 19131,
+"type": "L",
+"why": "His deeds were set up in bronze."
+},
+"19130-19133": {
+"from": 19133,
+"type": "L",
+"why": "His last grandson was killed."
+},
+"19060-19133": {
+"from": 19060,
+"type": "L",
+"why": "Exile ended in murder."
+},
+"19012-19073": {
+"from": 19012,
+"type": "E",
+"why": "Mother and daughter were both exiled."
+},
+"19130-19132": {
+"from": 19132,
+"type": "L",
+"why": "The legions mutinied at the news."
+},
+"19051-19083": {
+"from": 19051,
+"type": "L",
+"why": "The revolt took three years to crush."
+},
+"19080-19084": {
+"from": 19084,
+"type": "L",
+"why": "Augustus mourned the legions."
+},
+"19080-19140": {
+"from": 19080,
+"type": "L",
+"why": "Germanicus buried the dead six years later."
+},
+"19140-19150": {
+"from": 19140,
+"type": "L",
+"why": "He beat Arminius."
+},
+"19150-19161": {
+"from": 19150,
+"type": "L",
+"why": "He was recalled with a triumph."
+},
+"19161-19180": {
+"from": 19161,
+"type": "L",
+"why": "He died in the East."
+},
+"19180-19190": {
+"from": 19180,
+"type": "L",
+"why": "Piso was tried."
+},
+"19080-19200": {
+"from": 19080,
+"type": "L",
+"why": "Arminius was killed by his own people."
+},
+"19070-19171": {
+"from": 19070,
+"type": "L",
+"why": "He died in exile."
+},
+"19024-19070": {
+"from": 19024,
+"type": "M",
+"why": "His love poetry may have helped get him exiled."
+},
+"19141-19223": {
+"from": 19141,
+"type": "L",
+"why": "Sejanus poisoned the heir."
+},
+"19223-19250": {
+"from": 19223,
+"type": "L",
+"why": "Tiberius withdrew."
+},
+"19250-19300": {
+"from": 19250,
+"type": "L",
+"why": "Sejanus fell."
+},
+"19282-19321": {
+"from": 19282,
+"type": "L",
+"why": "She starved in exile."
+},
+"19300-19303": {
+"from": 19303,
+"type": "L",
+"why": "Macro replaced him."
+},
+"19360-19362": {
+"from": 19360,
+"type": "L",
+"why": "Caligula's reign soured."
+},
+"19362-19372": {
+"from": 19362,
+"type": "L",
+"why": "He killed his co-heir."
+},
+"19400-19401": {
+"from": 19400,
+"type": "L",
+"why": "Mauretania rose after Caligula killed its king."
+},
+"19392-19401": {
+"from": 19392,
+"type": "L",
+"why": "The king's murder caused the revolt."
+},
+"19224-19392": {
+"from": 19224,
+"type": "L",
+"why": "Juba's son was killed by Caligula."
+},
+"19391-19400": {
+"from": 19391,
+"type": "L",
+"why": "Caligula died before his statue reached the Temple."
+},
+"19370-19391": {
+"from": 19370,
+"type": "L",
+"why": "The riots led to the embassy."
+},
+"19400-19403": {
+"from": 19400,
+"type": "L",
+"why": "Claudius settled the quarrel."
+},
+"19420-19423": {
+"from": 19420,
+"type": "L",
+"why": "The invasion's first great battle."
+},
+"19420-19422": {
+"from": 19420,
+"type": "L",
+"why": "London was founded soon after."
+},
+"19420-19500": {
+"from": 19420,
+"type": "L",
+"why": "Caratacus resisted for eight years."
+},
+"19500-19590": {
+"from": 19500,
+"type": "E",
+"why": "British resistance went on."
+},
+"19590-19600": {
+"from": 19590,
+"type": "L",
+"why": "Boudica was beaten."
+},
+"19590-19593": {
+"from": 19593,
+"type": "L",
+"why": "The revolt broke out while the army was in Anglesey."
+},
+"19470-19481": {
+"from": 19470,
+"type": "L",
+"why": "Claudius remarried."
+},
+"19481-19492": {
+"from": 19481,
+"type": "L",
+"why": "He adopted her son."
+},
+"19530-19540": {
+"from": 19530,
+"type": "L",
+"why": "Nero removed his rival."
+},
+"19580-19611": {
+"from": 19580,
+"type": "L",
+"why": "Nero went on killing."
+},
+"19630-19631": {
+"from": 19631,
+"type": "L",
+"why": "Nero blamed the Christians."
+},
+"19630-19632": {
+"from": 19632,
+"type": "L",
+"why": "He built his palace on the burned land."
+},
+"19631-19633": {
+"from": 19631,
+"type": "L",
+"why": "Peter is said to have died then."
+},
+"19640-19641": {
+"from": 19640,
+"type": "L",
+"why": "Seneca was forced to die."
+},
+"19640-19642": {
+"from": 19640,
+"type": "L",
+"why": "So was Lucan."
+},
+"19653-19663": {
+"from": 19653,
+"type": "L",
+"why": "Nero competed at Olympia."
+},
+"19653-19664": {
+"from": 19653,
+"type": "L",
+"why": "He began the canal."
+},
+"19671-19673": {
+"from": 19671,
+"type": "L",
+"why": "The revolt brought Nero down."
+},
+"19671-19680": {
+"from": 19671,
+"type": "L",
+"why": "Civil war followed."
+},
+"19680-19693": {
+"from": 19680,
+"type": "L",
+"why": "Vespasian won."
+},
+"19632-19710": {
+"from": 19632,
+"type": "L",
+"why": "Vespasian built the Colosseum on Nero's lake."
+},
+"19710-19790": {
+"from": 19710,
+"type": "L",
+"why": "It opened in 80."
+},
+"19780-19781": {
+"from": 19780,
+"type": "E",
+"why": "Titus's short reign saw Vesuvius erupt."
+},
+"19610-19781": {
+"from": 19610,
+"type": "L",
+"why": "The earthquake was a warning."
+},
+"19781-19782": {
+"from": 19781,
+"type": "L",
+"why": "Pliny died in the eruption."
+},
+"19760-19782": {
+"from": 19760,
+"type": "L",
+"why": "He died two years after his great book."
+},
+"19781-19784": {
+"from": 19781,
+"type": "L",
+"why": "The ash preserved the town."
+},
+"19800-19801": {
+"from": 19801,
+"type": "L",
+"why": "His brother built his arch."
+},
+"19770-19820": {
+"from": 19770,
+"type": "L",
+"why": "Agricola reached the far north."
+},
+"19820-19830": {
+"from": 19820,
+"type": "L",
+"why": "He was recalled."
+},
+"19820-19824": {
+"from": 19820,
+"type": "L",
+"why": "His fleet sailed round Britain."
+},
+"19921-19971": {
+"from": 19921,
+"type": "L",
+"why": "Tacitus wrote his life."
+},
+"19840-19850": {
+"from": 19840,
+"type": "L",
+"why": "Rome suffered a defeat."
+},
+"19850-19871": {
+"from": 19850,
+"type": "L",
+"why": "Rome struck back."
+},
+"19871-19882": {
+"from": 19871,
+"type": "L",
+"why": "Domitian bought peace."
+},
+"18010-19882": {
+"from": 19882,
+"type": "L",
+"why": "Trajan finished the war."
+},
+"19940-19951": {
+"from": 19940,
+"type": "L",
+"why": "His cousin's killing frightened the court."
+},
+"19951-19953": {
+"from": 19953,
+"type": "L",
+"why": "Nerva followed."
+},
+"19963-19970": {
+"from": 19963,
+"type": "L",
+"why": "Trajan succeeded."
+},
+"18003-19970": {
+"from": 19970,
+"type": "L",
+"why": "Trajan took power."
+},
+"18171-19751": {
+"from": 19751,
+"type": "L",
+"why": "He became emperor in 117."
+},
+"18002-19603": {
+"from": 19603,
+"type": "L",
+"why": "He grew up to serve Trajan."
+},
+"19361-19662": {
+"from": 19361,
+"type": "L",
+"why": "He commanded in Galilee and surrendered."
+},
+"19662-19702": {
+"from": 19662,
+"type": "L",
+"why": "He settled in Rome."
+},
+"19702-19714": {
+"from": 19702,
+"type": "L",
+"why": "He wrote the history of the war."
+},
+"19714-19920": {
+"from": 19714,
+"type": "L",
+"why": "His next great book."
+},
+"19050-19251": {
+"from": 19050,
+"type": "L",
+"why": "Roman prefects governed Judea."
+},
+"19251-19254": {
+"from": 19251,
+"type": "L",
+"why": "His first clash with the Jews."
+},
+"19270-19281": {
+"from": 19270,
+"type": "L",
+"why": "John was executed."
+},
+"19270-19283": {
+"from": 19270,
+"type": "L",
+"why": "Jesus was baptised by John."
+},
+"19283-19290": {
+"from": 19283,
+"type": "L",
+"why": "He was crucified."
+},
+"19174-19290": {
+"from": 19174,
+"type": "L",
+"why": "The high priest handed him to Pilate."
+},
+"19290-19302": {
+"from": 19290,
+"type": "L",
+"why": "His followers kept together."
+},
+"19302-19330": {
+"from": 19302,
+"type": "L",
+"why": "The first martyr."
+},
+"19330-19331": {
+"from": 19330,
+"type": "L",
+"why": "Saul watched Stephen die, then converted."
+},
+"19331-19450": {
+"from": 19331,
+"type": "L",
+"why": "He took the message abroad."
+},
+"19450-19490": {
+"from": 19450,
+"type": "L",
+"why": "His converts raised the question of the law."
+},
+"19490-19491": {
+"from": 19490,
+"type": "L",
+"why": "He wrote his first letter soon after."
+},
+"19503-19541": {
+"from": 19503,
+"type": "L",
+"why": "He wrote to Rome from Corinth."
+},
+"19560-19570": {
+"from": 19560,
+"type": "L",
+"why": "He was held at Caesarea."
+},
+"19592-19601": {
+"from": 19592,
+"type": "L",
+"why": "He appealed to Caesar and was sent to Rome."
+},
+"19601-19660": {
+"from": 19601,
+"type": "L",
+"why": "He was killed there."
+},
+"19430-19431": {
+"from": 19431,
+"type": "L",
+"why": "Agrippa died the same year."
+},
+"19612-19651": {
+"from": 19612,
+"type": "E",
+"why": "Tensions grew before the war."
+},
+"19651-19662": {
+"from": 19651,
+"type": "L",
+"why": "Vespasian was sent to crush it."
+},
+"19651-19654": {
+"from": 19651,
+"type": "L",
+"why": "The rebels beat a Roman army."
+},
+"19684-19690": {
+"from": 19684,
+"type": "L",
+"why": "Titus took over and besieged Jerusalem."
+},
+"19690-19700": {
+"from": 19690,
+"type": "L",
+"why": "The spoils were paraded in Rome."
+},
+"19700-19801": {
+"from": 19700,
+"type": "L",
+"why": "The arch shows the menorah."
+},
+"19690-19691": {
+"from": 19691,
+"type": "L",
+"why": "Rabbis rebuilt Judaism without the Temple."
+},
+"19690-19694": {
+"from": 19694,
+"type": "L",
+"why": "Jews paid the Temple tax to Jupiter."
+},
+"19690-19720": {
+"from": 19690,
+"type": "L",
+"why": "The last fortress fell."
+},
+"19651-19674": {
+"from": 19651,
+"type": "L",
+"why": "The scrolls were hidden during the war."
+},
+"19691-19774": {
+"from": 19691,
+"type": "L",
+"why": "Gamaliel II led after Yohanan."
+},
+"19675-19763": {
+"from": 19675,
+"type": "L",
+"why": "Matthew and Luke drew on Mark."
+},
+"19763-19892": {
+"from": 19763,
+"type": "L",
+"why": "John's Gospel came last."
+},
+"19941-19950": {
+"from": 19941,
+"type": "E",
+"why": "Christian writing at the end of the century."
+},
+"18074-19950": {
+"from": 19950,
+"type": "L",
+"why": "Ignatius wrote his letters soon after."
+},
+"19004-19091": {
+"from": 19004,
+"type": "L",
+"why": "His teaching lived on."
+},
+"19442-19512": {
+"from": 19442,
+"type": "M",
+"why": "Legend links Thomas with Gondophares."
+},
+"19454-19512": {
+"from": 19454,
+"type": "M",
+"why": "The inscription names the king of the Thomas legend."
+},
+"18322-19691": {
+"from": 19691,
+"type": "L",
+"why": "Rabbinic learning grew."
+},
+"19001-19041": {
+"from": 19001,
+"type": "L",
+"why": "The boy emperor died."
+},
+"19041-19043": {
+"from": 19041,
+"type": "L",
+"why": "Wang Mang chose a baby."
+},
+"19043-19081": {
+"from": 19043,
+"type": "L",
+"why": "Wang Mang took the throne."
+},
+"19081-19082": {
+"from": 19081,
+"type": "L",
+"why": "His first reform."
+},
+"19082-19113": {
+"from": 19082,
+"type": "L",
+"why": "He gave it up."
+},
+"19092-19144": {
+"from": 19092,
+"type": "L",
+"why": "More reforms followed."
+},
+"19100-19170": {
+"from": 19100,
+"type": "L",
+"why": "Flood refugees rose as the Red Eyebrows."
+},
+"19100-19164": {
+"from": 19100,
+"type": "L",
+"why": "Famine drove rebellion in the south too."
+},
+"19164-19213": {
+"from": 19164,
+"type": "L",
+"why": "The Han princes joined."
+},
+"19213-19220": {
+"from": 19213,
+"type": "L",
+"why": "Liu Xiu won at Kunyang."
+},
+"19220-19221": {
+"from": 19220,
+"type": "L",
+"why": "Wang Mang fell."
+},
+"19221-19222": {
+"from": 19222,
+"type": "L",
+"why": "A new Han emperor."
+},
+"19241-19261": {
+"from": 19241,
+"type": "L",
+"why": "The Red Eyebrows surrendered."
+},
+"19222-19240": {
+"from": 19222,
+"type": "L",
+"why": "Liu Xiu became emperor."
+},
+"19240-19350": {
+"from": 19240,
+"type": "L",
+"why": "He reunited China."
+},
+"19244-19350": {
+"from": 19244,
+"type": "L",
+"why": "Gongsun Shu was killed."
+},
+"19390-19410": {
+"from": 19390,
+"type": "L",
+"why": "Ma Yuan was sent south."
+},
+"19410-19421": {
+"from": 19410,
+"type": "L",
+"why": "The sisters were defeated."
+},
+"19421-19434": {
+"from": 19421,
+"type": "L",
+"why": "He marked the border."
+},
+"19462-19471": {
+"from": 19462,
+"type": "L",
+"why": "The Xiongnu split."
+},
+"19471-19484": {
+"from": 19471,
+"type": "L",
+"why": "The south settled inside Han."
+},
+"19561-19562": {
+"from": 19561,
+"type": "E",
+"why": "Guangwu's last year."
+},
+"19561-19572": {
+"from": 19561,
+"type": "L",
+"why": "His son Ming took over."
+},
+"19634-19670": {
+"from": 19634,
+"type": "L",
+"why": "The monks got a temple."
+},
+"19721-19722": {
+"from": 19722,
+"type": "L",
+"why": "Han returned to the west."
+},
+"19721-19900": {
+"from": 19721,
+"type": "L",
+"why": "Ban Chao became protector."
+},
+"19900-19960": {
+"from": 19900,
+"type": "L",
+"why": "He sent Gan Ying west."
+},
+"18660-19960": {
+"from": 19960,
+"type": "L",
+"why": "Romans reached Han 69 years later."
+},
+"18020-19900": {
+"from": 19900,
+"type": "L",
+"why": "He came home in 102."
+},
+"19880-19903": {
+"from": 19880,
+"type": "L",
+"why": "The Northern Xiongnu were broken."
+},
+"19903-19923": {
+"from": 19903,
+"type": "L",
+"why": "The Xianbei moved in."
+},
+"19880-19911": {
+"from": 19880,
+"type": "L",
+"why": "The victor fell three years later."
+},
+"19910-19911": {
+"from": 19911,
+"type": "L",
+"why": "Ban Gu, a client of Dou Xian, died in prison."
+},
+"18064-19910": {
+"from": 19910,
+"type": "L",
+"why": "His sister finished the Book of Han."
+},
+"19911-19943": {
+"from": 19911,
+"type": "L",
+"why": "Eunuch power grew."
+},
+"18571-19010": {
+"from": 19010,
+"type": "E",
+"why": "Han censuses."
+},
+"18050-19301": {
+"from": 19301,
+"type": "E",
+"why": "Han inventions."
+},
+"19783-19793": {
+"from": 19783,
+"type": "E",
+"why": "Han learning."
+},
+"18172-19042": {
+"from": 19042,
+"type": "E",
+"why": "Chinese mathematics."
+},
+"18072-19562": {
+"from": 19562,
+"type": "L",
+"why": "Wa sent more envoys."
+},
+"19093-19210": {
+"from": 19093,
+"type": "E",
+"why": "Goguryeo grew."
+},
+"19032-19412": {
+"from": 19032,
+"type": "E",
+"why": "The kingdoms of early Korea."
+},
+"18134-19594": {
+"from": 19594,
+"type": "L",
+"why": "His son pushed into India."
+},
+"18502-19771": {
+"from": 19771,
+"type": "L",
+"why": "Saka kings ruled western India."
+},
+"18521-19494": {
+"from": 19494,
+"type": "L",
+"why": "Ptolemy built on merchants' reports."
+},
+"19972-19981": {
+"from": 19972,
+"type": "E",
+"why": "Maya and Teotihuacan grew."
+},
+"19002-19003": {
+"from": 19002,
+"type": "L",
+"why": "They built the Lion Temple."
+},
+"19114-19233": {
+"from": 19114,
+"type": "L",
+"why": "He died around 24."
+},
+"19162-19171": {
+"from": 19162,
+"type": "E",
+"why": "Two great Augustan writers died within a year."
+},
+"19243-19744": {
+"from": 19243,
+"type": "E",
+"why": "Roman medicine."
+},
+"18292-19744": {
+"from": 19744,
+"type": "E",
+"why": "Galen built on Dioscorides."
+},
+"19760-19961": {
+"from": 19760,
+"type": "E",
+"why": "Roman technical writing."
+},
+"19554-19961": {
+"from": 19554,
+"type": "E",
+"why": "Engineering in the Roman world."
+},
+"19863-19931": {
+"from": 19863,
+"type": "L",
+"why": "His great book."
+},
+"19622-19760": {
+"from": 19622,
+"type": "E",
+"why": "Roman natural science."
+},
+"18084-19971": {
+"from": 19971,
+"type": "L",
+"why": "Tacitus went on to write his Histories."
+},
+"18014-19883": {
+"from": 19883,
+"type": "L",
+"why": "Epictetus moved to Nicopolis."
+},
+"18164-19920": {
+"from": 19920,
+"type": "E",
+"why": "Historians of Rome and the Jews."
 }
 }
 }
