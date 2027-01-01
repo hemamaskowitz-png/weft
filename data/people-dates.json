@@ -9179,7 +9179,7 @@
 "julian": false
 },
 "Maya_Lin": {
-"born": "2006-10-05",
+"born": "1959-10-05",
 "bornPrec": 11,
 "julian": false
 },
@@ -9600,11 +9600,8 @@
 "julian": false
 },
 "Moshoeshoe_I": {
-"born": "1786-00-00",
-"bornPrec": 9,
 "died": "1870-03-11",
-"diedPrec": 11,
-"julian": false
+"diedPrec": 11
 },
 "Mother_Teresa": {
 "born": "1910-08-26",
@@ -9673,8 +9670,8 @@
 "julian": false
 },
 "Mullah_Omar": {
-"born": "1960-00-00",
-"bornPrec": 9,
+"born": "1960-01-03",
+"bornPrec": 11,
 "died": "2013-04-23",
 "diedPrec": 11,
 "julian": false
